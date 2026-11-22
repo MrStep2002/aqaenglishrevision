@@ -1,12 +1,11 @@
 const { readFileSync } = require('node:fs');
-const path = require('node:path');
-const readCsv = require('../../tools/read-csv');
+const readCsv = require('../read-csv');
 
-module.exports = function wordsearchBank() {
-  const [header, ...rows] = readCsv(readFileSync(path.join(__dirname, '../assets/data/christmas-carol-crossword.csv'), 'utf8'));
+module.exports = function wordsearchBank(filename) {
+  const [header, ...rows] = readCsv(readFileSync(filename, 'utf8'));
   const columns = header.map(name => name.trim().toLowerCase());
   if (!columns.includes('word') || !columns.includes('level')) {
-    throw new Error('Wordsearch needs word and level columns in christmas-carol-crossword.csv.');
+    throw new Error(`${filename} needs word and level columns for Wordsearch.`);
   }
   const words = new Set();
   rows.forEach((row, index) => {

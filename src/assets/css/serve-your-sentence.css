@@ -1,3 +1,8 @@
+.quote-game.word-in-context .sentence-text { display: block; max-width: 100%; }
+.quote-game.word-in-context .sentence-gap { display: inline-block; padding-inline: .08em; border-radius: .15em; }
+.quote-game.word-in-context .sentence-gap.is-active { background: var(--slot); outline: 2px solid var(--ink); outline-offset: .1em; }
+.quote-game.word-in-context .quote-options button { overflow-wrap: anywhere; hyphens: auto; }
+
 @media (max-width: 40rem) {
   .quote-game.word-in-context .ghost-game-title { padding-inline: 3rem; }
 }

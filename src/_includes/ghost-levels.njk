@@ -1,8 +1,9 @@
 {% macro ghostLevels(values, className="", attribute="data-level", hidden=false) %}
-<div class="ghost-levels {{ className }}" role="group" aria-label="Difficulty"{% if hidden %} hidden{% endif %}>
-  {% for ghost, name, difficulty in [["past", "Past", "easy"], ["present", "Present", "medium"], ["yet-to-come", "Yet-to-Come", "hard"]] %}
-  <button class="ghost-level-button" type="button" {{ attribute }}="{{ values[loop.index0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-label="{{ name }} ({{ difficulty }})" title="{{ name }} ({{ difficulty }})">
-    <img class="ghost-level-face" src="/assets/pictures/acc/ghost-{{ ghost }}.jpg" alt="" width="256" height="256" decoding="async" draggable="false">
+{% set levels = revision.levels or [{name:"Easy",difficulty:"easy"},{name:"Medium",difficulty:"medium"},{name:"Hard",difficulty:"hard"}] %}
+<div class="ghost-levels {{ className }}{% if not levels[0].image %} ghost-levels--text{% endif %}" role="group" aria-label="Difficulty"{% if hidden %} hidden{% endif %}>
+  {% for level in levels %}
+  <button class="ghost-level-button" type="button" {{ attribute }}="{{ values[loop.index0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-label="{{ level.name }} ({{ level.difficulty }})" title="{{ level.name }} ({{ level.difficulty }})">
+    {% if level.image %}<img class="ghost-level-face" src="{{ level.image }}" alt="" width="256" height="256" decoding="async" draggable="false">{% else %}<span>{{ level.name }}</span>{% endif %}
   </button>
   {% endfor %}
 </div>

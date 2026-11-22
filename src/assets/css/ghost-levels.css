@@ -80,3 +80,8 @@
   .quote-game .ghost-game-title { padding-inline: 1.5rem; }
   .quote-game .ghost-game-title .quote-holly { display: none; }
 }
+
+/* Text-only difficulty controls for sections without portrait artwork. */
+.quote-game .ghost-levels--text { grid-template-columns: repeat(3, auto); }
+.quote-game .ghost-levels--text .ghost-level-button { width: auto; min-width: 4.5rem; padding-inline: .4rem; font-size: .875rem; }
+[data-revision-skin="section"] .quote-holly { display: none; }

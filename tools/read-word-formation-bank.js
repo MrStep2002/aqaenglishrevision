@@ -10,11 +10,11 @@ const word = /^\p{L}+(?:[-’']\p{L}+)*$/u;
 const normalise = value => value.toLowerCase().replaceAll('’', "'");
 const sentences = new Intl.Segmenter('en-GB', { granularity: 'sentence' });
 
-module.exports = function readWordFormationBank(filename) {
+module.exports = function readWordFormationBank(filename, settings = {}) {
   if (typeof filename !== 'string' || !filename.endsWith('.csv') || path.basename(filename) !== filename) {
-    throw new Error('Set Word Formation to a CSV filename from src/assets/data.');
+    throw new Error('Set Word Formation to a CSV filename inside its configured text data folder.');
   }
-  const [header, ...rows] = readCsv(readFileSync(path.join(__dirname, '../src/assets/data', filename), 'utf8'));
+  const [header, ...rows] = readCsv(readFileSync(path.join(settings.directory || path.join(__dirname, '../src/assets/data'), filename), 'utf8'));
   const hasThemes = header.length === columns.length + 1 && header.at(-1) === 'themes';
   if (header.slice(0, columns.length).join(',') !== columns.join(',')
     || (header.length !== columns.length && !hasThemes)) {
@@ -56,7 +56,7 @@ module.exports = function readWordFormationBank(filename) {
       form.context = segments.containing(form.start).segment.trim();
       if (alternatives.length) form.alternatives = alternatives;
     });
-    const themes = hasThemes ? readThemeTags(row[columns.length], location) : null;
+    const themes = hasThemes ? readThemeTags(row[columns.length], location, settings.themes) : null;
     return { level, analysis, forms, ...(themes ? { themes } : {}) };
   });
   if (levels.some(level => !exercises.some(exercise => exercise.level === level))) {

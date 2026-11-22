@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 import { createPools, createSession, levelNames, normalise } from '../src/assets/js/theme-revision-session.js';
 
 const require = createRequire(import.meta.url);
-const data = require('../src/a-christmas-carol/a-christmas-carol.11tydata.js')();
+const data = await require('../src/a-christmas-carol/a-christmas-carol.11tydata.js')();
 const banks = Object.fromEntries(Object.entries(data.themeRevisionBanks).map(([theme, json]) => [theme, JSON.parse(json)]));
 const kinds = ['quote-gap', 'quote-order', 'plot', 'context', 'analysis', 'corrections', 'vocabulary', 'jigsaw'];
 const seeded = seed => () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);

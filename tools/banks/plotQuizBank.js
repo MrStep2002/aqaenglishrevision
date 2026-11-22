@@ -1,16 +1,15 @@
 const { readFileSync } = require('node:fs');
-const path = require('node:path');
-const readCsv = require('../../tools/read-csv');
+const readCsv = require('../read-csv');
 
-const filename = path.join(__dirname, '../assets/data/plot-quiz.csv');
-const themes = new Set(['change', 'christmas', 'compassion', 'family', 'greed', 'social-injustice']);
 
-module.exports = function plotQuizBank() {
+module.exports = function plotQuizBank(filename, settings = {}) {
+  const themes = new Set(Object.keys(settings.themes));
+  const unitColumn = settings.plot.plural;
   const [header, ...rows] = readCsv(readFileSync(filename, 'utf8'));
   const columns = header.map(name => name.trim().toLowerCase());
-  const required = ['id', 'question', 'answer', 'wrong1', 'wrong2', 'wrong3', 'themes', 'staves', 'characters'];
+  const required = ['id', 'question', 'answer', 'wrong1', 'wrong2', 'wrong3', 'themes', unitColumn, 'characters'];
   if (required.some(name => !columns.includes(name)) || new Set(columns).size !== columns.length) {
-    throw new Error('plot-quiz.csv needs unique columns for ' + required.join(', ') + '.');
+    throw new Error(`${filename} needs unique columns for ${required.join(', ')}.`);
   }
 
   const ids = new Set();
@@ -23,20 +22,20 @@ module.exports = function plotQuizBank() {
     const question = field('question');
     const choices = ['answer', 'wrong1', 'wrong2', 'wrong3'].map(field);
     const themeTags = field('themes').split(';').map(tag => tag.trim());
-    const staves = field('staves').split(';').map(stave => stave.trim());
+    const staves = field(unitColumn).split(';').map(stave => stave.trim());
     const characters = field('characters').split(';').map(character => character.trim());
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) || ids.has(id) || !question || questions.has(question)
       || choices.some(choice => !choice) || new Set(choices.map(choice => choice.toLowerCase())).size !== 4
       || themeTags.some(tag => !themes.has(tag)) || new Set(themeTags).size !== themeTags.length
-      || staves.some(stave => !/^[1-5]$/.test(stave)) || new Set(staves).size !== staves.length
+      || staves.some(stave => !/^\d+$/.test(stave) || Number(stave) < 1 || Number(stave) > settings.plot.count) || new Set(staves).size !== staves.length
       || characters.some(character => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(character))
       || row.slice(columns.length).some(value => value.trim())) {
-      throw new Error(`Check plot-quiz.csv row ${index + 2}. It needs a unique ID and question, four different choices and valid theme, stave and character tags.`);
+      throw new Error(`Check ${filename} row ${index + 2}. It needs a unique ID and question, four different choices and valid theme, ${unitColumn} and character tags.`);
     }
     ids.add(id);
     questions.add(question);
-    bank.push({ id, question, choices, themes: themeTags, staves, characters, explanation: field('explanation') });
+    bank.push({ id, question, choices, themes: themeTags, [unitColumn]: staves, characters, explanation: field('explanation') });
   });
-  if (!bank.length) throw new Error('plot-quiz.csv needs at least one question.');
+  if (!bank.length) throw new Error(`${filename} needs at least one question.`);
   return JSON.stringify(bank).replaceAll('<', '\\u003c');
 };

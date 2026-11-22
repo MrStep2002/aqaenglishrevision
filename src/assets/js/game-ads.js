@@ -19,9 +19,10 @@ export const gameAds = [
   { id: 'analysis-gaps', title: 'Analysis Gaps', image: 'analysis-gaps', theme: true },
 ];
 
-export function chooseGameAds(slots, random = Math.random) {
+export function chooseGameAds(slots, random = Math.random, enabledIds = gameAds.map(game => game.id)) {
+  const available = gameAds.filter(game => enabledIds.includes(game.id));
   const pinned = new Set(slots.filter(id => id !== 'random'));
-  const pool = gameAds.filter(game => game.id !== 'theme-revision' && !pinned.has(game.id));
+  const pool = available.filter(game => game.id !== 'theme-revision' && !pinned.has(game.id));
   for (let index = pool.length - 1; index > 0; index--) {
     const other = Math.floor(random() * (index + 1));
     [pool[index], pool[other]] = [pool[other], pool[index]];
@@ -29,29 +30,32 @@ export function chooseGameAds(slots, random = Math.random) {
   let position = 0;
   return slots.map(id => id === 'random'
     ? pool[position++ % pool.length]
-    : gameAds.find(game => game.id === id));
+    : available.find(game => game.id === id));
 }
 
-export function gameAdUrl(game, themePath) {
-  return `${game.theme ? themePath : '/a-christmas-carol/' + game.page}#play-${game.id}`;
+export function gameAdUrl(game, themePath, resources = {}) {
+  const basePath = resources.basePath || '/' + themePath.split('/')[1];
+  const page = resources.gamePages?.[game.id] || game.page;
+  return `${game.theme ? themePath : basePath + '/' + page}#play-${game.id}`;
 }
 
 if (typeof document !== 'undefined') {
+  const resources = JSON.parse(document.documentElement.dataset.revisionConfig || 'null');
   const slots = [...document.querySelectorAll('[data-game-slot]')];
-  const choices = chooseGameAds(slots.map(slot => slot.dataset.gameSlot));
+  const choices = chooseGameAds(slots.map(slot => slot.dataset.gameSlot), Math.random, resources?.enabledGames || []);
   const themePath = location.pathname.replace(/\.html$|\/$/g, '');
   slots.forEach((slot, index) => {
     const game = choices[index];
-    if (!game) return;
+    if (!game) { slot.hidden = true; return; }
     const control = slot.querySelector('.game-ad-link');
     const image = control.querySelector('img');
     const source = control.querySelector('source');
-    if (control.matches('a')) control.href = gameAdUrl(game, themePath);
+    if (control.matches('a')) control.href = gameAdUrl(game, themePath, resources);
     control.dataset.gameTitle = game.title;
     control.setAttribute('aria-label', `Play ${game.title}`);
     image.alt = `Play ${game.title}`;
-    image.src = `/assets/pictures/acc/game-${game.image}.jpg`;
-    source.srcset = `/assets/pictures/acc/game-${game.image}-landscape.jpg`;
+    image.src = `${resources.pictureDirectory}/game-${game.image}.jpg`;
+    source.srcset = `${resources.pictureDirectory}/game-${game.image}-landscape.jpg`;
     slot.dataset.game = game.id;
   });
 }

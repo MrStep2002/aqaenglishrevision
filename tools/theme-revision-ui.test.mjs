@@ -10,7 +10,7 @@ import { initialiseThemeRevision } from '../src/assets/js/theme-revision.js';
 
 const require = createRequire(import.meta.url);
 const nunjucks = require('nunjucks');
-const data = require('../src/a-christmas-carol/a-christmas-carol.11tydata.js')();
+const data = await require('../src/a-christmas-carol/a-christmas-carol.11tydata.js')();
 const bank = JSON.parse(data.themeRevisionBanks.greed);
 const environment = new nunjucks.Environment(new nunjucks.FileSystemLoader(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../src/_includes')));
 const kinds = ['quote-gap', 'quote-order', 'plot', 'context', 'analysis', 'corrections', 'vocabulary', 'jigsaw'];

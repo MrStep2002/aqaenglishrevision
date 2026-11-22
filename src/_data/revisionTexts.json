@@ -1,0 +1,192 @@
+{
+  "a-christmas-carol": {
+    "dataDirectory": "src/assets/data",
+    "banks": {
+      "quotes": "christmas-carol-quotes.csv",
+      "context": "christmas-carol-context.json",
+      "plotOrder": "christmas-carol-plot.csv",
+      "plotQuiz": "plot-quiz.csv",
+      "vocabulary": "christmas-carol-vocabulary.csv",
+      "sentences": "christmas-carol-serve-your-sentence.csv",
+      "crossword": "christmas-carol-crossword.csv",
+      "hangman": "christmas-carol-hangman.csv",
+      "wall": "christmas-carol-wall.csv",
+      "paragraphs": "paragraph-games/build-the-paragraph.csv",
+      "analysis": "christmas-carol-analysis-gaps.csv",
+      "corrections": "christmas-carol-word-formation.csv",
+      "maze": "fog-run.csv",
+      "street": "freds-or-dead.csv"
+    },
+    "themes": {
+      "change": "Change",
+      "christmas": "Christmas",
+      "compassion": "Compassion",
+      "family": "Family",
+      "greed": "Greed",
+      "social-injustice": "Social Injustice"
+    },
+    "plot": {
+      "column": "stave",
+      "plural": "staves",
+      "count": 5
+    },
+    "pictureDirectory": "/assets/pictures/acc",
+    "levels": [
+      {
+        "name": "Past",
+        "difficulty": "easy",
+        "image": "/assets/pictures/acc/ghost-past.jpg"
+      },
+      {
+        "name": "Present",
+        "difficulty": "medium",
+        "image": "/assets/pictures/acc/ghost-present.jpg"
+      },
+      {
+        "name": "Yet-to-Come",
+        "difficulty": "hard",
+        "image": "/assets/pictures/acc/ghost-yet-to-come.jpg",
+        "arcadeName": "Yet to Come"
+      }
+    ],
+    "quotePools": [
+      {
+        "value": 10,
+        "label": "Top 10"
+      },
+      {
+        "value": 25,
+        "label": "25 for Advent"
+      },
+      {
+        "value": 50,
+        "label": "The Big 50"
+      }
+    ],
+    "gamePages": {
+      "fog-run": "key-quotes",
+      "freds-or-dead": "key-quotes",
+      "quote-recall": "key-quotes",
+      "quote-builder": "key-quotes",
+      "context-quiz": "context",
+      "plot-order": "plot",
+      "plot-quiz": "plot",
+      "word-formation": "essays",
+      "word-in-context": "essays",
+      "hangman": "essays",
+      "crossword": "essays",
+      "wordsearch": "essays",
+      "connecting-wall": "essays",
+      "essay-jigsaw": "essays",
+      "earnings-game": "greed",
+      "theme-revision": "change",
+      "analysis-gaps": "essays"
+    },
+    "enabledGames": [
+      "fog-run",
+      "freds-or-dead",
+      "quote-recall",
+      "quote-builder",
+      "context-quiz",
+      "plot-order",
+      "plot-quiz",
+      "word-formation",
+      "word-in-context",
+      "hangman",
+      "crossword",
+      "wordsearch",
+      "connecting-wall",
+      "essay-jigsaw",
+      "earnings-game",
+      "theme-revision",
+      "analysis-gaps"
+    ],
+    "skin": "christmas",
+    "hangmanImage": "/assets/pictures/acc/mouse-nightcap.png",
+    "contextTags": [
+      "literature"
+    ]
+  },
+  "an-inspector-calls": {
+    "dataDirectory": "src/assets/data/an-inspector-calls",
+    "banks": {
+      "quotes": "quotes.csv",
+      "context": "context.json",
+      "plotOrder": "plot-order.csv",
+      "plotQuiz": "plot-quiz.csv",
+      "vocabulary": "vocabulary.csv",
+      "sentences": "serve-your-sentence.csv",
+      "crossword": "crossword.csv",
+      "hangman": "hangman.csv",
+      "wall": "connecting-wall.csv",
+      "paragraphs": "paragraphs.csv",
+      "analysis": "analysis-gaps.csv",
+      "corrections": "corrections.csv",
+      "maze": "fog-run.csv",
+      "street": "street-game.csv"
+    },
+    "themes": {
+      "age": "Age",
+      "capitalism-vs-socialism": "Capitalism vs Socialism",
+      "class": "Class",
+      "dramatic-techniques": "Dramatic Techniques",
+      "responsibility": "Responsibility",
+      "gender": "Gender"
+    },
+    "plot": {
+      "column": "act",
+      "plural": "acts",
+      "count": 3
+    },
+    "pictureDirectory": "/assets/pictures/aic",
+    "levels": [
+      {
+        "name": "Easy",
+        "difficulty": "easy"
+      },
+      {
+        "name": "Medium",
+        "difficulty": "medium"
+      },
+      {
+        "name": "Hard",
+        "difficulty": "hard"
+      }
+    ],
+    "quotePools": [
+      {
+        "value": 10,
+        "label": "Core quotes"
+      },
+      {
+        "value": 25,
+        "label": "More quotes"
+      },
+      {
+        "value": 50,
+        "label": "Full quote bank"
+      }
+    ],
+    "gamePages": {
+      "fog-run": "key-quotes",
+      "freds-or-dead": "key-quotes",
+      "quote-recall": "key-quotes",
+      "quote-builder": "key-quotes",
+      "context-quiz": "context",
+      "plot-order": "plot",
+      "plot-quiz": "plot",
+      "word-formation": "essays",
+      "word-in-context": "essays",
+      "hangman": "essays",
+      "crossword": "essays",
+      "wordsearch": "essays",
+      "connecting-wall": "essays",
+      "essay-jigsaw": "essays",
+      "earnings-game": "class",
+      "theme-revision": "responsibility",
+      "analysis-gaps": "essays"
+    },
+    "enabledGames": [],
+    "skin": "section"
+  }
+}

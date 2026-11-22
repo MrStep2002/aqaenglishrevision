@@ -6,8 +6,9 @@ import { FogRunMaze } from '../src/assets/js/fog-run-maze.js';
 
 const require = createRequire(import.meta.url);
 const readClueBank = require('./read-clue-bank.js');
-const fog = JSON.parse(require('../src/_data/fogRunBank.js')());
-const freds = JSON.parse(require('../src/_data/fredsOrDeadBank.js')());
+const textData = await require('./load-text-banks').loadTextBanks('a-christmas-carol');
+const fog = JSON.parse(textData.fogRunBank);
+const freds = JSON.parse(textData.fredsOrDeadBank);
 const fixture = 'word,level,type,clue\n'
   + 'oyster,1,quote,"Solitary as an ____"\n'
   + 'Fred,1,crossword,"Who is Scrooge’s nephew?"\n'
@@ -75,7 +76,7 @@ test('new banks keep their own formats and include the requested source families
     assert.ok(freds.some(other => key(other.word) === key(entry.word) && other.level === entry.level
       && other.clue.toLowerCase().replace(/[^a-z0-9]/g, '') === entry.clue.toLowerCase().replace(/[^a-z0-9]/g, '')), entry.clue);
   }
-  const hangman = JSON.parse(require('../src/_data/hangmanBank.js')());
+  const hangman = JSON.parse(textData.hangmanBank);
   for (const word of ['bed-curtains', 'direct address', 'cyclical structure', 'semantic field', 'half-a-crown', 'Poor Law']) {
     assert.ok(hangman.some(entry => entry.word === word));
   }

@@ -18,7 +18,7 @@ function readFixture(text, filename = 'fixture.csv') {
   const module = { exports: {} };
   const fn = vm.runInNewContext(`(function(require,module,__dirname){\n${source}\n})`, { Intl });
   fn(name => name === 'node:fs' ? { readFileSync: () => text } : realRequire(name), module, path.dirname(loader));
-  return module.exports(filename);
+  return module.exports(filename, {themes: realRequire('../src/_data/revisionTexts.json')['a-christmas-carol'].themes});
 }
 
 test('reads the three levels with canonical answers and exact offsets', () => {

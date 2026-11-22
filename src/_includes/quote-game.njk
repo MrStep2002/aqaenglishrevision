@@ -1,7 +1,7 @@
 {% macro quiz(game, gameTitle, theme) %}
 {% set isContextQuiz = game == "context-quiz" %}
 {% set isThemeQuiz = game == "theme-revision" %}
-<dialog class="quote-game" id="{{ game }}" aria-labelledby="{{ game }}-title" {% if isContextQuiz or isThemeQuiz %}data-questions="/assets/data/christmas-carol-context.json"{% endif %} {% if not isContextQuiz %}data-quotes="/assets/data/christmas-carol-quotes.csv"{% endif %}{% if isThemeQuiz %} data-theme="{{ theme }}"{% endif %}>
+<dialog class="quote-game" id="{{ game }}" aria-labelledby="{{ game }}-title" {% if isContextQuiz or isThemeQuiz %}data-questions="{{ revision.urls.context }}"{% endif %} {% if not isContextQuiz %}data-quotes="{{ revision.urls.quotes }}"{% endif %}{% if isThemeQuiz %} data-theme="{{ theme }}"{% endif %}>
   <form class="quote-close" method="dialog"><button type="submit" aria-label="Close {{ gameTitle }}">×</button></form>
   <div class="quote-score">
     <label for="{{ game }}-quote-accuracy">Accuracy <output class="quote-percent" aria-live="polite">—</output></label>
@@ -32,9 +32,9 @@
   </div>
   {% if not isContextQuiz and not isThemeQuiz %}
   <div class="quote-pools" role="group" aria-label="Quote pool">
-    <button type="button" data-pool="10" aria-pressed="true" disabled>Top 10</button>
-    <button type="button" data-pool="25" aria-pressed="false" disabled>25 for Advent</button>
-    <button type="button" data-pool="50" aria-pressed="false" disabled>The Big 50</button>
+    {% for pool in revision.quotePools %}
+    <button type="button" data-pool="{{ pool.value }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" disabled>{{ pool.label }}</button>
+    {% endfor %}
   </div>
   {% endif %}
 </dialog>

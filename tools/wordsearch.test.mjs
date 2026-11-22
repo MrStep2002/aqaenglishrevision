@@ -2,10 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import readCsv from './read-csv.js';
-import readBank from '../src/_data/wordsearchBank.js';
+import { loadTextBanks } from './load-text-banks.js';
 import { makeWordsearch, scanWords, selectionPath, selectionWord } from '../src/assets/js/wordsearch-logic.mjs';
 
-const bank = JSON.parse(readBank());
+const bank = JSON.parse((await loadTextBanks('a-christmas-carol')).wordsearchBank);
 const randomFor = seed => () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
 
 test('the bank contains only Level 1 crossword words that fit ten cells', () => {

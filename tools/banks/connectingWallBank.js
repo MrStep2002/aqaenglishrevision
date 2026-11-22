@@ -1,10 +1,8 @@
 const { readFileSync } = require('node:fs');
-const path = require('node:path');
-const readCsv = require('../../tools/read-csv');
+const readCsv = require('../read-csv');
 
-module.exports = async function connectingWallBank() {
-  const filename = 'christmas-carol-wall.csv';
-  const [header, ...rows] = readCsv(readFileSync(path.join(__dirname, '../assets/data', filename), 'utf8'));
+module.exports = async function connectingWallBank(filename) {
+  const [header, ...rows] = readCsv(readFileSync(filename, 'utf8'));
   const columns = header.map(name => name.trim().toLowerCase());
   const required = ['id', 'level', 'group'];
   const wordColumns = columns.map((name, column) => ({ name, column }))
@@ -33,7 +31,7 @@ module.exports = async function connectingWallBank() {
     names.add(name.toLowerCase());
     bank.push({ id, level: Number(level), name, words, explanation: field('explanation') });
   });
-  const { dealWall } = await import('../assets/js/connecting-wall-logic.mjs');
+  const { dealWall } = await import('../../src/assets/js/connecting-wall-logic.mjs');
   if (!dealWall(bank, 1)) throw new Error(`${filename} needs four compatible categories. Each must have four words that do not belong to another selected category.`);
   return JSON.stringify(bank).replaceAll('<', '\\u003c');
 };

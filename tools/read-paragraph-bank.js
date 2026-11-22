@@ -5,15 +5,15 @@ const readThemeTags = require('./read-theme-tags');
 
 const bankFolder = path.join(__dirname, '../src/assets/data/paragraph-games');
 
-module.exports = function readParagraphBank(filename) {
+module.exports = function readParagraphBank(filename, settings = {}) {
   if (typeof filename !== 'string' || !filename.endsWith('.csv') || path.basename(filename) !== filename) {
-    throw new Error('Set the paragraph game bank to a CSV filename from src/assets/data/paragraph-games.');
+    throw new Error('Set the paragraph game bank to a CSV filename inside its configured text data folder.');
   }
 
   let header;
   let rows;
   try {
-    [header, ...rows] = readCsv(readFileSync(path.join(bankFolder, filename), 'utf8'));
+    [header, ...rows] = readCsv(readFileSync(path.join(settings.directory || bankFolder, filename), 'utf8'));
   } catch (error) {
     throw new Error(`Could not read paragraph game bank ${filename}. ${error.message}`, { cause: error });
   }
@@ -58,7 +58,7 @@ module.exports = function readParagraphBank(filename) {
     if (!question || new Set(sentences).size < 2) {
       throw new Error(`${location} needs a question and at least two different sentences.`);
     }
-    const themes = themesColumn >= 0 ? readThemeTags(values[themesColumn], location) : null;
+    const themes = themesColumn >= 0 ? readThemeTags(values[themesColumn], location, settings.themes) : null;
     puzzles.push({ question, ...(levelColumn >= 0 ? { level } : {}), ...(themes ? { themes } : {}), sentences, hints, explanation: values[explanationColumn] ?? '' });
   });
 

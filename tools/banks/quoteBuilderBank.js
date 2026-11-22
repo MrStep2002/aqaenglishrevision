@@ -1,8 +1,6 @@
 const { readFileSync } = require('node:fs');
-const path = require('node:path');
-const readCsv = require('../../tools/read-csv');
+const readCsv = require('../read-csv');
 
-const filename = path.join(__dirname, '../assets/data/christmas-carol-quotes.csv');
 const maxTiles = 7;
 const normalise = word => word.toLowerCase().replaceAll('’', "'").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
 
@@ -61,7 +59,7 @@ function makeTiles(quote, breaks) {
   });
 }
 
-module.exports = function quoteBuilderBank() {
+module.exports = function quoteBuilderBank(filename, settings = {}) {
   const [header, ...rows] = readCsv(readFileSync(filename, 'utf8'));
   const quoteColumn = header.indexOf('quote');
   const breakColumn = header.indexOf('tile_breaks');
@@ -77,3 +75,5 @@ module.exports = function quoteBuilderBank() {
   if (!rounds.length) throw new Error('No orderable quotations in ' + filename);
   return JSON.stringify(rounds).replaceAll('<', '\\u003c');
 };
+
+module.exports.makeTiles = makeTiles;

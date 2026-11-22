@@ -12,20 +12,23 @@
 
   function readMoments(csv) {
     const [header, ...lines] = csv.trim().split(/\r?\n/);
-    if (header !== 'order,stave,moment') throw new Error('Invalid plot CSV header');
-    const groups = Array.from({ length: 5 }, () => []);
+    const column = dialog.dataset.unitColumn;
+    const count = Number(dialog.dataset.unitCount);
+    if (!/^[a-z]+$/.test(column) || !Number.isInteger(count) || count < 2) throw new Error('Invalid plot configuration');
+    if (header !== `order,${column},moment`) throw new Error('Invalid plot CSV header');
+    const groups = Array.from({ length: count }, () => []);
     const orders = new Set();
     for (const line of lines) {
       if (!line.trim()) continue;
-      const row = /^(\d+),([1-5]),"((?:[^"]|"")+)"$/.exec(line);
-      if (!row) throw new Error('Invalid plot CSV row');
+      const row = /^(\d+),(\d+),"((?:[^"]|"")+)"$/.exec(line);
+      if (!row || Number(row[2]) < 1 || Number(row[2]) > count) throw new Error('Invalid plot CSV row');
       const [, order, stave, text] = row;
       const position = Number(order);
       if (orders.has(position)) throw new Error('Duplicate plot order');
       orders.add(position);
       groups[Number(stave) - 1].push({ order: position, text: text.replaceAll('""', '"') });
     }
-    if (groups.some(group => group.length === 0)) throw new Error('Missing stave');
+    if (groups.some(group => group.length === 0)) throw new Error('Missing ' + column);
     return groups;
   }
 
@@ -131,7 +134,7 @@
     // Restart the pulse if the same order is checked twice.
     void dialog.offsetWidth;
     dialog.dataset.result = correct ? 'correct' : 'incorrect';
-    feedback.textContent = correct ? 'Correct! All five events are in order.' :
+    feedback.textContent = correct ? `Correct! All ${positions.length} events are in order.` :
       'Some events are out of order. Move them and check again.';
     if (correct) {
       check.disabled = true;

@@ -1,6 +1,6 @@
 .quote-game.analysis-gaps {
   width: min(73rem, calc(100% - 1.25rem));
-  height: auto;
+  height: fit-content;
   max-height: calc(100dvh - 1.25rem);
   overflow-y: auto;
 }
@@ -29,10 +29,23 @@
 
 .analysis-gaps-instructions { margin: .5rem 0 .8rem; text-align: center; }
 
+/* Keep the guidance available to screen readers without a separate instruction strip. */
+.analysis-gaps:not(.word-formation) .analysis-gaps-instructions {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .analysis-gaps-board {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(8rem, 24%, 14rem);
-  gap: clamp(.65rem, 2.5vw, 1.5rem);
+  flex: none;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .75rem;
   align-items: start;
 }
 
@@ -60,8 +73,19 @@
   color: #fff;
 }
 
-.analysis-gaps-bank { display: grid; gap: .3rem; }
-.analysis-gaps-bank button { text-align: left; overflow-wrap: anywhere; }
+.analysis-gaps-bank { display: flex; flex-wrap: wrap; gap: .5rem; }
+.analysis-gaps-bank button {
+  flex: 1 1 auto;
+  min-width: 5rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.analysis-gaps:not(.word-formation) .analysis-gaps-actions {
+  flex: none;
+  justify-content: flex-end;
+  margin: .75rem 0 0;
+}
+.analysis-gaps:not(.word-formation) .analysis-gaps-feedback { margin-right: auto; }
 .analysis-gaps button:disabled { opacity: .48; cursor: default; }
 .analysis-gaps-feedback { margin: 0; }
 .analysis-gaps-corrections { margin: .5rem 0 0; padding-inline-start: 1.5rem; }
@@ -80,6 +104,6 @@
 @media (max-width: 35rem) {
   .analysis-gaps-board { grid-template-columns: 1fr; }
   .analysis-gaps-passage { font-size: 1.25em; }
-  .analysis-gaps-bank { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .analysis-gaps-bank { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .analysis-gaps-bank button { padding-inline: .35em; }
 }

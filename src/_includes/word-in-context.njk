@@ -1,4 +1,4 @@
-{% from "ghost-levels.njk" import ghostLevels %}
+{% from "ghost-levels.njk" import ghostLevels with context %}
 <dialog class="quote-game word-in-context" id="word-in-context" aria-labelledby="word-in-context-title">
   <form class="quote-close" method="dialog"><button type="submit" aria-label="Close Serve Your Sentence">×</button></form>
   <header class="ghost-game-header">
@@ -14,8 +14,8 @@
     <meter id="word-in-context-accuracy" min="0" max="100" value="0"></meter>
   </div>
   <div class="quote-play">
-    <p class="quote-status">Read the whole sentence and choose the word that fits.</p>
-    <p class="quote-prompt" tabindex="-1" hidden></p>
+    <p class="quote-status" id="word-in-context-status">Read the whole sentence and choose the word that fits.</p>
+    <p class="quote-prompt" tabindex="-1" aria-describedby="word-in-context-status" hidden></p>
     <div class="quote-options" role="group" aria-label="Answer choices" hidden></div>
     <div class="quote-result">
       <p class="quote-feedback" role="status"></p>

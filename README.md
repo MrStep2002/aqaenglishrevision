@@ -101,6 +101,58 @@ The front pages (`src/index.html` and each text's `index.html`) use a few more: 
 
 Add new Unseen Poetry resource links to the Practice section in `src/unseen-poetry/index.html`. The contents menu is in `src/_data/nav.json`. Staff Room uses the existing `/teachers-corner` address.
 
+### Separate resources for each text
+
+Each text has its own bank settings in `src/_data/revisionTexts.json`. Quotation,
+plot, vocabulary and paragraph banks stay in separate CSV or JSON files.
+Christmas Carol keeps its current filenames and public URLs. New Inspector
+resources live in `src/assets/data/an-inspector-calls/`; the existing illustrations
+remain in `src/assets/pictures/aic/`.
+
+Inspector's files are empty authoring templates. Its `enabledGames` list starts
+empty, so unfinished banks do not create empty games or fall back to Dickens
+questions. To release an activity, populate its bank and add its game ID to that
+text's `enabledGames`. The loader validates every bank needed by that activity.
+A missing file or invalid row stops the build with the text and filename.
+Only the enabled activities are eligible for margin adverts. Add catalogue and
+lesson launch links when the activity is ready.
+
+`tools/load-text-banks.js` selects the text, reads the required banks and supplies
+the shared game templates. Reusable bank validators live in `tools/banks/` and
+`tools/read-*.js`. Each text's short directory-data file calls this loader.
+Theme tags, difficulty labels, artwork, game host pages and plot units come
+from the selected configuration. Inspector uses three acts; Carol uses five
+staves. Wordsearch still derives from the crossword bank. Standalone Serve Your
+Sentence and mixed-session vocabulary remain separate banks.
+
+The build watches the data directory. It registers existing quotation, context
+and plot-order files for browser fetching, including authoring templates whose
+games are not enabled yet. Other banks are embedded in their game dialogs.
+A local preview rebuild picks up new data rows and enabled-game changes. Restart
+the preview after registering another text or changing bank file locations.
+The loader cache clears before each build.
+
+For another text, add a separate data folder and a configuration entry, then add
+`src/<text-slug>/<text-slug>.11tydata.js` containing:
+
+```js
+const { loadTextBanks } = require('../../tools/load-text-banks');
+module.exports = () => loadTextBanks('<text-slug>');
+```
+
+Add the usual section and navigation entries for a new section. Supply its own
+bank files and keep its enabled list empty until content is ready. Most
+activities use the same controllers. Text-specific arcade scenes and teaching
+copy can be developed separately when those activities are introduced.
+
+For a paragraph activity, its `bank` is a filename inside that text's configured
+paragraph folder: `build-the-paragraph.csv` for the existing Carol bank and
+`paragraphs.csv` for Inspector. Enable `essay-jigsaw` before adding its launch.
+
+Run `node --test tools/*.test.mjs` and a production build after changing shared
+loaders or the registry. The tests include separate-bank isolation for five
+texts, partial releases, theme validation and three-act/five-stave plot parsing.
+
 ### Placing games anywhere on the site
 
 The six Christmas Carol theme pages have numbered banner slots in their HTML, marked
@@ -156,15 +208,15 @@ The Plot page offers the full bank. The six theme pages use matching theme tags.
 
 ### Serve Your Sentence
 
-Edit `src/assets/data/christmas-carol-serve-your-sentence.csv`. This game has its own bank: 80 short Level 1 essay sentences, 78 Level 2 sentences and 22 Level 3 sentences. The 23 former Level 1 examples are preserved at Level 2. The original `christmas-carol-vocabulary.csv` remains the vocabulary source for Theme Revision.
+Edit `src/assets/data/christmas-carol-serve-your-sentence.csv`. This game has its own bank: 80 short Level 1 essay sentences, 80 Level 2 examples and 24 Level 3 examples. Level 1 has one gap per sentence; Levels 2 and 3 have two, answered from left to right with one set of four choices visible at a time. All 100 previous upper-level examples retain their wording, alongside four new connective models. The 23 former Level 1 examples are preserved at Level 2. The original `christmas-carol-vocabulary.csv` remains the vocabulary source for Theme Revision.
 
-Each row has a unique `id`, a `level` of 1, 2 or 3, a `word`, an `example` containing that answer exactly once, and a `definition`. Answers may repeat across different sentences. For Level 1, fill `wrong1`, `wrong2` and `wrong3` with three different single-word alternatives. Choose alternatives using the authoring rules below: meaning and word form may both be tested, with only one choice completing the whole sentence correctly. Level 1 currently uses 12–18 words per sentence. The `focus` column records the main kind of decision for authors reviewing variety; it is not displayed to players. The `source` column records provenance and is not displayed; `fog_easy_example` preserves optional examples from the old vocabulary bank.
+Each row has a unique `id`, a `level` of 1, 2 or 3, a `word`, an `example` containing that answer exactly once, and a `definition`. Answers may repeat across different sentences. At every level, fill `wrong1`, `wrong2` and `wrong3` with three different single-word alternatives. Levels 2 and 3 also require `word2`, `wrong2_1`, `wrong2_2`, `wrong2_3` and `definition2`; `focus2` records the second decision for authors. Leave all six second-gap cells blank at Level 1. The game locates both answers and presents the earlier gap first, regardless of their CSV column order. Each answer must appear exactly once, with no overlapping gaps. Hyphenated compounds such as `counting-house` count as one word. Choose useful words from different parts of the sentence, with several words between the gaps. Do not use both words of a term such as `semantic field` as the two gaps, or remove an adjective and the noun beside it. Choose alternatives using the authoring rules below: meaning and word form may both be tested, with only one choice completing the whole sentence correctly. Level 1 currently uses 12–18 words per sentence. The `focus` column records the main kind of decision for authors reviewing variety; it is not displayed to players. The `source` column records provenance and is not displayed; `fog_easy_example` preserves optional examples from the old vocabulary bank.
 
 #### Authoring sentences and answer choices
 
 The working principle is: every option should be believable before the whole sentence is read, but exactly one should fit its grammar, meaning and natural usage. An option list must not reveal the key by itself. The rule is flexible: questions may test word class, verb agreement, tense, a precise distinction in meaning, or a combination.
 
-1. Write a short, accurate sentence a student could use in an essay. Put the evidence needed to choose the answer after the gap. Keep one word missing at Level 1.
+1. Write a short, accurate sentence a student could use in an essay. Make sure the sentence supplies the evidence needed to choose each answer. Keep one word missing at Level 1 and two at Levels 2 and 3.
 2. Identify the intended meaning and the grammatical form required by that exact frame. Choose the answer before writing the alternatives.
 3. Start with a useful mixture of alternatives: a related meaning in the wrong form; a form that fits but expresses the wrong idea; and another believable confusion. That third choice can test either meaning or form. It should concern the same scene, feeling, action or essay function, rather than being filler.
 4. Vary the mixture when the sentence supports it. Four grammatically valid choices can work when the evidence distinguishes nearby meanings, such as hope, confidence, gratitude and pride. Do not force a noun/adjective pair or a tense error into every question.
@@ -203,9 +255,11 @@ Examples from the bank (the answer is bold here; the game shuffles questions and
 | Tiny Tim addresses _____, making his blessing universal rather than limited to one named person. | **everyone**, himself, Scrooge, nobody | Universal scope rules out a single recipient or no recipients. |
 | Scrooge is welcomed _____ Fred’s home, joining the family indoors instead of staying out in the street. | **inside**, indoors, outside, outdoors | Inside and outside can take a following place as their object; the destination is indoors. |
 
-Level 2 and Level 3 retain their existing examples and random same-level alternatives for later review. Their three wrong-answer cells can be left blank together; filling all three switches that sentence to authored alternatives. Partial sets and duplicate choices cause a build error. Each level needs at least four different answer words. Save as UTF-8 CSV, quoting cells containing commas.
+For Levels 2 and 3, aim for a reasonably even spread, with one gap earlier and another later in the sentence. Choose the words that suit the sentence rather than forcing a particular combination. Review the sentence with both gaps hidden before testing the options. The information needed for the first answer must remain available while the second word is missing. Then test the second menu with the correct first word restored. Mix nouns, verbs, adjectives, adverbs, word forms, logical links, timing and relationships across the bank. Some questions remove connectives, such as `however`, `because` or `although`; others leave the structure intact and test vocabulary. Do not let removing the second word make the first gap ambiguous. Each menu needs exactly one defensible answer and its own four choices. Keep the alternatives plausible in this sentence: near meanings, believable confusions and occasional wrong word forms are useful; obscure words and contrived pairings are not.
 
-Correct answers advance after three quarters of a second. Wrong answers show the definition and wait for Next question. The Essays page and Games page launch Serve Your Sentence. Existing links keep the `#play-word-in-context` address. To add a launch button elsewhere, use `id="play-word-in-context"`, `class="quote-launch"`, `type="button"`, `aria-haspopup="dialog"` and `aria-controls="word-in-context"`.
+All choices are authored; there is no random-alternative fallback. Missing or partial sets, duplicate choices, multiword answers, overlapping gaps, identical menus for a pair, repeated target occurrences and duplicate IDs or sentences cause a build error. Each level needs at least one example. Save as UTF-8 CSV, quoting cells containing commas.
+
+Correct answers advance after three quarters of a second: to the second gap first, then to the next example. Wrong answers restore the correct word and show its definition, waiting for Next word or Next question. Accuracy counts individual word choices, so getting one of two gaps right scores 50%. The Essays page and Games page launch Serve Your Sentence. Existing links keep the `#play-word-in-context` address. To add a launch button elsewhere, use `id="play-word-in-context"`, `class="quote-launch"`, `type="button"`, `aria-haspopup="dialog"` and `aria-controls="word-in-context"`.
 
 ### Fog Run
 

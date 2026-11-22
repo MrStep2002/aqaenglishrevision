@@ -21,6 +21,7 @@
     'theme-revision': { page: 'change' },
     'analysis-gaps': { page: 'essays', selector: '.analysis-gaps:not(.word-formation)', data: 'analysis-gaps-data' },
   };
+  const resources = JSON.parse(document.documentElement.dataset.revisionConfig || 'null');
   const pages = new Map();
   let shell, frame, status, errorBox, errorLink, heading;
   let active, request = 0, deadline;
@@ -45,7 +46,9 @@
     if (!config) return null;
     url.hash = '';
     if (control.matches('button') && !findGame(document, id, config)) {
-      url.pathname = '/a-christmas-carol/' + config.page;
+      const page = resources?.gamePages[id];
+      if (!page || !resources.enabledGames.includes(id)) return null;
+      url.pathname = resources.basePath + '/' + page;
       url.search = '';
     }
     const title = control.dataset.gameTitle || control.querySelector('.card-title')?.textContent
@@ -110,6 +113,7 @@
     root.lang = 'en-GB';
     root.className = 'game-player';
     root.dataset.world = source.documentElement.dataset.world || 'navy';
+    if (source.documentElement.dataset.revisionSkin) root.dataset.revisionSkin = source.documentElement.dataset.revisionSkin;
     for (const setting of ['font', 'page', 'spacing']) {
       if (document.documentElement.dataset[setting]) root.dataset[setting] = document.documentElement.dataset[setting];
     }

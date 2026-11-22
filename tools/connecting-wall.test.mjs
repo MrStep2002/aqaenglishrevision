@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import readBank from '../src/_data/connectingWallBank.js';
+import { loadTextBanks } from './load-text-banks.js';
 import { dealWall } from '../src/assets/js/connecting-wall-logic.mjs';
 
-const bank = JSON.parse(await readBank());
+const bank = JSON.parse((await loadTextBanks('a-christmas-carol')).connectingWallBank);
 let seed = 20261119;
 const random = () => {
   seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;

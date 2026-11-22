@@ -2,33 +2,20 @@
 // Pages live in src/ as plain HTML with a short header ("front matter") on top.
 // `npm start` previews the site at http://localhost:8080 ; `npm run build` writes it to _site/.
 
-const readParagraphBank = require("./tools/read-paragraph-bank");
+const revisionTexts = require('./src/_data/revisionTexts.json');
+const { paragraphBankForText, publicBankFiles, clearTextBankCache } = require('./tools/load-text-banks');
 
 module.exports = function (eleventyConfig) {
-  eleventyConfig.addWatchTarget("assets-folder-bank/A Christmas Carol - Vocabulary.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-quotes.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-context.json");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-word-formation.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/plot-quiz.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-vocabulary.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-serve-your-sentence.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/fog-run.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/freds-or-dead.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-hangman.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-crossword.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-wall.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-analysis-gaps.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/christmas-carol-word-formation.csv");
-  eleventyConfig.addWatchTarget("src/assets/data/paragraph-games/*.csv");
-  eleventyConfig.addFilter("paragraphBank", readParagraphBank);
+  eleventyConfig.addWatchTarget('src/assets/data/');
+  eleventyConfig.addWatchTarget('src/_data/revisionTexts.json');
+  eleventyConfig.on('eleventy.before', clearTextBankCache);
+  eleventyConfig.addFilter('paragraphBank', paragraphBankForText);
   // Images, styles and scripts are copied across untouched.
   // Only our own files are published. The old pictures in src/assets/images/ (other people's, from
   // the Google Sites version) are no longer used or published; only the mouse logo in images/site/ is.
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
-  eleventyConfig.addPassthroughCopy("src/assets/data/christmas-carol-quotes.csv");
-  eleventyConfig.addPassthroughCopy("src/assets/data/christmas-carol-context.json");
-  eleventyConfig.addPassthroughCopy("src/assets/data/christmas-carol-plot.csv");
+  eleventyConfig.addPassthroughCopy(publicBankFiles({ registry: revisionTexts }));
   // The new pictures (web-sized copies, made from the originals kept outside this folder)
   eleventyConfig.addPassthroughCopy({ "src/assets/pictures": "assets/pictures" });
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse.svg": "assets/images/site/mouse.svg" });

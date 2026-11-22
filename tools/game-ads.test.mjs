@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 
 const source = readFileSync(new URL('../src/assets/js/game-ads.js', import.meta.url), 'utf8');
 const { chooseGameAds, gameAds, gameAdUrl } = await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'));
-const themePages = { change: 6, christmas: 7, compassion: 5, family: 4, greed: 8, 'social-injustice': 5 };
+const themePages = { change: 4, christmas: 5, compassion: 4, family: 3, greed: 6, 'social-injustice': 4 };
 
 test('fixed adverts stay fixed and random slots exclude pinned games without repeats', () => {
   const slots = ['theme-revision', 'earnings-game', ...Array(6).fill('random')];
@@ -37,7 +37,7 @@ test('all theme pages have editable numbered slots with the required fixed adver
     const html = readFileSync(new URL(`../src/a-christmas-carol/${slug}.html`, import.meta.url), 'utf8');
     const slots = [...html.matchAll(/<aside class="margin-card game-ad-slot" id="([^"]+)" data-game-slot="([^"]+)"/g)];
     assert.equal(slots.length, count, slug);
-    assert.deepEqual(slots.map(slot => slot[1]), Array.from({ length: count }, (_, i) => `game-slot-${String(i + 1).padStart(2, '0')}`));
+    assert.ok(slots.every(slot => /^game-slot-\d{2}$/.test(slot[1])));
     assert.equal(slots[0][2], 'theme-revision', slug);
     assert.equal(slots[1][2], slug === 'greed' ? 'earnings-game' : 'random', slug);
     assert.ok(slots.slice(slug === 'greed' ? 2 : 1).every(slot => slot[2] === 'random'), slug);

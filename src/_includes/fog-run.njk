@@ -5,16 +5,16 @@
   </header>
   <div class="fog-run-intro">
     <section class="fog-run-start" aria-labelledby="fog-run-choose">
-      <h3 id="fog-run-choose">Choose your ghost</h3>
+      <h3 id="fog-run-choose">Choose your {{ 'ghost' if revision.skin == 'christmas' else 'level' }}</h3>
       <p>Read the clue and collect the matching answer. A wrong answer or a haunted cash box costs one life. Use the arrow keys, steering buttons or swipe to move.</p>
       <div class="fog-run-ghosts">
-        {% for name, difficulty, portrait in [["Past", "Easy", "past"], ["Present", "Medium", "present"], ["Yet to Come", "Hard", "yet-to-come"]] %}
+        {% for level in revision.levels %}
         <button type="button" class="fog-run-ghost" data-level="{{ loop.index }}">
-          <img src="/assets/pictures/acc/ghost-{{ portrait }}.jpg" alt="" width="256" height="256" decoding="async" draggable="false">
+          {% if level.image %}<img src="{{ level.image }}" alt="" width="256" height="256" decoding="async" draggable="false">{% endif %}
           <span class="fog-run-plate">
-            <small>Ghost of Christmas</small>
-            <strong>{{ name }}</strong>
-            <span class="fog-run-difficulty">{{ difficulty }}</span>
+            {% if revision.skin == 'christmas' %}<small>Ghost of Christmas</small>{% endif %}
+            <strong>{{ level.arcadeName or level.name }}</strong>
+            <span class="fog-run-difficulty">{{ level.difficulty | capitalize }}</span>
           </span>
         </button>
         {% endfor %}

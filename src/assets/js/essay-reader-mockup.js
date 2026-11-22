@@ -400,7 +400,7 @@
   new ResizeObserver(entries => {
     root.style.setProperty('--reader-header-h', `${Math.ceil(entries[0].target.getBoundingClientRect().height)}px`);
   }).observe(document.querySelector('.site-header'));
-  const links = [...document.querySelectorAll('.reader-contents a')];
+  const links = [...document.querySelectorAll('.reader-contents a[href^="#"]')];
   let scheduled = false;
   function updateContents() {
     scheduled = false;

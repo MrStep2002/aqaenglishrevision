@@ -9,27 +9,29 @@
 {%- set hasLessonSections = 'class="lesson-section"' in content %}
 {%- set showContents = (navItem and navItem.children) or hasLessonSections %}
 {%- set showPicturePlanner = cur == "/lang-paper-1/p1-description/6-pics-tips" %}
-{%- set showFogRun = 'id="play-fog-run"' in content %}
-{%- set showFredsOrDead = 'id="play-freds-or-dead"' in content %}
-{%- set showQuoteBuilder = 'id="play-quote-builder"' in content %}
-{%- set showParagraphGames = paragraphGames and (paragraphGames | length) %}
-{%- set showPlotGame = 'id="play-plot-order"' in content %}
-{%- set showContextQuiz = 'id="play-context-quiz"' in content %}
-{%- set showPlotQuiz = 'id="play-plot-quiz"' in content %}
+{%- set enabled = revision.enabled if revision else {} %}
+{%- set showFogRun = enabled['fog-run'] and ('id="play-fog-run"' in content) %}
+{%- set showFredsOrDead = enabled['freds-or-dead'] and ('id="play-freds-or-dead"' in content) %}
+{%- set showQuoteBuilder = enabled['quote-builder'] and ('id="play-quote-builder"' in content) %}
+{%- set showParagraphGames = enabled['essay-jigsaw'] and (paragraphGames and (paragraphGames | length)) %}
+{%- set showPlotGame = enabled['plot-order'] and ('id="play-plot-order"' in content) %}
+{%- set showContextQuiz = enabled['context-quiz'] and ('id="play-context-quiz"' in content) %}
+{%- set showPlotQuiz = enabled['plot-quiz'] and ('id="play-plot-quiz"' in content) %}
 {%- set topic = cur.split("/")[2] %}
-{%- set isThemeQuiz = slug == "a-christmas-carol" and topic in ["change", "christmas", "compassion", "family", "greed", "social-injustice"] %}
-{%- set showWordFormation = cur == "/a-christmas-carol/essays" or 'id="play-word-formation"' in content %}
-{%- set showAnalysisGaps = isThemeQuiz or cur == "/a-christmas-carol/essays" %}
-{%- set showWordInContext = 'id="play-word-in-context"' in content %}
-{%- set showHangman = 'id="play-hangman"' in content %}
-{%- set showCrossword = 'id="play-crossword"' in content %}
-{%- set showWordsearch = 'id="play-wordsearch"' in content %}
-{%- set showConnectingWall = 'id="play-connecting-wall"' in content %}
-{%- set showQuoteRecall = 'id="play-quote-recall"' in content %}
-{%- set showThemeRevision = isThemeQuiz and 'id="play-theme-revision"' in content %}
+{%- set isThemeQuiz = revision and topic in revision.themes %}
+{%- set showWordFormation = enabled["word-formation"] and (cur == revision.basePath + "/essays" or 'id="play-word-formation"' in content) %}
+{%- set showAnalysisGaps = enabled["analysis-gaps"] and (isThemeQuiz or cur == revision.basePath + "/essays") %}
+{%- set showWordInContext = enabled['word-in-context'] and ('id="play-word-in-context"' in content) %}
+{%- set showHangman = enabled['hangman'] and ('id="play-hangman"' in content) %}
+{%- set showCrossword = enabled['crossword'] and ('id="play-crossword"' in content) %}
+{%- set showWordsearch = enabled['wordsearch'] and ('id="play-wordsearch"' in content) %}
+{%- set showConnectingWall = enabled['connecting-wall'] and ('id="play-connecting-wall"' in content) %}
+{%- set showQuoteRecall = enabled['quote-recall'] and ('id="play-quote-recall"' in content) %}
+{%- set showThemeRevision = enabled['theme-revision'] and (isThemeQuiz and 'id="play-theme-revision"' in content) %}
 {%- set showQuoteGame = showQuoteRecall or showContextQuiz or showPlotQuiz %}
+{%- set earningsGame = earningsGame and enabled["earnings-game"] %}
 {%- set b = content | splitBanner %}
-<html lang="en-GB" data-world="{{ world }}">
+<html lang="en-GB" data-world="{{ world }}"{% if revision %} data-revision-skin="{{ revision.skin }}" data-revision-config="{{ revision.client | dump | escape }}"{% endif %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -65,9 +67,9 @@
   {% if showPlotGame %}<link rel="stylesheet" href="/assets/css/plot-game.css">{% endif %}
   {% if showParagraphGames %}<link rel="stylesheet" href="/assets/css/essay-jigsaw.css?v=8">{% endif %}
   {% if showThemeRevision %}<link rel="stylesheet" href="/assets/css/theme-revision.css?v=3">{% endif %}
-  {% if showAnalysisGaps %}<link rel="stylesheet" href="/assets/css/analysis-gaps.css">{% endif %}
+  {% if showAnalysisGaps %}<link rel="stylesheet" href="/assets/css/analysis-gaps.css?v=2">{% endif %}
   {% if showWordFormation %}<link rel="stylesheet" href="/assets/css/word-formation.css">{% endif %}
-  {% if showWordInContext %}<link rel="stylesheet" href="/assets/css/serve-your-sentence.css?v=1">{% endif %}
+  {% if showWordInContext %}<link rel="stylesheet" href="/assets/css/serve-your-sentence.css?v=2">{% endif %}
   {% if showHangman %}<link rel="stylesheet" href="/assets/css/hangman.css?v=4">{% endif %}
   {% if showCrossword %}<link rel="stylesheet" href="/assets/css/crossword.css">{% endif %}
   {% if showWordsearch %}<link rel="stylesheet" href="/assets/css/wordsearch.css?v=3">{% endif %}
@@ -239,7 +241,7 @@
   <script type="module" src="/assets/js/theme-revision.js?v=2"></script>
   {% endif %}
   {% if showQuoteGame %}
-  {% from "quote-game.njk" import quiz %}
+  {% from "quote-game.njk" import quiz with context %}
   {% if showQuoteRecall %}{{ quiz("quote-recall", "Quote Recall") }}{% endif %}
   {% if showContextQuiz %}{{ quiz("context-quiz", "Context Quiz") }}{% endif %}
   {% if showPlotQuiz %}{% include "plot-quiz.njk" %}{% endif %}
@@ -250,9 +252,9 @@
   <script src="/assets/js/plot-game.js" defer></script>
   {% endif %}
   {% if showParagraphGames %}
-  {% from "essay-jigsaw.njk" import paragraphGame %}
+  {% from "essay-jigsaw.njk" import paragraphGame with context %}
   {% for game in paragraphGames %}
-  {{ paragraphGame(game, game.bank | paragraphBank) }}
+  {{ paragraphGame(game, game.bank | paragraphBank(revision.text)) }}
   {% endfor %}
   <script src="/assets/js/essay-jigsaw.js?v=7" defer></script>
   {% endif %}
@@ -266,7 +268,7 @@
   {% endif %}
   {% if showWordInContext %}
   {% include "word-in-context.njk" %}
-  <script src="/assets/js/word-in-context.js?v=2" defer></script>
+  <script src="/assets/js/word-in-context.js?v=3" defer></script>
   {% endif %}
   {% if showHangman %}
   {% include "hangman.njk" %}

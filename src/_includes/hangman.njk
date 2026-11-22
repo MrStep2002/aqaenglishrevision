@@ -1,4 +1,4 @@
-{% from "ghost-levels.njk" import ghostLevels %}
+{% from "ghost-levels.njk" import ghostLevels with context %}
 <dialog class="quote-game hangman" id="hangman" aria-labelledby="hangman-title" aria-describedby="hangman-instructions" tabindex="-1">
   <form class="quote-close" method="dialog"><button type="submit" aria-label="Close Hangman">×</button></form>
   <header class="hangman-header ghost-game-header">
@@ -14,7 +14,7 @@
     <div class="hangman-stage">
       <figure class="hangman-mascot">
         <div class="hangman-portrait">
-          <img class="hangman-mouse" src="/assets/pictures/acc/mouse-nightcap.png" alt="The site mouse wearing a Victorian nightcap" width="1254" height="1254" loading="lazy" decoding="async" draggable="false">
+          <img class="hangman-mouse" src="{{ revision.hangmanImage }}" alt="The site mouse wearing a Victorian nightcap" width="1254" height="1254" loading="lazy" decoding="async" draggable="false">
           <div class="hangman-fog" aria-hidden="true"></div>
         </div>
         <figcaption>

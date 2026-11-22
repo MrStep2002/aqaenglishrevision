@@ -10,16 +10,16 @@
   </header>
   <div class="freds-body">
     <section class="freds-start" aria-labelledby="freds-choose">
-      <h3 id="freds-choose">Choose your ghost</h3>
+      <h3 id="freds-choose">Choose your {{ 'ghost' if revision.skin == 'christmas' else 'level' }}</h3>
       <p>Explore a street with ten words. Use each clue to collect the next word, then find Fred’s door. Take your time and remember where the words are.</p>
       <div class="freds-ghosts">
-        {% for name, difficulty, portrait in [["Past", "Easy", "past"], ["Present", "Medium", "present"], ["Yet to Come", "Hard", "yet-to-come"]] %}
+        {% for level in revision.levels %}
         <button type="button" class="freds-ghost" data-level="{{ loop.index }}">
-          <img src="/assets/pictures/acc/ghost-{{ portrait }}.jpg" alt="" width="256" height="256" decoding="async" draggable="false">
+          {% if level.image %}<img src="{{ level.image }}" alt="" width="256" height="256" decoding="async" draggable="false">{% endif %}
           <span class="freds-plate">
-            <small>Ghost of Christmas</small>
-            <strong>{{ name }}</strong>
-            <span class="freds-difficulty">{{ difficulty }}</span>
+            {% if revision.skin == 'christmas' %}<small>Ghost of Christmas</small>{% endif %}
+            <strong>{{ level.arcadeName or level.name }}</strong>
+            <span class="freds-difficulty">{{ level.difficulty | capitalize }}</span>
           </span>
         </button>
         {% endfor %}

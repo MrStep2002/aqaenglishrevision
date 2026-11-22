@@ -1,4 +1,4 @@
-{% from "ghost-levels.njk" import ghostLevels %}
+{% from "ghost-levels.njk" import ghostLevels with context %}
 {% macro paragraphGame(game, bank) %}
 {% set id = game.id | escape %}
 {% set title = game.title | escape %}

@@ -1,8 +1,6 @@
 const { readFileSync } = require('node:fs');
-const path = require('node:path');
-const readCsv = require('../../tools/read-csv');
+const readCsv = require('../read-csv');
 
-const filename = path.join(__dirname, '../assets/data/christmas-carol-vocabulary.csv');
 const levels = new Set(['1', '2', '3']);
 
 function occurrences(example, word) {
@@ -10,12 +8,12 @@ function occurrences(example, word) {
   return [...example.matchAll(new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})`, 'giu'))];
 }
 
-module.exports = function vocabularyBank() {
+module.exports = function vocabularyBank(filename, settings = {}) {
   const [header, ...rows] = readCsv(readFileSync(filename, 'utf8'));
   const columns = header.map(name => name.trim().toLowerCase());
   const required = ['word', 'level', 'definition', 'example'];
   if (required.some(name => !columns.includes(name)) || new Set(columns).size !== columns.length) {
-    throw new Error('christmas-carol-vocabulary.csv needs unique columns for word, level, definition and example.');
+    throw new Error(`${filename} needs unique columns for word, level, definition and example.`);
   }
 
   const seen = new Set();
@@ -32,7 +30,7 @@ module.exports = function vocabularyBank() {
     const key = word.toLowerCase();
     if (!word || seen.has(key) || !levels.has(level) || !definition || !example
       || matches.length !== 1 || row.slice(columns.length).some(value => value.trim())) {
-      throw new Error(`Check christmas-carol-vocabulary.csv row ${index + 2}. It needs a unique word, level 1, 2 or 3, a definition, and an example that uses the word once.`);
+      throw new Error(`Check ${filename} row ${index + 2}. It needs a unique word, level 1, 2 or 3, a definition, and an example that uses the word once.`);
     }
     seen.add(key);
     counts[level] += 1;
@@ -58,7 +56,7 @@ module.exports = function vocabularyBank() {
   });
   for (const level of levels) {
     if (counts[level] < 4) {
-      throw new Error(`christmas-carol-vocabulary.csv needs at least four words at level ${level}.`);
+      throw new Error(`${filename} needs at least four words at level ${level}.`);
     }
   }
   return JSON.stringify(bank).replaceAll('<', '\\u003c');

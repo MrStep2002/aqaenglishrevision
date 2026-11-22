@@ -13,7 +13,7 @@ function readFixture(csv) {
   const module = { exports: {} };
   const fn = vm.runInNewContext(`(function(require,module,__dirname){\n${source}\n})`);
   fn(name => name === 'node:fs' ? { readFileSync: () => csv } : realRequire(name), module, path.dirname(loader));
-  return JSON.parse(module.exports('fixture.csv'));
+  return JSON.parse(module.exports('fixture.csv', {themes: realRequire('../src/_data/revisionTexts.json')['a-christmas-carol'].themes}));
 }
 
 test('preserves each recognised level for filtering', () => {
