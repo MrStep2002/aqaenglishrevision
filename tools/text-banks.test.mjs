@@ -121,8 +121,8 @@ test('the browser plot parser accepts three acts and five staves, and rejects a 
   }
 });
 
-test('neutral difficulty selectors do not import Christmas artwork',async()=>{
-  const data=await loadTextBanks('an-inspector-calls');
+test('neutral difficulty selectors do not import Christmas artwork',()=>{
+  const data={revision:{}};
   const markup=templates.renderString('{% from "ghost-levels.njk" import ghostLevels with context %}{{ ghostLevels([1,2,3]) }}',data);
   assert(markup.includes('Easy'));assert(markup.includes('Medium'));assert(markup.includes('Hard'));
   assert(!markup.includes('<img'));

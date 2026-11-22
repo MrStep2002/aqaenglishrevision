@@ -397,14 +397,40 @@
       settingsToggle.focus();
     }
   });
-  new ResizeObserver(entries => {
-    root.style.setProperty('--reader-header-h', `${Math.ceil(entries[0].target.getBoundingClientRect().height)}px`);
-  }).observe(document.querySelector('.site-header'));
+  const readerHeader = document.querySelector('.site-header');
+  const questionHeading = document.querySelector('.question-section h2');
+  const essayToolbar = document.querySelector('.essay-toolbar');
+  const stickyTitle = element('div', 'reader-sticky-title');
+  // The original heading remains the accessible title; this copy is visual only.
+  stickyTitle.setAttribute('aria-hidden', 'true');
+  stickyTitle.hidden = true;
+  const pinnedQuestion = questionHeading.cloneNode(true);
+  pinnedQuestion.removeAttribute('id');
+  stickyTitle.append(pinnedQuestion);
+  document.body.append(stickyTitle);
   const links = [...document.querySelectorAll('.reader-contents a[href^="#"]')];
   let scheduled = false;
+  function scheduleReaderPosition() {
+    if (!scheduled) { scheduled = true; requestAnimationFrame(updateContents); }
+  }
+  const headerObserver = new ResizeObserver(() => {
+    root.style.setProperty('--reader-header-h', `${Math.ceil(readerHeader.getBoundingClientRect().height)}px`);
+    scheduleReaderPosition();
+  });
+  [readerHeader, stickyTitle, questionHeading, essayToolbar].forEach(node => headerObserver.observe(node));
   function updateContents() {
     scheduled = false;
-    const threshold = document.querySelector('.site-header').getBoundingClientRect().height + 140;
+    const headerHeight = readerHeader.getBoundingClientRect().height;
+    const questionBounds = questionHeading.getBoundingClientRect();
+    stickyTitle.style.setProperty('--reader-question-left', `${questionBounds.left}px`);
+    stickyTitle.style.setProperty('--reader-question-width', `${questionBounds.width}px`);
+    stickyTitle.hidden = questionBounds.bottom > headerHeight;
+    const titleHeight = stickyTitle.hidden ? 0 : Math.ceil(stickyTitle.getBoundingClientRect().height);
+    root.style.setProperty('--reader-title-h', `${titleHeight}px`);
+    const toolbarHeight = getComputedStyle(essayToolbar).position === 'sticky'
+      ? Math.ceil(essayToolbar.getBoundingClientRect().height) : 0;
+    root.style.setProperty('--reader-toolbar-h', `${toolbarHeight}px`);
+    const threshold = headerHeight + titleHeight + 140;
     let current = links[0];
     links.forEach(link => {
       if (document.querySelector(link.getAttribute('href')).getBoundingClientRect().top <= threshold) current = link;
@@ -414,9 +440,8 @@
       else link.removeAttribute('aria-current');
     });
   }
-  window.addEventListener('scroll', () => {
-    if (!scheduled) { scheduled = true; requestAnimationFrame(updateContents); }
-  }, { passive: true });
+  window.addEventListener('scroll', scheduleReaderPosition, { passive: true });
+  window.addEventListener('resize', scheduleReaderPosition);
   document.querySelectorAll('a[href="#the-extract"]').forEach(a => a.addEventListener('click', () => { document.querySelector('.extract-details').open = true; }));
   applySettings();
   root.classList.add('js-ready');

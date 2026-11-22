@@ -166,6 +166,12 @@ The catalogue lives in `src/assets/js/game-ads.js`; the portrait and landscape a
 the same filename with `-landscape` added for narrow screens. Leave the hidden local
 launch buttons in place: they supply the themed Plot Quiz and Analysis Gaps games.
 
+The six Carol themes use `game-theme-<theme>.jpg` portraits and matching
+`game-theme-<theme>-landscape.jpg` banners. Each has its own landscape card on the
+Games page. Theme pages show the portrait in the margin and switch to the matching
+landscape at the existing narrow-screen breakpoint. The catalogue's `themeImages`
+map keeps the artwork matched to the theme after the page loads.
+
 
 Normal game clicks open a player over the current page. Use the game’s close button or Escape to return to the same page and scroll position. The player loads only the selected game's markup, data and script; closing it removes the player and stops its timers. Theme-specific links keep the theme's own question bank.
 

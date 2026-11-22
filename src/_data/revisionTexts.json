@@ -141,16 +141,19 @@
     "pictureDirectory": "/assets/pictures/aic",
     "levels": [
       {
-        "name": "Easy",
-        "difficulty": "easy"
+        "name": "Constable",
+        "difficulty": "easy",
+        "image": "/assets/pictures/aic/level-1.jpg"
       },
       {
-        "name": "Medium",
-        "difficulty": "medium"
+        "name": "Officer",
+        "difficulty": "medium",
+        "image": "/assets/pictures/aic/level-2.jpg"
       },
       {
-        "name": "Hard",
-        "difficulty": "hard"
+        "name": "Inspector",
+        "difficulty": "hard",
+        "image": "/assets/pictures/aic/level-3.jpg"
       }
     ],
     "quotePools": [

@@ -14,3 +14,6 @@ new-images/
 Macbeth/
 !/src/assets/pictures/macbeth/
 images-storage-folder/
+
+# Local asset bank (keep source materials off GitHub)
+/assets-folder-bank/

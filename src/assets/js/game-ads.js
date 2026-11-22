@@ -1,6 +1,13 @@
 // Slot positions belong to the page HTML; only their advertised game changes.
 export const gameAds = [
-  { id: 'theme-revision', title: 'Revise This Theme', image: 'theme-revision', theme: true },
+  { id: 'theme-revision', title: 'Revise This Theme', image: 'theme-revision', theme: true, themeImages: {
+    '/a-christmas-carol/change': 'theme-change',
+    '/a-christmas-carol/christmas': 'theme-christmas',
+    '/a-christmas-carol/compassion': 'theme-compassion',
+    '/a-christmas-carol/family': 'theme-family',
+    '/a-christmas-carol/greed': 'theme-greed',
+    '/a-christmas-carol/social-injustice': 'theme-social-injustice',
+  } },
   { id: 'fog-run', title: 'Fog Run', image: 'fog-run', page: 'key-quotes' },
   { id: 'freds-or-dead', title: 'Fred’s or Dead', image: 'freds-or-dead', page: 'key-quotes' },
   { id: 'quote-recall', title: 'Learn the Quotes', image: 'quote-recall', page: 'key-quotes' },
@@ -54,8 +61,9 @@ if (typeof document !== 'undefined') {
     control.dataset.gameTitle = game.title;
     control.setAttribute('aria-label', `Play ${game.title}`);
     image.alt = `Play ${game.title}`;
-    image.src = `${resources.pictureDirectory}/game-${game.image}.jpg`;
-    source.srcset = `${resources.pictureDirectory}/game-${game.image}-landscape.jpg`;
+    const artwork = game.themeImages?.[themePath] || game.image;
+    image.src = `${resources.pictureDirectory}/game-${artwork}.jpg`;
+    source.srcset = `${resources.pictureDirectory}/game-${artwork}-landscape.jpg`;
     slot.dataset.game = game.id;
   });
 }

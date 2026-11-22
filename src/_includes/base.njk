@@ -4,7 +4,7 @@
 {%- set sec = sections.list[slug] if slug else null %}
 {%- set world = sec.world if sec else "navy" %}
 {%- set isFront = sec and cur == "/" + slug %}
-{%- set hasMargin = not isFront and not essayLanding and cur != "/" and layoutClass != "games-page" %}
+{%- set hasMargin = not isFront and not essayLanding and not wideContent and cur != "/" and layoutClass != "games-page" %}
 {%- set navItem = nav | findUrl("/" + slug) if slug else null %}
 {%- set hasLessonSections = 'class="lesson-section"' in content %}
 {%- set showContents = (navItem and navItem.children) or hasLessonSections %}
@@ -80,7 +80,7 @@
   {#- The local loader respects the visitor's choice and only counts on the live domain. -#}
   <script src="/assets/js/analytics.js" data-goatcounter-code="{{ site.goatcounter | escape }}" data-site-url="{{ site.url | escape }}"{% if analytics === false or cur == "/404" %} data-analytics-disabled{% endif %} defer></script>
 </head>
-<body class="{% if cur == '/' %}is-home{% elif isFront or essayLanding %}is-front{% else %}is-article{% endif %}{% if layoutClass %} {{ layoutClass }}{% endif %}">
+<body class="{% if cur == '/' %}is-home{% elif isFront or essayLanding or wideContent %}is-front{% else %}is-article{% endif %}{% if layoutClass %} {{ layoutClass }}{% endif %}">
   <a class="skip-link" href="#main">Skip to content</a>
 
   {#- One slim bar: logo, main menu, reading settings. It stays at the top as you scroll. -#}
@@ -290,7 +290,7 @@
   {% include "connecting-wall.njk" %}
   <script type="module" src="/assets/js/connecting-wall.js"></script>
   {% endif %}
-  {% if isThemeQuiz %}<script type="module" src="/assets/js/game-ads.js?v=2"></script>{% endif %}
+  {% if isThemeQuiz %}<script type="module" src="/assets/js/game-ads.js?v=3"></script>{% endif %}
   <script src="/assets/js/game-launcher.js?v=4" defer></script>
   <script src="/assets/js/site.js" defer></script>
   {% if showPicturePlanner %}<script src="/assets/js/picture-planner.js" defer></script>{% endif %}
