@@ -1,1 +1,210 @@
 word,level,definition
+Arthur Birling,1,The factory owner who dismisses a worker after a pay dispute.
+Sybil Birling,1,The charity committee member who refuses help to a pregnant young woman.
+Sheila Birling,1,The daughter whose jealous shop complaint costs a worker her job.
+Eric Birling,1,The son who steals money from his father's business.
+Gerald Croft,1,Sheila's fiancé who admits a relationship with Daisy Renton.
+Inspector Goole,1,The visitor who questions the family about their responsibility.
+Eva Smith,1,The young factory worker whose death is reported during the inquiry.
+Daisy Renton,1,The name used by the young woman Gerald supports.
+Edna,1,The maid who announces the Inspector's arrival.
+challenge,1,To question an accepted idea or belief.
+contrast,1,A difference highlighted by placing things side by side.
+criticise,1,To point out faults or harmful effects.
+dialogue,1,The words characters say to one another.
+echo,1,"To return to an earlier word, image or idea."
+repetition,1,Deliberately using the same words or patterns again.
+simile,1,A comparison using 'like' or 'as'.
+tone,1,The attitude or feeling conveyed by a choice of words.
+stage direction,1,An instruction about how a play should be performed.
+tension,1,A feeling of strain or approaching conflict.
+charity,1,Help or donations given to people in need.
+class,1,"A social grouping shaped by wealth, occupation and family."
+duty,1,Something a person is expected or obliged to do.
+guilt,1,"Blame for wrongdoing, or the troubled feeling it causes."
+prejudice,1,An unfair judgement made without proper knowledge.
+privilege,1,A special advantage that some people have and others lack.
+reputation,1,What other people think of someone's character or behaviour.
+responsibility,1,"A duty of care, or being answerable for one's actions."
+selfish,1,Putting your own interests before other people's needs.
+vulnerable,1,Easily harmed because of limited protection or support.
+arrogant,1,Acting as though you are more important than other people.
+compassionate,1,Caring about another person's suffering and responding kindly.
+defensive,1,Quick to protect yourself against criticism or blame.
+dishonest,1,Willing to hide the truth or deliberately mislead people.
+generous,1,"Willing to give time, money or help to others."
+jealous,1,Resentful because someone else has something you want.
+loyal,1,"Giving steady support to a person, group or principle."
+powerful,1,Able to influence people or control what happens.
+cautious,1,Careful because a situation may involve risk.
+stubborn,1,Unwilling to change your mind despite good reasons.
+ashamed,1,Embarrassed or distressed by something you have done wrong.
+cruel,1,Causing suffering or showing little concern for others' pain.
+greedy,1,Wanting more money or possessions than you need.
+proud,1,"Feeling satisfaction in yourself, your achievements or your position."
+honest,1,Truthful and willing to acknowledge the facts.
+kind,1,Showing care and consideration for other people.
+unfair,1,Unjust or unequal without a good reason.
+hopeful,1,Believing or suggesting that things can improve.
+fearful,1,Afraid or anxious about a possible danger.
+naive,1,Inexperienced and unaware of how complicated things can be.
+mature,1,Showing thoughtful judgement and adult responsibility.
+secretive,1,"Unwilling to reveal your actions, feelings or intentions."
+impatient,1,Annoyed by delay and unwilling to wait calmly.
+obedient,1,Willing to follow another person's rules or instructions.
+regret,1,Sadness about something that happened or something you did.
+blame,1,Responsibility assigned to someone for a fault or bad outcome.
+wealth,1,"A large amount of money, property or valuable possessions."
+poverty,1,The condition of lacking enough money for a reasonable life.
+wages,1,Money paid to a worker for the work they do.
+strike,1,Workers stopping work together to demand better pay or conditions.
+engagement,1,An agreement or promise between two people to marry.
+photograph,1,A camera image the Inspector shows to people individually.
+lighting,1,The use of light on stage to shape mood and attention.
+entrance,1,The moment when a character comes onto the stage.
+pause,1,A brief break in speech or action.
+confession,1,An admission of wrongdoing or of something previously hidden.
+consequence,1,"A result or effect of an action, decision or event."
+denial,1,A refusal to admit the truth or accept responsibility.
+change,1,"Moving from one attitude, condition or way of behaving to another."
+trust,1,"Belief that someone is honest, reliable or caring."
+characterisation,2,The methods a writer uses to create and develop a character.
+connotation,2,An extra association or idea suggested by a word.
+dehumanise,2,To treat people as though they lack human feelings or dignity.
+emphasise,2,To make something stand out as especially important.
+evoke,2,"To bring a feeling, image or memory to mind."
+foreshadow,2,To hint at an event before it happens.
+imagery,2,Language that creates mental pictures or sensory impressions.
+imply,2,To suggest something without saying it directly.
+metaphor,2,A comparison that describes one thing as another.
+remorseful,2,Feeling deep regret for harm you have caused.
+symbolise,2,To represent an idea beyond the thing itself.
+undermine,2,"To weaken an idea, claim or position."
+dramatic irony,2,When the audience knows something a character does not.
+interrogation,2,Detailed questioning intended to uncover the truth.
+suspense,2,Anxious curiosity about what will happen next.
+capitalism,2,An economic system based on private businesses and profit.
+socialism,2,A political tradition favouring social ownership and greater equality.
+inequality,2,An unfair difference in people's opportunities or resources.
+exploitation,2,Using another person's work or vulnerability unfairly for your own benefit.
+hierarchy,2,A system that ranks people or groups above and below others.
+hypocrisy,2,Claiming moral standards that your own actions contradict.
+accountability,2,Being required to explain and answer for your actions.
+solidarity,2,Unity and support among people with shared interests.
+discrimination,2,"Unfair treatment based on class, gender or other characteristics."
+patriarchy,2,A social system in which men hold most authority.
+affluent,2,Having plenty of money and material comfort.
+callous,2,Uncaring about other people's pain or feelings.
+complacent,2,So satisfied with things that you overlook faults or dangers.
+destitute,2,Lacking the money or resources needed to survive.
+dismissive,2,Treating someone or something as unworthy of attention.
+indignant,2,Angry because something seems unfair or insulting.
+materialistic,2,Valuing money and possessions above other things.
+ominous,2,Suggesting that something threatening may happen.
+oppressive,2,Using harsh control that limits other people's freedom.
+receptive,2,Willing to listen to new ideas and learn from experience.
+sceptical,2,Doubtful about a claim until there is convincing evidence.
+superficial,2,Concerned with appearances rather than deeper realities.
+vindictive,2,Wanting to punish someone for a real or imagined offence.
+entitled,2,Believing you deserve special treatment without justification.
+evasive,2,Avoiding a direct answer or an uncomfortable issue.
+assertive,2,Confident in expressing your views and defending your rights.
+patronising,2,Apparently helpful but implying that another person is inferior.
+condescending,2,Speaking or behaving as though you are superior to others.
+pretentious,2,Trying to seem more important or sophisticated than you really are.
+pompous,2,Grand and self-important in speech or behaviour.
+self-righteous,2,Convinced that your own behaviour is morally better than others'.
+self-serving,2,"Designed to benefit yourself, often behind a different stated motive."
+opportunistic,2,Taking advantage of situations for personal gain.
+calculating,2,Carefully planning how to gain an advantage over others.
+manipulative,2,Trying to control others through indirect or unfair methods.
+coercive,2,"Using force, threats or pressure to control another person's actions."
+domineering,2,Trying to control others and impose your own wishes.
+aloof,2,Emotionally distant and unwilling to become closely involved.
+haughty,2,Proudly contemptuous of people you consider inferior.
+detached,2,Not emotionally involved in a situation.
+indifferent,2,Showing little interest or concern.
+resentful,2,Angry or bitter because you believe you have been treated unfairly.
+bitter,2,Full of lasting anger and unhappiness after hurt or disappointment.
+defiant,2,Openly refusing to obey or accept someone else's authority.
+contrite,2,Deeply sorry for wrongdoing and willing to admit it.
+reflective,2,Thinking carefully about experiences or your own behaviour.
+perceptive,2,Quick to notice and understand things that others miss.
+observant,2,Paying close attention and noticing details around you.
+impressionable,2,"Easily influenced by ideas, experiences or other people's views."
+impulsive,2,Acting suddenly on feelings without considering the consequences.
+reckless,2,Acting without enough concern for danger or harmful consequences.
+protective,2,Wanting to keep someone or something safe from harm.
+submissive,2,Willing to accept another person's authority without resistance.
+defenceless,2,Lacking the means or power to protect yourself.
+resilient,2,Able to recover and keep trying after difficulties.
+humiliated,2,Made to feel deeply embarrassed or stripped of dignity.
+disillusioned,2,Disappointed after discovering that someone is less admirable than you thought.
+accusatory,2,Suggesting or stating that someone has done something wrong.
+incredulous,2,Unable or unwilling to believe something surprising.
+industrialisation,2,The growth of factories and large-scale manufacturing in an economy.
+suffrage,2,The right to vote in political elections.
+cliffhanger,2,An unresolved ending that makes an audience eager to know what happens next.
+interruption,2,"A break in speech or action caused by another voice, sound or event."
+rhetorical question,2,A question asked to make a point rather than obtain an answer.
+euphemism,2,A mild or indirect expression replacing something harsher or more explicit.
+allegory,3,A story whose characters and events represent wider ideas.
+allusion,3,"A brief reference to a recognisable person, event or text."
+cyclical structure,3,An ending that returns to a situation from the beginning.
+foil,3,A contrasting character who reveals another character's qualities.
+juxtaposition,3,Placing things side by side to highlight a connection or difference.
+motif,3,"An image, detail or idea that recurs throughout a text."
+pathos,3,A quality that makes an audience feel pity or sorrow.
+semantic field,3,A group of words linked by a shared topic or idea.
+didactic,3,Intended to teach a moral or social lesson.
+microcosm,3,A small group or setting that reflects a wider society.
+dramatic unities,3,"Keeping a play to one main action, one place and a short time."
+denouement,3,"A plot's closing stage, when complications are resolved."
+bourgeoisie,3,The class that owns businesses and the means of production.
+proletariat,3,Workers who earn wages by selling their labour.
+aristocracy,3,A hereditary elite associated with titles and inherited status.
+meritocracy,3,A system that rewards ability and achievement rather than inherited status.
+individualism,3,Putting personal independence and interests before collective duties.
+collectivism,3,Putting the wider group's interests above purely personal concerns.
+objectification,3,Treating a person as an object rather than a full human being.
+commodification,3,"Treating people, work or relationships as things to buy and sell."
+paternalism,3,Controlling others while claiming to act in their best interests.
+philanthropy,3,Giving money or resources to improve other people's welfare.
+moral authority,3,Influence earned by being seen as a fair judge of right and wrong.
+social mobility,3,Movement between social classes or positions in society.
+complicit,3,Involved in wrongdoing or helping to make it possible.
+intransigent,3,Refusing to change a position or accept a different view.
+precarious,3,Insecure and at risk of being lost or made worse.
+sanctimonious,3,Showing an exaggerated belief in your own moral goodness.
+egalitarian,3,Supporting equal rights and opportunities for everyone.
+imperious,3,Expecting obedience as though your authority cannot be questioned.
+culpable,3,Deserving blame for wrongdoing or harm.
+obdurate,3,Stubbornly refusing to change despite pressure or good reasons.
+dogmatic,3,Insisting that your beliefs are unquestionably true.
+hubris,3,Excessive pride or confidence that ignores limits and warnings.
+authoritarian,3,Demanding obedience and allowing little freedom to disagree.
+chauvinistic,3,"Assuming your own group is superior, often men over women."
+misogynistic,3,"Showing hostility, contempt or prejudice towards women."
+acquisitive,3,Strongly interested in obtaining more money or possessions.
+avaricious,3,Excessively eager to gain and keep money or wealth.
+ostentatious,3,"Showing off wealth, status or achievement to impress others."
+sycophantic,3,Excessively flattering powerful people to gain an advantage.
+supercilious,3,Looking down on others with an air of superiority and contempt.
+scrupulous,3,Taking great care to act honestly and morally.
+equivocal,3,Unclear or open to more than one interpretation.
+ambivalent,3,Having mixed or conflicting feelings about something.
+apocalyptic,3,Suggesting catastrophic destruction or disaster on a vast scale.
+portent,3,A sign or warning of something significant or threatening to come.
+omniscient,3,Knowing everything or appearing to have complete knowledge.
+supernatural,3,"Beyond ordinary natural explanation, as with ghosts or spirits."
+ambiguity,3,Uncertainty created when more than one meaning or explanation is possible.
+antithesis,3,"A contrast between opposing ideas, sometimes in balanced phrases."
+polysyndeton,3,"The deliberate repetition of conjunctions between words, phrases or clauses."
+morality play,3,An allegorical drama using symbolic figures to teach a moral lesson.
+mouthpiece,3,A character or speaker who expresses an author's or group's views.
+proxemics,3,The use of space and distance between performers to communicate meaning.
+stagecraft,3,The practical techniques used to stage a play.
+social stratification,3,"Society divided into ranked groups with unequal wealth, power and opportunities."
+laissez-faire,3,An economic approach favouring minimal government interference in business.
+respectability,3,Social approval gained by appearing proper and well behaved.
+moral reckoning,3,A confrontation with the ethical consequences of your actions.

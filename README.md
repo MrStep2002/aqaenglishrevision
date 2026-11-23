@@ -155,13 +155,17 @@ texts, partial releases, theme validation and three-act/five-stave plot parsing.
 
 ### Placing games anywhere on the site
 
-The six Christmas Carol theme pages have numbered banner slots in their HTML, marked
+The six Christmas Carol theme pages, plus Characters, Plot and Context, have numbered banner slots in their HTML, marked
 `<!-- Game slot 01: … -->` and `<aside class="margin-card game-ad-slot" …>`.
 Move the whole aside to reposition a slot, or place other margin pictures and copy around it.
 The script changes the advertised game once per page load; it never moves the slots.
-Slot 01 is always Revise This Theme, using that page's theme. Greed's slot 02 is always
+On theme pages, slot 01 is always Revise This Theme, using that page's theme. Greed's slot 02 is always
 How Much Work? All other slots use `data-game-slot="random"` and choose without repeats
 from the remaining games. The image and link inside a random slot provide its fallback.
+Characters starts with Learn the Quotes, Plot starts with Plot Sort, and Context starts
+with Context Quiz. Their random slots are placed at natural reading breaks roughly a
+screen apart. On these non-theme pages, Plot Quiz and Analysis Gaps open their full
+banks on Plot and Essays respectively. All game adverts stay within A Christmas Carol.
 The catalogue lives in `src/assets/js/game-ads.js`; the portrait and landscape art share
 the same filename with `-landscape` added for narrow screens. Leave the hidden local
 launch buttons in place: they supply the themed Plot Quiz and Analysis Gaps games.
@@ -309,7 +313,7 @@ Run `node --test tools/connecting-wall.test.mjs` to check generation, overlappin
 
 ### Wordsearch
 
-Wordsearch uses the Level 1 entries in `src/assets/data/christmas-carol-crossword.csv`. Words must have 2–10 letters to fit the 10 × 10 board. Each new grid chooses eight different answers and uses horizontal, vertical and diagonal placements in both directions. The generator balances direction families and favours placements that cross at shared letters, trying new layouts for a connected puzzle. The landscape popup puts the grid on the right and a word box on the left. Reveal adds one puzzle word at a time to that box without marking it as found. Found words appear there automatically with a tick. New grid clears the box. On narrow phones the box sits above the grid. Clue highlights the first letter of a word still to find and gives its row and column. The hint stays until that word is found, another clue is requested, or a new grid is dealt. Drag across a word with a mouse or finger; found words stay highlighted. With a keyboard, use the arrow keys and press Space or Enter at the first and last letters. Escape cancels a selection. New grid deals another puzzle. The generator avoids creating extra unselected words from the eligible bank in the filler letters, and recognisable embedded words such as BELL in BELLE are included in the eight answers. The Essays page launches the game, and the Games page links to it. To add it elsewhere, include a button with `id="play-wordsearch"`, `class="quote-launch"`, `type="button"`, `aria-haspopup="dialog"` and `aria-controls="wordsearch"`.
+A Christmas Carol Wordsearch mixes Level 1 and Level 2 entries from `src/assets/data/christmas-carol-crossword.csv` into one unlevelled word pool. Its `wordsearchSourceLevels` setting in `src/_data/revisionTexts.json` is `[1, 2]`; this selects source rows and does not add difficulty controls. Other texts retain the Level 1 default unless configured separately. Words must have 2–10 letters to fit the 10 × 10 board. Each new grid chooses eight different answers and uses horizontal, vertical and diagonal placements in both directions. The generator balances direction families and favours placements that cross at shared letters, trying new layouts for a connected puzzle. The landscape popup puts the grid on the right and a word box on the left. Reveal adds one puzzle word at a time to that box without marking it as found. Found words appear there automatically with a tick. New grid clears the box. On narrow phones the box sits above the grid. Clue highlights the first letter of a word still to find and gives its row and column. The hint stays until that word is found, another clue is requested, or a new grid is dealt. Drag across a word with a mouse or finger; found words stay highlighted. With a keyboard, use the arrow keys and press Space or Enter at the first and last letters. Escape cancels a selection. New grid deals another puzzle. The generator avoids creating extra unselected words from the eligible bank in the filler letters, and recognisable embedded words such as BELL in BELLE are included in the eight answers. The Essays page launches the game, and the Games page links to it. To add it elsewhere, include a button with `id="play-wordsearch"`, `class="quote-launch"`, `type="button"`, `aria-haspopup="dialog"` and `aria-controls="wordsearch"`.
 
 ### Word Formation
 

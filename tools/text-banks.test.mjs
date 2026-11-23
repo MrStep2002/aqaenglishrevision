@@ -23,13 +23,42 @@ function fixture(t, games=['quote-recall','quote-builder']) {
   return {root:directory,registry:{'an-inspector-calls':config},data,config};
 }
 
-test('Inspector starts with empty separate banks and no enabled game or ACC fallback',async()=>{
+test('Inspector loads its enabled games from separate banks without ACC fallback',async()=>{
   const data=await loadTextBanks('an-inspector-calls');
-  assert.deepEqual(data.revision.enabledGames,[]);
-  assert.equal(data.quoteBuilderBank,null);
+  assert.deepEqual(data.revision.enabledGames,['quote-recall','quote-builder','context-quiz','plot-order','plot-quiz','hangman','crossword','wordsearch','connecting-wall']);
+  assert.equal(JSON.parse(data.connectingWallBank).length,48);
+  assert.equal(JSON.parse(data.plotQuizBank).length,100);
+  assert(JSON.parse(data.quoteBuilderBank).length>0);
+  assert(JSON.parse(data.hangmanBank).length>0);
+  assert(JSON.parse(data.crosswordBank).words.length>0);
+  assert(JSON.parse(data.wordsearchBank).length>=8);
   assert.deepEqual(data.themeRevisionBanks,{});
   assert(!JSON.stringify(data).includes('christmas-carol'));
   assert(!JSON.stringify(data).includes('/pictures/acc/'));
+});
+
+test('every enabled Inspector game has an active hub link and a source-page launcher',()=>{
+  const config=registry['an-inspector-calls'];
+  const hub=fs.readFileSync(path.join(root,'src/an-inspector-calls/games.html'),'utf8');
+  const links=[...hub.matchAll(/<a class="card game-image-card" href="\/an-inspector-calls\/([^"#]+)#play-([a-z-]+)"/g)];
+  assert.deepEqual(new Set(links.map(link=>link[2])),new Set(config.enabledGames));
+  for(const [,page,id] of links){
+    assert.equal(page,config.gamePages[id]);
+    const html=fs.readFileSync(path.join(root,'src/an-inspector-calls',page+'.html'),'utf8');
+    assert.equal([...html.matchAll(new RegExp(`id="play-${id}"`,'g'))].length,1,id);
+  }
+  assert(hub.includes('game-image-card--pending'),'Unfinished activities retain their preview cards.');
+});
+
+test('shared game templates use the configured author and mascot for each text',async()=>{
+  for(const [text,author] of [['an-inspector-calls','Priestley'],['a-christmas-carol','Dickens']]){
+    const data=await loadTextBanks(text);
+    const builder=templates.render('quote-builder.njk',data);
+    assert(builder.includes(`build ${author}’s quotation`));
+    const hangman=templates.render('hangman.njk',data);
+    assert(hangman.includes(`src="${data.revision.hangmanImage}"`));
+    assert(fs.existsSync(path.join(root,'src',data.revision.hangmanImage)));
+  }
 });
 
 test('one Inspector quotation bank supplies both quote activities independently',async t=>{
@@ -119,6 +148,36 @@ test('the browser plot parser accepts three acts and five staves, and rejects a 
     assert.equal(read(`order,${column},moment\n`+rows.join('\n')).length,count);
     assert.throws(()=>read(`order,${column},moment\n`+rows.slice(1).join('\n')),/Missing/);
   }
+});
+
+test('Plot Sort draws two distinct events per Inspector act and one per Carol stave',async()=>{
+  const script=fs.readFileSync(path.join(root,'src/assets/js/plot-game.js'),'utf8');
+  const parseSource=script.match(/function readMoments\(csv\) \{[\s\S]*?\n  \}/)[0];
+  const sampleSource=script.match(/function sampleMoments\([^)]*\) \{[\s\S]*?\n  \}/)[0];
+  const sample=vm.runInNewContext('('+sampleSource+')');
+  let seed=123456;
+  const random=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);
+  for(const [text,perUnit,total] of [['an-inspector-calls',2,6],['a-christmas-carol',1,5]]){
+    const data=await loadTextBanks(text);
+    const settings=getTextSettings(text);
+    const markup=templates.render('plot-game.njk',data);
+    assert(markup.includes('data-moments-per-unit="'+perUnit+'"'));
+    const read=vm.runInNewContext('('+parseSource+')',{dialog:{dataset:{unitColumn:settings.plot.column,unitCount:String(settings.plot.count)}}});
+    const groups=read(fs.readFileSync(settings.files.plotOrder,'utf8'));
+    const original=JSON.stringify(groups);
+    for(let round=0;round<100;round++){
+      const selected=sample(groups,perUnit,random);
+      assert.equal(selected.length,total);
+      assert.equal(new Set(selected.map(event=>event.order)).size,total);
+      for(const group of groups){
+        const orders=new Set(group.map(event=>event.order));
+        assert.equal(selected.filter(event=>orders.has(event.order)).length,perUnit);
+      }
+    }
+    assert.equal(JSON.stringify(groups),original,'Drawing a round must preserve the source bank.');
+  }
+  assert.throws(()=>sample([[{order:1}]],2),/Not enough plot events/);
+  assert.throws(()=>sample([[{order:1}]],0),/Invalid number/);
 });
 
 test('neutral difficulty selectors do not import Christmas artwork',()=>{

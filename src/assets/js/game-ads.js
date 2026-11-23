@@ -7,6 +7,11 @@ export const gameAds = [
     '/a-christmas-carol/family': 'theme-family',
     '/a-christmas-carol/greed': 'theme-greed',
     '/a-christmas-carol/social-injustice': 'theme-social-injustice',
+    '/an-inspector-calls/age': 'theme-age',
+    '/an-inspector-calls/capitalism-vs-socialism': 'theme-capitalism-vs-socialism',
+    '/an-inspector-calls/class': 'theme-class',
+    '/an-inspector-calls/responsibility': 'theme-responsibility',
+    '/an-inspector-calls/gender': 'theme-gender',
   } },
   { id: 'fog-run', title: 'Fog Run', image: 'fog-run', page: 'key-quotes' },
   { id: 'freds-or-dead', title: 'Fred’s or Dead', image: 'freds-or-dead', page: 'key-quotes' },
@@ -40,10 +45,10 @@ export function chooseGameAds(slots, random = Math.random, enabledIds = gameAds.
     : available.find(game => game.id === id));
 }
 
-export function gameAdUrl(game, themePath, resources = {}) {
+export function gameAdUrl(game, themePath, resources = {}, isThemePage = true) {
   const basePath = resources.basePath || '/' + themePath.split('/')[1];
   const page = resources.gamePages?.[game.id] || game.page;
-  return `${game.theme ? themePath : basePath + '/' + page}#play-${game.id}`;
+  return `${game.theme && isThemePage ? themePath : basePath + '/' + page}#play-${game.id}`;
 }
 
 if (typeof document !== 'undefined') {
@@ -51,13 +56,14 @@ if (typeof document !== 'undefined') {
   const slots = [...document.querySelectorAll('[data-game-slot]')];
   const choices = chooseGameAds(slots.map(slot => slot.dataset.gameSlot), Math.random, resources?.enabledGames || []);
   const themePath = location.pathname.replace(/\.html$|\/$/g, '');
+  const isThemePage = Boolean(document.getElementById('theme-revision'));
   slots.forEach((slot, index) => {
     const game = choices[index];
     if (!game) { slot.hidden = true; return; }
     const control = slot.querySelector('.game-ad-link');
     const image = control.querySelector('img');
     const source = control.querySelector('source');
-    if (control.matches('a')) control.href = gameAdUrl(game, themePath, resources);
+    if (control.matches('a')) control.href = gameAdUrl(game, themePath, resources, isThemePage);
     control.dataset.gameTitle = game.title;
     control.setAttribute('aria-label', `Play ${game.title}`);
     image.alt = `Play ${game.title}`;

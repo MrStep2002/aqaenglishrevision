@@ -1,6 +1,10 @@
 {
   "a-christmas-carol": {
     "dataDirectory": "src/assets/data",
+    "wordsearchSourceLevels": [
+      1,
+      2
+    ],
     "banks": {
       "quotes": "christmas-carol-quotes.csv",
       "context": "christmas-carol-context.json",
@@ -105,7 +109,9 @@
     "hangmanImage": "/assets/pictures/acc/mouse-nightcap.png",
     "contextTags": [
       "literature"
-    ]
+    ],
+    "author": "Dickens",
+    "hangmanImageAlt": "The site mouse wearing a Victorian nightcap"
   },
   "an-inspector-calls": {
     "dataDirectory": "src/assets/data/an-inspector-calls",
@@ -136,7 +142,8 @@
     "plot": {
       "column": "act",
       "plural": "acts",
-      "count": 3
+      "count": 3,
+      "momentsPerUnit": 2
     },
     "pictureDirectory": "/assets/pictures/aic",
     "levels": [
@@ -189,7 +196,20 @@
       "theme-revision": "responsibility",
       "analysis-gaps": "essays"
     },
-    "enabledGames": [],
-    "skin": "section"
+    "enabledGames": [
+      "quote-recall",
+      "quote-builder",
+      "context-quiz",
+      "plot-order",
+      "plot-quiz",
+      "hangman",
+      "crossword",
+      "wordsearch",
+      "connecting-wall"
+    ],
+    "skin": "section",
+    "author": "Priestley",
+    "hangmanImage": "/assets/images/site/mouse.svg",
+    "hangmanImageAlt": "The site mouse"
   }
 }

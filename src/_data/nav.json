@@ -71,7 +71,33 @@
       },
       {
         "title": "Extracts",
-        "url": "/a-christmas-carol/extracts"
+        "url": "/a-christmas-carol/extracts",
+        "children": [
+          {
+            "title": "Meeting Scrooge",
+            "url": "/a-christmas-carol/extracts/meeting-scrooge"
+          },
+          {
+            "title": "Scrooge’s schooldays",
+            "url": "/a-christmas-carol/extracts/scrooges-schooldays"
+          },
+          {
+            "title": "Fezziwig’s party",
+            "url": "/a-christmas-carol/extracts/fezziwigs-party"
+          },
+          {
+            "title": "Scrooge and Belle",
+            "url": "/a-christmas-carol/extracts/scrooge-and-belle"
+          },
+          {
+            "title": "Ignorance and Want",
+            "url": "/a-christmas-carol/extracts/ignorance-and-want"
+          },
+          {
+            "title": "An unmourned death",
+            "url": "/a-christmas-carol/extracts/an-unmourned-death"
+          }
+        ]
       },
       {
         "title": "Essays",
@@ -142,6 +168,10 @@
       {
         "title": "Key Quotes",
         "url": "/an-inspector-calls/key-quotes"
+      },
+      {
+        "title": "Games",
+        "url": "/an-inspector-calls/games"
       }
     ]
   },

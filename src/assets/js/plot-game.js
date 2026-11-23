@@ -2,12 +2,14 @@
   const dialog = document.querySelector('.plot-game[data-moments]');
   const launch = document.getElementById('play-plot-order');
   const list = dialog.querySelector('.plot-events');
+  const completed = dialog.querySelector('.plot-completed');
   const feedback = dialog.querySelector('.plot-feedback');
-  const check = dialog.querySelector('.plot-check');
   const next = dialog.querySelector('.plot-new');
-  let staves;
+  const wrongTimers = new Map();
+  let groups;
   let loading = false;
-  let dragged;
+  let answer = [];
+  let correctCount = 0;
   let advanceTimer;
 
   function readMoments(csv) {
@@ -32,72 +34,92 @@
     return groups;
   }
 
-  function updateArrows() {
-    const rows = [...list.children];
-    rows.forEach((row, index) => {
-      const [up, down] = row.querySelectorAll('button');
-      up.setAttribute('aria-disabled', String(index === 0));
-      down.setAttribute('aria-disabled', String(index === rows.length - 1));
+  function sampleMoments(groups, perUnit = 1, random = Math.random) {
+    if (!Number.isInteger(perUnit) || perUnit < 1) throw new Error('Invalid number of plot events per unit');
+    return groups.flatMap(group => {
+      if (group.length < perUnit) throw new Error('Not enough plot events in each unit');
+      const pool = [...group];
+      const selected = [];
+      for (let i = 0; i < perUnit; i++) {
+        const index = Math.floor(random() * pool.length);
+        selected.push(pool.splice(index, 1)[0]);
+      }
+      return selected;
     });
   }
 
-  function move(row, target) {
-    if (!target || row === target) return;
-    const rows = [...list.children];
-    if (rows.indexOf(row) < rows.indexOf(target)) target.after(row);
-    else target.before(row);
-    updateArrows();
-    feedback.textContent = '';
-    dialog.removeAttribute('data-result');
+  function clearWrong(button) {
+    clearTimeout(wrongTimers.get(button));
+    wrongTimers.delete(button);
+    button.classList.remove('plot-wrong');
+  }
+
+  function clearTimers() {
+    clearTimeout(advanceTimer);
+    for (const button of wrongTimers.keys()) clearWrong(button);
+  }
+
+  function chooseMoment(moment, row, button) {
+    if (loading || button.disabled) return;
+    clearWrong(button);
+    if (moment.order !== answer[correctCount]) {
+      // Restart the card's flash if the same incorrect choice is tried again.
+      void button.offsetWidth;
+      button.classList.add('plot-wrong');
+      wrongTimers.set(button, setTimeout(() => clearWrong(button), 900));
+      feedback.textContent = 'That event comes later. Choose the earliest event still below.';
+      return;
+    }
+
+    button.disabled = true;
+    completed.append(row);
+    completed.hidden = false;
+    correctCount++;
+    if (correctCount === answer.length) {
+      list.hidden = true;
+      feedback.textContent = `Correct! All ${answer.length} events are in order.`;
+      next.focus({ preventScroll: true });
+      advanceTimer = setTimeout(() => {
+        if (dialog.open) startRound();
+      }, 1000);
+    } else {
+      feedback.textContent = `Correct — ${correctCount} of ${answer.length} in order. Choose the next event.`;
+      list.querySelector('button')?.focus({ preventScroll: true });
+    }
   }
 
   function makeCard(moment) {
     const row = document.createElement('li');
-    row.draggable = true;
     row.dataset.order = moment.order;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'plot-event';
     const text = document.createElement('span');
     text.textContent = moment.text;
-    const controls = document.createElement('div');
-    controls.className = 'plot-move';
-    for (const [arrow, direction, neighbour] of [
-      ['↑', 'up', 'previousElementSibling'],
-      ['↓', 'down', 'nextElementSibling'],
-    ]) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = arrow;
-      button.setAttribute('aria-label', 'Move ' + direction + ': ' + moment.text);
-      button.addEventListener('click', () => {
-        move(row, row[neighbour]);
-        button.focus();
-      });
-      controls.append(button);
-    }
-    row.append(text, controls);
+    button.append(text);
+    button.addEventListener('click', () => chooseMoment(moment, row, button));
+    row.append(button);
     return row;
   }
 
   function startRound() {
-    clearTimeout(advanceTimer);
-    finishDrag();
-    dialog.removeAttribute('data-result');
-    list.inert = false;
-    const moments = staves.map(stave => stave[Math.floor(Math.random() * stave.length)]);
+    clearTimers();
+    const moments = sampleMoments(groups, Number(dialog.dataset.momentsPerUnit || 1));
+    answer = moments.map(moment => moment.order).sort((a, b) => a - b);
+    correctCount = 0;
     for (let i = moments.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [moments[i], moments[j]] = [moments[j], moments[i]];
     }
-    if (inOrder(moments.map(moment => moment.order))) {
+    if (moments.every((moment, index) => moment.order === answer[index])) {
       [moments[0], moments[1]] = [moments[1], moments[0]];
     }
+    completed.replaceChildren();
+    completed.hidden = true;
     list.replaceChildren(...moments.map(makeCard));
-    updateArrows();
-    feedback.textContent = '';
-    check.disabled = false;
-  }
-
-  function inOrder(positions) {
-    return positions.every((position, index) => index === 0 || position > positions[index - 1]);
+    list.hidden = false;
+    feedback.textContent = 'Choose the earliest event.';
+    list.querySelector('button')?.focus({ preventScroll: true });
   }
 
   async function loadMoments() {
@@ -107,77 +129,27 @@
     try {
       const response = await fetch(dialog.dataset.moments);
       if (!response.ok) throw new Error('Could not fetch plot events');
-      staves = readMoments(await response.text());
+      groups = readMoments(await response.text());
       startRound();
     } catch (error) {
+      groups = undefined;
       console.error(error);
       feedback.textContent = 'The plot events could not load. Try again.';
     } finally {
       loading = false;
-      next.textContent = staves ? 'New round' : 'Try again';
+      next.textContent = groups ? 'New round' : 'Try again';
       next.disabled = false;
     }
   }
 
   launch.addEventListener('click', () => {
     dialog.showModal();
-    if (!staves && !loading) loadMoments();
+    if (!groups && !loading) loadMoments();
+    else if (groups && correctCount === answer.length) startRound();
   });
   next.addEventListener('click', () => {
-    if (staves) startRound();
+    if (groups) startRound();
     else if (!loading) loadMoments();
   });
-  check.addEventListener('click', () => {
-    const positions = [...list.children].map(row => Number(row.dataset.order));
-    const correct = inOrder(positions);
-    dialog.removeAttribute('data-result');
-    // Restart the pulse if the same order is checked twice.
-    void dialog.offsetWidth;
-    dialog.dataset.result = correct ? 'correct' : 'incorrect';
-    feedback.textContent = correct ? `Correct! All ${positions.length} events are in order.` :
-      'Some events are out of order. Move them and check again.';
-    if (correct) {
-      check.disabled = true;
-      list.inert = true;
-      advanceTimer = setTimeout(startRound, 1000);
-    }
-  });
-
-  list.addEventListener('dragstart', event => {
-    dragged = event.target.closest('li');
-    if (!dragged) return;
-    event.dataTransfer.effectAllowed = 'move';
-    event.dataTransfer.setData('text/plain', dragged.dataset.order);
-  });
-  // The native preview has been captured by the time the first drag event fires.
-  list.addEventListener('drag', () => {
-    if (dragged) dragged.classList.add('plot-dragging');
-  });
-  list.addEventListener('dragover', event => {
-    const target = event.target.closest('li');
-    if (!dragged || !target || target === dragged) return;
-    event.preventDefault();
-    event.dataTransfer.dropEffect = 'move';
-    target.classList.add('plot-target');
-  });
-  list.addEventListener('dragleave', event => {
-    const target = event.target.closest('li');
-    if (target && !target.contains(event.relatedTarget)) target.classList.remove('plot-target');
-  });
-  list.addEventListener('drop', event => {
-    if (!dragged) return;
-    event.preventDefault();
-    move(dragged, event.target.closest('li'));
-    finishDrag();
-  });
-
-  function finishDrag() {
-    if (!dragged) return;
-    dragged.classList.remove('plot-dragging');
-    dragged = undefined;
-    list.querySelectorAll('.plot-target').forEach(row => row.classList.remove('plot-target'));
-  }
-
-  list.addEventListener('dragend', finishDrag);
-  dialog.addEventListener('close', finishDrag);
+  dialog.addEventListener('close', clearTimers);
 })();

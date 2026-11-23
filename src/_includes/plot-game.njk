@@ -1,16 +1,16 @@
-<dialog class="quote-game plot-game" aria-labelledby="plot-game-title" data-moments="{{ revision.urls.plotOrder }}" data-unit-column="{{ revision.plot.column }}" data-unit-count="{{ revision.plot.count }}">
+<dialog class="quote-game plot-game" aria-labelledby="plot-game-title" data-moments="{{ revision.urls.plotOrder }}" data-unit-column="{{ revision.plot.column }}" data-unit-count="{{ revision.plot.count }}" data-moments-per-unit="{{ revision.plot.momentsPerUnit or 1 }}">
   <form class="quote-close" method="dialog"><button type="submit" aria-label="Close Plot Order">×</button></form>
   <div class="quote-play">
     <header>
       <span class="quote-holly" aria-hidden="true"><i></i></span>
       <h2 id="plot-game-title">Plot Order</h2>
-      <p>Drag the events or use the arrows to put the earliest first.</p>
+      <p>Click the events in story order, starting with the earliest.</p>
     </header>
-    <ol class="plot-events" aria-label="Plot events"></ol>
+    <ol class="plot-completed" aria-label="Events in the correct order" hidden></ol>
+    <ul class="plot-events" aria-label="Choose the next plot event"></ul>
   </div>
   <footer class="plot-actions">
     <p class="plot-feedback" role="status"></p>
-    <button class="plot-check" type="button" disabled>Check order</button>
     <button class="plot-new" type="button" disabled>New round</button>
   </footer>
 </dialog>

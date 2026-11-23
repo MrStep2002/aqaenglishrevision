@@ -78,7 +78,7 @@ async function compile(settings, needed) {
     else if (key==='maze'||key==='street') banks[key]=readClues(readFileSync(filename,'utf8'),{label:filename,minimumAnswers:key==='maze'?3:10});
     else if (key==='plotOrder') validatePlot(filename,settings);
   }
-  if (settings.enabledGames.includes('wordsearch')) banks.wordsearch=JSON.parse(require('./banks/wordsearchBank')(settings.files.crossword));
+  if (settings.enabledGames.includes('wordsearch')) banks.wordsearch=JSON.parse(require('./banks/wordsearchBank')(settings.files.crossword, settings.wordsearchSourceLevels));
   const result={revision:{...settings,files:undefined,enabled:Object.fromEntries(settings.enabledGames.map(id=>[id,true]))},themeRevisionTitles:settings.themes};
   const aliases={plotQuizBank:'plotQuiz',vocabularyBank:'vocabulary',serveYourSentenceBank:'sentences',crosswordBank:'crossword',wordsearchBank:'wordsearch',hangmanBank:'hangman',connectingWallBank:'wall',fogRunBank:'maze',fredsOrDeadBank:'street',wordFormationBank:'corrections'};
   for (const [alias,key] of Object.entries(aliases)) result[alias]=banks[key]?json(banks[key]):null;

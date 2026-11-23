@@ -261,7 +261,8 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
 .games-page .game-theme-links a:hover { border-color: var(--accent); background: var(--slot); }
 
 /* Each game is one image tile; theme games reveal their choice of banks. */
-.games-page .content :is(a, summary).game-image-card { position: relative; display: block; align-self: start; padding: 0; overflow: hidden; }
+.games-page .content :is(a, summary, div).game-image-card { position: relative; display: block; align-self: start; padding: 0; overflow: hidden; }
+.games-page .game-image-card--pending { border: 1px solid var(--rule); border-radius: 10px; background: var(--card); }
 .games-page .content a.game-image-card::before { display: none; }
 .games-page .game-image-card > img { display: block; width: 100%; height: auto; aspect-ratio: 2.35 / 1; object-fit: cover; object-position: center top; }
 .games-page .game-image-choice { min-width: 0; align-self: start; }

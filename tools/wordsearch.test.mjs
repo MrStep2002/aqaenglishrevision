@@ -2,21 +2,37 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import readCsv from './read-csv.js';
+import readWordsearch from './banks/wordsearchBank.js';
 import { loadTextBanks } from './load-text-banks.js';
 import { makeWordsearch, scanWords, selectionPath, selectionWord } from '../src/assets/js/wordsearch-logic.mjs';
 
 const bank = JSON.parse((await loadTextBanks('a-christmas-carol')).wordsearchBank);
 const randomFor = seed => () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
+const filename = new URL('../src/assets/data/christmas-carol-crossword.csv', import.meta.url);
+const [header, ...rows] = readCsv(readFileSync(filename, 'utf8'));
+const wordsFor = levels => new Set(rows.filter(row => levels.includes(Number(row[header.indexOf('level')]?.trim())))
+  .map(row => row[header.indexOf('word')].trim().toUpperCase()).filter(word => /^[A-Z]{2,10}$/.test(word)));
+const levelOne = wordsFor([1]);
+const newLevelTwo = new Set([...wordsFor([2])].filter(word => !levelOne.has(word)));
 
-test('the bank contains only Level 1 crossword words that fit ten cells', () => {
-  const [header, ...rows] = readCsv(readFileSync(new URL('../src/assets/data/christmas-carol-crossword.csv', import.meta.url), 'utf8'));
-  const expected = rows.filter(row => row[header.indexOf('level')]?.trim() === '1').map(row => row[header.indexOf('word')].trim().toUpperCase()).filter(word => word.length <= 10);
-  assert.deepEqual(new Set(bank), new Set(expected));
-  assert(bank.length >= 8);
+
+test('Carol mixes eligible Level 1 and Level 2 words into one unlevelled bank', () => {
+  assert.deepEqual(new Set(bank), wordsFor([1, 2]));
+  assert(bank.every(word => typeof word === 'string'));
+  assert.equal(bank.length, new Set(bank).size);
+  assert(bank.length > levelOne.size);
+});
+
+test('other texts keep the Level 1 default unless source levels are explicitly configured', () => {
+  assert.deepEqual(new Set(JSON.parse(readWordsearch(filename))), levelOne);
+  assert.deepEqual(new Set(JSON.parse(readWordsearch(filename, [2]))), wordsFor([2]));
+  for (const levels of [[], [1, 1], [0], [4], ['2'], '1,2']) {
+    assert.throws(() => readWordsearch(filename, levels), /Wordsearch source levels/);
+  }
 });
 
 test('random boards contain eight complete, collectable answers and no extra bank words', () => {
-  const signatures = new Set(), directions = new Set();
+  const signatures = new Set(), directions = new Set(), seenLevelTwo = new Set();
   const random = randomFor(20261120);
   for (let turn = 0; turn < 120; turn++) {
     const puzzle = makeWordsearch(bank, { random });
@@ -25,6 +41,7 @@ test('random boards contain eight complete, collectable answers and no extra ban
     assert.equal(new Set(puzzle.words).size, 8);
     assert.equal(puzzle.placements.length, 8);
     assert(puzzle.words.every(word => bank.includes(word)));
+    puzzle.words.filter(word => newLevelTwo.has(word)).forEach(word => seenLevelTwo.add(word));
     assert.deepEqual(new Set(scanWords(puzzle.grid, bank)), new Set(puzzle.words));
     const axes = puzzle.placements.map(({ cells }) => {
       const step = Math.abs(cells[1] - cells[0]);
@@ -47,6 +64,7 @@ test('random boards contain eight complete, collectable answers and no extra ban
     signatures.add([...puzzle.words].sort().join('|'));
   }
   assert(signatures.size > 100);
+  assert(seenLevelTwo.size > 0, 'The new words must appear in playable grids');
   assert.equal(directions.size, 8);
 });
 

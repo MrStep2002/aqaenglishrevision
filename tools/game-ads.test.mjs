@@ -50,3 +50,27 @@ test('all theme pages have editable numbered slots with the required fixed adver
     assert.equal(new Set(ids).size, ids.length, `${slug}: duplicate ID`);
   }
 });
+
+test('non-theme adverts send Plot Quiz and Analysis Gaps to their full-bank source pages', () => {
+  const resources = { basePath: '/a-christmas-carol', gamePages: { 'plot-quiz': 'plot', 'analysis-gaps': 'essays' } };
+  for (const slug of ['characters', 'plot', 'context']) {
+    for (const [id, page] of Object.entries(resources.gamePages)) {
+      const game = gameAds.find(game => game.id === id);
+      assert.equal(gameAdUrl(game, '/a-christmas-carol/' + slug, resources, false), `/a-christmas-carol/${page}#play-${id}`);
+    }
+  }
+});
+
+test('Characters, Plot and Context have their requested first game and numbered random slots', () => {
+  const pages = { characters: ['quote-recall', 9], plot: ['plot-order', 5], context: ['context-quiz', 4] };
+  for (const [slug, [pinned, count]] of Object.entries(pages)) {
+    const html = readFileSync(new URL(`../src/a-christmas-carol/${slug}.html`, import.meta.url), 'utf8');
+    const slots = [...html.matchAll(/<aside class="margin-card game-ad-slot" id="([^"]+)" data-game-slot="([^"]+)"/g)];
+    assert.equal(slots.length, count, slug);
+    assert.equal(slots[0][2], pinned, slug);
+    assert(slots.slice(1).every(slot => slot[2] === 'random'), slug);
+    assert.deepEqual(slots.map(slot => slot[1]), Array.from({ length: count }, (_, i) => 'game-slot-' + String(i + 1).padStart(2, '0')));
+    const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(new Set(ids).size, ids.length, slug + ': duplicate IDs');
+  }
+});

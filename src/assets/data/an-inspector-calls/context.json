@@ -1,1 +1,452 @@
-[]
+[
+  {
+    "question": "In what year is An Inspector Calls set?",
+    "choices": ["1912", "1901", "1939", "1945"],
+    "themes": ["dramatic-techniques"],
+    "accepted": ["the year 1912", "nineteen twelve"]
+  },
+  {
+    "question": "In what year was An Inspector Calls first performed?",
+    "choices": ["1945", "1912", "1918", "1939"],
+    "themes": ["dramatic-techniques"],
+    "accepted": ["the year 1945", "nineteen forty-five", "nineteen forty five"]
+  },
+  {
+    "question": "Which political belief influenced Priestley's message in An Inspector Calls?",
+    "choices": ["Socialism", "Absolute monarchy", "Fascism", "Unrestricted capitalism"],
+    "themes": ["capitalism-vs-socialism"],
+    "accepted": ["socialist beliefs", "socialist ideas", "he was a socialist"]
+  },
+  {
+    "question": "According to the Context page, what did Priestley believe people should take responsibility for beyond themselves?",
+    "choices": ["Other people in their community", "Only their own business profits", "Only their family's reputation", "Only their inherited property"],
+    "themes": ["responsibility", "capitalism-vs-socialism"],
+    "accepted": ["other people", "each other", "one another", "the community", "society", "everyone else"]
+  },
+  {
+    "question": "What does the Context page say Priestley thought excessive capitalism placed too much importance on?",
+    "choices": ["Money, possessions and individual interests", "Public healthcare and education", "Cooperation and shared responsibility", "Workers' safety and fair wages"],
+    "themes": ["capitalism-vs-socialism", "responsibility"],
+    "accepted": ["money and possessions", "wealth and individualism", "money property possessions and individualism", "money", "profit", "individualism"]
+  },
+  {
+    "question": "Which major conflicts had audiences living in 1945 seen demonstrate the importance of working-class people?",
+    "choices": ["The two world wars", "The English Civil War and the Crimean War", "The Napoleonic Wars and the Boer War", "The Cold War and the Gulf War"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["both world wars", "world war one and world war two", "world war i and world war ii", "ww1 and ww2", "the first and second world wars"]
+  },
+  {
+    "question": "How does the Context page compare Britain's class system in 1912 with its class system in 1945?",
+    "choices": ["It was more rigid in 1912", "It had disappeared completely by 1912", "It was first introduced in 1945", "It gave everyone equal status in 1912"],
+    "themes": ["class"],
+    "accepted": ["more rigid in 1912", "less rigid in 1945", "stricter in 1912", "class divisions were stronger in 1912"]
+  },
+  {
+    "question": "According to the Context page, what was Priestley warning post-war audiences against returning to?",
+    "choices": ["The unequal social attitudes of 1912", "The expansion of public healthcare", "Greater political rights for women", "Cooperation between social classes"],
+    "themes": ["responsibility", "class", "capitalism-vs-socialism"],
+    "accepted": ["the old ways of 1912", "1912 attitudes", "pre-war inequality", "the old class system", "social inequality", "selfishness and inequality"]
+  },
+  {
+    "question": "According to the Political Power section, which group often held political posts?",
+    "choices": ["Wealthy people", "Unemployed factory workers", "Domestic servants", "People chosen by lottery"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["the rich", "rich people", "the wealthy", "wealthy men"]
+  },
+  {
+    "question": "Why does the Context page say wealthy people cultivated friendships with politicians?",
+    "choices": ["To protect and advance their own interests", "To give up all influence over public decisions", "To guarantee equal wages for every worker", "To remove the need for business connections"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["to protect their interests", "to serve their own interests", "to gain influence", "to protect their business interests", "for political influence"]
+  },
+  {
+    "question": "Why could a public scandal damage a wealthy person's business relationships, according to the Context page?",
+    "choices": ["It could harm the reputations of their associates too", "It automatically transferred their wealth to workers", "It immediately abolished their social class", "It made every business contract illegal"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["it could damage their associates' reputations", "it damaged reputations", "it could embarrass their influential friends", "it could harm their friends' reputations"]
+  },
+  {
+    "question": "What does Mr Birling's name-dropping of influential friends reveal about how wealthy people might try to influence the police?",
+    "choices": ["They could use powerful connections to intimidate officers", "They could replace every officer with a factory worker", "They had to surrender their wealth before questioning", "They were legally forbidden from speaking to officers"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["by threatening them with powerful connections", "by using influential friends", "through intimidation", "by name-dropping", "using their connections"]
+  },
+  {
+    "question": "According to the Political Power section, what can confidently enforced law do to wealthy people?",
+    "choices": ["Hold them accountable despite their status", "Guarantee that their reputation is protected", "Give them immunity from investigation", "Allow them to choose their own legal rules"],
+    "themes": ["responsibility", "class"],
+    "accepted": ["hold them accountable", "challenge their power", "hold the rich to account", "make them answer for their actions", "threaten even the rich"]
+  },
+  {
+    "question": "According to the Charity section, which group of women often became involved in charitable work?",
+    "choices": ["The wives of wealthy men", "Only women employed in factories", "Only unmarried domestic servants", "Only women receiving poor relief"],
+    "themes": ["gender", "class", "responsibility"],
+    "accepted": ["rich men's wives", "wealthy men's wives", "wealthy women", "upper-class women", "the wives of rich men"]
+  },
+  {
+    "question": "Whose financial support did charitable organisations like Mrs Birling's often depend on?",
+    "choices": ["Wealthy donors", "The NHS", "Every applicant paying an equal fee", "Compulsory payments from factory strikers"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["rich people", "the rich", "wealthy people", "rich donors", "wealthy benefactors"]
+  },
+  {
+    "question": "What judgement often determined whether someone received help from a charity like Mrs Birling's?",
+    "choices": ["Whether the organisers considered them deserving", "Whether they had passed a national examination", "Whether they could promise to repay a bank loan", "Whether they had served in Parliament"],
+    "themes": ["responsibility", "class"],
+    "accepted": ["whether they deserved help", "whether they were deserving", "whether the charity thought they deserved it", "the organisers' judgement", "being seen as deserving"]
+  },
+  {
+    "question": "Who had the power to decide whether applicants received help from Mrs Birling's charity?",
+    "choices": ["The charity's board or committee", "The applicants themselves", "A jury of factory workers", "The NHS"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["the board", "the committee", "the charity board", "the charity committee", "the organisers"]
+  },
+  {
+    "question": "What problem does the Charity section identify with poor people depending on wealthy individuals for help?",
+    "choices": ["Their access to help depended on the wealthy people's personal judgements", "They were guaranteed the same help in every case", "They gained automatic control of the charity", "Their employers were required to double their wages"],
+    "themes": ["responsibility", "class"],
+    "accepted": ["they depended on the judgement of the rich", "the rich could refuse help", "help depended on personal judgement", "they were at the mercy of the rich", "charity could be withheld"]
+  },
+  {
+    "question": "Which character's charity work illustrates the wealthy classes' power to grant or refuse help?",
+    "choices": ["Mrs Birling", "Sheila Birling", "Edna", "Eva Smith"],
+    "themes": ["responsibility", "class", "gender"],
+    "accepted": ["sybil birling", "sybil", "mrs b", "mrs. birling"]
+  },
+  {
+    "question": "Which system of state support provides an alternative to relying only on private charity?",
+    "choices": ["The welfare state", "Hereditary aristocracy", "A system of unpaid factory work", "Private patronage alone"],
+    "themes": ["responsibility", "capitalism-vs-socialism"],
+    "accepted": ["welfare state", "state welfare", "government welfare", "public welfare provision"]
+  },
+  {
+    "question": "Could women vote in British parliamentary elections in 1912?",
+    "choices": ["No, women did not have the parliamentary vote", "Yes, on exactly the same terms as men", "Yes, but only if they owned a factory", "Yes, but only if they were married"],
+    "themes": ["gender"],
+    "accepted": ["no", "they could not", "women could not vote", "women had no parliamentary vote", "no women could vote in parliamentary elections"]
+  },
+  {
+    "question": "What political right were the suffragettes campaigning for?",
+    "choices": ["Votes for women", "Hereditary titles for factory owners", "The abolition of all elections", "A ban on women entering Parliament"],
+    "themes": ["gender", "responsibility"],
+    "accepted": ["women's suffrage", "the vote", "the right to vote", "women's right to vote", "voting rights for women"]
+  },
+  {
+    "question": "In what year did some women first gain the right to vote in British parliamentary elections?",
+    "choices": ["1918", "1900", "1912", "1945"],
+    "themes": ["gender"],
+    "accepted": ["the year 1918", "nineteen eighteen"]
+  },
+  {
+    "question": "According to the Context page, whose success often shaped how middle- and upper-class married women were judged?",
+    "choices": ["Their husbands' success", "Their daughters' examination results", "Their servants' political views", "Their neighbours' factory output"],
+    "themes": ["gender", "class"],
+    "accepted": ["their husbands", "their husband's success", "their husbands' achievements", "their husbands' wealth and status"]
+  },
+  {
+    "question": "According to the Context page, what kind of marriage could improve a wealthy woman's social position?",
+    "choices": ["Marriage to someone richer or of a higher social class", "Marriage to someone with no money or connections", "Marriage to someone who had abandoned all titles", "Marriage to someone chosen by factory workers"],
+    "themes": ["gender", "class"],
+    "accepted": ["marrying someone richer", "marrying into a higher class", "marrying someone of higher social status", "marrying up", "marriage to a richer or higher-class man"]
+  },
+  {
+    "question": "What does the French phrase 'nouveau riche', used about Mr Birling's social position, mean?",
+    "choices": ["Newly rich", "Born royal", "Without money", "Politically powerless"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["new rich", "the new rich", "new money", "newly wealthy", "recently rich"]
+  },
+  {
+    "question": "How does the Context page describe Mrs Birling's social background compared with her husband's?",
+    "choices": ["She comes from a higher social class", "She comes from a lower social class", "She comes from the same factory workforce", "She is a member of the royal family"],
+    "themes": ["class", "gender"],
+    "accepted": ["she is his social superior", "she is of a higher class", "higher social class", "she has a higher social background"]
+  },
+  {
+    "question": "According to the Context page, which social group do Gerald's parents belong to?",
+    "choices": ["The landed gentry or aristocracy", "The factory workforce", "The domestic servant class", "The unemployed poor"],
+    "themes": ["class"],
+    "accepted": ["the gentry", "gentry", "the aristocracy", "aristocrats", "landed gentry"]
+  },
+  {
+    "question": "Which industry does the Context page say expanded as women's appearance became a greater commercial concern in the 1910s?",
+    "choices": ["The beauty and cosmetics industry", "The railway signalling industry", "The coal-mining industry", "The shipbuilding industry"],
+    "themes": ["gender", "capitalism-vs-socialism"],
+    "accepted": ["beauty products", "cosmetics", "the beauty industry", "the cosmetics industry", "perfumes creams and soaps"]
+  },
+  {
+    "question": "Which two countries does the Context page identify as sources of changing women's fashions?",
+    "choices": ["The United States and France", "Russia and Japan", "Germany and Italy", "Spain and Portugal"],
+    "themes": ["gender"],
+    "accepted": ["america and france", "france and america", "the us and france", "france and the united states", "usa and france", "france and the usa"]
+  },
+  {
+    "question": "How does the Context page link Sheila's treatment of Eva in the clothes shop to expectations about women's appearance?",
+    "choices": ["Sheila uses her customer status after feeling jealous of Eva's appearance", "Sheila campaigns for all shop workers to receive equal pay", "Sheila objects because women are forbidden to buy fashionable clothes", "Sheila wants Eva promoted to become the shop's manager"],
+    "themes": ["gender", "class", "responsibility"],
+    "accepted": ["she is jealous of eva's appearance", "jealousy of eva's looks", "she uses her power because she is jealous", "sheila's jealousy", "jealousy"]
+  },
+  {
+    "question": "Which location in the play does the Context page use to discuss wealthy men meeting vulnerable women?",
+    "choices": ["The Palace Bar", "The Birling factory", "Mrs Birling's charity office", "The town council chamber"],
+    "themes": ["gender", "class"],
+    "accepted": ["palace bar", "the palace", "the bar at the palace", "the palace music hall bar"]
+  },
+  {
+    "question": "What abuse of power does the Context page identify in wealthy men's relationships with impoverished women?",
+    "choices": ["Using women's financial desperation for sexual exploitation", "Giving women equal control of family businesses", "Guaranteeing women independent incomes", "Allowing women to choose all workplace rules"],
+    "themes": ["gender", "class", "responsibility"],
+    "accepted": ["sexual exploitation", "exploiting vulnerable women", "using their poverty to exploit them", "exploiting women's financial desperation", "taking advantage of poor women"]
+  },
+  {
+    "question": "Why could poverty make women like Eva especially vulnerable to wealthy men?",
+    "choices": ["They could become dependent on men for money, food or shelter", "They automatically inherited the men's businesses", "They had more legal power than their employers", "They could demand an aristocratic title"],
+    "themes": ["gender", "class", "responsibility"],
+    "accepted": ["financial dependence", "dependence on men", "they needed money and shelter", "they depended on men for support", "lack of financial independence"]
+  },
+  {
+    "question": "What concern does the Context page suggest a modern audience might have about repeated emphasis on Eva being pretty?",
+    "choices": ["It can make her value seem dependent on her appearance", "It proves that all women had equal opportunities", "It shows that appearance had no social importance", "It makes her financially independent of men"],
+    "themes": ["gender", "dramatic-techniques"],
+    "accepted": ["objectification", "it objectifies her", "it values her for her looks", "her worth is linked to her appearance", "it reduces her to her appearance"]
+  },
+  {
+    "question": "What name is given to the wave of British strikes and labour disputes shortly before the First World War?",
+    "choices": ["The Great Unrest", "The Great Reform Act", "The Glorious Revolution", "The Restoration"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["great unrest", "the great labour unrest", "great labour unrest"]
+  },
+  {
+    "question": "What two main improvements were workers seeking during the Great Unrest?",
+    "choices": ["Better pay and working conditions", "Hereditary titles and royal invitations", "Lower wages and longer shifts", "Fewer rights and less job security"],
+    "themes": ["class", "capitalism-vs-socialism", "responsibility"],
+    "accepted": ["better pay and conditions", "higher wages and better conditions", "better working conditions and pay", "better wages and working conditions", "improved pay and conditions"]
+  },
+  {
+    "question": "What form of collective action did workers use to put pressure on employers over wages and conditions?",
+    "choices": ["Going on strike", "Buying their employers hereditary titles", "Giving up the right to negotiate", "Volunteering for unpaid overtime"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["strikes", "striking", "a strike", "industrial action", "withdrawing their labour"]
+  },
+  {
+    "question": "What does the Context page identify as a major source of insecurity for workers like Eva?",
+    "choices": ["Employers' power to dismiss them with little protection", "Guaranteed jobs for life", "A legal right to choose their own wages", "Automatic ownership of the factories"],
+    "themes": ["class", "responsibility", "capitalism-vs-socialism"],
+    "accepted": ["lack of job security", "no job security", "being easily sacked", "employers could hire and fire", "little protection against dismissal"]
+  },
+  {
+    "question": "According to the Workers' Rights section, what could a customer's complaint mean for a shop worker?",
+    "choices": ["Losing their job at short notice", "A guaranteed promotion", "Automatic compensation from the customer", "A legal entitlement to a higher wage"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["dismissal", "being fired", "being sacked", "losing their job", "they could be dismissed"]
+  },
+  {
+    "question": "In what year was the Labour Representation Committee, which became the Labour Party, founded?",
+    "choices": ["1900", "1789", "1918", "1945"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["the year 1900", "nineteen hundred"]
+  },
+  {
+    "question": "Which group does the Context page say the growing Labour movement gave a stronger political voice?",
+    "choices": ["Working people", "Only hereditary peers", "Only members of the royal household", "Only wealthy factory owners"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["workers", "the working class", "working-class people", "working class people", "ordinary workers"]
+  },
+  {
+    "question": "Which newspaper does the Context page name when discussing the growing influence of the popular press?",
+    "choices": ["The Daily Mail", "The Guardian", "The Daily Telegraph", "The Financial Times"],
+    "themes": ["class"],
+    "accepted": ["daily mail", "the mail"]
+  },
+  {
+    "question": "What did photographs in popular newspapers help ordinary readers glimpse, according to the Context page?",
+    "choices": ["The lifestyles of people with money", "A guarantee of a job in Parliament", "Proof that everyone earned the same wage", "The end of all social differences"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["wealthy lifestyles", "how the rich lived", "the lives of the rich", "a life with money", "the lifestyles of wealthy people"]
+  },
+  {
+    "question": "According to the Context page, what happened to workers' demands as their expectations rose?",
+    "choices": ["They pressed harder for better pay and conditions", "They stopped questioning low wages", "They asked employers to remove all safety measures", "They abandoned collective action entirely"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["they demanded better pay and conditions", "demands increased", "strikes became more frequent", "they demanded improvements", "they pushed for better treatment"]
+  },
+  {
+    "question": "Why did some wealthy employers resist workers' demands for higher wages?",
+    "choices": ["They saw higher wages as a threat to their profits", "They were legally required to pay everyone equally", "They believed their employees already owned the business", "They wanted to abolish all private businesses"],
+    "themes": ["capitalism-vs-socialism", "class", "responsibility"],
+    "accepted": ["to protect their profits", "higher wages reduced profits", "they wanted to keep labour costs down", "profit", "they prioritised profit"]
+  },
+  {
+    "question": "According to the Context page, whose side did the state often take during industrial disputes?",
+    "choices": ["The employers or management", "The strikers in every case", "Only the unemployed", "Only foreign workers"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["management", "the employers", "employers", "the factory owners", "the bosses"]
+  },
+  {
+    "question": "What did the First World War help reveal about Britain's relationship with ordinary working people?",
+    "choices": ["The country depended on their work and sacrifice", "The country could function without their labour", "Only aristocrats contributed to the war effort", "Class differences prevented workers from serving"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["britain relied on working people", "the importance of the working class", "the country depended on workers", "their contribution was essential", "working-class sacrifice"]
+  },
+  {
+    "question": "Which group does the Context page place at the top of the social pyramid?",
+    "choices": ["Royalty", "Factory managers", "Shop assistants", "Domestic servants"],
+    "themes": ["class"],
+    "accepted": ["the royal family", "the royals", "royals", "the monarchy"]
+  },
+  {
+    "question": "How were aristocratic titles usually passed on?",
+    "choices": ["Through inheritance within families", "Through a public vote every year", "As a reward for every successful business", "By passing a factory management examination"],
+    "themes": ["class"],
+    "accepted": ["inheritance", "they were inherited", "hereditary succession", "passed down through families", "by birth"]
+  },
+  {
+    "question": "According to the Context page, how was much of the old aristocracy's wealth passed from one generation to the next?",
+    "choices": ["Through family inheritance", "Through equal payments to every citizen", "Through wages for factory shifts", "Through payments from trade unions"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["inheritance", "inherited wealth", "it was inherited", "passed down in families", "family wealth"]
+  },
+  {
+    "question": "Which major economic transformation helped new families become wealthy through industry and trade?",
+    "choices": ["The Industrial Revolution", "The English Reformation", "The Norman Conquest", "The Restoration of the monarchy"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["industrial revolution", "industrialisation", "industrialization"]
+  },
+  {
+    "question": "According to the Context page, what enabled successful factory owners to make large fortunes?",
+    "choices": ["Mass-producing goods using machinery and workers' labour", "Receiving the same wage as every employee", "Banning the use of industrial machinery", "Giving every worker an equal share of inherited land"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["mass production", "mass-producing goods", "factories and machinery", "industrial production", "manufacturing goods"]
+  },
+  {
+    "question": "According to the Context page, trade in which kinds of goods helped some merchants become wealthy?",
+    "choices": ["Luxury goods such as fabrics and spices from across the empire", "Only second-hand machinery from local factories", "Only newspapers sold to factory workers", "Only food grown in their own gardens"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["luxury goods", "fabrics and spices", "spices and fabrics", "rich fabrics spices and luxury goods", "imported luxury goods"]
+  },
+  {
+    "question": "Into which social class does the Context page place professional workers such as police inspectors and factory managers?",
+    "choices": ["The middle class", "Royalty", "The hereditary aristocracy", "The unemployed poor"],
+    "themes": ["class"],
+    "accepted": ["middle class", "middle-class", "the middle classes"]
+  },
+  {
+    "question": "Which social class does the Context page describe as the largest?",
+    "choices": ["The working class", "The aristocracy", "Royalty", "The wealthy factory-owning class"],
+    "themes": ["class"],
+    "accepted": ["working class", "working-class", "the working classes", "workers"]
+  },
+  {
+    "question": "How does the Context page describe the working conditions of many working-class people?",
+    "choices": ["Long hours of exhausting and often dangerous work", "Short hours with little physical effort", "Complete freedom to choose every task", "Guaranteed comfort and protection from accidents"],
+    "themes": ["class", "responsibility"],
+    "accepted": ["long hours and dangerous conditions", "exhausting and dangerous", "poor working conditions", "long dangerous hours", "hard dangerous work for low pay"]
+  },
+  {
+    "question": "According to the Context page, how could very low wages help keep workers trapped in poverty?",
+    "choices": ["They left workers with barely enough to survive", "They gave every worker enough to buy a factory", "They guaranteed rapid promotion into the aristocracy", "They removed workers' dependence on employment"],
+    "themes": ["class", "capitalism-vs-socialism", "responsibility"],
+    "accepted": ["workers could not save", "barely enough to survive", "they had no money left over", "they could not escape poverty", "they kept workers dependent"]
+  },
+  {
+    "question": "What is social mobility, an idea explored through the Context page's discussion of new wealth and marriage?",
+    "choices": ["Movement between social classes", "Travel between factory buildings", "Moving every family into the same town", "Replacing all inherited titles with wages"],
+    "themes": ["class"],
+    "accepted": ["moving between classes", "moving up or down the class system", "changing social class", "movement between classes", "moving up in society"]
+  },
+  {
+    "question": "Why might a newly wealthy family want its child to marry into the aristocracy?",
+    "choices": ["To gain social prestige and links to hereditary titles", "To guarantee that the family lost all its wealth", "To give up all political and business connections", "To become legally classified as factory workers"],
+    "themes": ["class", "gender"],
+    "accepted": ["to gain status", "for social prestige", "to gain aristocratic connections", "to marry into a title", "to move up the social hierarchy"]
+  },
+  {
+    "question": "In what year did the French Revolution begin?",
+    "choices": ["1789", "1833", "1900", "1912"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["the year 1789", "seventeen eighty-nine", "seventeen eighty nine"]
+  },
+  {
+    "question": "What danger does the Context page connect with a very unequal distribution of wealth?",
+    "choices": ["Social unrest and possible revolution", "The guaranteed disappearance of poverty", "Permanent agreement between all classes", "The automatic end of political conflict"],
+    "themes": ["class", "capitalism-vs-socialism", "responsibility"],
+    "accepted": ["social unrest", "revolution", "unrest and revolution", "class conflict", "violent conflict"]
+  },
+  {
+    "question": "What dramatic technique is created when Birling dismisses the possibility of war but a post-war audience knows what followed 1912?",
+    "choices": ["Dramatic irony", "A soliloquy", "An aside", "A stage direction"],
+    "themes": ["dramatic-techniques", "age"],
+    "accepted": ["irony", "dramatic irony because the audience knows he is wrong"]
+  },
+  {
+    "question": "Which ship, mentioned by Birling, became a symbol of the danger of overconfidence in progress and security?",
+    "choices": ["The Titanic", "The Lusitania", "The Queen Mary", "The Mayflower"],
+    "themes": ["dramatic-techniques", "capitalism-vs-socialism"],
+    "accepted": ["titanic", "rms titanic", "the rms titanic"]
+  },
+  {
+    "question": "Which future events could the Inspector's warning of 'fire and blood and anguish' suggest to a post-war audience?",
+    "choices": ["The world wars and violent social upheaval", "An era without conflict or suffering", "The peaceful end of every class division", "Guaranteed prosperity for every family"],
+    "themes": ["dramatic-techniques", "responsibility", "class"],
+    "accepted": ["the world wars", "war and revolution", "the two world wars", "wars and revolutions", "violent social unrest", "world war one and world war two"]
+  },
+  {
+    "question": "Who was on the British throne in 1912, when An Inspector Calls is set?",
+    "choices": ["King George V", "King Edward VII", "Queen Victoria", "King George VI"],
+    "themes": ["class", "dramatic-techniques"],
+    "accepted": ["george v", "george the fifth", "king george the fifth", "george 5", "king george 5"]
+  },
+  {
+    "question": "Who was on the British throne in 1945, when An Inspector Calls was first performed?",
+    "choices": ["King George VI", "King George V", "King Edward VIII", "Queen Elizabeth II"],
+    "themes": ["class", "dramatic-techniques"],
+    "accepted": ["george vi", "george the sixth", "king george the sixth", "george 6", "king george 6"]
+  },
+  {
+    "question": "Between which years was the First World War fought?",
+    "choices": ["1914–1918", "1912–1916", "1918–1922", "1939–1945"],
+    "themes": ["dramatic-techniques", "responsibility"],
+    "accepted": ["1914-1918", "1914 to 1918", "1914 and 1918", "1914–18", "1914-18", "from 1914 to 1918"]
+  },
+  {
+    "question": "Between which years was the Second World War fought?",
+    "choices": ["1939–1945", "1914–1918", "1929–1935", "1945–1951"],
+    "themes": ["dramatic-techniques", "responsibility"],
+    "accepted": ["1939-1945", "1939 to 1945", "1939 and 1945", "1939–45", "1939-45", "from 1939 to 1945"]
+  },
+  {
+    "question": "In what year was the NHS launched, after An Inspector Calls was first performed?",
+    "choices": ["1948", "1912", "1918", "1945"],
+    "themes": ["responsibility", "capitalism-vs-socialism"],
+    "accepted": ["5 july 1948", "july 1948", "the year 1948", "nineteen forty-eight", "nineteen forty eight"]
+  },
+  {
+    "question": "In what year did women gain the British parliamentary vote on the same terms as men?",
+    "choices": ["1928", "1912", "1918", "1945"],
+    "themes": ["gender"],
+    "accepted": ["the year 1928", "nineteen twenty-eight", "nineteen twenty eight"]
+  },
+  {
+    "question": "Which political party won a landslide victory in Britain's 1945 general election?",
+    "choices": ["The Labour Party", "The Conservative Party", "The Liberal Party", "The Communist Party of Great Britain"],
+    "themes": ["capitalism-vs-socialism", "responsibility", "class"],
+    "accepted": ["labour", "labour party", "the labour government"]
+  },
+  {
+    "question": "Who became British prime minister after the 1945 general election?",
+    "choices": ["Clement Attlee", "Winston Churchill", "David Lloyd George", "Neville Chamberlain"],
+    "themes": ["capitalism-vs-socialism", "responsibility"],
+    "accepted": ["attlee", "clement richard attlee", "clem attlee"]
+  },
+  {
+    "question": "In what year was An Inspector Calls first performed in Britain, following its 1945 premiere in the Soviet Union?",
+    "choices": ["1946", "1912", "1939", "1948"],
+    "themes": ["dramatic-techniques"],
+    "accepted": ["october 1946", "the year 1946", "nineteen forty-six", "nineteen forty six"]
+  },
+  {
+    "question": "In what year did the Russian revolutions overthrow the Tsarist system and eventually bring the Bolsheviks to power?",
+    "choices": ["1917", "1789", "1912", "1919"],
+    "themes": ["class", "capitalism-vs-socialism"],
+    "accepted": ["the year 1917", "nineteen seventeen"]
+  }
+]

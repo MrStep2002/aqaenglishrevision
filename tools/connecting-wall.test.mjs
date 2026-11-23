@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { loadTextBanks } from './load-text-banks.js';
 import { dealWall } from '../src/assets/js/connecting-wall-logic.mjs';
 
-const bank = JSON.parse((await loadTextBanks('a-christmas-carol')).connectingWallBank);
+const banks = await Promise.all(['a-christmas-carol','an-inspector-calls'].map(async text =>
+  [text, JSON.parse((await loadTextBanks(text)).connectingWallBank)]));
 let seed = 20261119;
 const random = () => {
   seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
@@ -11,7 +12,7 @@ const random = () => {
 };
 const signature = wall => wall.map(group => group.id).sort().join('|');
 
-test('each level generates varied walls with sixteen unambiguous displayed words', () => {
+for (const [text, bank] of banks) test(`${text}: each level generates varied walls with sixteen unambiguous displayed words`, () => {
   for (const level of [1, 2, 3]) {
     const contents = new Set();
     let previous = [];
