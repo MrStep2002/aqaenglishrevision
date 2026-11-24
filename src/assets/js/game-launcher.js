@@ -3,6 +3,7 @@
   if (typeof HTMLDialogElement === 'undefined') return;
 
   const games = {
+    'brumley-enquiry': { page: 'brumley-enquiry', selector: '#brumley-enquiry' },
     'fog-run': { page: 'key-quotes' },
     'freds-or-dead': { page: 'key-quotes' },
     'quote-recall': { page: 'key-quotes', script: 'quote-game.js' },

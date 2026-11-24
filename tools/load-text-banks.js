@@ -8,6 +8,7 @@ const readCorrections = require('./read-word-formation-bank');
 const readAnalysis = require('./read-analysis-gaps-bank');
 const readQuotes = require('./read-quotes-bank');
 const readSentences = require('./read-serve-your-sentence-bank');
+const readEnquiry = require('./read-brumley-enquiry-bank');
 const readThemeBanks = require('./read-theme-revision-bank');
 const rootDirectory = path.join(__dirname, '..');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
@@ -17,7 +18,7 @@ const dependencies = {
   'plot-order':['plotOrder'], 'plot-quiz':['plotQuiz'], 'word-formation':['corrections'],
   'word-in-context':['sentences'], hangman:['hangman'], crossword:['crossword'], wordsearch:['crossword'],
   'connecting-wall':['wall'], 'essay-jigsaw':['paragraphs'], 'analysis-gaps':['analysis'],
-  'fog-run':['maze'], 'freds-or-dead':['street'], 'earnings-game':[],
+  'fog-run':['maze'], 'freds-or-dead':['street'], 'earnings-game':[], 'brumley-enquiry':['enquiry'],
   'theme-revision':['quotes','plotQuiz','context','vocabulary','paragraphs','analysis','corrections'],
 };
 const readerNames = {plotQuiz:'plotQuizBank', vocabulary:'vocabularyBank', crossword:'crosswordBank', hangman:'hangmanBank', wall:'connectingWallBank'};
@@ -74,13 +75,14 @@ async function compile(settings, needed) {
     else if (key==='context') banks.context=readContext(filename,settings);
     else if (key==='paragraphs'||key==='corrections') banks[key]=JSON.parse((key==='paragraphs'?readParagraphs:readCorrections)(path.basename(filename),{directory:path.dirname(filename),themes:settings.themes}));
     else if (key==='analysis') banks.analysis=readAnalysis(filename,settings.themes);
+    else if (key==='enquiry') banks.enquiry=readEnquiry(filename);
     else if (key==='sentences') banks.sentences=JSON.parse(readSentences(readFileSync(filename,'utf8'),{filename}));
     else if (key==='maze'||key==='street') banks[key]=readClues(readFileSync(filename,'utf8'),{label:filename,minimumAnswers:key==='maze'?3:10});
     else if (key==='plotOrder') validatePlot(filename,settings);
   }
   if (settings.enabledGames.includes('wordsearch')) banks.wordsearch=JSON.parse(require('./banks/wordsearchBank')(settings.files.crossword, settings.wordsearchSourceLevels));
   const result={revision:{...settings,files:undefined,enabled:Object.fromEntries(settings.enabledGames.map(id=>[id,true]))},themeRevisionTitles:settings.themes};
-  const aliases={plotQuizBank:'plotQuiz',vocabularyBank:'vocabulary',serveYourSentenceBank:'sentences',crosswordBank:'crossword',wordsearchBank:'wordsearch',hangmanBank:'hangman',connectingWallBank:'wall',fogRunBank:'maze',fredsOrDeadBank:'street',wordFormationBank:'corrections'};
+  const aliases={brumleyEnquiryBank:'enquiry',plotQuizBank:'plotQuiz',vocabularyBank:'vocabulary',serveYourSentenceBank:'sentences',crosswordBank:'crossword',wordsearchBank:'wordsearch',hangmanBank:'hangman',connectingWallBank:'wall',fogRunBank:'maze',fredsOrDeadBank:'street',wordFormationBank:'corrections'};
   for (const [alias,key] of Object.entries(aliases)) result[alias]=banks[key]?json(banks[key]):null;
   result.quoteBuilderBank=banks.quotes?json(banks.quotes.map(item=>item.tiles).filter(tiles=>tiles.length>1)):null;
   if (settings.enabledGames.includes('quote-builder') && !banks.quotes.some(item=>item.tiles.length>1)) throw new Error(`${settings.files.quotes}: Quote Builder needs at least one orderable quotation`);

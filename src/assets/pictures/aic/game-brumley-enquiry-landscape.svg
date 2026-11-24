@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="600" viewBox="0 0 1410 600">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#17363e"/><stop offset="1" stop-color="#81958b"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#66786c"/><stop offset="1" stop-color="#243c3d"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#edd599" stop-opacity=".55"/><stop offset="1" stop-color="#edd599" stop-opacity="0"/></radialGradient>
+    <pattern id="windows" width="35" height="43" patternUnits="userSpaceOnUse"><path d="M8 7h12v23H8z" fill="#d7bc7f" opacity=".7"/><path d="M14 7v23M8 18h12" stroke="#535f4e" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1410v600H0z"/>
+  <circle cx="1150" cy="115" r="100" fill="url(#glow)"/><circle cx="1150" cy="115" r="21" fill="#ded4ac"/>
+  <g fill="#536f69"><path d="M650 310V190h50v-55h14v55h47v120h30V225h65v85h30V175h38v-65h12v65h43v135h45V210h70v100h32V190h70v120h35V220h89v90h35V180h48v130h40v-97h60v97z"/></g>
+  <path d="M640 600l375-290h55l340 290z" fill="url(#road)"/>
+  <g fill="#6f6551"><path d="M720 600V240l160 45v150L810 600z"/><path d="M1240 600V230l170-70v440z"/></g>
+  <g fill="url(#windows)"><path d="M720 600V240l160 45v150L810 600z"/><path d="M1240 600V230l170-70v440z"/></g>
+  <path d="M719 235l163 45v12l-163-45zM1235 224l175-73v15l-175 72z" fill="#b6a47b"/>
+  <g stroke="#b5b28b" fill="none"><path d="M1020 310L800 600M1068 310l172 290" stroke-width="4"/><path d="M981 370h143M930 440h269M875 520h414" opacity=".25"/></g>
+  <g stroke="#253e39" stroke-width="7" fill="none"><path d="M881 505V256h32M1211 518V230h-35"/></g>
+  <g fill="url(#glow)"><circle cx="913" cy="266" r="82"/><circle cx="1176" cy="240" r="82"/></g>
+  <g fill="#e9ce8d" stroke="#6c7256" stroke-width="2"><path d="M905 255h16l-3 22h-10z"/><path d="M1168 230h16l-3 22h-10z"/></g>
+  <g transform="translate(1057 513)">
+    <ellipse cy="31" rx="125" ry="25" fill="#152d2d" opacity=".5"/>
+    <g fill="#172b2d" stroke="#6b7969" stroke-width="3"><ellipse cx="-81" cy="4" rx="20" ry="41"/><ellipse cx="81" cy="4" rx="20" ry="41"/></g>
+    <path d="M-95 30q-17-91 23-77 27 6 28 77M95 30q17-91-23-77-27 6-28 77" fill="#192f30" stroke="#6c7d6d" stroke-width="3"/>
+    <path d="M-54-55l6-91h96l6 91z" fill="#a7bfaf" fill-opacity=".35" stroke="#c0ac77" stroke-width="4"/>
+    <path d="M0-145v84" stroke="#c0ac77" stroke-width="2"/>
+    <g fill="#253832"><ellipse cx="-23" cy="-95" rx="15" ry="18"/><ellipse cx="23" cy="-95" rx="15" ry="18"/><path d="M-42-101h38v5h-38zM4-101h38v5H4zM-33-119h20v20h-20zM13-119h20v20H13z"/></g>
+    <path d="M-62-72l10-18H52l10 18v36H-62z" fill="#91714d" stroke="#c4aa77" stroke-width="3"/>
+    <path d="M-63-42l9 67H54l9-67z" fill="#854b3e" stroke="#be9f6a" stroke-width="3"/>
+    <path d="M-51-28H51v18H-51z" fill="#633c33" stroke="#b38e60"/>
+    <path d="M-51 29H51" stroke="#d0b884" stroke-width="5"/>
+    <path d="M-25 12h50v15h-50z" fill="#d7cba9"/><text y="23" text-anchor="middle" fill="#213e36" font-family="monospace" font-size="9" font-weight="bold">BR 1912</text>
+    <g fill="#b76b4b" stroke="#d0b884"><path d="M-59-9h10V3h-10zM49-9h10V3H49z"/></g>
+  </g>
+  <path d="M0 0h680v600H0z" fill="#173237" opacity=".94"/>
+  <path d="M32 30h1346v540H32zM42 40h1326v520H42z" fill="none" stroke="#c5b384" stroke-opacity=".65"/>
+  <g fill="#dfca98" font-family="Georgia,serif">
+    <text x="83" y="110" font-family="monospace" font-size="18" letter-spacing="5">BRUMLEY · 1912</text>
+    <text x="80" y="205" font-size="61">The Brumley</text><text x="80" y="290" font-size="82">Enquiry</text>
+    <path d="M83 330h420" stroke="#bca577"/>
+    <text x="83" y="387" fill="#e6e6cc" font-size="28" font-style="italic">Follow the evidence.</text>
+    <text x="83" y="450" fill="#b9c6af" font-family="monospace" font-size="14" letter-spacing="2">A MOTORCAR. SIX CLUES. ONE CASE.</text>
+    <text x="83" y="512" font-family="monospace" font-size="16" letter-spacing="3">PLAY THE ENQUIRY →</text>
+  </g>
+</svg>

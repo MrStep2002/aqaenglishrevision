@@ -129,7 +129,8 @@
       "analysis": "analysis-gaps.csv",
       "corrections": "corrections.csv",
       "maze": "fog-run.csv",
-      "street": "street-game.csv"
+      "street": "street-game.csv",
+      "enquiry": "brumley-enquiry.json"
     },
     "themes": {
       "age": "Age",
@@ -194,7 +195,8 @@
       "essay-jigsaw": "essays",
       "earnings-game": "class",
       "theme-revision": "responsibility",
-      "analysis-gaps": "essays"
+      "analysis-gaps": "essays",
+      "brumley-enquiry": "brumley-enquiry"
     },
     "enabledGames": [
       "quote-recall",
@@ -205,7 +207,8 @@
       "hangman",
       "crossword",
       "wordsearch",
-      "connecting-wall"
+      "connecting-wall",
+      "brumley-enquiry"
     ],
     "skin": "section",
     "author": "Priestley",

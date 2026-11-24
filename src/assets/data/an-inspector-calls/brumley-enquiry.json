@@ -1,0 +1,236 @@
+[
+  {
+    "id": "sheilas-fiance",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Who is Sheila engaged to? {gap}",
+    "answer": "Gerald",
+    "choices": [
+      "Gerald",
+      "Eric",
+      "Goole"
+    ],
+    "explanation": "Sheila is engaged to Gerald Croft."
+  },
+  {
+    "id": "family-maid",
+    "level": 1,
+    "location": "The dining room",
+    "sentence": "Who is the family’s maid? {gap}",
+    "answer": "Edna",
+    "choices": [
+      "Edna",
+      "Eva",
+      "Daisy"
+    ],
+    "explanation": "Edna is the Birlings’ parlour-maid."
+  },
+  {
+    "id": "evas-surname",
+    "level": 1,
+    "location": "The workers’ terraces",
+    "sentence": "What is Eva’s surname? {gap}",
+    "answer": "Smith",
+    "choices": [
+      "Smith",
+      "Croft",
+      "Birling"
+    ],
+    "explanation": "The Inspector calls her Eva Smith."
+  },
+  {
+    "id": "setting-year",
+    "level": 1,
+    "location": "The lamplit avenue",
+    "sentence": "What year is the play set in? {gap}",
+    "answer": "1912",
+    "choices": [
+      "1912",
+      "1945",
+      "1939"
+    ],
+    "explanation": "The play is set in 1912."
+  },
+  {
+    "id": "unsinkable-ship",
+    "level": 1,
+    "location": "The shipping offices",
+    "sentence": "Which ship does Birling call unsinkable? {gap}",
+    "answer": "Titanic",
+    "choices": [
+      "Titanic",
+      "Lusitania",
+      "Britannic"
+    ],
+    "explanation": "Birling calls the Titanic unsinkable."
+  },
+  {
+    "id": "cheap-labour-quote",
+    "level": 1,
+    "location": "Milwards",
+    "sentence": "“But these girls aren’t cheap labour – they’re {gap}.”",
+    "answer": "people",
+    "choices": [
+      "people",
+      "servants",
+      "machines"
+    ],
+    "explanation": "Sheila says that the girls are people."
+  },
+  {
+    "id": "town",
+    "level": 2,
+    "location": "The town square",
+    "sentence": "Which town is the play set in? {gap}",
+    "answer": "Brumley",
+    "choices": [
+      "Brumley",
+      "Birmingham",
+      "Bradford"
+    ],
+    "explanation": "The Birlings live in Brumley."
+  },
+  {
+    "id": "evas-shop",
+    "level": 2,
+    "location": "Milwards",
+    "sentence": "Which shop employs Eva? {gap}",
+    "answer": "Milwards",
+    "choices": [
+      "Milwards",
+      "Harrods",
+      "Selfridges"
+    ],
+    "explanation": "Eva works at Milwards after leaving the factory."
+  },
+  {
+    "id": "evas-other-name",
+    "level": 2,
+    "location": "The Palace Theatre",
+    "sentence": "What name does Gerald know Eva by? {gap}",
+    "answer": "Daisy Renton",
+    "choices": [
+      "Daisy Renton",
+      "Eva Croft",
+      "Sheila Birling"
+    ],
+    "explanation": "Gerald knows her as Daisy Renton."
+  },
+  {
+    "id": "first-performance",
+    "level": 2,
+    "location": "The town square",
+    "sentence": "What year was the play first performed? {gap}",
+    "answer": "1945",
+    "choices": [
+      "1945",
+      "1912",
+      "1939"
+    ],
+    "explanation": "The play was first performed in 1945."
+  },
+  {
+    "id": "playwright",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Who wrote the play? {gap}",
+    "answer": "Priestley",
+    "choices": [
+      "Priestley",
+      "Dickens",
+      "Shakespeare"
+    ],
+    "explanation": "J.B. Priestley wrote the play."
+  },
+  {
+    "id": "one-body-quote",
+    "level": 2,
+    "location": "The dining room",
+    "sentence": "“We are members of one {gap}.”",
+    "answer": "body",
+    "choices": [
+      "body",
+      "family",
+      "class"
+    ],
+    "explanation": "The Inspector says that people are members of one body."
+  },
+  {
+    "id": "inspectors-surname",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "What is the Inspector’s surname? {gap}",
+    "answer": "Goole",
+    "choices": [
+      "Goole",
+      "Croft",
+      "Smith"
+    ],
+    "explanation": "He introduces himself as Inspector Goole."
+  },
+  {
+    "id": "charity-refusal",
+    "level": 3,
+    "location": "The charity offices",
+    "sentence": "Who refuses Eva charity help? {gap}",
+    "answer": "Mrs Birling",
+    "choices": [
+      "Mrs Birling",
+      "Mr Birling",
+      "Inspector Goole"
+    ],
+    "explanation": "Mrs Birling has Eva’s application refused."
+  },
+  {
+    "id": "responsible-quote",
+    "level": 3,
+    "location": "The town square",
+    "sentence": "“We are {gap} for each other.”",
+    "answer": "responsible",
+    "choices": [
+      "responsible",
+      "grateful",
+      "sorry"
+    ],
+    "explanation": "The Inspector stresses responsibility for others."
+  },
+  {
+    "id": "anguish-quote",
+    "level": 3,
+    "location": "The telephone exchange",
+    "sentence": "“fire and blood and {gap}”",
+    "answer": "anguish",
+    "choices": [
+      "anguish",
+      "fear",
+      "sorrow"
+    ],
+    "explanation": "The Inspector warns of fire, blood and anguish."
+  },
+  {
+    "id": "business-quote",
+    "level": 3,
+    "location": "Birling & Co.",
+    "sentence": "“hard-headed practical man of {gap}”",
+    "answer": "business",
+    "choices": [
+      "business",
+      "honour",
+      "wealth"
+    ],
+    "explanation": "Birling describes himself as a practical man of business."
+  },
+  {
+    "id": "privileges-quote",
+    "level": 3,
+    "location": "The charity offices",
+    "sentence": "“responsibilities as well as {gap}”",
+    "answer": "privileges",
+    "choices": [
+      "privileges",
+      "profits",
+      "promises"
+    ],
+    "explanation": "The Inspector reminds Birling that public men have responsibilities as well as privileges."
+  }
+]
