@@ -29,8 +29,49 @@ export function crossesPickup(before,after,point,radius=PICKUP_RADIUS){
   return Math.hypot(before.x+dx*t-point.x,before.z+dz*t-point.z)<=radius;
 }
 
+// Compare the first contact within a physics step, rather than always giving
+// the player priority when two cars cross the same pickup in that step.
+function pickupEntryTime(before,after,point,radius=PICKUP_RADIUS){
+  const x=before.x-point.x,z=before.z-point.z,c=x*x+z*z-radius*radius;
+  if(c<=0)return 0;
+  const dx=after.x-before.x,dz=after.z-before.z,a=dx*dx+dz*dz;
+  if(!a)return null;
+  const b=2*(x*dx+z*dz),discriminant=b*b-4*a*c;
+  if(discriminant<0)return null;
+  const t=(-b-Math.sqrt(discriminant))/(2*a);
+  return t>=0&&t<=1?t:null;
+}
+export function pickupContacts(beforePlayer,player,beforeRivals,rivals,pickups,hidden){
+  const cars=[{before:beforePlayer,after:player,collector:'player'},
+    ...rivals.map((car,index)=>({before:beforeRivals[index],after:car,collector:index}))];
+  const contacts=[];
+  pickups.forEach((point,index)=>{
+    if(hidden.has(index))return;
+    for(const car of cars){
+      const time=pickupEntryTime(car.before,car.after,point);
+      if(time!==null)contacts.push({index,collector:car.collector,time});
+    }
+  });
+  return contacts.sort((a,b)=>a.time-b.time);
+}
+export function claimPickup(race,hidden,index,collector,word,answer){
+  if(hidden.has(index))return null;
+  hidden.add(index);
+  if(word!==answer)return {correct:false,collector};
+  const won=collector==='player'?playerClaimsAnswer(race):rivalClaimsAnswer(race,collector,word,answer);
+  return won?{correct:true,collector}:null;
+}
+
 export function createRivals(route,progress=0){
   return [createCar(route,progress+6,2.6),createCar(route,progress-8,-1.8)];
+}
+
+// Bring a distant sleigh back into contention between parcels. Keeping it
+// behind the player gives them a chance to read and reach the next answer.
+export function regroupDistantRivals(route,progress,rivals){
+  return rivals.map((car,index)=>Math.abs(car.progress-progress)>110
+    ? createCar(route,progress-14-index*9,index?-2.6:2.6)
+    : car);
 }
 
 export function createAnswerRace(){return {winner:null,claimedRivals:new Set()};}
@@ -45,7 +86,7 @@ export function playerClaimsAnswer(race){
   race.winner='player';return true;
 }
 
-export function rivalInput(car,player,route,answers,answer,index=0){
+export function rivalInput(car,player,route,answers,answer,index=0,pace=1){
   const correct=answers.find(point=>point.word===answer);
   const distance=correct?correct.progress-car.progress:Infinity;
   const gap=player.progress-car.progress;
@@ -67,7 +108,7 @@ export function rivalInput(car,player,route,answers,answer,index=0){
   const now=routeAt(route,car.roadS),later=routeAt(route,car.roadS+previewDistance);
   const curvature=Math.abs(wrapAngle(later.heading-now.heading))/previewDistance;
   const cornerSpeed=Math.sqrt(5.8/Math.max(curvature,.0005));
-  const cruise=clamp(22+gap*.085,16,24.2);
+  const cruise=clamp(22+gap*.085,16,24.2)*pace;
   const desired=Math.min(cruise,Math.max(8.5,cornerSpeed));
   const angle=wrapAngle(Math.atan2(ahead.z-car.z,ahead.x-car.x)-car.heading);
   return {steer:clamp(angle*2.7,-1,1),throttle:car.forward<desired?1:.08,
@@ -77,23 +118,28 @@ export function rivalInput(car,player,route,answers,answer,index=0){
 // Keep large, projected labels separate without making their road positions
 // or answer order depend on which option is correct.
 export function arrangeAnswerLabels(items,width,height,obstacles=[]){
-  const top=84,bottom=Math.max(top+105,Math.min(height*.43,height-180));
+  const top=84,bottom=Math.max(top+105,Math.min(height*.54,height-110));
   const placed=[];
   for(const item of [...items].sort((a,b)=>a.distance-b.distance)){
     const halfW=Math.min(item.width,width-24)/2,halfH=item.height/2;
-    const anchorX=clamp(item.x,halfW+12,width-halfW-12);
-    const xs=[anchorX,clamp(anchorX-item.width-12,halfW+12,width-halfW-12),clamp(anchorX+item.width+12,halfW+12,width-halfW-12),halfW+12,width-halfW-12];
-    const ys=[clamp(item.y,top+halfH,bottom-halfH)];
-    for(let y=top+halfH;y<=bottom-halfH;y+=item.height+10)ys.push(y);
-    const collides=(x,y,box)=>x+halfW+7>box.left&&x-halfW-7<box.right&&y+halfH+7>box.top&&y-halfH-7<box.bottom;
-    let bestX=anchorX,best=ys[0],bestCost=Infinity;
-    for(const x of xs)for(const y of ys){
-      const collisions=placed.filter(p=>collides(x,y,p)).length*1500+obstacles.filter(p=>collides(x,y,p)).length*2000;
-      const cost=collisions+Math.abs(y-item.y)+Math.abs(x-anchorX)*.55;
-      if(cost<bestCost){bestCost=cost;best=y;bestX=x;}
+    const left=halfW+12,right=width-halfW-12,first=top+halfH,last=bottom-halfH;
+    const anchorX=clamp(item.x,left,right),anchorY=clamp(item.y,first,last);
+    const xs=new Set([anchorX,left,right]),ys=new Set([anchorY,first,last]);
+    // Include the usable strips immediately next to actual boxes. Equally
+    // spaced rows can miss a whole strip just underneath a HUD element.
+    for(const box of [...placed,...obstacles]){
+      xs.add(clamp(box.left-halfW-8,left,right));xs.add(clamp(box.right+halfW+8,left,right));
+      ys.add(clamp(box.top-halfH-8,first,last));ys.add(clamp(box.bottom+halfH+8,first,last));
     }
-    const x=bestX;
-    placed.push({...item,x,y:best,left:x-halfW,right:x+halfW,top:best-halfH,bottom:best+halfH});
+    const collides=(x,y,box)=>x+halfW+7>box.left&&x-halfW-7<box.right&&y+halfH+7>box.top&&y-halfH-7<box.bottom;
+    let bestX=anchorX,bestY=anchorY,bestCost=Infinity;
+    for(const x of xs)for(const y of ys){
+      const collisions=placed.filter(box=>collides(x,y,box)).length*100000
+        +obstacles.filter(box=>collides(x,y,box)).length*2000;
+      const cost=collisions+Math.abs(y-anchorY)+Math.abs(x-anchorX)*.55;
+      if(cost<bestCost){bestCost=cost;bestX=x;bestY=y;}
+    }
+    placed.push({...item,x:bestX,y:bestY,left:bestX-halfW,right:bestX+halfW,top:bestY-halfH,bottom:bestY+halfH});
   }
   return placed;
 }

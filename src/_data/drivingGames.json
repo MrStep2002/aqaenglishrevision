@@ -1,0 +1,76 @@
+{
+  "brumley-enquiry": {
+    "title": "The Brumley Enquiry",
+    "town": "Brumley",
+    "setting": "Brumley · 1912",
+    "vehicle": "car",
+    "view": "Brumley seen from behind an Edwardian touring car.",
+    "intro": "A motorcar. A midnight town.",
+    "lead": "Follow the",
+    "emphasis": "evidence.",
+    "brief": "Dodge the wrong words. Find the right answer. Rivals can take it first. Each level cycles through 50 shuffled clues.",
+    "chooser": "Choose your enquiry",
+    "paint": "Coachwork",
+    "start": "Take the wheel",
+    "parked": "Motorcar parked",
+    "menu": "Change enquiry",
+    "finish": "Brumley · Case closed",
+    "round": "Enquiry",
+    "review": "case file",
+    "again": "Start another enquiry",
+    "map": "Brumley · North Midlands",
+    "lap": "On the case",
+    "label": "Evidence",
+    "rivals": [
+      "Green",
+      "Blue"
+    ],
+    "locations": [
+      "The lamplit avenue",
+      "The factory quarter",
+      "The Palace & Milwards",
+      "The gardens",
+      "The upper town",
+      "The road home"
+    ],
+    "welcome": "An imagined town. An open road.",
+    "cycleKey": "aqa:brumley:clue-cycle:v1"
+  },
+  "christmas-eve-dash": {
+    "title": "Christmas Eve Dash",
+    "town": "London",
+    "setting": "London · Christmas Eve",
+    "vehicle": "sleigh",
+    "view": "A parcel sleigh on a snowy London street with two ghostly rival sleighs.",
+    "intro": "Scrooge’s London",
+    "lead": "Race the",
+    "emphasis": "spirits.",
+    "brief": "Drive through the right parcel to score. Holly and Frost can claim it first. Six shuffled clues await on each run.",
+    "chooser": "Choose your level",
+    "paint": "Sleigh colour",
+    "start": "Take the reins",
+    "parked": "Sleigh parked",
+    "menu": "Change level",
+    "finish": "London · Christmas morning",
+    "round": "Dash",
+    "review": "delivery list",
+    "again": "Race again",
+    "map": "London · Christmas Eve",
+    "lap": "Delivery time",
+    "label": "Parcel",
+    "rivals": [
+      "Holly",
+      "Frost"
+    ],
+    "locations": [
+      "The counting-house",
+      "Fezziwig’s warehouse",
+      "The Royal Exchange",
+      "Camden Town",
+      "The poulterer’s shop",
+      "The way to Fred’s"
+    ],
+    "welcome": "The counting-house",
+    "cycleKey": "aqa:christmas-eve-dash:clue-cycle:v1"
+  }
+}

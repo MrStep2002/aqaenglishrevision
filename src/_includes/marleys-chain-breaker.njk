@@ -1,0 +1,67 @@
+<dialog id="marleys-chain-breaker" class="chain-breaker" aria-labelledby="cb-title" data-phase="intro">
+  <header class="cb-header">
+    <h2 id="cb-title">Marley’s <em>Chain Breaker</em></h2>
+    <div class="cb-tools">
+      <button type="button" class="cb-pause" hidden>Pause</button>
+      <form method="dialog"><button type="submit" class="cb-close" aria-label="Close Marley’s Chain Breaker">×</button></form>
+    </div>
+  </header>
+
+  <section class="cb-intro" aria-labelledby="cb-choose">
+    <div class="cb-intro-art" aria-hidden="true"></div>
+    <div class="cb-intro-copy">
+      <p>Five heavy things trail behind Marley. Steer him through the right words to shed them. Hit a wall, his chain or a wrong word and he picks up one more.</p>
+      <h3 id="cb-choose">Choose your level</h3>
+      <div class="cb-levels">
+        {% for level in revision.levels %}<button type="button" data-level="{{ loop.index }}">
+          <img src="{{ level.image }}" alt="" width="72" height="72">
+          <strong>{{ level.name }}</strong><small>{{ level.difficulty | capitalize }}</small>
+        </button>{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="cb-round" aria-label="Marley’s chain" hidden>
+    <div class="cb-clue-card">
+      <div class="cb-progress"><span class="cb-level-name"></span><span class="cb-length" aria-live="polite" aria-atomic="true">5 items on chain</span></div>
+      <p class="cb-clue" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <div class="cb-play-area">
+      <div class="cb-boardwell">
+        <div class="cb-board" tabindex="0" role="group" aria-label="Marley’s game board" aria-describedby="cb-controls">
+          <canvas class="cb-scene" role="img" aria-label="Marley and his chain"></canvas>
+          <div class="cb-words" role="list" aria-label="Words to collect"></div>
+        </div>
+      </div>
+      <div class="cb-steering">
+        <div class="cb-instructions">
+          <p class="cb-feedback" role="status" aria-live="polite"></p>
+          <p class="cb-ready"></p>
+        </div>
+        <div class="cb-pad" role="group" aria-label="Steer Marley">
+          {% for direction, arrow in [['up','↑'],['left','←'],['down','↓'],['right','→']] %}
+          <button type="button" data-dir="{{ direction }}" aria-label="Turn {{ direction }}">{{ arrow }}</button>
+          {% endfor %}
+        </div>
+        <p id="cb-controls"><span class="cb-key-help">Steer with the arrow keys or WASD. Press P to pause.</span><span class="cb-touch-help">Swipe on the grid or tap the arrows to steer.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cb-paused cb-overlay" aria-labelledby="cb-pause-title" hidden>
+    <div class="cb-paper"><h3 id="cb-pause-title">Paused</h3>
+      <button type="button" class="cb-resume cb-primary">Resume</button>
+      <button type="button" class="cb-menu">Choose another level</button>
+    </div>
+  </section>
+  <section class="cb-result" aria-labelledby="cb-result-title" hidden>
+    <div class="cb-paper">
+      <h3 id="cb-result-title" tabindex="-1">Marley is free.</h3>
+      <p class="cb-summary"></p>
+      <details class="cb-review"><summary>Review your answers</summary><ol></ol></details>
+      <button type="button" class="cb-again cb-primary">Play again</button>
+      <button type="button" class="cb-menu">Choose another level</button>
+    </div>
+  </section>
+  <script type="application/json" class="cb-data">{{ carolArcadeBank | safe }}</script>
+</dialog>

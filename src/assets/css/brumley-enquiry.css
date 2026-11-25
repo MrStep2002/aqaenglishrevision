@@ -60,3 +60,6 @@
 .brumley[data-mode=enquiry] .be-paused p{display:none}.brumley[data-mode=enquiry] .be-paused .be-primary{grid-column:auto;min-height:44px;padding:7px 5px;font-size:11px}
 .brumley[data-mode=enquiry] .be-paused>button:not(.be-primary){min-height:44px;padding:7px 5px}
 @media(max-width:640px){.brumley[data-phase=paused] .be-sky-answer{font-size:18px;padding:6px 10px}}
+
+#christmas-eve-dash .be-panel { background: #142e38f2; border-color: #c5ab7d; }
+#christmas-eve-dash .be-levels small { display: block; margin-top: .2em; font: .78em/1.1 "Trebuchet MS", sans-serif; text-transform: capitalize; }

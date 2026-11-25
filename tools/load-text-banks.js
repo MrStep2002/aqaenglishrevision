@@ -13,12 +13,14 @@ const readThemeBanks = require('./read-theme-revision-bank');
 const rootDirectory = path.join(__dirname, '..');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const cache = new Map();
+const carolArcadeSources=['street','vocabulary','quotes','context'];
 const dependencies = {
   'quote-recall':['quotes'], 'quote-builder':['quotes'], 'context-quiz':['context'],
   'plot-order':['plotOrder'], 'plot-quiz':['plotQuiz'], 'word-formation':['corrections'],
   'word-in-context':['sentences'], hangman:['hangman'], crossword:['crossword'], wordsearch:['crossword'],
   'connecting-wall':['wall'], 'essay-jigsaw':['paragraphs'], 'analysis-gaps':['analysis'],
   'fog-run':['maze'], 'freds-or-dead':['street'], 'earnings-game':[], 'brumley-enquiry':['enquiry'],
+  'christmas-eve-dash':carolArcadeSources, 'marleys-chain-breaker':carolArcadeSources,
   'theme-revision':['quotes','plotQuiz','context','vocabulary','paragraphs','analysis','corrections'],
 };
 const readerNames = {plotQuiz:'plotQuizBank', vocabulary:'vocabularyBank', crossword:'crosswordBank', hangman:'hangmanBank', wall:'connectingWallBank'};
@@ -82,6 +84,10 @@ async function compile(settings, needed) {
   }
   if (settings.enabledGames.includes('wordsearch')) banks.wordsearch=JSON.parse(require('./banks/wordsearchBank')(settings.files.crossword, settings.wordsearchSourceLevels));
   const result={revision:{...settings,files:undefined,enabled:Object.fromEntries(settings.enabledGames.map(id=>[id,true]))},themeRevisionTitles:settings.themes};
+  if (settings.enabledGames.some(id => dependencies[id] === carolArcadeSources)) {
+    const { buildCarolArcadeBank } = await import('./build-carol-arcade-bank.mjs');
+    result.carolArcadeBank = json(buildCarolArcadeBank(banks));
+  }
   const aliases={brumleyEnquiryBank:'enquiry',plotQuizBank:'plotQuiz',vocabularyBank:'vocabulary',serveYourSentenceBank:'sentences',crosswordBank:'crossword',wordsearchBank:'wordsearch',hangmanBank:'hangman',connectingWallBank:'wall',fogRunBank:'maze',fredsOrDeadBank:'street',wordFormationBank:'corrections'};
   for (const [alias,key] of Object.entries(aliases)) result[alias]=banks[key]?json(banks[key]):null;
   result.quoteBuilderBank=banks.quotes?json(banks.quotes.map(item=>item.tiles).filter(tiles=>tiles.length>1)):null;

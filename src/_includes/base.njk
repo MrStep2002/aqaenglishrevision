@@ -20,6 +20,8 @@
 {%- set topic = cur.split("/")[2] %}
 {%- set isThemeQuiz = revision and topic in revision.themes %}
 {%- set showGameAds = 'data-game-slot=' in content %}
+{%- set showChainBreaker = enabled['marleys-chain-breaker'] and chainBreaker %}
+{%- set showChristmasDash = enabled['christmas-eve-dash'] and christmasDash %}
 {%- set showBrumleyEnquiry = enabled['brumley-enquiry'] and brumleyEnquiry %}
 {%- set showWordFormation = enabled["word-formation"] and (cur == revision.basePath + "/essays" or 'id="play-word-formation"' in content) %}
 {%- set showAnalysisGaps = enabled["analysis-gaps"] and (isThemeQuiz or cur == revision.basePath + "/essays") %}
@@ -58,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap">
   {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
-  <link rel="stylesheet" href="/assets/css/site.css?v=2">
+  <link rel="stylesheet" href="/assets/css/site.css?v=4">
   <link rel="stylesheet" href="/assets/css/game-launcher.css?v=2">
   {% if showGameAds %}<link rel="stylesheet" href="/assets/css/game-ads.css?v=1">{% endif %}
   {% if showQuoteGame or showThemeRevision or showQuoteBuilder or showPlotGame or showParagraphGames or showAnalysisGaps or showWordInContext or showHangman or showCrossword or showWordsearch or showConnectingWall or earningsGame %}<link rel="stylesheet" href="/assets/css/quote-game.css">{% endif %}
@@ -78,7 +80,8 @@
   {% if showConnectingWall %}<link rel="stylesheet" href="/assets/css/connecting-wall.css">{% endif %}
   {% if earningsGame %}<link rel="stylesheet" href="/assets/css/earnings-game.css">{% endif %}
   {% if showHangman or showAnalysisGaps or showWordFormation or showWordInContext or showConnectingWall or showParagraphGames or showThemeRevision %}<link rel="stylesheet" href="/assets/css/ghost-levels.css?v=3">{% endif %}
-  {% if showBrumleyEnquiry %}<link rel="stylesheet" href="/assets/css/brumley-enquiry.css?v=7">{% endif %}
+  {% if showChainBreaker %}<link rel="stylesheet" href="/assets/css/marleys-chain-breaker.css?v=3">{% endif %}
+  {% if showBrumleyEnquiry or showChristmasDash %}<link rel="stylesheet" href="/assets/css/brumley-enquiry.css?v=8">{% endif %}
   <link rel="canonical" href="{{ site.url }}{{ cur }}">
   {#- The local loader respects the visitor's choice and only counts on the live domain. -#}
   <script src="/assets/js/analytics.js" data-goatcounter-code="{{ site.goatcounter | escape }}" data-site-url="{{ site.url | escape }}"{% if analytics === false or cur == "/404" %} data-analytics-disabled{% endif %} defer></script>
@@ -227,9 +230,13 @@
     </div>
   </footer>
 
-  {% if showBrumleyEnquiry %}
+  {% if showChainBreaker %}
+  {% include "marleys-chain-breaker.njk" %}
+  <script type="module" src="/assets/js/marleys-chain-breaker.js?v=3"></script>
+  {% endif %}
+  {% if showBrumleyEnquiry or showChristmasDash %}
   {% include "brumley-enquiry.njk" %}
-  <script type="module" src="/assets/js/brumley-enquiry.js?v=7"></script>
+  <script type="module" src="/assets/js/brumley-enquiry.js?v=11"></script>
   {% endif %}
   {% if showFogRun %}
   {% include "fog-run.njk" %}
@@ -298,7 +305,7 @@
   <script type="module" src="/assets/js/connecting-wall.js"></script>
   {% endif %}
   {% if showGameAds %}<script type="module" src="/assets/js/game-ads.js?v=4"></script>{% endif %}
-  <script src="/assets/js/game-launcher.js?v=5" defer></script>
+  <script src="/assets/js/game-launcher.js?v=7" defer></script>
   <script src="/assets/js/site.js" defer></script>
   {% if showPicturePlanner %}<script src="/assets/js/picture-planner.js" defer></script>{% endif %}
 </body>

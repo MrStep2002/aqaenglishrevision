@@ -1,6 +1,6 @@
 [
   {
-    "id": "sheilas-fiance",
+    "id": "constable-aa",
     "level": 1,
     "location": "The Birling house",
     "sentence": "Who is Sheila engaged to? {gap}",
@@ -13,9 +13,22 @@
     "explanation": "Sheila is engaged to Gerald Croft."
   },
   {
-    "id": "family-maid",
+    "id": "constable-ab",
     "level": 1,
-    "location": "The dining room",
+    "location": "The Birling house",
+    "sentence": "Who is Sheila’s brother? {gap}",
+    "answer": "Eric",
+    "choices": [
+      "Eric",
+      "Gerald",
+      "Arthur"
+    ],
+    "explanation": "Sheila and Eric are the Birling children."
+  },
+  {
+    "id": "constable-ac",
+    "level": 1,
+    "location": "The Birling house",
     "sentence": "Who is the family’s maid? {gap}",
     "answer": "Edna",
     "choices": [
@@ -26,9 +39,9 @@
     "explanation": "Edna is the Birlings’ parlour-maid."
   },
   {
-    "id": "evas-surname",
+    "id": "constable-ad",
     "level": 1,
-    "location": "The workers’ terraces",
+    "location": "The Birling house",
     "sentence": "What is Eva’s surname? {gap}",
     "answer": "Smith",
     "choices": [
@@ -36,51 +49,25 @@
       "Croft",
       "Birling"
     ],
-    "explanation": "The Inspector calls her Eva Smith."
+    "explanation": "The Inspector introduces Eva Smith."
   },
   {
-    "id": "setting-year",
+    "id": "constable-ae",
     "level": 1,
-    "location": "The lamplit avenue",
-    "sentence": "What year is the play set in? {gap}",
-    "answer": "1912",
+    "location": "The Birling house",
+    "sentence": "What is the Inspector’s surname? {gap}",
+    "answer": "Goole",
     "choices": [
-      "1912",
-      "1945",
-      "1939"
+      "Goole",
+      "Croft",
+      "Smith"
     ],
-    "explanation": "The play is set in 1912."
+    "explanation": "The visitor introduces himself as Inspector Goole."
   },
   {
-    "id": "unsinkable-ship",
+    "id": "constable-af",
     "level": 1,
-    "location": "The shipping offices",
-    "sentence": "Which ship does Birling call unsinkable? {gap}",
-    "answer": "Titanic",
-    "choices": [
-      "Titanic",
-      "Lusitania",
-      "Britannic"
-    ],
-    "explanation": "Birling calls the Titanic unsinkable."
-  },
-  {
-    "id": "cheap-labour-quote",
-    "level": 1,
-    "location": "Milwards",
-    "sentence": "“But these girls aren’t cheap labour – they’re {gap}.”",
-    "answer": "people",
-    "choices": [
-      "people",
-      "servants",
-      "machines"
-    ],
-    "explanation": "Sheila says that the girls are people."
-  },
-  {
-    "id": "town",
-    "level": 2,
-    "location": "The town square",
+    "location": "The Birling house",
     "sentence": "Which town is the play set in? {gap}",
     "answer": "Brumley",
     "choices": [
@@ -88,12 +75,25 @@
       "Birmingham",
       "Bradford"
     ],
-    "explanation": "The Birlings live in Brumley."
+    "explanation": "The Birlings live in the fictional town of Brumley."
   },
   {
-    "id": "evas-shop",
-    "level": 2,
-    "location": "Milwards",
+    "id": "constable-ag",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "What year is the play set in? {gap}",
+    "answer": "1912",
+    "choices": [
+      "1912",
+      "1945",
+      "1939"
+    ],
+    "explanation": "The action takes place in 1912."
+  },
+  {
+    "id": "constable-ah",
+    "level": 1,
+    "location": "The Birling house",
     "sentence": "Which shop employs Eva? {gap}",
     "answer": "Milwards",
     "choices": [
@@ -101,12 +101,64 @@
       "Harrods",
       "Selfridges"
     ],
-    "explanation": "Eva works at Milwards after leaving the factory."
+    "explanation": "Eva finds a job at Milwards."
   },
   {
-    "id": "evas-other-name",
-    "level": 2,
-    "location": "The Palace Theatre",
+    "id": "constable-ai",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Which ship does Birling call unsinkable? {gap}",
+    "answer": "Titanic",
+    "choices": [
+      "Titanic",
+      "Lusitania",
+      "Britannic"
+    ],
+    "explanation": "Birling confidently praises the Titanic."
+  },
+  {
+    "id": "constable-aj",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Who gets Eva dismissed from Milwards? {gap}",
+    "answer": "Sheila",
+    "choices": [
+      "Sheila",
+      "Eric",
+      "Gerald"
+    ],
+    "explanation": "Sheila threatens to stop shopping there unless Eva is dismissed."
+  },
+  {
+    "id": "constable-ak",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Who is the father of Eva’s baby? {gap}",
+    "answer": "Eric",
+    "choices": [
+      "Eric",
+      "Gerald",
+      "Arthur"
+    ],
+    "explanation": "Eric admits that Eva was pregnant with his child."
+  },
+  {
+    "id": "constable-al",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Who refuses Eva charity help? {gap}",
+    "answer": "Mrs Birling",
+    "choices": [
+      "Mrs Birling",
+      "Mr Birling",
+      "Inspector Goole"
+    ],
+    "explanation": "Mrs Birling influences the charity to refuse Eva’s application."
+  },
+  {
+    "id": "constable-am",
+    "level": 1,
+    "location": "The Birling house",
     "sentence": "What name does Gerald know Eva by? {gap}",
     "answer": "Daisy Renton",
     "choices": [
@@ -117,21 +169,8 @@
     "explanation": "Gerald knows her as Daisy Renton."
   },
   {
-    "id": "first-performance",
-    "level": 2,
-    "location": "The town square",
-    "sentence": "What year was the play first performed? {gap}",
-    "answer": "1945",
-    "choices": [
-      "1945",
-      "1912",
-      "1939"
-    ],
-    "explanation": "The play was first performed in 1945."
-  },
-  {
-    "id": "playwright",
-    "level": 2,
+    "id": "constable-an",
+    "level": 1,
     "location": "The Birling house",
     "sentence": "Who wrote the play? {gap}",
     "answer": "Priestley",
@@ -140,77 +179,415 @@
       "Dickens",
       "Shakespeare"
     ],
-    "explanation": "J.B. Priestley wrote the play."
+    "explanation": "J.B. Priestley wrote An Inspector Calls."
   },
   {
-    "id": "one-body-quote",
-    "level": 2,
-    "location": "The dining room",
-    "sentence": "“We are members of one {gap}.”",
+    "id": "constable-ao",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "What rings at the end of the play? {gap}",
+    "answer": "Telephone",
+    "choices": [
+      "Telephone",
+      "Doorbell",
+      "Alarm clock"
+    ],
+    "explanation": "A telephone call announces another investigation."
+  },
+  {
+    "id": "constable-ap",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "What does Sheila give back to Gerald? {gap}",
+    "answer": "Ring",
+    "choices": [
+      "Ring",
+      "Photograph",
+      "Diary"
+    ],
+    "explanation": "Sheila gives Gerald back her engagement ring."
+  },
+  {
+    "id": "constable-aq",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "What does Eva swallow? {gap}",
+    "answer": "Disinfectant",
+    "choices": [
+      "Disinfectant",
+      "Whisky",
+      "Medicine"
+    ],
+    "explanation": "The Inspector reports that Eva swallowed disinfectant."
+  },
+  {
+    "id": "constable-ar",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Which room does the action take place in? {gap}",
+    "answer": "Dining room",
+    "choices": [
+      "Dining room",
+      "Drawing room",
+      "Kitchen"
+    ],
+    "explanation": "The action stays in the Birlings’ dining room."
+  },
+  {
+    "id": "constable-as",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Where does Eva work before Milwards? {gap}",
+    "answer": "Factory",
+    "choices": [
+      "Factory",
+      "Hospital",
+      "School"
+    ],
+    "explanation": "Eva works in Birling’s factory before the shop."
+  },
+  {
+    "id": "constable-at",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "What are the Birlings celebrating? {gap}",
+    "answer": "Engagement",
+    "choices": [
+      "Engagement",
+      "Birthday",
+      "Promotion"
+    ],
+    "explanation": "The dinner celebrates Sheila and Gerald’s engagement."
+  },
+  {
+    "id": "constable-au",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Help given to people in need: {gap}.",
+    "answer": "charity",
+    "choices": [
+      "charity",
+      "profit",
+      "pride"
+    ],
+    "explanation": "Charity means help given to people in need."
+  },
+  {
+    "id": "constable-av",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Not having enough money for basic needs: {gap}.",
+    "answer": "poverty",
+    "choices": [
+      "poverty",
+      "wealth",
+      "luxury"
+    ],
+    "explanation": "Poverty means not having enough money for basic needs."
+  },
+  {
+    "id": "constable-aw",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Having plenty of money and possessions: {gap}.",
+    "answer": "wealth",
+    "choices": [
+      "wealth",
+      "poverty",
+      "guilt"
+    ],
+    "explanation": "Wealth means having plenty of money and possessions."
+  },
+  {
+    "id": "constable-ax",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Feeling responsible for doing something wrong: {gap}.",
+    "answer": "guilt",
+    "choices": [
+      "guilt",
+      "pride",
+      "relief"
+    ],
+    "explanation": "Guilt means feeling responsible for doing something wrong."
+  },
+  {
+    "id": "constable-ay",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Resenting someone else’s advantages: {gap}.",
+    "answer": "jealousy",
+    "choices": [
+      "jealousy",
+      "kindness",
+      "loyalty"
+    ],
+    "explanation": "Jealousy means resenting someone else’s advantages."
+  },
+  {
+    "id": "constable-az",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A high opinion of yourself: {gap}.",
+    "answer": "pride",
+    "choices": [
+      "pride",
+      "shame",
+      "fear"
+    ],
+    "explanation": "Pride means a high opinion of yourself."
+  },
+  {
+    "id": "constable-ba",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "The ability to control people or events: {gap}.",
+    "answer": "power",
+    "choices": [
+      "power",
+      "guilt",
+      "poverty"
+    ],
+    "explanation": "Power means the ability to control people or events."
+  },
+  {
+    "id": "constable-bb",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A group defined by social or economic position: {gap}.",
+    "answer": "class",
+    "choices": [
+      "class",
+      "family",
+      "audience"
+    ],
+    "explanation": "Class means a group defined by social or economic position."
+  },
+  {
+    "id": "constable-bc",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Judging someone unfairly before knowing the facts: {gap}.",
+    "answer": "prejudice",
+    "choices": [
+      "prejudice",
+      "evidence",
+      "sympathy"
+    ],
+    "explanation": "Prejudice means judging someone unfairly before knowing the facts."
+  },
+  {
+    "id": "constable-bd",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A duty to answer for your actions: {gap}.",
+    "answer": "responsibility",
+    "choices": [
+      "responsibility",
+      "jealousy",
+      "privilege"
+    ],
+    "explanation": "Responsibility means a duty to answer for your actions."
+  },
+  {
+    "id": "constable-be",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Spoken conversation in a play: {gap}.",
+    "answer": "dialogue",
+    "choices": [
+      "dialogue",
+      "setting",
+      "costume"
+    ],
+    "explanation": "Dialogue means spoken conversation in a play."
+  },
+  {
+    "id": "constable-bf",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "An instruction about how a play is performed: {gap}.",
+    "answer": "stage direction",
+    "choices": [
+      "stage direction",
+      "plot twist",
+      "character"
+    ],
+    "explanation": "Stage direction means an instruction about how a play is performed."
+  },
+  {
+    "id": "constable-bg",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Using a word or phrase more than once: {gap}.",
+    "answer": "repetition",
+    "choices": [
+      "repetition",
+      "contrast",
+      "dialogue"
+    ],
+    "explanation": "Repetition means using a word or phrase more than once."
+  },
+  {
+    "id": "constable-bh",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A comparison using “like” or “as”: {gap}.",
+    "answer": "simile",
+    "choices": [
+      "simile",
+      "metaphor",
+      "repetition"
+    ],
+    "explanation": "Simile means a comparison using “like” or “as”."
+  },
+  {
+    "id": "constable-bi",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "Describing one thing as another: {gap}.",
+    "answer": "metaphor",
+    "choices": [
+      "metaphor",
+      "simile",
+      "alliteration"
+    ],
+    "explanation": "Metaphor means describing one thing as another."
+  },
+  {
+    "id": "constable-bj",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A difference highlighted between two things: {gap}.",
+    "answer": "contrast",
+    "choices": [
+      "contrast",
+      "repetition",
+      "agreement"
+    ],
+    "explanation": "Contrast means a difference highlighted between two things."
+  },
+  {
+    "id": "constable-bk",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A feeling of strain or approaching conflict: {gap}.",
+    "answer": "tension",
+    "choices": [
+      "tension",
+      "relief",
+      "comfort"
+    ],
+    "explanation": "Tension means a feeling of strain or approaching conflict."
+  },
+  {
+    "id": "constable-bl",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "The time and place of a story: {gap}.",
+    "answer": "setting",
+    "choices": [
+      "setting",
+      "dialogue",
+      "climax"
+    ],
+    "explanation": "Setting means the time and place of a story."
+  },
+  {
+    "id": "constable-bm",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "The people watching a play: {gap}.",
+    "answer": "audience",
+    "choices": [
+      "audience",
+      "cast",
+      "family"
+    ],
+    "explanation": "Audience means the people watching a play."
+  },
+  {
+    "id": "constable-bn",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "A person who writes plays: {gap}.",
+    "answer": "playwright",
+    "choices": [
+      "playwright",
+      "actor",
+      "narrator"
+    ],
+    "explanation": "Playwright means a person who writes plays."
+  },
+  {
+    "id": "constable-bo",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“the {gap} –unsinkable, absolutely unsinkable”",
+    "answer": "Titanic",
+    "choices": [
+      "Titanic",
+      "Lusitania",
+      "Britannic"
+    ],
+    "explanation": "Mr Birling: “the Titanic –unsinkable, absolutely unsinkable”"
+  },
+  {
+    "id": "constable-bp",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“But these girls aren’t cheap labour – they’re {gap}.”",
+    "answer": "people",
+    "choices": [
+      "people",
+      "servants",
+      "machines"
+    ],
+    "explanation": "Sheila Birling: “But these girls aren’t cheap labour – they’re people.”"
+  },
+  {
+    "id": "constable-bq",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“We are members of one {gap}”",
     "answer": "body",
     "choices": [
       "body",
       "family",
       "class"
     ],
-    "explanation": "The Inspector says that people are members of one body."
+    "explanation": "Inspector Goole: “We are members of one body”"
   },
   {
-    "id": "inspectors-surname",
-    "level": 3,
+    "id": "constable-br",
+    "level": 1,
     "location": "The Birling house",
-    "sentence": "What is the Inspector’s surname? {gap}",
-    "answer": "Goole",
-    "choices": [
-      "Goole",
-      "Croft",
-      "Smith"
-    ],
-    "explanation": "He introduces himself as Inspector Goole."
-  },
-  {
-    "id": "charity-refusal",
-    "level": 3,
-    "location": "The charity offices",
-    "sentence": "Who refuses Eva charity help? {gap}",
-    "answer": "Mrs Birling",
-    "choices": [
-      "Mrs Birling",
-      "Mr Birling",
-      "Inspector Goole"
-    ],
-    "explanation": "Mrs Birling has Eva’s application refused."
-  },
-  {
-    "id": "responsible-quote",
-    "level": 3,
-    "location": "The town square",
-    "sentence": "“We are {gap} for each other.”",
+    "sentence": "“We are {gap} for each other”",
     "answer": "responsible",
     "choices": [
       "responsible",
       "grateful",
       "sorry"
     ],
-    "explanation": "The Inspector stresses responsibility for others."
+    "explanation": "Inspector Goole: “We are responsible for each other”"
   },
   {
-    "id": "anguish-quote",
-    "level": 3,
-    "location": "The telephone exchange",
-    "sentence": "“fire and blood and {gap}”",
-    "answer": "anguish",
+    "id": "constable-bs",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“We don't live {gap}”",
+    "answer": "alone",
     "choices": [
-      "anguish",
-      "fear",
-      "sorrow"
+      "alone",
+      "together",
+      "forever"
     ],
-    "explanation": "The Inspector warns of fire, blood and anguish."
+    "explanation": "Inspector Goole: “We don't live alone”"
   },
   {
-    "id": "business-quote",
-    "level": 3,
-    "location": "Birling & Co.",
+    "id": "constable-bt",
+    "level": 1,
+    "location": "The Birling house",
     "sentence": "“hard-headed practical man of {gap}”",
     "answer": "business",
     "choices": [
@@ -218,19 +595,1358 @@
       "honour",
       "wealth"
     ],
-    "explanation": "Birling describes himself as a practical man of business."
+    "explanation": "Mr Birling: “hard-headed practical man of business”"
   },
   {
-    "id": "privileges-quote",
+    "id": "constable-bu",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“fire and blood and {gap}”",
+    "answer": "anguish",
+    "choices": [
+      "anguish",
+      "fear",
+      "sorrow"
+    ],
+    "explanation": "Inspector Goole: “fire and blood and anguish”"
+  },
+  {
+    "id": "constable-bv",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“a rather {gap} woman”",
+    "answer": "cold",
+    "choices": [
+      "cold",
+      "warm",
+      "kind"
+    ],
+    "explanation": "Stage directions: “a rather cold woman”"
+  },
+  {
+    "id": "constable-bw",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“It's my {gap} to ask questions.”",
+    "answer": "duty",
+    "choices": [
+      "duty",
+      "wish",
+      "hope"
+    ],
+    "explanation": "Inspector Goole: “It's my duty to ask questions.”"
+  },
+  {
+    "id": "constable-bx",
+    "level": 1,
+    "location": "The Birling house",
+    "sentence": "“A {gap} of events.”",
+    "answer": "chain",
+    "choices": [
+      "chain",
+      "room",
+      "pile"
+    ],
+    "explanation": "Inspector Goole: “A chain of events.”"
+  },
+  {
+    "id": "officer-aa",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What is Mr Birling’s first name? {gap}",
+    "answer": "Arthur",
+    "choices": [
+      "Arthur",
+      "Eric",
+      "Gerald"
+    ],
+    "explanation": "Mr Birling’s first name is Arthur."
+  },
+  {
+    "id": "officer-ab",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What is Mrs Birling’s first name? {gap}",
+    "answer": "Sybil",
+    "choices": [
+      "Sybil",
+      "Sheila",
+      "Edna"
+    ],
+    "explanation": "Mrs Birling’s first name is Sybil."
+  },
+  {
+    "id": "officer-ac",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What is Gerald’s surname? {gap}",
+    "answer": "Croft",
+    "choices": [
+      "Croft",
+      "Smith",
+      "Goole"
+    ],
+    "explanation": "Gerald belongs to the Croft family."
+  },
+  {
+    "id": "officer-ad",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What year was the play first performed? {gap}",
+    "answer": "1945",
+    "choices": [
+      "1945",
+      "1912",
+      "1939"
+    ],
+    "explanation": "The first performance was in 1945."
+  },
+  {
+    "id": "officer-ae",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "How many acts does the play have? {gap}",
+    "answer": "Three",
+    "choices": [
+      "Three",
+      "Two",
+      "Five"
+    ],
+    "explanation": "The play has three acts."
+  },
+  {
+    "id": "officer-af",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What do Eva’s fellow workers want increased? {gap}",
+    "answer": "Wages",
+    "choices": [
+      "Wages",
+      "Hours",
+      "Prices"
+    ],
+    "explanation": "The factory workers ask for higher wages."
+  },
+  {
+    "id": "officer-ag",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What action do the factory workers take? {gap}",
+    "answer": "Strike",
+    "choices": [
+      "Strike",
+      "Parade",
+      "Election"
+    ],
+    "explanation": "The workers strike after Birling rejects their wage demand."
+  },
+  {
+    "id": "officer-ah",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "What weekly wage do the strikers want? {gap}",
+    "answer": "25 shillings",
+    "choices": [
+      "25 shillings",
+      "15 shillings",
+      "35 shillings"
+    ],
+    "explanation": "The workers ask for an average of twenty-five shillings a week."
+  },
+  {
+    "id": "officer-ai",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "How long is Eva unemployed after the factory? {gap}",
+    "answer": "Two months",
+    "choices": [
+      "Two months",
+      "Two weeks",
+      "Two years"
+    ],
+    "explanation": "Eva is out of work for about two months."
+  },
+  {
+    "id": "officer-aj",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Which illness leaves Milwards short of staff? {gap}",
+    "answer": "Influenza",
+    "choices": [
+      "Influenza",
+      "Measles",
+      "Cholera"
+    ],
+    "explanation": "An influenza outbreak creates an opening at Milwards."
+  },
+  {
+    "id": "officer-ak",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Who harasses Daisy before Gerald intervenes? {gap}",
+    "answer": "Meggarty",
+    "choices": [
+      "Meggarty",
+      "Goole",
+      "Birling"
+    ],
+    "explanation": "Gerald rescues Daisy from Alderman Meggarty’s attentions."
+  },
+  {
+    "id": "officer-al",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Where is Gerald’s friend while Daisy uses his rooms? {gap}",
+    "answer": "Canada",
+    "choices": [
+      "Canada",
+      "France",
+      "India"
+    ],
+    "explanation": "Gerald’s friend is away in Canada."
+  },
+  {
+    "id": "officer-am",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "In which month does Gerald end the affair? {gap}",
+    "answer": "September",
+    "choices": [
+      "September",
+      "January",
+      "December"
+    ],
+    "explanation": "Gerald ends the affair in September."
+  },
+  {
+    "id": "officer-an",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "How much money does Eric give Eva? {gap}",
+    "answer": "Fifty pounds",
+    "choices": [
+      "Fifty pounds",
+      "Five pounds",
+      "Five shillings"
+    ],
+    "explanation": "Eric says he gives Eva about fifty pounds."
+  },
+  {
+    "id": "officer-ao",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Whom does Birling call to check Goole’s identity? {gap}",
+    "answer": "Chief Constable",
+    "choices": [
+      "Chief Constable",
+      "Lord Mayor",
+      "Prime Minister"
+    ],
+    "explanation": "Birling asks the Chief Constable about Goole."
+  },
+  {
+    "id": "officer-ap",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "An economic system based on private ownership: {gap}.",
+    "answer": "capitalism",
+    "choices": [
+      "capitalism",
+      "socialism",
+      "feudalism"
+    ],
+    "explanation": "Capitalism means an economic system based on private ownership."
+  },
+  {
+    "id": "officer-aq",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "A political belief favouring social ownership: {gap}.",
+    "answer": "socialism",
+    "choices": [
+      "socialism",
+      "capitalism",
+      "imperialism"
+    ],
+    "explanation": "Socialism means a political belief favouring social ownership."
+  },
+  {
+    "id": "officer-ar",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Putting individual independence before the group: {gap}.",
+    "answer": "individualism",
+    "choices": [
+      "individualism",
+      "collectivism",
+      "socialism"
+    ],
+    "explanation": "Individualism means putting individual independence before the group."
+  },
+  {
+    "id": "officer-as",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Prioritising the interests of the wider group: {gap}.",
+    "answer": "collectivism",
+    "choices": [
+      "collectivism",
+      "individualism",
+      "materialism"
+    ],
+    "explanation": "Collectivism means prioritising the interests of the wider group."
+  },
+  {
+    "id": "officer-at",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "A social system dominated by men: {gap}.",
+    "answer": "patriarchy",
+    "choices": [
+      "patriarchy",
+      "democracy",
+      "socialism"
+    ],
+    "explanation": "Patriarchy means a social system dominated by men."
+  },
+  {
+    "id": "officer-au",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Unequal opportunities or treatment: {gap}.",
+    "answer": "inequality",
+    "choices": [
+      "inequality",
+      "solidarity",
+      "equality"
+    ],
+    "explanation": "Inequality means unequal opportunities or treatment."
+  },
+  {
+    "id": "officer-av",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Taking unfair advantage of someone: {gap}.",
+    "answer": "exploitation",
+    "choices": [
+      "exploitation",
+      "compassion",
+      "cooperation"
+    ],
+    "explanation": "Exploitation means taking unfair advantage of someone."
+  },
+  {
+    "id": "officer-aw",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Claiming principles that your behaviour contradicts: {gap}.",
+    "answer": "hypocrisy",
+    "choices": [
+      "hypocrisy",
+      "honesty",
+      "loyalty"
+    ],
+    "explanation": "Hypocrisy means claiming principles that your behaviour contradicts."
+  },
+  {
+    "id": "officer-ax",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Deep regret for wrongdoing: {gap}.",
+    "answer": "remorse",
+    "choices": [
+      "remorse",
+      "arrogance",
+      "relief"
+    ],
+    "explanation": "Remorse means deep regret for wrongdoing."
+  },
+  {
+    "id": "officer-ay",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Understanding and sharing another person’s feelings: {gap}.",
+    "answer": "empathy",
+    "choices": [
+      "empathy",
+      "jealousy",
+      "apathy"
+    ],
+    "explanation": "Empathy means understanding and sharing another person’s feelings."
+  },
+  {
+    "id": "officer-az",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Concern for suffering and a wish to help: {gap}.",
+    "answer": "compassion",
+    "choices": [
+      "compassion",
+      "indifference",
+      "pride"
+    ],
+    "explanation": "Compassion means concern for suffering and a wish to help."
+  },
+  {
+    "id": "officer-ba",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Exposed to harm or exploitation: {gap}.",
+    "answer": "vulnerable",
+    "choices": [
+      "vulnerable",
+      "powerful",
+      "secure"
+    ],
+    "explanation": "Vulnerable means exposed to harm or exploitation."
+  },
+  {
+    "id": "officer-bb",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Having an exaggerated sense of your importance: {gap}.",
+    "answer": "arrogant",
+    "choices": [
+      "arrogant",
+      "humble",
+      "remorseful"
+    ],
+    "explanation": "Arrogant means having an exaggerated sense of your importance."
+  },
+  {
+    "id": "officer-bc",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Treating someone as unworthy of consideration: {gap}.",
+    "answer": "dismissive",
+    "choices": [
+      "dismissive",
+      "respectful",
+      "attentive"
+    ],
+    "explanation": "Dismissive means treating someone as unworthy of consideration."
+  },
+  {
+    "id": "officer-bd",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "A contrast between appearances and reality: {gap}.",
+    "answer": "irony",
+    "choices": [
+      "irony",
+      "imagery",
+      "alliteration"
+    ],
+    "explanation": "Irony means a contrast between appearances and reality."
+  },
+  {
+    "id": "officer-be",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "When the audience knows more than a character: {gap}.",
+    "answer": "dramatic irony",
+    "choices": [
+      "dramatic irony",
+      "comic relief",
+      "stage direction"
+    ],
+    "explanation": "Dramatic irony means when the audience knows more than a character."
+  },
+  {
+    "id": "officer-bf",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "A hint of what will happen later: {gap}.",
+    "answer": "foreshadowing",
+    "choices": [
+      "foreshadowing",
+      "flashback",
+      "resolution"
+    ],
+    "explanation": "Foreshadowing means a hint of what will happen later."
+  },
+  {
+    "id": "officer-bg",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Using things to represent wider ideas: {gap}.",
+    "answer": "symbolism",
+    "choices": [
+      "symbolism",
+      "realism",
+      "dialogue"
+    ],
+    "explanation": "Symbolism means using things to represent wider ideas."
+  },
+  {
+    "id": "officer-bh",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "An ending that leaves a crisis unresolved: {gap}.",
+    "answer": "cliffhanger",
+    "choices": [
+      "cliffhanger",
+      "exposition",
+      "resolution"
+    ],
+    "explanation": "Cliffhanger means an ending that leaves a crisis unresolved."
+  },
+  {
+    "id": "officer-bi",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "Sustained questioning to uncover information: {gap}.",
+    "answer": "interrogation",
+    "choices": [
+      "interrogation",
+      "celebration",
+      "negotiation"
+    ],
+    "explanation": "Interrogation means sustained questioning to uncover information."
+  },
+  {
+    "id": "officer-bj",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“I’ve learnt in the good hard school of {gap}”",
+    "answer": "experience",
+    "choices": [
+      "experience",
+      "education",
+      "industry"
+    ],
+    "explanation": "Mr Birling: “I’ve learnt in the good hard school of experience”"
+  },
+  {
+    "id": "officer-bk",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“community and all that {gap}”",
+    "answer": "nonsense",
+    "choices": [
+      "nonsense",
+      "wisdom",
+      "progress"
+    ],
+    "explanation": "Mr Birling: “community and all that nonsense”"
+  },
+  {
+    "id": "officer-bl",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“I can't accept any {gap}”",
+    "answer": "responsibility",
+    "choices": [
+      "responsibility",
+      "authority",
+      "privilege"
+    ],
+    "explanation": "Mr Birling: “I can't accept any responsibility”"
+  },
+  {
+    "id": "officer-bm",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“I was almost certain for a {gap}”",
+    "answer": "knighthood",
+    "choices": [
+      "knighthood",
+      "promotion",
+      "pension"
+    ],
+    "explanation": "Mr Birling: “I was almost certain for a knighthood”"
+  },
+  {
+    "id": "officer-bn",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“the famous younger {gap} who know it all”",
+    "answer": "generation",
+    "choices": [
+      "generation",
+      "family",
+      "society"
+    ],
+    "explanation": "Mr Birling: “the famous younger generation who know it all”"
+  },
+  {
+    "id": "officer-bo",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“Well, it’s my duty to keep labour {gap} down”",
+    "answer": "costs",
+    "choices": [
+      "costs",
+      "profits",
+      "wages"
+    ],
+    "explanation": "Mr Birling: “Well, it’s my duty to keep labour costs down”"
+  },
+  {
+    "id": "officer-bp",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“I did nothing I’m {gap} of”",
+    "answer": "ashamed",
+    "choices": [
+      "ashamed",
+      "proud",
+      "certain"
+    ],
+    "explanation": "Mrs Birling: “I did nothing I’m ashamed of”"
+  },
+  {
+    "id": "officer-bq",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“I’m supposed to be engaged to the {gap} of it”",
+    "answer": "hero",
+    "choices": [
+      "hero",
+      "villain",
+      "victim"
+    ],
+    "explanation": "Sheila Birling: “I’m supposed to be engaged to the hero of it”"
+  },
+  {
+    "id": "officer-br",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“I knew there was something {gap} about that time.”",
+    "answer": "fishy",
+    "choices": [
+      "fishy",
+      "honest",
+      "ordinary"
+    ],
+    "explanation": "Sheila Birling: “I knew there was something fishy about that time.”"
+  },
+  {
+    "id": "officer-bs",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“It's you two who are being {gap}”",
+    "answer": "childish",
+    "choices": [
+      "childish",
+      "sensible",
+      "honest"
+    ],
+    "explanation": "Sheila Birling: “It's you two who are being childish”"
+  },
+  {
+    "id": "officer-bt",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“we are all to {gap}”",
+    "answer": "blame",
+    "choices": [
+      "blame",
+      "praise",
+      "comfort"
+    ],
+    "explanation": "Sheila Birling: “we are all to blame”"
+  },
+  {
+    "id": "officer-bu",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“You and I aren’t the {gap} people”",
+    "answer": "same",
+    "choices": [
+      "same",
+      "best",
+      "only"
+    ],
+    "explanation": "Sheila Birling: “You and I aren’t the same people”"
+  },
+  {
+    "id": "officer-bv",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“Why shouldn’t they try for higher {gap}?”",
+    "answer": "wages",
+    "choices": [
+      "wages",
+      "prices",
+      "profits"
+    ],
+    "explanation": "Eric Birling: “Why shouldn’t they try for higher wages?”"
+  },
+  {
+    "id": "officer-bw",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“an animal, a thing, not a {gap}.”",
+    "answer": "person",
+    "choices": [
+      "person",
+      "servant",
+      "worker"
+    ],
+    "explanation": "Inspector Goole: “an animal, a thing, not a person.”"
+  },
+  {
+    "id": "officer-bx",
+    "level": 2,
+    "location": "The Birling house",
+    "sentence": "“we’ll have to share our {gap}”",
+    "answer": "guilt",
+    "choices": [
+      "guilt",
+      "wealth",
+      "power"
+    ],
+    "explanation": "Inspector Goole: “we’ll have to share our guilt”"
+  },
+  {
+    "id": "inspector-aa",
     "level": 3,
-    "location": "The charity offices",
-    "sentence": "“responsibilities as well as {gap}”",
+    "location": "The Birling house",
+    "sentence": "Which season is it at the start? {gap}",
+    "answer": "Spring",
+    "choices": [
+      "Spring",
+      "Winter",
+      "Autumn"
+    ],
+    "explanation": "The opening stage directions specify a spring evening."
+  },
+  {
+    "id": "inspector-ab",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Which honour does Birling hope to receive? {gap}",
+    "answer": "Knighthood",
+    "choices": [
+      "Knighthood",
+      "Medal",
+      "Peerage"
+    ],
+    "explanation": "Birling thinks he may receive a knighthood."
+  },
+  {
+    "id": "inspector-ac",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "What drink does Birling offer Gerald after dinner? {gap}",
+    "answer": "Port",
+    "choices": [
+      "Port",
+      "Gin",
+      "Beer"
+    ],
+    "explanation": "Birling offers Gerald port after dinner."
+  },
+  {
+    "id": "inspector-ad",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Where are the rooms Gerald lends Daisy? {gap}",
+    "answer": "Morgan Terrace",
+    "choices": [
+      "Morgan Terrace",
+      "Camden Town",
+      "Baker Street"
+    ],
+    "explanation": "Gerald arranges accommodation in Morgan Terrace."
+  },
+  {
+    "id": "inspector-ae",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Where does Gerald first buy Daisy a meal? {gap}",
+    "answer": "County Hotel",
+    "choices": [
+      "County Hotel",
+      "Palace Bar",
+      "Birling house"
+    ],
+    "explanation": "Gerald takes Daisy to the County Hotel for food."
+  },
+  {
+    "id": "inspector-af",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "What private writing does the Inspector mention reading? {gap}",
+    "answer": "Diary",
+    "choices": [
+      "Diary",
+      "Novel",
+      "Will"
+    ],
+    "explanation": "The Inspector says he has read Daisy’s diary."
+  },
+  {
+    "id": "inspector-ag",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Where does Gerald call to check for a death? {gap}",
+    "answer": "Infirmary",
+    "choices": [
+      "Infirmary",
+      "Factory",
+      "Charity"
+    ],
+    "explanation": "Gerald telephones the infirmary."
+  },
+  {
+    "id": "inspector-ah",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "What does Goole show to identify Eva? {gap}",
+    "answer": "Photograph",
+    "choices": [
+      "Photograph",
+      "Passport",
+      "Letter"
+    ],
+    "explanation": "The Inspector shows a photograph separately to different people."
+  },
+  {
+    "id": "inspector-ai",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Where does Eric first meet Eva? {gap}",
+    "answer": "Palace Bar",
+    "choices": [
+      "Palace Bar",
+      "County Hotel",
+      "Milwards"
+    ],
+    "explanation": "Eric meets Eva at the Palace Bar."
+  },
+  {
+    "id": "inspector-aj",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Who returns as Act Two ends? {gap}",
+    "answer": "Eric",
+    "choices": [
+      "Eric",
+      "Gerald",
+      "Edna"
+    ],
+    "explanation": "Eric’s return ends Act Two."
+  },
+  {
+    "id": "inspector-ak",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Concern for others without seeking personal gain: {gap}.",
+    "answer": "altruism",
+    "choices": [
+      "altruism",
+      "egoism",
+      "materialism"
+    ],
+    "explanation": "Altruism means concern for others without seeking personal gain."
+  },
+  {
+    "id": "inspector-al",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Wishing to do good for others: {gap}.",
+    "answer": "benevolent",
+    "choices": [
+      "benevolent",
+      "malevolent",
+      "indifferent"
+    ],
+    "explanation": "Benevolent means wishing to do good for others."
+  },
+  {
+    "id": "inspector-am",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Insensitive to other people’s suffering: {gap}.",
+    "answer": "callous",
+    "choices": [
+      "callous",
+      "compassionate",
+      "contrite"
+    ],
+    "explanation": "Callous means insensitive to other people’s suffering."
+  },
+  {
+    "id": "inspector-an",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "So satisfied that you ignore risks or faults: {gap}.",
+    "answer": "complacent",
+    "choices": [
+      "complacent",
+      "anxious",
+      "vigilant"
+    ],
+    "explanation": "Complacent means so satisfied that you ignore risks or faults."
+  },
+  {
+    "id": "inspector-ao",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Deserving blame for wrongdoing: {gap}.",
+    "answer": "culpable",
+    "choices": [
+      "culpable",
+      "innocent",
+      "blameless"
+    ],
+    "explanation": "Culpable means deserving blame for wrongdoing."
+  },
+  {
+    "id": "inspector-ap",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "The requirement to explain and justify your actions: {gap}.",
+    "answer": "accountability",
+    "choices": [
+      "accountability",
+      "immunity",
+      "anonymity"
+    ],
+    "explanation": "Accountability means the requirement to explain and justify your actions."
+  },
+  {
+    "id": "inspector-aq",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Unity based on shared interests or purpose: {gap}.",
+    "answer": "solidarity",
+    "choices": [
+      "solidarity",
+      "isolation",
+      "rivalry"
+    ],
+    "explanation": "Solidarity means unity based on shared interests or purpose."
+  },
+  {
+    "id": "inspector-ar",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "A system of people arranged by rank: {gap}.",
+    "answer": "hierarchy",
+    "choices": [
+      "hierarchy",
+      "equality",
+      "democracy"
+    ],
+    "explanation": "Hierarchy means a system of people arranged by rank."
+  },
+  {
+    "id": "inspector-as",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "A special advantage enjoyed by a particular group: {gap}.",
+    "answer": "privilege",
+    "choices": [
+      "privilege",
+      "penalty",
+      "obligation"
+    ],
+    "explanation": "Privilege means a special advantage enjoyed by a particular group."
+  },
+  {
+    "id": "inspector-at",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Showing a patronising sense of superiority: {gap}.",
+    "answer": "condescending",
+    "choices": [
+      "condescending",
+      "deferential",
+      "respectful"
+    ],
+    "explanation": "Condescending means showing a patronising sense of superiority."
+  },
+  {
+    "id": "inspector-au",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Giving excessive importance to possessions: {gap}.",
+    "answer": "materialism",
+    "choices": [
+      "materialism",
+      "altruism",
+      "idealism"
+    ],
+    "explanation": "Materialism means giving excessive importance to possessions."
+  },
+  {
+    "id": "inspector-av",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Treating a person as an object: {gap}.",
+    "answer": "objectification",
+    "choices": [
+      "objectification",
+      "personification",
+      "humanisation"
+    ],
+    "explanation": "Objectification means treating a person as an object."
+  },
+  {
+    "id": "inspector-aw",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "The male head of a family: {gap}.",
+    "answer": "patriarch",
+    "choices": [
+      "patriarch",
+      "matriarch",
+      "heir"
+    ],
+    "explanation": "Patriarch means the male head of a family."
+  },
+  {
+    "id": "inspector-ax",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "The working class of wage earners: {gap}.",
+    "answer": "proletariat",
+    "choices": [
+      "proletariat",
+      "aristocracy",
+      "bourgeoisie"
+    ],
+    "explanation": "Proletariat means the working class of wage earners."
+  },
+  {
+    "id": "inspector-ay",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "The property-owning middle class: {gap}.",
+    "answer": "bourgeoisie",
+    "choices": [
+      "bourgeoisie",
+      "proletariat",
+      "peasantry"
+    ],
+    "explanation": "Bourgeoisie means the property-owning middle class."
+  },
+  {
+    "id": "inspector-az",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "A pairing of directly opposed ideas: {gap}.",
+    "answer": "antithesis",
+    "choices": [
+      "antithesis",
+      "anaphora",
+      "tricolon"
+    ],
+    "explanation": "Antithesis means a pairing of directly opposed ideas."
+  },
+  {
+    "id": "inspector-ba",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Placing things side by side for comparison: {gap}.",
+    "answer": "juxtaposition",
+    "choices": [
+      "juxtaposition",
+      "foreshadowing",
+      "retrospection"
+    ],
+    "explanation": "Juxtaposition means placing things side by side for comparison."
+  },
+  {
+    "id": "inspector-bb",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Repeating words at the start of successive clauses: {gap}.",
+    "answer": "anaphora",
+    "choices": [
+      "anaphora",
+      "alliteration",
+      "asyndeton"
+    ],
+    "explanation": "Anaphora means repeating words at the start of successive clauses."
+  },
+  {
+    "id": "inspector-bc",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "A structure made of three parallel parts: {gap}.",
+    "answer": "tricolon",
+    "choices": [
+      "tricolon",
+      "couplet",
+      "antithesis"
+    ],
+    "explanation": "Tricolon means a structure made of three parallel parts."
+  },
+  {
+    "id": "inspector-bd",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Intended to teach a lesson: {gap}.",
+    "answer": "didactic",
+    "choices": [
+      "didactic",
+      "ambiguous",
+      "decorative"
+    ],
+    "explanation": "Didactic means intended to teach a lesson."
+  },
+  {
+    "id": "inspector-be",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "A small example representing a larger society: {gap}.",
+    "answer": "microcosm",
+    "choices": [
+      "microcosm",
+      "anecdote",
+      "paradox"
+    ],
+    "explanation": "Microcosm means a small example representing a larger society."
+  },
+  {
+    "id": "inspector-bf",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "A character who voices the writer’s views: {gap}.",
+    "answer": "mouthpiece",
+    "choices": [
+      "mouthpiece",
+      "foil",
+      "antagonist"
+    ],
+    "explanation": "Mouthpiece means a character who voices the writer’s views."
+  },
+  {
+    "id": "inspector-bg",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Returning at the end to the starting situation: {gap}.",
+    "answer": "cyclical",
+    "choices": [
+      "cyclical",
+      "linear",
+      "episodic"
+    ],
+    "explanation": "Cyclical means returning at the end to the starting situation."
+  },
+  {
+    "id": "inspector-bh",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Knowing everything: {gap}.",
+    "answer": "omniscient",
+    "choices": [
+      "omniscient",
+      "ignorant",
+      "fallible"
+    ],
+    "explanation": "Omniscient means knowing everything."
+  },
+  {
+    "id": "inspector-bi",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "Self-important and overly solemn: {gap}.",
+    "answer": "portentous",
+    "choices": [
+      "portentous",
+      "modest",
+      "frivolous"
+    ],
+    "explanation": "Portentous means self-important and overly solemn."
+  },
+  {
+    "id": "inspector-bj",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“there isn’t a chance of {gap}”",
+    "answer": "war",
+    "choices": [
+      "war",
+      "peace",
+      "change"
+    ],
+    "explanation": "Mr Birling: “there isn’t a chance of war”"
+  },
+  {
+    "id": "inspector-bk",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“I accept no {gap} for it at all”",
+    "answer": "blame",
+    "choices": [
+      "blame",
+      "praise",
+      "help"
+    ],
+    "explanation": "Mrs Birling: “I accept no blame for it at all”"
+  },
+  {
+    "id": "inspector-bl",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“piece of gross {gap}”",
+    "answer": "impertinence",
+    "choices": [
+      "impertinence",
+      "generosity",
+      "innocence"
+    ],
+    "explanation": "Mrs Birling: “piece of gross impertinence”"
+  },
+  {
+    "id": "inspector-bm",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“Mother, I think that was cruel and {gap}”",
+    "answer": "vile",
+    "choices": [
+      "vile",
+      "kind",
+      "fair"
+    ],
+    "explanation": "Sheila Birling: “Mother, I think that was cruel and vile”"
+  },
+  {
+    "id": "inspector-bn",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“not the kind of {gap} a chap could go to”",
+    "answer": "father",
+    "choices": [
+      "father",
+      "friend",
+      "brother"
+    ],
+    "explanation": "Eric Birling: “not the kind of father a chap could go to”"
+  },
+  {
+    "id": "inspector-bo",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“It’s still the same {gap} story”",
+    "answer": "rotten",
+    "choices": [
+      "rotten",
+      "happy",
+      "unlikely"
+    ],
+    "explanation": "Eric Birling: “It’s still the same rotten story”"
+  },
+  {
+    "id": "inspector-bp",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“She was young and pretty and warm-hearted - and intensely {gap}.”",
+    "answer": "grateful",
+    "choices": [
+      "grateful",
+      "wealthy",
+      "proud"
+    ],
+    "explanation": "Gerald Croft: “She was young and pretty and warm-hearted - and intensely grateful.”"
+  },
+  {
+    "id": "inspector-bq",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“all {gap} with our lives”",
+    "answer": "intertwined",
+    "choices": [
+      "intertwined",
+      "separated",
+      "compared"
+    ],
+    "explanation": "Inspector Goole: “all intertwined with our lives”"
+  },
+  {
+    "id": "inspector-br",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“Public men, Mr Birling, have responsibilities as well as {gap}.”",
     "answer": "privileges",
     "choices": [
       "privileges",
       "profits",
       "promises"
     ],
-    "explanation": "The Inspector reminds Birling that public men have responsibilities as well as privileges."
+    "explanation": "Inspector Goole: “Public men, Mr Birling, have responsibilities as well as privileges.”"
+  },
+  {
+    "id": "inspector-bs",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“We often do on the young ones. They’re more {gap}.”",
+    "answer": "impressionable",
+    "choices": [
+      "impressionable",
+      "sensible",
+      "experienced"
+    ],
+    "explanation": "Inspector Goole: “We often do on the young ones. They’re more impressionable.”"
+  },
+  {
+    "id": "inspector-bt",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“alone, friendless, almost {gap}”",
+    "answer": "penniless",
+    "choices": [
+      "penniless",
+      "powerless",
+      "careless"
+    ],
+    "explanation": "Inspector Goole: “alone, friendless, almost penniless”"
+  },
+  {
+    "id": "inspector-bu",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“young and fresh and {gap}”",
+    "answer": "charming",
+    "choices": [
+      "charming",
+      "wealthy",
+      "powerful"
+    ],
+    "explanation": "Stage directions: “young and fresh and charming”"
+  },
+  {
+    "id": "inspector-bv",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“A heavy looking, rather {gap} man”",
+    "answer": "portentous",
+    "choices": [
+      "portentous",
+      "generous",
+      "modest"
+    ],
+    "explanation": "Stage directions: “A heavy looking, rather portentous man”"
+  },
+  {
+    "id": "inspector-bw",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“He creates…an impression of massiveness, solidity, and {gap}”",
+    "answer": "purposefulness",
+    "choices": [
+      "purposefulness",
+      "gentleness",
+      "uncertainty"
+    ],
+    "explanation": "Stage directions: “He creates…an impression of massiveness, solidity, and purposefulness”"
+  },
+  {
+    "id": "inspector-bx",
+    "level": 3,
+    "location": "The Birling house",
+    "sentence": "“pink and intimate…brighter and {gap}”",
+    "answer": "harder",
+    "choices": [
+      "harder",
+      "softer",
+      "warmer"
+    ],
+    "explanation": "Stage directions: “pink and intimate…brighter and harder”"
   }
 ]

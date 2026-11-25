@@ -3,6 +3,8 @@
   if (typeof HTMLDialogElement === 'undefined') return;
 
   const games = {
+    'marleys-chain-breaker': { page: 'marleys-chain-breaker' },
+    'christmas-eve-dash': { page: 'christmas-eve-dash', script: 'brumley-enquiry.js' },
     'brumley-enquiry': { page: 'brumley-enquiry', selector: '#brumley-enquiry' },
     'fog-run': { page: 'key-quotes' },
     'freds-or-dead': { page: 'key-quotes' },

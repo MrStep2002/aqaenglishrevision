@@ -84,9 +84,13 @@
       "essay-jigsaw": "essays",
       "earnings-game": "greed",
       "theme-revision": "change",
-      "analysis-gaps": "essays"
+      "analysis-gaps": "essays",
+      "christmas-eve-dash": "christmas-eve-dash",
+      "marleys-chain-breaker": "marleys-chain-breaker"
     },
     "enabledGames": [
+      "christmas-eve-dash",
+      "marleys-chain-breaker",
       "fog-run",
       "freds-or-dead",
       "quote-recall",

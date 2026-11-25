@@ -1,21 +1,4 @@
-// Give each existing word alternatives with different meanings. In particular,
-// keep near synonyms (e.g. contrite and penitent) out of the same question.
-const choiceGroups = [
-  'challenge|echo|contrast', 'criticise|echo|contrast', 'dialogue|simile|repetition',
-  'tone|narrator|apprentice', 'clerk|bed-curtains|dialogue', 'affectionate|bleak|cautious',
-  'appalled|generous|isolated', 'compassionate|defensive|eerie', 'tender|defensive|vulnerable',
-  'characterisation|metaphor|direct address', 'connotation|redemption|irony',
-  'dehumanise|foreshadow|symbolise', 'evoke|undermine|dehumanise', 'emphasise|dehumanise|imply',
-  'imagery|redemption|personification', 'charwoman|ledger|counting-house',
-  'comforter|gruel|shilling', 'laundress|undertaker|workhouse', 'want|humbug|comforter',
-  'abundant|miserly|forlorn', 'alienated|communal|indignant', 'benevolent|sceptical|oppressive',
-  'callous|jovial|receptive', 'complacent|remorseful|exuberant', 'desolate|jovial|dignified',
-  'destitute|indifferent|resilient', 'dismissive|melancholy|frugal', 'estranged|grotesque|solemn',
-  'forbidding|receptive|materialistic', 'ominous|communal|frugal',
-  'allegory|allusion|semantic field', 'cyclical structure|foil|pathos', 'juxtaposition|motif|foil',
-  'copper|cravat|half-a-crown', 'milliner|treadmill|Poor Law', 'poulterer|stave|cravat',
-  'avaricious|contrite|convivial', 'covetous|penitent|precarious',
-].map(line => line.split('|'));
+import { vocabularyAlternatives } from './carol-vocabulary-choices.mjs';
 
 export function shuffle(items) {
   const result = [...items];
@@ -29,8 +12,7 @@ export function shuffle(items) {
 export function wordChoices(entry, bank) {
   const key = word => word.trim().toLowerCase().replaceAll('’', "'");
   const answer = key(entry.word);
-  const groups = choiceGroups.filter(group => group.includes(answer));
-  const related = new Set(groups.flat());
+  const related = new Set(vocabularyAlternatives(answer).map(key));
   // A bank can contain many clues for one answer. Only display that answer once.
   const unique = new Map();
   for (const item of bank) {

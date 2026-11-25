@@ -1,64 +1,66 @@
-<dialog class="brumley" id="brumley-enquiry" aria-labelledby="brumley-title" data-phase="intro" data-mode="enquiry">
+{% set driveId = 'christmas-eve-dash' if showChristmasDash else 'brumley-enquiry' %}
+{% set drive = drivingGames[driveId] %}
+<dialog class="brumley" id="{{ driveId }}" data-driving-game="{{ driveId }}" data-setting="{{ drive | dump | escape }}" aria-labelledby="brumley-title" data-phase="intro" data-mode="enquiry">
   <header class="be-header">
-    <div><span class="be-eyebrow">Brumley · 1912</span><h2 id="brumley-title">The Brumley Enquiry</h2></div>
+    <div><span class="be-eyebrow">{{ drive.setting }}</span><h2 id="brumley-title">{{ drive.title }}</h2></div>
     <div class="be-tools">
       <button class="be-pause" type="button" disabled aria-label="Pause driving">Pause</button>
       <button class="be-sound" type="button" aria-pressed="false">Sound off</button>
       <button class="be-light" type="button" aria-label="Increase brightness">Light</button>
-      <form method="dialog"><button type="submit" class="be-close" aria-label="Close The Brumley Enquiry">×</button></form>
+      <form method="dialog"><button type="submit" class="be-close" aria-label="Close {{ drive.title }}">×</button></form>
     </div>
   </header>
   <div class="be-stage">
-    <canvas class="be-canvas" width="1200" height="800" tabindex="0" role="img" aria-label="A three-dimensional Brumley seen from behind an Edwardian touring car. Use the arrow keys or W A S D to drive. Space is the handbrake."></canvas>
+    <canvas class="be-canvas" width="1200" height="800" tabindex="0" role="img" aria-label="{{ drive.view }} Use the arrow keys or W A S D to drive. Space is the handbrake."></canvas>
     <div class="be-answer-layer" role="list" aria-label="Answer pickups along the road" hidden></div>
     <div class="be-vignette" aria-hidden="true"></div>
-    <div class="be-location" aria-hidden="true">The town is yours.</div>
-    <section class="be-intro be-panel" aria-label="Choose your enquiry">
-      <p class="be-eyebrow">A motorcar. A midnight town.</p>
-      <h3>Follow the<br><em>evidence.</em></h3>
-      <p class="be-intro-copy">Dodge the wrong words. Find the right answer.<br>Beat your rivals to build your case.</p>
-      <fieldset class="be-levels"><legend>Choose your enquiry</legend>
-        {% for level in revision.levels %}<label><input type="radio" name="brumley-level" value="{{ loop.index }}"{% if loop.first %} checked{% endif %}><span>{{ level.name }}</span></label>{% endfor %}
+    <div class="be-location" aria-hidden="true">{{ drive.welcome }}</div>
+    <section class="be-intro be-panel" aria-label="{{ drive.chooser }}">
+      <p class="be-eyebrow">{{ drive.intro }}</p>
+      <h3>{{ drive.lead }}<br><em>{{ drive.emphasis }}</em></h3>
+      <p class="be-intro-copy">{{ drive.brief }}</p>
+      <fieldset class="be-levels"><legend>{{ drive.chooser }}</legend>
+        {% for level in revision.levels %}<label><input type="radio" name="brumley-level" value="{{ loop.index }}"{% if loop.first %} checked{% endif %}><span>{{ level.name }}{% if showChristmasDash %}<small> {{ level.difficulty }}</small>{% endif %}</span></label>{% endfor %}
       </fieldset>
-      <fieldset class="be-paints"><legend>Coachwork</legend>
+      <fieldset class="be-paints"><legend>{{ drive.paint }}</legend>
         <label><input type="radio" name="brumley-paint" value="#5f1620" checked><span style="--paint:#832f35" aria-label="Burgundy"></span></label>
         <label><input type="radio" name="brumley-paint" value="#173f35"><span style="--paint:#315e49" aria-label="Racing green"></span></label>
         <label><input type="radio" name="brumley-paint" value="#19364a"><span style="--paint:#345c7a" aria-label="Midnight blue"></span></label>
         <label><input type="radio" name="brumley-paint" value="#b79b65"><span style="--paint:#cab27f" aria-label="Champagne"></span></label>
       </fieldset>
       <label class="be-auto"><input type="checkbox" class="be-auto-input"> Auto accelerate <small>Just steer and brake</small></label>
-      <button type="button" class="be-start be-primary">Take the wheel <span aria-hidden="true">→</span></button>
+      <button type="button" class="be-start be-primary">{{ drive.start }} <span aria-hidden="true">→</span></button>
       <p class="be-key-guide"><b>↑ / W</b> accelerate &nbsp; <b>↓ / S</b> brake<br><b>← → / A D</b> steer &nbsp; <b>Space</b> handbrake</p>
       <p class="be-load-error" role="alert" hidden></p>
     </section>
     <section class="be-panel be-paused" hidden>
-      <p class="be-eyebrow">Motorcar parked</p><h3>Take a<br><em>moment.</em></h3>
+      <p class="be-eyebrow">{{ drive.parked }}</p><h3>Take a<br><em>moment.</em></h3>
       <p>↑ / W accelerate · ↓ / S brake or reverse<br>← → / A D steer · Space handbrake<br>P pause · R return to the road</p>
       <button type="button" class="be-resume be-primary">Resume</button>
-      <button type="button" class="be-recover">Reset car</button>
-      <button type="button" class="be-menu">Change enquiry</button>
+      <button type="button" class="be-recover">Reset {{ drive.vehicle }}</button>
+      <button type="button" class="be-menu">{{ drive.menu }}</button>
     </section>
     <section class="be-panel be-finished" hidden>
-      <p class="be-eyebrow">Brumley · Case closed</p><h3>Evidence<br><em>collected.</em></h3>
+      <p class="be-eyebrow">{{ drive.finish }}</p><h3>{{ drive.round }}<br><em>complete.</em></h3>
       <p class="be-summary"></p>
-      <button type="button" class="be-review-toggle" aria-expanded="false">Read your case file</button>
+      <button type="button" class="be-review-toggle" aria-expanded="false">Read your {{ drive.review }}</button>
       <ol class="be-review" hidden></ol>
-      <button type="button" class="be-again be-primary">Start another enquiry</button>
+      <button type="button" class="be-again be-primary">{{ drive.again }}</button>
     </section>
-    <aside class="be-map" aria-label="Route through Brumley" hidden>
-      <canvas class="be-minimap" width="240" height="180" role="img" aria-label="Town route map. The gold arrow marks your car, pale dots mark other cars, and the evidence is shown in red."></canvas>
-      <span class="be-map-label">Brumley · North Midlands</span>
+    <aside class="be-map" aria-label="Route through {{ drive.town }}" hidden>
+      <canvas class="be-minimap" width="240" height="180" role="img" aria-label="The gold arrow marks your {{ drive.vehicle }}. Pale dots show rivals and coloured dots mark answers."></canvas>
+      <span class="be-map-label">{{ drive.map }}</span>
     </aside>
-    <div class="be-race" aria-label="Race score" hidden><span>You <b class="be-player-score">0</b></span><span class="be-race-green">Green <b class="be-rival-score">0</b></span><span class="be-race-blue">Blue <b class="be-rival-score">0</b></span><span class="be-mobile-speed"><b class="be-race-speed">0</b> mph</span></div>
-    <div class="be-lap" hidden><span>On the case</span><strong>00:00</strong><small>0.00 miles</small></div>
+    <div class="be-race" aria-label="Race score" hidden><span>You <b class="be-player-score">0</b></span><span class="be-race-green">{{ drive.rivals[0] }} <b class="be-rival-score">0</b></span><span class="be-race-blue">{{ drive.rivals[1] }} <b class="be-rival-score">0</b></span><span class="be-mobile-speed"><b class="be-race-speed">0</b> mph</span></div>
+    <div class="be-lap" hidden><span>{{ drive.lap }}</span><strong>00:00</strong><small>0.00 miles</small></div>
     <div class="be-speed" aria-label="Speed" hidden>
       <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="55"/><path d="M22 88A47 47 0 1 1 98 88"/><path class="be-needle" d="M60 60L60 18"/><circle class="be-pin" cx="60" cy="60" r="3"/></svg>
       <strong>0</strong><span>MPH</span>
     </div>
     <section class="be-evidence" aria-label="Current clue" hidden>
-      <div class="be-case-meta"><span class="be-case-label">The case file</span><span class="be-count">0 / 6 collected</span></div>
+      <div class="be-case-meta"><span class="be-case-label">{{ drive.label }}</span><span class="be-count">0 / 6 answered</span></div>
       <p class="be-sentence" aria-live="polite" aria-atomic="true"></p>
-      <div class="be-clue-footer"><span class="be-distance">Evidence ahead</span><button class="be-hint-toggle" type="button" aria-expanded="false" aria-controls="be-hint">Need a clue?</button></div>
+      <div class="be-clue-footer"><span class="be-distance">Answers ahead</span><button class="be-hint-toggle" type="button" aria-expanded="false" aria-controls="be-hint">Need a clue?</button></div>
       <p class="be-hint" id="be-hint" hidden></p>
     </section>
     <div class="be-touch" aria-label="Driving controls" role="group" hidden>
@@ -67,5 +69,5 @@
     </div>
     <p class="be-status" role="status" aria-live="polite"></p>
   </div>
-  <script type="application/json" class="be-data">{{ brumleyEnquiryBank | safe }}</script>
+  <script type="application/json" class="be-data">{% if showChristmasDash %}{{ carolArcadeBank | safe }}{% else %}{{ brumleyEnquiryBank | safe }}{% endif %}</script>
 </dialog>

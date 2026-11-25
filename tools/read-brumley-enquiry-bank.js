@@ -10,7 +10,7 @@ module.exports = function readBrumleyEnquiryBank(filename) {
       || !['location', 'sentence', 'answer', 'explanation'].every(key => typeof row[key] === 'string' && row[key].trim())
       || row.sentence.split('{gap}').length !== 2
       || !Array.isArray(row.choices) || row.choices.length !== 3
-      || row.choices.some(choice => typeof choice !== 'string' || !choice.trim())
+      || row.choices.some(choice => typeof choice !== 'string' || !choice.trim() || choice.trim().split(/\s+/).length>2)
       || new Set(row.choices.map(choice => choice.toLowerCase())).size !== 3
       || row.choices.filter(choice => choice === row.answer).length !== 1) {
       throw new Error(`${filename}: invalid enquiry clue at row ${index + 1}`);
