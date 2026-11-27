@@ -26,6 +26,7 @@
   };
   const resources = JSON.parse(document.documentElement.dataset.revisionConfig || 'null');
   const pages = new Map();
+  const banks = new Map();
   let shell, frame, status, errorBox, errorLink, heading;
   let active, request = 0, deadline;
 
@@ -110,7 +111,27 @@
     return pages.get(url.href);
   }
 
-  function playerDocument(source, game, launch) {
+  async function loadBanks(player, url) {
+    await Promise.all([...player.querySelectorAll('script[data-bank-src]')].map(async node => {
+      const bankUrl = new URL(node.dataset.bankSrc, url);
+      if (bankUrl.origin !== location.origin) throw new Error('Game bank must be on this site');
+      if (!banks.has(bankUrl.href)) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 15000);
+        const loaded = fetch(bankUrl.href, { signal: controller.signal }).then(response => {
+          if (!response.ok) throw new Error('Game bank returned ' + response.status);
+          return response.json();
+        }).then(data => JSON.stringify(data).replaceAll('<', '\\u003c'))
+          .catch(error => { banks.delete(bankUrl.href); throw error; })
+          .finally(() => clearTimeout(timer));
+        banks.set(bankUrl.href, loaded);
+      }
+      node.textContent = await banks.get(bankUrl.href);
+      node.removeAttribute('data-bank-src');
+    }));
+  }
+
+  async function playerDocument(source, game, launch) {
     const player = document.implementation.createHTMLDocument(launch.title);
     const root = player.documentElement;
     root.lang = 'en-GB';
@@ -145,20 +166,27 @@
       player.body.append(data.cloneNode(true));
     }
     const scriptName = launch.config.script || launch.id + '.js';
-    const engine = [...source.querySelectorAll('script[src]')].find(script =>
-      new URL(script.getAttribute('src'), launch.url).pathname === '/assets/js/' + scriptName);
+    const engine = [...source.querySelectorAll('script[data-game-src], script[src]')].find(script =>
+      new URL(script.dataset.gameSrc || script.getAttribute('src'), launch.url).pathname === '/assets/js/' + scriptName);
     if (!engine) throw new Error('Game script is missing');
     const bridge = player.createElement('script');
     bridge.src = '/assets/js/game-player.js?v=2';
     bridge.defer = true;
     const script = engine.cloneNode(true);
-    script.src = new URL(engine.getAttribute('src'), launch.url).href;
+    script.src = new URL(engine.dataset.gameSrc || engine.getAttribute('src'), launch.url).href;
+    if (engine.dataset.gameSrc) {
+      script.type = engine.dataset.gameType || 'text/javascript';
+      script.removeAttribute('data-game-src');
+      script.removeAttribute('data-game-type');
+    }
     script.defer = true;
     player.body.append(bridge, script);
+    await loadBanks(player, launch.url);
     return '<!doctype html>\n' + root.outerHTML;
   }
 
   function fail(error) {
+    request++;
     clearTimeout(deadline);
     if (active) pages.delete(active.url.href);
     frame?.remove();
@@ -190,7 +218,8 @@
       if (!game) throw new Error('Game is missing from its lesson');
       const title = game.querySelector('h2')?.textContent.trim() || game.getAttribute('aria-label') || launch.title;
       heading.textContent = title;
-      const content = playerDocument(source, game, launch);
+      const content = await playerDocument(source, game, launch);
+      if (current !== request || !shell.open) return;
       frame = document.createElement('iframe');
       frame.className = 'game-launcher-frame';
       frame.title = title;

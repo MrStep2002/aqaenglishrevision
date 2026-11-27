@@ -212,6 +212,9 @@
       "crossword",
       "wordsearch",
       "connecting-wall",
+      "analysis-gaps",
+      "word-formation",
+      "essay-jigsaw",
       "brumley-enquiry"
     ],
     "skin": "section",

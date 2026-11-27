@@ -1,6 +1,14 @@
 .quote-game.analysis-gaps.word-formation {
   width: min(60rem, calc(100% - 1.25rem));
-  height: fit-content;
+  height: min(38rem, calc(100dvh - 1.25rem));
+  overflow: hidden;
+}
+
+.word-formation-stage { margin-inline: -.35rem; }
+.word-formation .analysis-gaps-instructions { margin-top: 0; }
+
+@media (max-width: 45rem) {
+  .quote-game.analysis-gaps.word-formation { height: calc(100dvh - 1.25rem); }
 }
 
 @media (min-width: 35rem) {

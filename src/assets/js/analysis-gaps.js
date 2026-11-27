@@ -2,6 +2,7 @@
   const launch = document.querySelector('#play-analysis-gaps');
   const game = document.querySelector('.analysis-gaps');
   const levels = [...game.querySelectorAll('[data-level]')];
+  const play = game.querySelector('.analysis-gaps-play');
   const passage = game.querySelector('.analysis-gaps-passage');
   const bank = game.querySelector('.analysis-gaps-bank');
   const feedback = game.querySelector('.analysis-gaps-feedback');
@@ -86,7 +87,7 @@
       button(word, () => selectWord(word))
     );
     bank.replaceChildren(...choices);
-    game.scrollTop = 0;
+    play.scrollTop = 0;
     update();
     if (moveFocus) slots[0].focus({ preventScroll: true });
   }

@@ -1,4 +1,8 @@
+.quote-game.plot-game { overflow: hidden; }
+.plot-stage { margin-inline: -.35rem; }
+
 .plot-game header {
+  flex: none;
   text-align: center;
   padding-inline: 2.75rem;
 }

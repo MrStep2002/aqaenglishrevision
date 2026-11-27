@@ -2,6 +2,7 @@
   const launch = document.querySelector('#play-word-formation');
   const game = document.querySelector('.word-formation');
   const form = game.querySelector('.word-formation-form');
+  const stage = game.querySelector('.word-formation-stage');
   const levels = [...game.querySelectorAll('[data-level]')];
   const passage = game.querySelector('.analysis-gaps-passage');
   const feedback = game.querySelector('.analysis-gaps-feedback');
@@ -54,7 +55,7 @@
     passage.append(analysis.slice(end));
     check.hidden = false;
     next.hidden = true;
-    game.scrollTop = 0;
+    stage.scrollTop = 0;
     updateProgress();
     fields[0].input.focus({ preventScroll: true });
   }

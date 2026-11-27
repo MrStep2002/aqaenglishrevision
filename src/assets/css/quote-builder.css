@@ -60,7 +60,6 @@
   border-radius: .85rem;
   background: var(--card);
 }
-.builder-bank { align-content: start; }
 .quote-builder .builder-tile {
   max-width: 100%;
   padding: .45rem .8rem;

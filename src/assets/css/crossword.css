@@ -1,17 +1,20 @@
 .quote-game.crossword {
   width: min(58rem, calc(100% - 1.25rem));
-  height: fit-content;
+  height: min(39rem, calc(100dvh - 1.25rem));
   max-height: calc(100dvh - 1.25rem);
-  overflow: auto;
+  overflow: hidden;
 }
 
 .quote-game.crossword:focus { outline: none; }
+
+.crossword header { flex: none; padding-inline: 2.75rem; }
+.crossword-stage { margin-inline: -.35rem; margin-top: .55rem; }
 
 .crossword-board {
   display: grid;
   grid-template-columns: minmax(0, 28rem) minmax(16rem, 1fr);
   gap: 1.1rem 1.6rem;
-  align-items: start;
+  align-items: center;
 }
 
 .crossword-grid {
@@ -58,7 +61,6 @@
   line-height: 1;
 }
 
-.crossword-side h2 { margin: 0 0 .45rem; }
 .crossword-side h3 {
   margin: .7rem 0 .25rem;
   font-family: var(--mono, ui-monospace, monospace);
@@ -118,5 +120,6 @@
 
 @media (max-width: 46rem) {
   .crossword-board { grid-template-columns: 1fr; }
-  .crossword-grid { width: min(100%, 28rem); }
+  .quote-game.crossword { height: calc(100dvh - 1.25rem); }
+  .crossword-grid { width: min(100%, 28rem); margin-inline: auto; }
 }

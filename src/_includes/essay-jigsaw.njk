@@ -20,19 +20,21 @@
     </div>
   </header>
 
-  <div class="jigsaw-stage">
-    <h3 class="jigsaw-question" tabindex="-1"></h3>
-    <div class="jigsaw-workbench">
-      <div class="jigsaw-zone" role="group" aria-label="Your paragraph">
-        <ol class="jigsaw-answer" role="list" aria-label="Placed pieces"></ol>
-        <p class="jigsaw-placeholder">Select a piece below to start</p>
+  <div class="jigsaw-stage game-scroll-stage">
+    <div class="game-centred-content">
+      <h3 class="jigsaw-question" tabindex="-1"></h3>
+      <div class="jigsaw-workbench">
+        <div class="jigsaw-zone" role="group" aria-label="Your paragraph">
+          <ol class="jigsaw-answer" role="list" aria-label="Placed pieces"></ol>
+          <p class="jigsaw-placeholder">Select a piece below to start</p>
+        </div>
+        <ul class="jigsaw-bank" role="list" aria-label="Available pieces"></ul>
       </div>
-      <ul class="jigsaw-bank" role="list" aria-label="Available pieces"></ul>
-    </div>
 
-    <div class="jigsaw-solved" hidden>
-      <p class="jigsaw-model" tabindex="-1"></p>
-      <p class="jigsaw-explanation"></p>
+      <div class="jigsaw-solved" hidden>
+        <p class="jigsaw-model" tabindex="-1"></p>
+        <p class="jigsaw-explanation"></p>
+      </div>
     </div>
   </div>
 
@@ -56,6 +58,6 @@
       </button>
     </li>
   </template>
-  <script type="application/json" class="jigsaw-data">{{ bank | safe }}</script>
+  <script data-game-bank type="application/json" class="jigsaw-data">{{ bank | safe }}</script>
 </dialog>
 {% endmacro %}

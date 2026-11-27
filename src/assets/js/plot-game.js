@@ -2,6 +2,7 @@
   const dialog = document.querySelector('.plot-game[data-moments]');
   const launch = document.getElementById('play-plot-order');
   const list = dialog.querySelector('.plot-events');
+  const stage = dialog.querySelector('.plot-stage');
   const completed = dialog.querySelector('.plot-completed');
   const feedback = dialog.querySelector('.plot-feedback');
   const next = dialog.querySelector('.plot-new');
@@ -118,6 +119,7 @@
     completed.hidden = true;
     list.replaceChildren(...moments.map(makeCard));
     list.hidden = false;
+    stage.scrollTop = 0;
     feedback.textContent = 'Choose the earliest event.';
     list.querySelector('button')?.focus({ preventScroll: true });
   }

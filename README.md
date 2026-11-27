@@ -80,6 +80,11 @@ The optional `seoTitle` is the complete browser-tab and suggested search-result 
 
 Use an optional `description` for a short, accurate summary of that particular page. Google may use it beneath the search title or choose a different passage from the page. Give each published resource its own description and link to related lessons where they help readers.
 
+Descriptions and `seoTitle` belong to the search metadata; they do not change the
+visible lesson heading. Keep descriptions specific to what is actually available,
+including when a resource is still being developed. The production-output test
+checks every published HTML page for a non-empty, unique description.
+
 The building blocks used across the site:
 
 - `<section class="sec">` is a band of the page; add `sec-light` (grey) or `sec-dark` (navy) for coloured bands.
@@ -152,6 +157,29 @@ paragraph folder: `build-the-paragraph.csv` for the existing Carol bank and
 Run `node --test tools/*.test.mjs` and a production build after changing shared
 loaders or the registry. The tests include separate-bank isolation for five
 texts, partial releases, theme validation and three-act/five-stave plot parsing.
+
+### Loading games on demand
+
+The build still reads and validates the original CSV and JSON banks. Game
+templates mark their embedded data scripts with `data-game-bank`;
+`tools/defer-game-banks.js` extracts those into generated JSON files under
+`assets/game-banks/` in the selected build output. Identical banks share a file,
+and changed content gets a new filename so browser caches cannot serve an old
+bank after a release. Do not edit the generated files.
+
+Lesson pages keep lightweight dialog markup and inert `data-game-src` engine
+references. `game-launcher.js` fetches only the selected game's bank, restores it
+inside the isolated player, then starts that game's engine. It caches successful
+bank loads for the page visit; failed downloads can be retried using the existing
+loading/error controls. The quote, context and plot engines that already fetch
+their source banks continue doing so inside the player. Reading a lesson does not
+download its game banks or run its game engines.
+
+New bank scripts should use `type="application/json"` and `data-game-bank`;
+new engine references in the base template should follow the existing inert
+`application/x-revision-game` pattern. Use `data-game-type="module"` for module
+engines. The production-output and bank-loader tests check extraction, caching,
+retry behaviour and the size of the Essays and Compassion pages.
 
 ### Placing games anywhere on the site
 

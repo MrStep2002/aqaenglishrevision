@@ -4,6 +4,7 @@
 
   const bank = JSON.parse(game.querySelector('.quiz-bank').textContent);
   const grid = game.querySelector('.crossword-grid');
+  const stage = game.querySelector('.crossword-stage');
   const status = game.querySelector('.crossword-status');
   const acrossList = game.querySelector('[data-clues="across"]');
   const downList = game.querySelector('[data-clues="down"]');
@@ -40,6 +41,7 @@
   };
 
   function deal() {
+    stage.scrollTop = 0;
     let best = null;
     for (let attempt = 0; attempt < 40; attempt += 1) {
       const placed = pack(shuffle(pool));

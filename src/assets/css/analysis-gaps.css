@@ -5,6 +5,18 @@
   overflow-y: auto;
 }
 
+.quote-game.analysis-gaps:not(.word-formation) {
+  width: min(60rem, calc(100% - 1.25rem));
+  height: calc(100dvh - 1.25rem);
+  overflow: hidden;
+}
+
+@media (min-width: 45rem) {
+  .quote-game.analysis-gaps:not(.word-formation) {
+    height: min(38rem, calc(100dvh - 1.25rem));
+  }
+}
+
 .analysis-gaps [hidden] { display: none; }
 
 .analysis-gaps-levels,
@@ -39,6 +51,10 @@
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+.analysis-gaps-play {
+  margin-inline: -.35rem;
 }
 
 .analysis-gaps-board {
@@ -106,4 +122,48 @@
   .analysis-gaps-passage { font-size: 1.25em; }
   .analysis-gaps-bank { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .analysis-gaps-bank button { padding-inline: .35em; }
+}
+
+.analysis-gaps:not(.word-formation) .analysis-gaps-passage {
+  font-size: 1.55em;
+  line-height: 1.72;
+}
+
+.analysis-gaps:not(.word-formation) .analysis-gaps-bank {
+  font-size: 1.3em;
+}
+
+@media (max-width: 35rem) {
+  .analysis-gaps:not(.word-formation) .analysis-gaps-passage {
+    font-size: 1.35em;
+  }
+}
+
+@media (min-width: 45rem) {
+  .analysis-gaps:not(.word-formation) .analysis-gaps-passage {
+    padding-block: .875rem;
+    font-size: 1.7em;
+    line-height: 1.65;
+  }
+  .analysis-gaps:not(.word-formation) .analysis-gaps-bank {
+    display: grid;
+    /* Each choice spans two tracks so the three choices below can be centred. */
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    font-size: 1.4em;
+  }
+  .analysis-gaps:not(.word-formation) .analysis-gaps-bank button {
+    grid-column: span 2;
+    min-width: 0;
+    padding: .25em .45em;
+  }
+  .analysis-gaps:not(.word-formation) .analysis-gaps-bank button:nth-child(5) {
+    grid-column: 2 / span 2;
+  }
+}
+
+@media (min-width: 45rem) and (max-height: 37.5rem) {
+  .analysis-gaps:not(.word-formation) .analysis-gaps-passage {
+    font-size: 1.6em;
+    line-height: 1.6;
+  }
 }

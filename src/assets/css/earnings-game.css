@@ -1,13 +1,14 @@
 .quote-game.earnings-dialog {
   width: min(66rem, calc(100% - 2rem));
-  height: fit-content;
+  height: min(35rem, calc(100dvh - 2rem));
   padding-block-end: .75rem;
   max-height: calc(100dvh - 2rem);
-  overflow: auto;
+  overflow: hidden;
 }
 
 .quote-game .earnings-header {
   display: flex;
+  flex: none;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -45,6 +46,8 @@
   color: white;
   border-color: var(--world);
 }
+
+.earnings-stage { margin-inline: -.35rem; }
 
 .earnings-game {
   container-type: inline-size;
@@ -86,6 +89,16 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
   gap: 1rem;
+}
+
+.earnings-body:has(.earnings-portraits[hidden]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@container (min-width: 37rem) {
+  .earnings-body:has(.earnings-portraits[hidden]) .earnings-fields {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .earnings-portraits {
@@ -178,6 +191,10 @@
   margin: .85rem 0 0;
   color: var(--muted);
   font-size: .78em;
+}
+
+@media (max-width: 45rem) {
+  .quote-game.earnings-dialog { height: calc(100dvh - 2rem); }
 }
 
 @container (max-width: 46rem) {

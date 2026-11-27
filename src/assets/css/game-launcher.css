@@ -43,3 +43,21 @@ html.game-is-open { overflow: hidden; scrollbar-gutter: stable; }
 html.game-player, html.game-player body { height: 100%; margin: 0; overflow: hidden; background: transparent; }
 .game-player body > dialog { position: fixed; inset: 0; margin: auto; }
 .game-player body > button[hidden] { display: none !important; }
+
+/* Short rounds centre in the space below the header. Auto margins collapse when a round needs to scroll. */
+.game-scroll-stage {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-block-size: 0;
+  min-inline-size: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: .35rem;
+  scroll-padding-block: .35rem;
+  scrollbar-gutter: stable both-edges;
+}
+.game-scroll-stage > .game-centred-content {
+  flex: none;
+  margin-block: auto;
+}

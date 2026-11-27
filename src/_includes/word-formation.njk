@@ -9,14 +9,18 @@
       <span class="quote-holly" aria-hidden="true"><i></i></span>
     </div>
   </header>
-  <p class="analysis-gaps-instructions">Change each word in capitals so it fits the sentence. Type your answers, then check them.</p>
-  <form class="word-formation-form">
-    <p class="analysis-gaps-passage" aria-label="Analysis paragraph"></p>
-    <div class="analysis-gaps-actions">
-      <p class="analysis-gaps-feedback" role="status"></p>
-      <button type="submit" class="word-formation-check" disabled>Check answers</button>
-      <button type="button" class="word-formation-next" hidden>Next paragraph</button>
+  <div class="word-formation-stage game-scroll-stage">
+    <div class="game-centred-content">
+      <p class="analysis-gaps-instructions">Change each word in capitals so it fits the sentence. Type your answers, then check them.</p>
+      <form class="word-formation-form">
+        <p class="analysis-gaps-passage" aria-label="Analysis paragraph"></p>
+        <div class="analysis-gaps-actions">
+          <p class="analysis-gaps-feedback" role="status"></p>
+          <button type="submit" class="word-formation-check" disabled>Check answers</button>
+          <button type="button" class="word-formation-next" hidden>Next paragraph</button>
+        </div>
+      </form>
     </div>
-  </form>
+  </div>
 </dialog>
-<script id="word-formation-data" type="application/json">{{ wordFormationBank | safe }}</script>
+<script data-game-bank id="word-formation-data" type="application/json">{{ wordFormationBank | safe }}</script>

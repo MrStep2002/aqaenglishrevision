@@ -25,7 +25,9 @@ function fixture(t, games=['quote-recall','quote-builder']) {
 
 test('Inspector loads its enabled games from separate banks without ACC fallback',async()=>{
   const data=await loadTextBanks('an-inspector-calls');
-  assert.deepEqual(data.revision.enabledGames,['quote-recall','quote-builder','context-quiz','plot-order','plot-quiz','hangman','crossword','wordsearch','connecting-wall','brumley-enquiry']);
+  assert.deepEqual(data.revision.enabledGames,['quote-recall','quote-builder','context-quiz','plot-order','plot-quiz','hangman','crossword','wordsearch','connecting-wall','analysis-gaps','word-formation','essay-jigsaw','brumley-enquiry']);
+  const analysis = JSON.parse(data.analysisGapsBanks.essays);
+  assert.equal(analysis.length,782);
   assert.equal(JSON.parse(data.brumleyEnquiryBank).length,150);
   assert.equal(JSON.parse(data.connectingWallBank).length,48);
   assert.equal(JSON.parse(data.plotQuizBank).length,100);

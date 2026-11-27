@@ -4,11 +4,18 @@
 
 const revisionTexts = require('./src/_data/revisionTexts.json');
 const { paragraphBankForText, publicBankFiles, clearTextBankCache } = require('./tools/load-text-banks');
+const { deferGameBanks } = require('./tools/defer-game-banks');
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addWatchTarget('src/assets/data/');
   eleventyConfig.addWatchTarget('src/_data/revisionTexts.json');
   eleventyConfig.on('eleventy.before', clearTextBankCache);
+  let outputDirectory;
+  eleventyConfig.on('eleventy.before', ({ directories }) => { outputDirectory = directories.output; });
+  eleventyConfig.addTransform('deferGameBanks', function (html) {
+    return typeof this.outputPath === 'string' && this.outputPath.endsWith('.html')
+      ? deferGameBanks(html, outputDirectory) : html;
+  });
   eleventyConfig.addFilter('paragraphBank', paragraphBankForText);
   // Images, styles and scripts are copied across untouched.
   // Only our own files are published. The old pictures in src/assets/images/ (other people's, from

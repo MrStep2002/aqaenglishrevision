@@ -95,15 +95,8 @@
 }
 
 .jigsaw-stage {
-  flex: 1;
-  min-height: 0;
-  padding: .25rem .25rem .85rem;
-  overflow: auto;
   overflow-anchor: none;
-  overscroll-behavior: contain;
-  scroll-padding-block: .45rem;
   scrollbar-color: var(--jigsaw-edge) transparent;
-  scrollbar-gutter: stable both-edges;
 }
 
 .jigsaw-workbench { display: grid; gap: .8rem; }
