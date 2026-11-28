@@ -3,13 +3,16 @@
   'use strict';
   const data = JSON.parse(document.getElementById('reader-data').textContent);
   const root = document.documentElement;
+  const author = data.author || 'Dickens';
+  const textNoun = data.textNoun || 'novella';
+  const modernText = data.assessmentContext === 'modern-text';
   const segments = data.paragraphs.flatMap(p => p.segments);
   const segmentById = new Map(segments.map(s => [s.id, s]));
   const extractIds = Object.keys(data.extractNotes);
   const roles = { point: 'Point', evidence: 'Evidence', analysis: 'Analysis', context: 'Context' };
   const aos = { ao1: 'AO1', ao2: 'AO2', ao3: 'AO3' };
   const aoDescriptions = { ao1: 'Interpretation and relevant references', ao2: 'Language, form and structure', ao3: 'Relationships between text and context' };
-  const markScheme = { title: 'AQA: marks for the 19th-century novel response', url: 'https://store.aqa.org.uk/resources/english/AQA-87021-SMS.PDF#page=9' };
+  const markScheme = data.markScheme || { title: 'AQA: marks for the 19th-century novel response', url: 'https://store.aqa.org.uk/resources/english/AQA-87021-SMS.PDF#page=9' };
   const assessmentObjectives = { title: 'AQA: assessment objectives', url: 'https://www.aqa.org.uk/subjects/english/gcse/english-8702/specification/scheme-of-assessment' };
   const readingGuides = {
     structure: {
@@ -25,7 +28,7 @@
         paragraphs: [
           'A point gives the paragraph an idea to develop and helps answer the question. Paragraphs normally begin with one so readers know where the argument is going.',
           'They don’t have to. A writer might begin with a quotation, a contrast or a link to the previous paragraph, then make the point clear as the thought develops.',
-          'Look for a claim about Dickens’s presentation that the rest of the paragraph can explore.'
+          `Look for a claim about ${author}’s presentation that the rest of the paragraph can explore.`
         ]
       },
       evidence: {
@@ -38,8 +41,8 @@
       analysis: {
         title: 'Analysis: explain how the evidence works',
         paragraphs: [
-          'Analysis usually follows evidence. It explains how Dickens’s choices create an impression, develop an idea or affect our response.',
-          'Stay close to particular words, images or patterns, then connect what you notice to the question. Naming a technique is a useful start; explain what that choice helps Dickens communicate.',
+          `Analysis usually follows evidence. It explains how ${author}’s choices create an impression, develop an idea or affect our response.`,
+          `Stay close to particular words, images or patterns, then connect what you notice to the question. Naming a technique is a useful start; explain what that choice helps ${author} communicate.`,
           'Evidence and analysis can also be woven into the same sentence. These colours show the main job a passage is doing.'
         ]
       },
@@ -47,7 +50,7 @@
         title: 'Context: a smaller strand with a purpose',
         paragraphs: [
           'There is less separate context commentary in these essays because AO3 carries 6 of the 30 marks in this question, compared with 12 each for AO1 and AO2.',
-          'Context still matters. A brief connection to an idea such as Christian charity or social responsibility can sharpen a reading when it grows out of the text.',
+          modernText ? 'Context still matters. A brief connection to class, gender or collective responsibility can sharpen a reading when it grows out of the text.' : 'Context still matters. A brief connection to an idea such as Christian charity or social responsibility can sharpen a reading when it grows out of the text.',
           'Use the weighting to guide emphasis. Context can be woven into analysis, so the amount of purple is not a word-count target.'
         ],
         source: markScheme
@@ -58,7 +61,7 @@
         title: 'Three strands of a response',
         paragraphs: [
           'AO1 concerns your interpretation and supporting references. AO2 explores how the writer creates meanings. AO3 connects the text with relevant contexts and perspectives.',
-          'For this 19th-century novel question, AO1 and AO2 carry 12 marks each; AO3 carries 6. That gives more emphasis to argument and analysis, with relevant context woven through.',
+          `For this ${modernText ? "modern-text" : "19th-century novel"} question, AO1 and AO2 carry 12 marks each; AO3 carries 6. That gives more emphasis to argument and analysis, with relevant context woven through.`,
           'A passage can contribute to several AOs. The background shows its main emphasis; an underline shows another contribution. The colours help you notice the balance.'
         ],
         source: markScheme
@@ -66,23 +69,23 @@
       ao1: {
         title: 'AO1: make and support your argument',
         paragraphs: [
-          'Develop your own answer to the question and support it with well-chosen quotations or precise references to the novella.',
+          `Develop your own answer to the question and support it with well-chosen quotations or precise references to the ${textNoun}.`,
           'Follow the argument as it develops across the essay. Points, evidence and explanations all help build the interpretation; quoting a line is only part of the work.'
         ],
         source: assessmentObjectives
       },
       ao2: {
-        title: 'AO2: explore Dickens’s choices',
+        title: `AO2: explore ${author}’s choices`,
         paragraphs: [
           'Explain how language, form and structure create meanings and effects. Analysis normally follows the evidence so the reader can see how your interpretation grows from the words.',
-          'Here, “structure” includes Dickens’s arrangement of the novella: for example, the contrast between Scrooge’s opening portrait and his behaviour at the end. Look beyond individual techniques to patterns and contrasts.'
+          modernText ? 'Here, structure includes Priestley’s arrangement of the drama: entrances, revelations, contrasts between characters and the final telephone call. Look beyond individual words to patterns and the audience’s changing understanding.' : 'Here, “structure” includes Dickens’s arrangement of the novella: for example, the contrast between Scrooge’s opening portrait and his behaviour at the end. Look beyond individual techniques to patterns and contrasts.'
         ],
         source: assessmentObjectives
       },
       ao3: {
         title: 'AO3: connect the text with its contexts',
         paragraphs: [
-          'Explore how the novella’s ideas relate to relevant beliefs, values and circumstances. A connection to attitudes towards poverty, charity or family should help explain a particular reading.',
+          `Explore how the ${textNoun}’s ideas relate to relevant beliefs, values and circumstances. A connection to attitudes towards poverty, charity or family should help explain a particular reading.`,
           'AO3 carries 6 of the 30 marks for this question. You’ll therefore see less separate context commentary than argument and analysis. A short, well-connected observation can do valuable work.',
           'Context can sit within an analytical sentence, so some passages contribute to AO3 alongside another AO.'
         ],

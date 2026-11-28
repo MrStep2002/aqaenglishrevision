@@ -25,9 +25,10 @@ function fixture(t, games=['quote-recall','quote-builder']) {
 
 test('Inspector loads its enabled games from separate banks without ACC fallback',async()=>{
   const data=await loadTextBanks('an-inspector-calls');
-  assert.deepEqual(data.revision.enabledGames,['quote-recall','quote-builder','context-quiz','plot-order','plot-quiz','hangman','crossword','wordsearch','connecting-wall','analysis-gaps','word-formation','essay-jigsaw','brumley-enquiry']);
+  assert.deepEqual(data.revision.enabledGames,['quote-recall','quote-builder','context-quiz','plot-order','plot-quiz','hangman','crossword','wordsearch','connecting-wall','analysis-gaps','word-formation','essay-jigsaw','brumley-enquiry','earnings-game','word-in-context','theme-revision']);
   const analysis = JSON.parse(data.analysisGapsBanks.essays);
-  assert.equal(analysis.length,782);
+  assert.equal(analysis.length,631);
+  assert.equal(JSON.parse(data.serveYourSentenceBank).length,300);
   assert.equal(JSON.parse(data.brumleyEnquiryBank).length,150);
   assert.equal(JSON.parse(data.connectingWallBank).length,48);
   assert.equal(JSON.parse(data.plotQuizBank).length,100);
@@ -35,7 +36,7 @@ test('Inspector loads its enabled games from separate banks without ACC fallback
   assert(JSON.parse(data.hangmanBank).length>0);
   assert(JSON.parse(data.crosswordBank).words.length>0);
   assert(JSON.parse(data.wordsearchBank).length>=8);
-  assert.deepEqual(data.themeRevisionBanks,{});
+  assert.deepEqual(Object.keys(data.themeRevisionBanks),Object.keys(data.revision.themes));
   assert(!JSON.stringify(data).includes('christmas-carol'));
   assert(!JSON.stringify(data).includes('/pictures/acc/'));
 });
@@ -46,11 +47,14 @@ test('every enabled Inspector game has an active hub link and a source-page laun
   const links=[...hub.matchAll(/<a class="card game-image-card" href="\/an-inspector-calls\/([^"#]+)#play-([a-z-]+)"/g)];
   assert.deepEqual(new Set(links.map(link=>link[2])),new Set(config.enabledGames));
   for(const [,page,id] of links){
-    assert.equal(page,config.gamePages[id]);
+    if(id==='theme-revision')assert(Object.hasOwn(config.themes,page));
+    else assert.equal(page,config.gamePages[id]);
     const html=fs.readFileSync(path.join(root,'src/an-inspector-calls',page+'.html'),'utf8');
     assert.equal([...html.matchAll(new RegExp(`id="play-${id}"`,'g'))].length,1,id);
   }
-  assert(hub.includes('game-image-card--pending'),'Unfinished activities retain their preview cards.');
+  for(const theme of Object.keys(config.themes)){
+    assert(hub.includes(`/an-inspector-calls/${theme}#play-theme-revision`),theme);
+  }
 });
 
 test('shared game templates use the configured author and mascot for each text',async()=>{

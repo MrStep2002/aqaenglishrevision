@@ -35,7 +35,7 @@ document.querySelectorAll('.quote-game[data-quotes], .quote-game[data-questions]
     return result;
   }
 
-  const normalise = word => word.trim().toLowerCase().replaceAll('’', "'").replaceAll('-', '').replace(/[.!?]+$/u, '');
+  const normalise = word => word.trim().toLowerCase().replaceAll('’', "'").replaceAll('-', '').replace(/[.!?]+$/u, '').replace(/^enquiry$/u, 'inquiry');
 
   function readQuotes(csv) {
     // Each quote occupies one line. CSV double quotes inside fields are escaped as "".

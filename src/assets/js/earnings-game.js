@@ -59,8 +59,8 @@
         continue;
       }
       const target = BigInt(result.dataset.target) * 100n * period * 30n;
-      const numerator = applyTax ? target * 6n : target;
-      const denominator = (applyTax ? availablePay * 5n : availablePay) * 365n;
+      const numerator = applyTax ? target * 5n : target;
+      const denominator = (applyTax ? availablePay * 4n : availablePay) * 365n;
       const years = numerator / denominator;
       result.textContent = years === 0n ? "Less than 1 year" :
         numbers.format(years) + (years === 1n ? " year" : " years");

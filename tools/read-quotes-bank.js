@@ -2,7 +2,7 @@ const { readFileSync } = require('node:fs');
 const readCsv = require('./read-csv');
 const readThemeTags = require('./read-theme-tags');
 const { makeTiles } = require('./banks/quoteBuilderBank');
-const normalise = value => value.trim().toLowerCase().replaceAll('’', "'");
+const normalise = value => value.trim().toLowerCase().replaceAll('’', "'").replace(/^enquiry$/u, 'inquiry');
 function readQuotes(filename, settings) {
   const [columns, ...rows] = readCsv(readFileSync(filename, 'utf8'));
   if (columns.slice(0,5).join(',') !== 'quote,blanks,themes,characters,pool') throw new Error(`${filename}: invalid quotation header`);

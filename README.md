@@ -228,6 +228,8 @@ The Games page is local to A Christmas Carol at `/a-christmas-carol/games`, with
 
 ### Quotation bank
 
+An Inspector Calls uses its own [shared quotation bank](src/assets/data/an-inspector-calls/quotes.csv), with all 145 original quote IDs retained. Its cumulative pools contain 42 Core quotes, 119 Core + More quotes and 145 in the full bank. There are 277 recall variants, and every quotation has two to four distinct ordering chunks. Keep omissions marked with spaced ellipses, retain names and repeated expressions within unambiguous chunks, and record edition-specific wording in `source_note`. Enquiry and inquiry are accepted typed spelling variants; they must not be offered as opposing answer choices.
+
 Quote Recall and Quote Builder share `src/assets/data/christmas-carol-quotes.csv`, containing one entry for each of the 63 Key Quotes master IDs. The first columns remain `quote,blanks,themes,characters,pool,tile_breaks`. Metadata columns record `quote_id`, `stave`, `voice`, `source_url` and any `source_note` needed to explain the game copy's verified wording. The original master is retained unchanged. Each blank is a correct word and three alternatives separated by pipes; separate different gaps with semicolons. An answer must occur once in its quotation. All 63 entries also provide an ordering puzzle.
 
 The pool numbers 10, 25 and 50 are cumulative tier names rather than enforced row counts. The current pools contain 12, 30 and 63 quotations; the existing button labels are retained. Tiers are preserved for matching entries from the earlier game bank. New entries use their master essentiality levels. The mixed Theme Revision player reads this same expanded quotation bank.
@@ -245,6 +247,8 @@ Separate multiple tags with semicolons in `themes`, `staves` and `characters`. T
 The Plot page offers the full bank. The six theme pages use matching theme tags. Correct answers advance after three quarters of a second. Wrong answers show the explanation and wait for Next question. The game refills its shuffled question deck when it reaches the end. To add it to another page, use a launch button with `id="play-plot-quiz"`, `class="quote-launch"`, `type="button"`, `aria-haspopup="dialog"` and `aria-controls="plot-quiz"`.
 
 ### Serve Your Sentence
+
+An Inspector Calls uses its separate `src/assets/data/an-inspector-calls/serve-your-sentence.csv`: 300 newly authored, self-contained analytical sentences, with 100 at each level. Easy sentences have 14–18 words and one gap; Medium sentences have 19–25 words and two gaps; Hard sentences have 26–34 words and two gaps. Each level includes all seven main characters, themes, staging and perspective or context. Harder sentences develop qualifications and relationships rather than relying on longer vocabulary. The bank supplies 500 word decisions with authored alternatives and definitions, independently of the vocabulary, paragraph and quotation banks. First gaps fall 40–65% of the way through each sentence by word position, averaging about halfway through at each level; second gaps fall in the final quarter, with at least three complete words between gaps. No first gap falls within the first five words. The Games hub launches it through the Essays page’s existing deep-link pattern.
 
 Edit `src/assets/data/christmas-carol-serve-your-sentence.csv`. This game has its own bank: 80 short Level 1 essay sentences, 80 Level 2 examples and 24 Level 3 examples. Level 1 has one gap per sentence; Levels 2 and 3 have two, answered from left to right with one set of four choices visible at a time. All 100 previous upper-level examples retain their wording, alongside four new connective models. The 23 former Level 1 examples are preserved at Level 2. The original `christmas-carol-vocabulary.csv` remains the vocabulary source for Theme Revision.
 
@@ -347,11 +351,17 @@ A Christmas Carol Wordsearch mixes Level 1 and Level 2 entries from `src/assets/
 
 Edit [the Word Formation bank](src/assets/data/christmas-carol-word-formation.csv) independently of Analysis Gaps and the master paragraph files in `assets-folder-bank/`. The bank contains all 678 shared model paragraphs: 238 at `Foundation`, 249 at `Intermediate` and 191 at `Advanced`, including its original exercises and the older Analysis Gaps, Essay Jigsaw and scene-analysis models. Eleventy validates and embeds this CSV when building the site.
 
+An Inspector Calls uses its separate [Corrections bank](src/assets/data/an-inspector-calls/corrections.csv): 284 quotation-analysis exercises, with 123 at `Foundation`, 117 at `Intermediate` and 44 at `Advanced`. Each paragraph introduces the quotation and its scene before the analysis. Keep quotations outside the four word-formation gaps. Changes feed both Corrections and Theme Revision; Analysis Gaps, Essay Jigsaw and the quotation bank remain separate.
+
 Each row uses `level,paragraph,stem1,stem2,stem3,stem4,alternatives1,alternatives2,alternatives3,alternatives4,themes`. Mark four complete answers within `paragraph` using `[[double brackets]]`, keeping the model paragraph's correct wording. Enter the corresponding prompt words in `stem1` to `stem4`, in the order the marked answers appear. Each prompt must differ from its answer. For example, `his [[kindness]]` can use the stem `kind`. Leave alternative cells blank unless another form also fits that gap; separate multiple accepted single-word forms with semicolons. Answers ignore case, surrounding spaces and straight/curly apostrophe differences. The completed paragraph always displays the model's original wording.
 
 Keep exercises at all three levels and save as UTF-8 CSV. The loader reports invalid levels, missing prompts or markers, partial-word gaps and malformed alternatives with their CSV row numbers. Analysis Gaps now has five columns (`level,paragraph,extra1,extra2,themes`); its former `formation` column has moved into this game's own bank.
 
 The `themes` column contains one or more of `Change`, `Christmas`, `Compassion`, `Family`, `Greed` and `Social Injustice`, separated by semicolons. The loader also accepts lowercase theme slugs and exports normalised slugs for filtering. It names the row for blank, unknown or repeated tags. Older Word Formation banks without the themes column remain supported.
+
+An Inspector Calls uses its separate [Analysis Gaps bank](src/assets/data/an-inspector-calls/analysis-gaps.csv): 631 exercises, with 242 at `Foundation`, 232 at `Intermediate` and 157 at `Advanced`. It contains 347 theme, character and act paragraphs plus the 284 retained quotation analyses. Quotation exercises introduce their speaker, situation and quotation before the five gaps; keep the quotation intact and supply two distinct distractors absent from the completed paragraph. The game uses its own answer markers and word bank independently of Corrections.
+
+The shared How Much Work? calculator is enabled on the Inspector Class page and Games hub. Serve Your Sentence is enabled with its own 300-sentence bank. Theme Revision remains disabled until its banks are ready.
 
 ### Paragraph games
 

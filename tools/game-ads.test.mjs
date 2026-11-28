@@ -17,16 +17,17 @@ test('fixed adverts stay fixed and random slots exclude pinned games without rep
 });
 
 test('every other game can appear in an unpinned random slot', () => {
-  const ids = chooseGameAds(['theme-revision', ...Array(17).fill('random')]).map(game => game.id);
+  const ids = chooseGameAds(['theme-revision', ...Array(gameAds.length - 1).fill('random')]).map(game => game.id);
   assert.deepEqual(new Set(ids), new Set(gameAds.map(game => game.id)));
 });
 
 test('theme games retain the current theme and other games use their source lesson', () => {
   for (const game of gameAds) {
     assert.equal(gameAdUrl(game, '/a-christmas-carol/family'),
-      `/a-christmas-carol/${game.theme ? 'family' : game.page}#play-${game.id}`);
-    const portrait = new URL(`../src/assets/pictures/acc/game-${game.image}.jpg`, import.meta.url);
-    const landscape = new URL(`../src/assets/pictures/acc/game-${game.image}-landscape.jpg`, import.meta.url);
+      `/a-christmas-carol/${game.theme ? 'family' : game.page}${game.pageLink ? '' : '#play-' + game.id}`);
+    const directory = game.texts?.[0] === 'an-inspector-calls' ? 'aic' : 'acc';
+    const portrait = new URL(`../src/assets/pictures/${directory}/game-${game.image}.jpg`, import.meta.url);
+    const landscape = new URL(`../src/assets/pictures/${directory}/game-${game.image}-landscape.jpg`, import.meta.url);
     assert.ok(existsSync(portrait), `Missing portrait: ${game.id}`);
     assert.ok(existsSync(landscape), `Missing landscape: ${game.id}`);
   }
@@ -72,5 +73,60 @@ test('Characters, Plot and Context have their requested first game and numbered 
     assert.deepEqual(slots.map(slot => slot[1]), Array.from({ length: count }, (_, i) => 'game-slot-' + String(i + 1).padStart(2, '0')));
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
     assert.equal(new Set(ids).size, ids.length, slug + ': duplicate IDs');
+  }
+});
+
+
+test('essay adverts rotate in both texts and link directly to their own essays page', () => {
+  const registry = JSON.parse(readFileSync(new URL('../src/_data/revisionTexts.json', import.meta.url), 'utf8'));
+  const essay = gameAds.find(advert => advert.id === 'essays');
+  for (const text of ['a-christmas-carol', 'an-inspector-calls']) {
+    const resources = {...registry[text], basePath: '/' + text};
+    const available = gameAds.filter(advert => advert.pageLink || (advert.id !== 'theme-revision' && resources.enabledGames.includes(advert.id)));
+    const slots = ['quote-recall', ...Array(available.length - 1).fill('random')];
+    const choices = chooseGameAds(slots, () => 0.5, resources.enabledGames, text);
+    assert.equal(choices[0].id, 'quote-recall');
+    assert.equal(choices.filter(advert => advert.id === 'essays').length, 1);
+    assert.equal(new Set(choices.map(advert => advert.id)).size, choices.length);
+    assert(choices.every(advert => advert.pageLink || resources.enabledGames.includes(advert.id)));
+    for (const isTheme of [true, false]) {
+      assert.equal(gameAdUrl(essay, '/' + text + '/context', resources, isTheme), '/' + text + '/essays');
+    }
+    for (const suffix of ['', '-landscape']) {
+      assert(existsSync(new URL('../src' + resources.pictureDirectory + '/game-essays' + suffix + '.jpg', import.meta.url)));
+    }
+  }
+  assert.deepEqual(chooseGameAds(['random'], () => 0, [], 'macbeth'), [undefined]);
+});
+
+test('Inspector pages have the requested opening game and random numbered slots through the article', () => {
+  const firstGames = {characters: 'quote-recall', plot: 'plot-quiz', context: 'context-quiz',
+    age: 'theme-revision', 'capitalism-vs-socialism': 'theme-revision', class: 'theme-revision',
+    gender: 'theme-revision', responsibility: 'theme-revision', 'dramatic-techniques': 'theme-revision',
+    'key-quotes': 'random', 'revision-essay-titles': 'random'};
+  for (const [slug, first] of Object.entries(firstGames)) {
+    const html = readFileSync(new URL('../src/an-inspector-calls/' + slug + '.html', import.meta.url), 'utf8');
+    const slots = [...html.matchAll(/<aside class="margin-card game-ad-slot" id="([^"]+)" data-game-slot="([^"]+)"[\s\S]*?<\/aside>/g)];
+    assert(slots.length >= (slug === 'revision-essay-titles' ? 2 : 3), slug);
+    assert.equal(slots[0][2], first, slug);
+    assert(slots.slice(1).every(slot => slot[2] === 'random'), slug);
+    assert.deepEqual(slots.map(slot => slot[1]), slots.map((_, i) => 'game-slot-' + String(i + 1).padStart(2, '0')));
+    const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(new Set(ids).size, ids.length, slug + ' duplicate ID');
+    const essay = slots.find(slot => slot[0].includes('href="/an-inspector-calls/essays"'));
+    assert(essay, slug + ' essay fallback');
+    assert(!essay[0].includes('aria-haspopup'), slug);
+    for (const slot of slots) {
+      for (const [, image] of slot[0].matchAll(/(?:src|srcset)="(\/assets\/pictures\/aic\/[^\"]+)"/g)) {
+        assert(existsSync(new URL('../src' + image, import.meta.url)), image);
+      }
+    }
+    if (first !== 'random') assert.equal([...html.matchAll(new RegExp(`id="play-${first}"`, 'g'))].length, 1, slug);
+    if (first === 'theme-revision') {
+      assert(slots[0][0].includes('game-theme-' + slug + '.jpg'), slug);
+      for (const game of ['plot-quiz', 'analysis-gaps']) {
+        assert.equal([...html.matchAll(new RegExp(`id="play-${game}"`, 'g'))].length, 1, slug);
+      }
+    }
   }
 });

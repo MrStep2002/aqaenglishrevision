@@ -8,6 +8,11 @@
   font-size: var(--size);
 }
 .quote-game.theme-revision[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+[data-revision-skin="section"] .quote-game.theme-revision {
+  border: 4px double var(--world);
+  border-radius: .75rem;
+  background: var(--bg);
+}
 .theme-revision .ghost-game-title h2 { font-size: clamp(1.35rem, 2.8vw, 2rem); }
 .theme-revision [hidden] { display: none !important; }
 .theme-score { font: 600 .95rem / 1.2 var(--mono); font-variant-numeric: tabular-nums; }
@@ -97,6 +102,7 @@
 }
 @media (max-width: 36rem) {
   .quote-game.theme-revision { height: calc(100dvh - .75rem); }
+  .theme-revision .ghost-game-title { padding-inline: 3rem; }
   .theme-footer { grid-template-columns: minmax(0, 1fr); }
   .theme-choices { grid-template-columns: 1fr; }
   .theme-revision .theme-question { font-size: 1.08em; }

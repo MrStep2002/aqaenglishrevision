@@ -26,21 +26,23 @@
       top: node.dataset.topQuote === 'true',
       characters: node.dataset.characters.split(' '),
       text: normalise(node.textContent),
-      note: node.dataset.kind === 'note'
+      note: node.dataset.kind === 'note',
+      linked: node.dataset.kind === 'linked'
     };
   });
 
   function update() {
     var terms = normalise(search.value).split(' ').filter(Boolean);
-    var quotes = 0, notes = 0;
+    var quotes = 0, notes = 0, linked = 0;
     entries.forEach(function (entry) {
-      var themeMatches = !theme.value || (theme.value === 'top-quotes' ? entry.top : entry.themes.includes(theme.value));
+      var themeMatches = !theme.value || (theme.value === 'top-quotes' ? entry.top
+        : theme.value === 'quotes-that-link' ? entry.linked : entry.themes.includes(theme.value));
       var visible = themeMatches
         && (!character.value || entry.characters.includes(character.value))
         && terms.every(function (term) { return entry.text.includes(term); });
       entry.node.hidden = !visible;
       if (visible) {
-        if (entry.note) notes++; else quotes++;
+        if (entry.linked) linked++; else if (entry.note) notes++; else quotes++;
       }
     });
     groups.forEach(function (group) {
@@ -60,8 +62,10 @@
     var parts = [];
     if (quotes) parts.push(quotes + (quotes === 1 ? ' quote' : ' quotes'));
     if (notes) parts.push(notes + (notes === 1 ? ' character note' : ' character notes'));
-    status.textContent = parts.length ? 'Showing ' + parts.join(' and ') + '.' : 'No matching entries.';
-    empty.hidden = quotes + notes > 0;
+    if (linked) parts.push(linked + (linked === 1 ? ' linked quote set' : ' linked quote sets'));
+    var summary = parts.length > 2 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts.join(' and ');
+    status.textContent = parts.length ? 'Showing ' + summary + '.' : 'No matching entries.';
+    empty.hidden = quotes + notes + linked > 0;
   }
 
   form.addEventListener('submit', function (event) { event.preventDefault(); });

@@ -15,6 +15,7 @@
 .content .quote-meta { margin-bottom: .45em; color: var(--muted); font-size: .85em; }
 .content .quote-entry blockquote { margin: .4em 0 .8em; font-size: 1.1em; }
 .content .quote-entry blockquote p { margin: 0; }
+.content .quote-entry[data-kind="linked"] blockquote p + p { margin-top: .6em; }
 .content .quote-entry .quote-note-title { margin: .4em 0 .8em; font-size: 1.1em; }
 .content .quote-context { color: var(--ink2); font-size: .95em; }
 .content .quote-tags { display: flex; flex-wrap: wrap; gap: .3em .5em; padding: 0; margin: 0 0 .8em; list-style: none; font-size: .8em; }
