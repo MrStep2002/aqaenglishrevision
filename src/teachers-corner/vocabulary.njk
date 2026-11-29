@@ -1,0 +1,13 @@
+---
+title: Vocabulary handouts
+description: "Build a two-sided An Inspector Calls vocabulary handout with word meanings, practice activities and a matching answer key."
+permalink: /teachers-corner/vocabulary.html
+layout: base.njk
+wideContent: true
+staffBuilder: vocabulary
+---
+<section class="banner"><div class="wrap"><h1 id="title">{{ title }}</h1></div></section>
+<div id="view"><p class="note">Loading the vocabulary builder…</p></div>
+<noscript>Enable JavaScript to build a vocabulary handout.</noscript>
+<script type="application/json" data-game-bank id="vocab-bank">{{ vocabularyBank | safe }}</script>
+<script type="module" src="/assets/js/staff-vocabulary.mjs"></script>

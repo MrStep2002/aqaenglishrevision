@@ -1,0 +1,13 @@
+---
+title: Team Crossword
+description: "Play an An Inspector Calls crossword on the classroom board. Teams choose clues, reveal letters and score for the squares they solve."
+permalink: /teachers-corner/crossword.html
+layout: base.njk
+wideContent: true
+staffBuilder: crossword
+---
+<section class="banner"><div class="wrap"><h1 id="title">Team Crossword</h1></div></section>
+<div id="view"><p class="note">Loading crossword setup…</p></div>
+<noscript>Enable JavaScript to play Team Crossword.</noscript>
+<script type="application/json" data-game-bank id="team-crossword-bank">{{ clues | dump | safe }}</script>
+<script type="module" src="/assets/js/staff-board.mjs?v=5"></script>

@@ -1,0 +1,130 @@
+.q1-game {
+  scroll-margin-top: calc(var(--header-h, 4rem) + .75rem);
+  margin: 1.15em 0;
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 4px 14px rgb(29 63 53 / 9%);
+  font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  font-size: max(1.125rem, var(--size));
+  overflow-wrap: anywhere;
+}
+[data-font] .q1-game { font-family: var(--body); }
+.q1-game [hidden] { display: none; }
+.q1-game .q1-game-bar, .q1-game .q1-step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4em 1em;
+}
+.q1-game .q1-game-bar {
+  padding: .65em 1em;
+  border-radius: .95rem .95rem 0 0;
+  color: white;
+  background: var(--world);
+}
+.q1-game .q1-game-bar h2, .q1-game .q1-source h3 {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1.25em;
+  font-weight: 750;
+  line-height: 1.22;
+}
+.q1-game .q1-counter { font-size: .87em; }
+.q1-panels { display: grid; }
+.q1-source, .q1-play { min-width: 0; padding: .9em 1em; }
+.q1-source {
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+  border-bottom: 1px solid var(--rule);
+}
+.q1-game .q1-source h3 { margin-bottom: .4em; color: var(--accent); }
+.q1-game .q1-source p { margin: 0; line-height: max(1.55, var(--lh)); white-space: pre-line; }
+.q1-game .q1-step { margin-bottom: .45em; font-size: .88em; color: var(--accent); font-weight: 700; }
+.q1-track { display: inline-flex; gap: .22em; }
+.q1-track i { width: .85em; height: .3em; border-radius: 1em; background: var(--rule); }
+.q1-track .filled { background: var(--accent); }
+.q1-game fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.q1-game legend { padding: 0; font-size: 1.08em; font-weight: 700; line-height: 1.35; }
+.q1-options { display: grid; gap: .35em; margin: .6em 0; }
+.q1-options label {
+  display: flex;
+  position: relative;
+  align-items: center;
+  gap: .65em;
+  min-height: 44px;
+  padding: .38em .65em;
+  border: 1px solid color-mix(in srgb, var(--ink) 36%, var(--card));
+  border-radius: .55em;
+  background: var(--card);
+  cursor: pointer;
+  line-height: 1.35;
+}
+.q1-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.q1-letter {
+  display: grid;
+  place-items: center;
+  flex: 0 0 1.65em;
+  height: 1.65em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: .85em;
+  color: var(--accent);
+}
+.q1-options label:has(:checked), .q1-options label.q1-right {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 9%, var(--card));
+}
+.q1-options label:has(:checked) .q1-letter {
+  background: var(--world);
+  color: white;
+  outline: 1px solid currentColor;
+}
+.q1-options label:has(:disabled) { cursor: default; }
+.q1-game :focus-visible, .q1-options label:has(:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.q1-game :is([data-prompt], [data-title]) { scroll-margin-top: calc(var(--header-h, 4rem) + 1rem); }
+.q1-game .q1-action {
+  min-height: 44px;
+  padding: .38em .9em;
+  border: 1px solid transparent;
+  border-radius: .55em;
+  color: white;
+  background: var(--world);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.q1-game .q1-action:hover { background: var(--deep); }
+.q1-feedback:not(:empty) { margin: .55em 0; line-height: 1.45; }
+.q1-result { display: block; margin-top: .4em; color: var(--accent); }
+.q1-game .q1-message, .q1-game noscript p { padding: .6em 1em; margin: 0; }
+/* The whole extract stays above the answers, including on wide screens. */
+.q1-game .q1-levels { margin: .65em 1em; }
+.q1-levels legend { margin-bottom: .32em; }
+.q1-level-choices { display: flex; flex-wrap: wrap; gap: .35em; }
+.q1-level-choices label {
+  display: inline-flex;
+  gap: .4em;
+  align-items: center;
+  min-height: 44px;
+  border: 1px solid var(--accent);
+  border-radius: .5em;
+  padding: .25em .65em;
+  cursor: pointer;
+}
+.q1-level-choices input { margin: 0; accent-color: var(--world); }
+.q1-level-choices label:has(:checked) { font-weight: 700; color: white; background: var(--world); }
+.q1-level-choices label:has(:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
+.q1-game .q1-levels p { margin: .3em 0 0; font-size: .92em; color: var(--ink2); }
+@media (forced-colors: active) {
+  .q1-options label:has(:checked) { outline: 2px solid Highlight; }
+  .q1-options input { position: static; width: auto; height: auto; opacity: 1; }
+}

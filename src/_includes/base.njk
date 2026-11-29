@@ -62,6 +62,15 @@
   {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
   <link rel="stylesheet" href="/assets/css/site.css?v=4">
   <link rel="stylesheet" href="/assets/css/game-launcher.css?v=3">
+  {% if q1Practice %}<link rel="stylesheet" href="/assets/css/q1-practice.css">{% endif %}
+  {% if staffTool %}<link rel="stylesheet" href="/assets/css/staff-room.css">{% endif %}
+  {% if staffBuilder %}<link rel="stylesheet" href="/assets/css/staff-squaring-up.css?v=3">{% endif %}
+  {% if staffBuilder in ["match-up", "wordsearch", "connecting-wall"] %}<link rel="stylesheet" href="/assets/css/staff-match-up.css">{% endif %}
+  {% if staffBuilder == "connecting-wall" %}<link rel="stylesheet" href="/assets/css/staff-connecting-wall.css">{% endif %}
+  {% if staffBuilder == "wordsearch" %}<link rel="stylesheet" href="/assets/css/staff-wordsearch.css">{% endif %}
+  {% if staffBuilder == "crossword" %}<link rel="stylesheet" href="/assets/css/staff-crossword.css">{% endif %}
+  {% if staffBuilder in ["homework", "vocabulary"] %}<link rel="stylesheet" href="/assets/css/staff-homework.css?v=3">{% endif %}
+  {% if staffBuilder == "vocabulary" %}<link rel="stylesheet" href="/assets/css/staff-vocabulary.css">{% endif %}
   {% if showGameAds %}<link rel="stylesheet" href="/assets/css/game-ads.css?v=1">{% endif %}
   {% if showQuoteGame or showThemeRevision or showQuoteBuilder or showPlotGame or showParagraphGames or showAnalysisGaps or showWordInContext or showHangman or showCrossword or showWordsearch or showConnectingWall or earningsGame %}<link rel="stylesheet" href="/assets/css/quote-game.css">{% endif %}
   {% if showPicturePlanner %}<link rel="stylesheet" href="/assets/css/picture-planner.css">{% endif %}
@@ -205,7 +214,7 @@
     </nav>
     {%- endif %}
 
-    <main id="main" class="content">
+    <main id="main" class="{{ 'staff-builder' if staffBuilder else 'content' }}">
       {%- if hasMargin %}
       {#- The right-hand margin: this box sits at its top; notes, pictures and games for the page float beside their paragraphs. -#}
       <aside class="page-info" aria-label="About this page">

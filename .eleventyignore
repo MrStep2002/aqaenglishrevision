@@ -3,3 +3,10 @@ src/an-inspector-calls/key-quotes copy.html
 
 # Preserve the original essay collection as an unpublished backup.
 src/an-inspector-calls/essays-copy.html
+
+# The original Staff Room landing page, retained as a backup.
+src/teachers-corner/index-2.html
+
+# Numbered local copies use the same permalinks as the current pages.
+src/lang-paper-1/q1-comprehension 2.html
+src/teachers-corner/index 2.html

@@ -8,6 +8,7 @@ const { deferGameBanks } = require('./tools/defer-game-banks');
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addWatchTarget('src/assets/data/');
+  eleventyConfig.addWatchTarget('src/lang-paper-1/q1-extracts/');
   eleventyConfig.addWatchTarget('src/_data/revisionTexts.json');
   eleventyConfig.on('eleventy.before', clearTextBankCache);
   let outputDirectory;

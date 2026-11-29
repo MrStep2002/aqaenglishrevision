@@ -8,6 +8,34 @@
     "url": "/teachers-corner",
     "children": [
       {
+        "title": "Squaring Up",
+        "url": "/teachers-corner/squaring-up"
+      },
+      {
+        "title": "Team Crossword",
+        "url": "/teachers-corner/crossword"
+      },
+      {
+        "title": "Match Up",
+        "url": "/teachers-corner/match-up"
+      },
+      {
+        "title": "Wordsearch",
+        "url": "/teachers-corner/wordsearch"
+      },
+      {
+        "title": "Connecting Wall",
+        "url": "/teachers-corner/connecting-wall"
+      },
+      {
+        "title": "Homework builder",
+        "url": "/teachers-corner/homework-builder"
+      },
+      {
+        "title": "Vocabulary handouts",
+        "url": "/teachers-corner/vocabulary"
+      },
+      {
         "title": "Page Turners",
         "url": "/teachers-corner/page-turners"
       },

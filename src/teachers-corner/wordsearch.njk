@@ -1,0 +1,13 @@
+---
+title: Wordsearch
+description: "Find An Inspector Calls vocabulary in a classroom wordsearch. Show the words or use their definitions as clues."
+permalink: /teachers-corner/wordsearch.html
+layout: base.njk
+wideContent: true
+staffBuilder: wordsearch
+---
+<section class="banner"><div class="wrap"><h1 id="title">Wordsearch</h1></div></section>
+<div id="view" data-starter="wordsearch"><p class="note">Loading Wordsearch…</p></div>
+<noscript>Enable JavaScript to play Wordsearch.</noscript>
+<script type="application/json" data-game-bank id="wordsearch-bank">{{ vocabularyBank | safe }}</script>
+<script type="module" src="/assets/js/staff-starter.mjs"></script>
