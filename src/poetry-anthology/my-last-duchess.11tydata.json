@@ -1,0 +1,1277 @@
+{
+  "modelEssay": {
+    "author": "Browning",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "duchess-author-1-1",
+            "text": "Robert Browning's \"My Last Duchess\" is a dramatic monologue that tells the story of the Duke of Ferrara who is showing off a painting of his former wife, his Duchess.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A portrait that exposes its owner",
+            "note": "This is the essay’s strongest organising idea. A dramatic monologue gives the Duke the whole speech, but lets readers draw conclusions he may not intend. Keep asking which particular choices turn his intended demonstration of taste into evidence against him. The historical city and the imagined speaker should also be distinguished: Browning creates a character rather than recording an actual conversation.",
+            "highlights": [
+              {
+                "text": "Robert Browning's ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "\"My Last Duchess\"",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is a dramatic monologue that tells the story of the Duke of Ferrara who is showing off a painting of his former wife, his Duchess.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-1-2",
+            "text": "Though the poem seems to be about the portrait of the duchess, it is really a portrait of the arrogant and misogynistic duke.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A portrait that exposes its owner",
+            "note": "This is the essay’s strongest organising idea. A dramatic monologue gives the Duke the whole speech, but lets readers draw conclusions he may not intend. Keep asking which particular choices turn his intended demonstration of taste into evidence against him. The historical city and the imagined speaker should also be distinguished: Browning creates a character rather than recording an actual conversation.",
+            "highlights": [
+              {
+                "text": "Though the poem seems to be about the portrait of the duchess, it is really a portrait of the arrogant and misogynistic duke.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-2-1",
+            "text": "The first thing to note is the poems title which bluntly exposes Ferrara’s feelings about “my” last duchess – the possessive pronoun clearly emphasising his view that he owned her.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Possession begins in the title",
+            "note": "The possessive reading is persuasive because the title’s “my” recurs in the opening line and the final “for me”. Developing that pattern makes ownership a feature of the whole monologue. “Last” also matters: it can mean most recent, and the final negotiations make a successor possible. How does replaceability change the force of the possessive?",
+            "highlights": [
+              {
+                "text": "The first thing to note is the poems title which bluntly exposes Ferrara’s feelings about ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“my”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " last duchess – the possessive pronoun clearly emphasising his view that he owned her.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-3-1",
+            "text": "The first two lines of the poem introduce us to the main topic of the duke's speech, a painting of his late wife: \"That's my last Duchess painted on the wall, / Looking as if she were alive.\"",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The difference between a hint and a disclosure",
+            "note": "The opening strongly suggests absence or death, but the Duke has not yet disclosed the commands. Calling this a euphemism for what he has done anticipates information the reader will receive later. The reading of appearance is productive: a likeness is controllable in a way a living person is not. Test it alongside the curtain and the returning “There she stands”.",
+            "highlights": [
+              {
+                "text": "The first two lines of the poem introduce us to the main topic of the duke's speech, a painting of his late wife: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "\"That's my last Duchess painted on the wall, / Looking as if she were alive.\"",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-3-2",
+            "text": "We immediately suspect that the duchess is no longer alive but, as in other places in the poem, Browning only hints at the truth – a kind of euphemism that softens the reality of what he’s done.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The difference between a hint and a disclosure",
+            "note": "The opening strongly suggests absence or death, but the Duke has not yet disclosed the commands. Calling this a euphemism for what he has done anticipates information the reader will receive later. The reading of appearance is productive: a likeness is controllable in a way a living person is not. Test it alongside the curtain and the returning “There she stands”.",
+            "highlights": [
+              {
+                "text": "We immediately suspect that the duchess is no longer alive but, as in other places in the poem, Browning only hints at the truth – a kind of euphemism that softens the reality of what he’s done.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-3-3",
+            "text": "Also, the fact that Ferrara says the picture makes her look “as if” she’s alive almost suggests that, to him, her life was nothing more than her external appearance.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The difference between a hint and a disclosure",
+            "note": "The opening strongly suggests absence or death, but the Duke has not yet disclosed the commands. Calling this a euphemism for what he has done anticipates information the reader will receive later. The reading of appearance is productive: a likeness is controllable in a way a living person is not. Test it alongside the curtain and the returning “There she stands”.",
+            "highlights": [
+              {
+                "text": "Also, the fact that Ferrara says the picture makes her look ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“as if”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " she’s alive almost suggests that, to him, her life was nothing more than her external appearance.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-4-1",
+            "text": "While the duke describes the history of the painting, he mentions the artist's name, Frà Pandolf, three times (lines 3, 6, 16) which reinforces the sense of pride he felt that the picture was painted by such a celebrated artist.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Prestige and an invented painter",
+            "note": "Repeated naming supports the argument about status and patronage. Frà Pandolf is an invented artist, so the poem does not independently establish that he is celebrated. The Duke wants his name to carry weight. “Male camaraderie” is worth exploring, but the Duke later treats even the painter’s imagined courtesy as a potential threat. Could patronage and rivalry coexist?",
+            "highlights": [
+              {
+                "text": "While the duke describes the history of the painting, he mentions the artist's name, Frà Pandolf, three times (lines 3, 6, 16) which reinforces the sense of pride he felt that the picture was painted by such a celebrated artist.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-4-2",
+            "text": "This is a form of bragging about his wealth and a suggestion of a kind of male camaraderie between the two alphas.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Prestige and an invented painter",
+            "note": "Repeated naming supports the argument about status and patronage. Frà Pandolf is an invented artist, so the poem does not independently establish that he is celebrated. The Duke wants his name to carry weight. “Male camaraderie” is worth exploring, but the Duke later treats even the painter’s imagined courtesy as a potential threat. Could patronage and rivalry coexist?",
+            "highlights": [
+              {
+                "text": "This is a form of bragging about his wealth and a suggestion of a kind of male camaraderie between the two alphas.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-5-1",
+            "text": "Even in death, as we are reminded, the duke maintains control over the duchess – “none puts by / The curtain I have drawn for you, but I\" – no-one can now look at her without his consent.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Who may look at her?",
+            "note": "The curtain is precise evidence for control of access. The Duke also controls what the visitor hears about the woman behind the image. That gives possession a narrative dimension: he can exhibit a silent face and supply its meaning. Could the life suggested by her “earnest glance” nevertheless exceed the story he tells about her?",
+            "highlights": [
+              {
+                "text": "Even in death, as we are reminded, the duke maintains control over the duchess – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“none puts by / The curtain I have drawn for you, but I\"",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – no-one can now look at her without his consent.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-6-1",
+            "text": "Though the Duke maintains a calm and clear tone throughout the poem, there is an ever-present sense of threat.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation is not a neutral account",
+            "note": "The speech often performs composure, but exclamations, dashes and repeated complaints can expose agitation. Describing the Duchess as flirtatious adopts his judgement too readily. The sunset, cherries and mule support an alternative reading of generous delight in ordinary things. Also, the poem says she gives “approving speech”; the essay’s account of her drawing compliments reverses the direction of that exchange.",
+            "highlights": [
+              {
+                "text": "Though the Duke maintains a calm and clear tone throughout the poem, there is an ever-present sense of threat.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-6-2",
+            "text": "He says that she “had / a heart – how shall I say? – too soon made glad, / Too easily impressed.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation is not a neutral account",
+            "note": "The speech often performs composure, but exclamations, dashes and repeated complaints can expose agitation. Describing the Duchess as flirtatious adopts his judgement too readily. The sunset, cherries and mule support an alternative reading of generous delight in ordinary things. Also, the poem says she gives “approving speech”; the essay’s account of her drawing compliments reverses the direction of that exchange.",
+            "highlights": [
+              {
+                "text": "He says that she ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“had / a heart – how shall I say? – too soon made glad, / Too easily impressed.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-6-3",
+            "text": "The duke felt that his wife was too appreciative of the attention that other men paid her.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation is not a neutral account",
+            "note": "The speech often performs composure, but exclamations, dashes and repeated complaints can expose agitation. Describing the Duchess as flirtatious adopts his judgement too readily. The sunset, cherries and mule support an alternative reading of generous delight in ordinary things. Also, the poem says she gives “approving speech”; the essay’s account of her drawing compliments reverses the direction of that exchange.",
+            "highlights": [
+              {
+                "text": "The duke felt that his wife was too appreciative of the attention that other men paid her.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-6-4",
+            "text": "He did not openly accuse her of adultery but condemned her flirtatious behaviour.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation is not a neutral account",
+            "note": "The speech often performs composure, but exclamations, dashes and repeated complaints can expose agitation. Describing the Duchess as flirtatious adopts his judgement too readily. The sunset, cherries and mule support an alternative reading of generous delight in ordinary things. Also, the poem says she gives “approving speech”; the essay’s account of her drawing compliments reverses the direction of that exchange.",
+            "highlights": [
+              {
+                "text": "He did not openly accuse her of adultery but condemned her flirtatious behaviour.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-6-5",
+            "text": "He claimed, \"all and each / would draw from her alike the approving speech, / or blush, at least.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation is not a neutral account",
+            "note": "The speech often performs composure, but exclamations, dashes and repeated complaints can expose agitation. Describing the Duchess as flirtatious adopts his judgement too readily. The sunset, cherries and mule support an alternative reading of generous delight in ordinary things. Also, the poem says she gives “approving speech”; the essay’s account of her drawing compliments reverses the direction of that exchange.",
+            "highlights": [
+              {
+                "text": "He claimed, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "\"all and each / would draw from her alike the approving speech, / or blush, at least.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-6-6",
+            "text": "Here, he’s arguing that she would draw complements from anyone who passed and to each she would respond with a kindly blush.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation is not a neutral account",
+            "note": "The speech often performs composure, but exclamations, dashes and repeated complaints can expose agitation. Describing the Duchess as flirtatious adopts his judgement too readily. The sunset, cherries and mule support an alternative reading of generous delight in ordinary things. Also, the poem says she gives “approving speech”; the essay’s account of her drawing compliments reverses the direction of that exchange.",
+            "highlights": [
+              {
+                "text": "Here, he’s arguing that she would draw complements from anyone who passed and to each she would respond with a kindly blush.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-7-1",
+            "text": "He says: “she thanked men,” though “I know not how.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How much does the insinuation establish?",
+            "note": "Sexual jealousy is a possible implication of “I know not how”, but “clear allusion” makes an uncertain suggestion sound established. The sentence goes on to explain his grievance through the ranking of gifts. He may object to equality of gratitude rather than possess proof of adultery. The ancestry reading is convincing; the poem’s exact phrase is “a nine-hundred-years-old name”.",
+            "highlights": [
+              {
+                "text": "He says: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“she thanked men,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " though ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I know not how.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-7-2",
+            "text": "Which is a clear allusion to her having slept with them, or otherwise found ways to pay them which she kept secret.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How much does the insinuation establish?",
+            "note": "Sexual jealousy is a possible implication of “I know not how”, but “clear allusion” makes an uncertain suggestion sound established. The sentence goes on to explain his grievance through the ranking of gifts. He may object to equality of gratitude rather than possess proof of adultery. The ancestry reading is convincing; the poem’s exact phrase is “a nine-hundred-years-old name”.",
+            "highlights": [
+              {
+                "text": "Which is a clear allusion to her having slept with them, or otherwise found ways to pay them which she kept secret.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-7-3",
+            "text": "In another reminder of his power, he claims that his gift of a “900-year-old name” – a name steeped in history, tradition and recognition – was “ranked… with anybody’s gift.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How much does the insinuation establish?",
+            "note": "Sexual jealousy is a possible implication of “I know not how”, but “clear allusion” makes an uncertain suggestion sound established. The sentence goes on to explain his grievance through the ranking of gifts. He may object to equality of gratitude rather than possess proof of adultery. The ancestry reading is convincing; the poem’s exact phrase is “a nine-hundred-years-old name”.",
+            "highlights": [
+              {
+                "text": "In another reminder of his power, he claims that his gift of a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“900-year-old name”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – a name steeped in history, tradition and recognition – was ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“ranked… with anybody’s gift.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-7-4",
+            "text": "He clearly thinks she’s ungrateful for his marriage as his gift should have been seen as being greater than any other.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How much does the insinuation establish?",
+            "note": "Sexual jealousy is a possible implication of “I know not how”, but “clear allusion” makes an uncertain suggestion sound established. The sentence goes on to explain his grievance through the ranking of gifts. He may object to equality of gratitude rather than possess proof of adultery. The ancestry reading is convincing; the poem’s exact phrase is “a nine-hundred-years-old name”.",
+            "highlights": [
+              {
+                "text": "He clearly thinks she’s ungrateful for his marriage as his gift should have been seen as being greater than any other.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-8-1",
+            "text": "At this point, he puts forward quite a complicated argument: “Who’d stoop to blame this sort of trifling?” he asks, in a line which isn’t immediately clear.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The speech that claims it cannot speak",
+            "note": "The hypothetical argument is worth unpacking, as the essay does. His fluency makes “which I have not” sound like performed modesty. Check the quotation “lessened”: the poem prints “lessoned”, meaning instructed. A pun on diminished status is possible, but that is different from treating respect as an established motive. Does his refusal to stoop protect dignity, or excuse a refusal to recognise her independent judgement?",
+            "highlights": [
+              {
+                "text": "At this point, he puts forward quite a complicated argument: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Who’d stoop to blame this sort of trifling?”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " he asks, in a line which isn’t immediately clear.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-8-2",
+            "text": "“Even if you had the skill in speech,” he says before adding, with uncharacteristic modesty “which I have not – to make your will quite clear to one such as this;” and if she “let herself be lessened so,” (this is an interesting line which almost hides a kind of respect for her;) why would he “stoop” to try to talk her around?",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The speech that claims it cannot speak",
+            "note": "The hypothetical argument is worth unpacking, as the essay does. His fluency makes “which I have not” sound like performed modesty. Check the quotation “lessened”: the poem prints “lessoned”, meaning instructed. A pun on diminished status is possible, but that is different from treating respect as an established motive. Does his refusal to stoop protect dignity, or excuse a refusal to recognise her independent judgement?",
+            "highlights": [
+              {
+                "text": "“Even if you had the skill in speech,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " he says before adding, with uncharacteristic modesty ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“which I have not – to make your will quite clear to one such as this;”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and if she ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“let herself be lessened so,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " (this is an interesting line which almost hides a kind of respect for her;) why would he ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“stoop”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to try to talk her around?",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-8-3",
+            "text": "So he’s basically saying that he didn’t have the skill to talk her round, and that she wouldn’t listen anyway, and, in fact, even if he did have the skill and she would have listened, he would never stoop so low as to attempt to talk around someone like this.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The speech that claims it cannot speak",
+            "note": "The hypothetical argument is worth unpacking, as the essay does. His fluency makes “which I have not” sound like performed modesty. Check the quotation “lessened”: the poem prints “lessoned”, meaning instructed. A pun on diminished status is possible, but that is different from treating respect as an established motive. Does his refusal to stoop protect dignity, or excuse a refusal to recognise her independent judgement?",
+            "highlights": [
+              {
+                "text": "So he’s basically saying that he didn’t have the skill to talk her round, and that she wouldn’t listen anyway, and, in fact, even if he did have the skill and she would have listened, he would never stoop so low as to attempt to talk around someone like this.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-9-1",
+            "text": "This argument then leads to the first climax of the poem – and the revelation of what happened.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Commands and an unnamed consequence",
+            "note": "Murder is the strongest implication of the commands and the total cessation of smiles. Keep the disturbing force of that reading while recognising that the Duke never names the order. His euphemistic compression is part of the method. The absence of a narrated killing lets his voice move on without acknowledging the suffering that a reader imagines behind it.",
+            "highlights": [
+              {
+                "text": "This argument then leads to the first climax of the poem – and the revelation of what happened.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-9-2",
+            "text": "He simply says: “I gave commands; / Then all smiles stopped together.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Commands and an unnamed consequence",
+            "note": "Murder is the strongest implication of the commands and the total cessation of smiles. Keep the disturbing force of that reading while recognising that the Duke never names the order. His euphemistic compression is part of the method. The absence of a narrated killing lets his voice move on without acknowledging the suffering that a reader imagines behind it.",
+            "highlights": [
+              {
+                "text": "He simply says: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I gave commands; / Then all smiles stopped together.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-9-3",
+            "text": "He “gave commands” which again reminds the reader and his listener of his power, and then “all smiles stopped” – which means he killed her.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Commands and an unnamed consequence",
+            "note": "Murder is the strongest implication of the commands and the total cessation of smiles. Keep the disturbing force of that reading while recognising that the Duke never names the order. His euphemistic compression is part of the method. The absence of a narrated killing lets his voice move on without acknowledging the suffering that a reader imagines behind it.",
+            "highlights": [
+              {
+                "text": "He ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“gave commands”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which again reminds the reader and his listener of his power, and then ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“all smiles stopped”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – which means he killed her.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-10-1",
+            "text": "But “there she stands, as if alive.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Immortality or containment?",
+            "note": "The preservation reading can be developed through the repetition of “as if alive”. Yet the picture can also satisfy a wish to retain beauty while eliminating an unpredictable will. Consider whether “enough for him” describes the Duke’s satisfaction, while the reader recognises how much of a person this substitution excludes. His listener’s agreement is never independently confirmed.",
+            "highlights": [
+              {
+                "text": "But ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“there she stands, as if alive.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-10-2",
+            "text": "It’s as though he feels that his picture of her will preserve her in immortality and that this should be enough for him and his listener.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Immortality or containment?",
+            "note": "The preservation reading can be developed through the repetition of “as if alive”. Yet the picture can also satisfy a wish to retain beauty while eliminating an unpredictable will. Consider whether “enough for him” describes the Duke’s satisfaction, while the reader recognises how much of a person this substitution excludes. His listener’s agreement is never independently confirmed.",
+            "highlights": [
+              {
+                "text": "It’s as though he feels that his picture of her will preserve her in immortality and that this should be enough for him and his listener.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-11-1",
+            "text": "He then asks his guest to rise and the poem takes an even darker turn, for the second climax.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A marriage negotiation with the money flowing towards him",
+            "note": "The dowry is a payment the Duke expects from the bride’s family; he is not offering a price to the Count. “Object” supports the essay’s reading of objectification through its ordinary meaning of aim and its unsettling proximity to artworks. The new negotiation makes future danger plausible, but “serial killer” goes beyond the poem’s evidence of a previous marriage and an implied killing.",
+            "highlights": [
+              {
+                "text": "He then asks his guest to rise and the poem takes an even darker turn, for the second climax.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-11-2",
+            "text": "The listener we now understand is working for a Count who’s known “munificence” – which is generosity – will be no barrier to the Duke paying a healthy price for the Count’s daughter, who is now the Dukes “object” – a word that both means his goal and is a way of objectifying her in the same way he has done to his last duchess.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A marriage negotiation with the money flowing towards him",
+            "note": "The dowry is a payment the Duke expects from the bride’s family; he is not offering a price to the Count. “Object” supports the essay’s reading of objectification through its ordinary meaning of aim and its unsettling proximity to artworks. The new negotiation makes future danger plausible, but “serial killer” goes beyond the poem’s evidence of a previous marriage and an implied killing.",
+            "highlights": [
+              {
+                "text": "The listener we now understand is working for a Count who’s known ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“munificence”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – which is generosity – will be no barrier to the Duke paying a healthy price for the Count’s daughter, who is now the Dukes ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“object”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – a word that both means his goal and is a way of objectifying her in the same way he has done to his last duchess.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-11-3",
+            "text": "It seems this Duke is a serial killer.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A marriage negotiation with the money flowing towards him",
+            "note": "The dowry is a payment the Duke expects from the bride’s family; he is not offering a price to the Count. “Object” supports the essay’s reading of objectification through its ordinary meaning of aim and its unsettling proximity to artworks. The new negotiation makes future danger plausible, but “serial killer” goes beyond the poem’s evidence of a previous marriage and an implied killing.",
+            "highlights": [
+              {
+                "text": "It seems this Duke is a serial killer.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-12-1",
+            "text": "The final lines support the suggestion that the duchess was not the main focus of the poem.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The tour continues and the reader keeps judging",
+            "note": "The return to an artwork is a strong structural observation. “Taming” adds something more specific than luxury: the bronze makes domination seem beautiful and collectible. Ending on “for me” brings ownership back from the opening “my”. The Duke appears protected by status within this scene; the poem does not establish everything that will happen to him afterwards.",
+            "highlights": [
+              {
+                "text": "The final lines support the suggestion that the duchess was not the main focus of the poem.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-12-2",
+            "text": "The duke says to the emissary that he has been speaking to as they are leaving his house, \"Notice Neptune, though, / Taming a sea-horse, thought a rarity, / Which Claus of Innsbruck cast in bronze for me.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The tour continues and the reader keeps judging",
+            "note": "The return to an artwork is a strong structural observation. “Taming” adds something more specific than luxury: the bronze makes domination seem beautiful and collectible. Ending on “for me” brings ownership back from the opening “my”. The Duke appears protected by status within this scene; the poem does not establish everything that will happen to him afterwards.",
+            "highlights": [
+              {
+                "text": "The duke says to the emissary that he has been speaking to as they are leaving his house, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "\"Notice Neptune, though, / Taming a sea-horse, thought a rarity, / Which Claus of Innsbruck cast in bronze for me.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-12-3",
+            "text": "He again highlights the name of the artist and the rarity of the work.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The tour continues and the reader keeps judging",
+            "note": "The return to an artwork is a strong structural observation. “Taming” adds something more specific than luxury: the bronze makes domination seem beautiful and collectible. Ending on “for me” brings ownership back from the opening “my”. The Duke appears protected by status within this scene; the poem does not establish everything that will happen to him afterwards.",
+            "highlights": [
+              {
+                "text": "He again highlights the name of the artist and the rarity of the work.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-12-4",
+            "text": "It’s as though both the Duchess and this piece are both simply works of art that the Duke collects.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The tour continues and the reader keeps judging",
+            "note": "The return to an artwork is a strong structural observation. “Taming” adds something more specific than luxury: the bronze makes domination seem beautiful and collectible. Ending on “for me” brings ownership back from the opening “my”. The Duke appears protected by status within this scene; the poem does not establish everything that will happen to him afterwards.",
+            "highlights": [
+              {
+                "text": "It’s as though both the Duchess and this piece are both simply works of art that the Duke collects.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-12-5",
+            "text": "The ending is also interesting as it shows how life continues for the Duke, surrounded in his luxury, with no real comeback on what he did.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The tour continues and the reader keeps judging",
+            "note": "The return to an artwork is a strong structural observation. “Taming” adds something more specific than luxury: the bronze makes domination seem beautiful and collectible. Ending on “for me” brings ownership back from the opening “my”. The Duke appears protected by status within this scene; the poem does not establish everything that will happen to him afterwards.",
+            "highlights": [
+              {
+                "text": "The ending is also interesting as it shows how life continues for the Duke, surrounded in his luxury, with no real comeback on what he did.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-12-6",
+            "text": "So, while the audience are in shock at his behaviour, he’s gone back to talking about luxury items – a powerful juxtaposition.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The tour continues and the reader keeps judging",
+            "note": "The return to an artwork is a strong structural observation. “Taming” adds something more specific than luxury: the bronze makes domination seem beautiful and collectible. Ending on “for me” brings ownership back from the opening “my”. The Duke appears protected by status within this scene; the poem does not establish everything that will happen to him afterwards.",
+            "highlights": [
+              {
+                "text": "So, while the audience are in shock at his behaviour, he’s gone back to talking about luxury items – a powerful juxtaposition.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-13-1",
+            "text": "The overarching irony in Browning's \"My Last Duchess\" is that it really is not about the duchess, but instead about the controlling, jealous, and arrogant nature of the duke.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A gendered reading with room for historical difference",
+            "note": "The contrast between his self-presentation and our judgement gives the argument its force. Distinguish the Renaissance setting from Browning’s nineteenth-century readership. The poem can challenge the treatment of women as possessions without making the Duke a complete description of every nobleman or every Victorian marriage. How does denying the Duchess a direct voice expose the conditions under which others get to describe her?",
+            "highlights": [
+              {
+                "text": "The overarching irony in Browning's ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "\"My Last Duchess\"",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is that it really is not about the duchess, but instead about the controlling, jealous, and arrogant nature of the duke.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-13-2",
+            "text": "In his monologue describing a painting of his former wife, the duke introduces us to his dark and sinister qualities.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A gendered reading with room for historical difference",
+            "note": "The contrast between his self-presentation and our judgement gives the argument its force. Distinguish the Renaissance setting from Browning’s nineteenth-century readership. The poem can challenge the treatment of women as possessions without making the Duke a complete description of every nobleman or every Victorian marriage. How does denying the Duchess a direct voice expose the conditions under which others get to describe her?",
+            "highlights": [
+              {
+                "text": "In his monologue describing a painting of his former wife, the duke introduces us to his dark and sinister qualities.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-13-3",
+            "text": "By giving us the Duke of Ferrara as an example, Robert Browning condemns the nobility for their treatment of women in history in a horrific and tense piece of dramatic verse that would have challenged the way that the patriarchal society viewed women as objects that should be owned.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A gendered reading with room for historical difference",
+            "note": "The contrast between his self-presentation and our judgement gives the argument its force. Distinguish the Renaissance setting from Browning’s nineteenth-century readership. The poem can challenge the treatment of women as possessions without making the Duke a complete description of every nobleman or every Victorian marriage. How does denying the Duchess a direct voice expose the conditions under which others get to describe her?",
+            "highlights": [
+              {
+                "text": "By giving us the Duke of Ferrara as an example, Robert Browning condemns the nobility for their treatment of women in history in a horrific and tense piece of dramatic verse that would have challenged the way that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the patriarchal society viewed women as objects that should be owned",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "duchess-author-14-1",
+            "text": "Browning writes the poem as a classic ballad: it has an AABB rhyme scheme and tells a story.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A dramatic monologue in heroic couplets",
+            "note": "The delayed revelations are analysed well, but the form needs correcting. This is a dramatic monologue in rhyming iambic pentameter couplets, commonly called heroic couplets, arranged as one continuous stanza. AABB rhyme and a story do not by themselves make a classic ballad. We do hear the Duke’s thinking through his own speech, although Browning gives no separate narrator to explain his motives or confirm the fate of his wife.",
+            "highlights": [
+              {
+                "text": "Browning writes the poem as a classic ballad: it has an AABB rhyme scheme and tells a story.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-14-2",
+            "text": "The genius of the structure here, is similar to the genius of a good prose narrative: it lies in the way he withholds the details and allows the reader to gradually understand the real horror of what has happened.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A dramatic monologue in heroic couplets",
+            "note": "The delayed revelations are analysed well, but the form needs correcting. This is a dramatic monologue in rhyming iambic pentameter couplets, commonly called heroic couplets, arranged as one continuous stanza. AABB rhyme and a story do not by themselves make a classic ballad. We do hear the Duke’s thinking through his own speech, although Browning gives no separate narrator to explain his motives or confirm the fate of his wife.",
+            "highlights": [
+              {
+                "text": "The genius of the structure here, is similar to the genius of a good prose narrative: it lies in the way he withholds the details and allows the reader to gradually understand the real horror of what has happened.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "duchess-author-14-3",
+            "text": "The Duke never says what he’s done, we never enter our main character’s head, and, as a result, we are left as distant witnesses to his crimes, screaming to the world to stop this psychotic killer!",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A dramatic monologue in heroic couplets",
+            "note": "The delayed revelations are analysed well, but the form needs correcting. This is a dramatic monologue in rhyming iambic pentameter couplets, commonly called heroic couplets, arranged as one continuous stanza. AABB rhyme and a story do not by themselves make a classic ballad. We do hear the Duke’s thinking through his own speech, although Browning gives no separate narrator to explain his motives or confirm the fate of his wife.",
+            "highlights": [
+              {
+                "text": "The Duke never says what he’s done, we never enter our main character’s head, and, as a result, we are left as distant witnesses to his crimes, screaming to the world to stop this psychotic killer!",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "A voice that reveals more than it intends",
+          "paragraphs": [
+            "Colours identify the roles of specific words and phrases within a clickable sentence. Quotations provide evidence; the surrounding interpretation explains their significance. Context connects that reading with relevant social perspectives.",
+            "The notes sometimes follow a claim across neighbouring sentences. Test both the essay and the commentary against the Duke’s words. An ambitious interpretation becomes stronger when it can answer a challenge."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        }
+      }
+    },
+    "essayLabel": "From the human-written essay"
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In My Last Duchess, Browning gives a powerful man control of a conversation while allowing the reader to question the values that conversation reveals. The Duke intends to exhibit a fine portrait and explain why its subject disappointed him. His account instead makes possession appear to be the condition on which he can tolerate another person. The final marriage negotiations turn that private grievance into a warning about the future.",
+      "The opening “my last Duchess” introduces the woman through his ownership and her position. Her personal name never arrives. The portrait gives her an apparently living expression, but the qualification “as if” separates that expression from the ability to act or answer. The curtain makes the difference practical. “None” may draw it aside “but I”, so the Duke determines who can see her and when. Browning makes the exhibition of beauty depend on a restriction of access.",
+      "Yet the Duke’s attempt to explain her expression gives a reader reasons to resist his judgement. He condemns a heart “too soon made glad”, as though happiness should require his permission. The sunset, cherries and mule provide ordinary occasions for pleasure which compete with his “gift” of a noble name. Their equality matters more to him than any demonstrated betrayal. The word “alike” reveals a conflict between her apparently generous responses and his demand that inherited rank receive an exceptional one.",
+      "The dramatic monologue gives this grievance its disturbing intimacy. The envoy never speaks independently; even his apparent questions reach us through the Duke. Within that monopoly, however, Browning allows interruptions and contradictions. The fluent speaker’s claim to lack “skill / In speech” becomes difficult to trust. His repeated refusal to “stoop” makes communication sound like a loss of status. The rhyming couplets offer a formal pattern, while enjambment carries arguments across their boundaries. We can hear a managed performance without assuming that every pause proves a loss of control.",
+      "The commands compress the most terrible implication into the least explanatory language. “I gave” identifies his agency, but the object of the order remains unnamed. “Then” links it with the disappearance of “all smiles”, turning a woman’s responsive life into a condition that can be stopped. Murder is strongly implied, though never narrated. His immediate return to “There she stands” lets the image replace the life his account has just erased. Readers must supply the human cost that his polished tour refuses to describe.",
+      "The dowry negotiations reveal that this tour belongs to arrangements for another marriage. The Count’s daughter is called his “object”, a conventional word for an aim that acquires a darker force among collectible artworks. Browning closes with Neptune “Taming” a smaller creature, making domination itself an artistic possession. The final “for me” answers the opening “my”. The Duke retains command of the encounter, but the reader can recognise what that command requires others to lose."
+    ]
+  }
+}

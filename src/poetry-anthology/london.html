@@ -6,7 +6,7 @@ poemReader: true
 templateEngineOverride: njk
 permalink: /poetry-anthology/london.html
 ---
-<section class="banner">
+<section class="banner london-hero" style="--banner:url('/poetry-anthology/images/london-hero-v2.jpg')">
   <div class="wrap">
     <h1>London</h1>
     <ul class="front-facts" aria-label="At a glance">
@@ -182,7 +182,7 @@ permalink: /poetry-anthology/london.html
               <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
-            <p id="view-explanation" class="view-explanation">Select a passage to read its annotation.</p>
+            <p id="view-explanation" class="view-explanation">Select a sentence to read its annotation.</p>
           </div>
           <article class="essay-text" aria-label="Model essay on power">
             {% for paragraph in modelEssay.paragraphs %}
@@ -192,7 +192,7 @@ permalink: /poetry-anthology/london.html
         </div>
         <aside id="annotation-panel" class="poem-panel" aria-label="Essay annotation" hidden>
           <header><span>AI annotations</span><button type="button" id="close-note" data-close aria-label="Close essay annotation" hidden>×</button></header>
-          <div id="note-content" aria-live="polite" aria-atomic="true"><p>Choose a passage to see how it develops the argument.</p></div>
+          <div id="note-content" aria-live="polite" aria-atomic="true"><p>Choose a sentence to see how it develops the argument.</p></div>
           <nav id="note-navigation" aria-label="Essay annotation navigation" hidden>
             <button type="button" id="previous-note">Previous</button><span id="note-position"></span><button type="button" id="next-note">Next</button>
           </nav>
@@ -201,7 +201,7 @@ permalink: /poetry-anthology/london.html
     </section>
     <p><a href="/poetry-anthology">← Back to the anthology</a></p>
     <script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script>
-    <script defer src="/assets/js/essay-reader-mockup.js?v=5"></script>
+    <script defer src="/assets/js/essay-reader-mockup.js?v=7"></script>
     <script type="module" src="/assets/js/poem-reader.js?v=4"></script>
   </div>
 </section>

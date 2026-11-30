@@ -1,4 +1,4 @@
-@import url("./essay-highlights.css");
+@import url("./essay-highlights.css?v=3");
 /* The site's Annotated Edition style, with a shared margin for extract and essay. */
 :root {
   --reader-header-h: 60px;

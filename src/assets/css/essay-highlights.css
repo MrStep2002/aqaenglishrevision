@@ -29,8 +29,12 @@
 [data-main-ao=ao1] { --ao-bg: var(--ao1-bg); }
 [data-main-ao=ao2] { --ao-bg: var(--ao2-bg); }
 [data-main-ao=ao3] { --ao-bg: var(--ao3-bg); }
-[data-view=structure] .essay-chunk:not(.category-excluded) { background: var(--role-bg); }
-[data-view=aos] .essay-chunk:not(.category-excluded) { background-color: var(--ao-bg); background-image: var(--secondary-gradient, none); background-position: bottom; background-size: 100% 2px; background-repeat: no-repeat; }
+[data-view=structure] :is(.essay-chunk:not(.has-highlights), .essay-highlight):not(.category-excluded) { background: var(--role-bg); }
+[data-view=aos] :is(.essay-chunk:not(.has-highlights), .essay-highlight):not(.category-excluded) { background-color: var(--ao-bg); }
 .note-chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 8px; }
 .note-chip { border: 1px solid var(--chip-ink); color: var(--chip-ink); background: var(--chip-bg); padding: 2px 7px; border-radius: 3px; font: 13px/1.5 var(--mono); }
 .ao-note { border-top: 1px solid var(--rule); padding-top: 12px; margin-top: 16px; font-size: 14px; color: var(--muted); }
+.essay-highlight { border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+@media print {
+  .essay-highlight { background: transparent !important; background-image: none !important; }
+}

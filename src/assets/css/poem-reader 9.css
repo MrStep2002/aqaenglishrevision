@@ -1,0 +1,190 @@
+@import url("./essay-highlights.css?v=3");
+
+@media screen {
+  .plate.ozymandias-hero { background: #143a42; }
+  .plate.ozymandias-hero::before { opacity: 1; background-position: center; }
+  .plate.ozymandias-hero::after {
+    background: linear-gradient(90deg, rgb(8 30 36 / 78%), transparent 36%);
+  }
+  .plate.ozymandias-hero .plate-inner {
+    min-height: calc(100vw / 2.75);
+    padding: clamp(40px, 4vw, 72px) clamp(32px, 4vw, 72px) 24px;
+  }
+  .ozymandias-hero h1 { font-size: clamp(40px, 4.2vw, 68px); }
+  .ozymandias-hero .wrap { max-width: 30%; }
+  .ozymandias-hero .front-facts,
+  .ozymandias-hero .plate-meta { color: #fff; }
+  .ozymandias-hero .hero-caption {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 14px;
+    max-width: min(42%, 36rem);
+    padding: .45rem .7rem;
+    border-radius: 3px;
+    background: rgb(16 29 30 / 86%);
+    color: white;
+    font: .85rem/1.35 var(--body);
+    overflow-wrap: anywhere;
+  }
+  .hero-caption p { margin: 0; }
+}
+
+@media screen and (max-width: 820px) {
+  .plate.ozymandias-hero { display: flex; flex-direction: column; padding-block: 30px 0; }
+  .plate.ozymandias-hero .plate-inner { display: contents; }
+  .ozymandias-hero .plate-eyebrow,
+  .ozymandias-hero .wrap,
+  .ozymandias-hero .plate-meta { margin-inline: 24px; }
+  .ozymandias-hero .wrap { max-width: none; }
+  .ozymandias-hero .plate-meta { order: 1; margin-bottom: 20px; }
+  .plate.ozymandias-hero::before {
+    position: static;
+    order: 2;
+    aspect-ratio: 11 / 4;
+    background-size: cover;
+    background-position: center;
+  }
+  .plate.ozymandias-hero::after { content: none; }
+  .ozymandias-hero .hero-caption {
+    position: relative;
+    inset: auto;
+    order: 3;
+    align-self: flex-end;
+    max-width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+.poem-context-sources summary { width: fit-content; cursor: pointer; color: var(--accent); }
+.poem-context-sources ul { padding-block-start: .5em; }
+.poem-themes { margin: 0 0 1.5em; }
+.poem-themes > div {
+  display: grid;
+  grid-template-columns: minmax(8em, 1fr) 3fr;
+  gap: .25em 1.25em;
+  padding-block: .75em;
+  border-bottom: 1px solid var(--rule);
+}
+.poem-themes dt { font-weight: 600; color: var(--accent); }
+.poem-themes dd { margin: 0; }
+@media (max-width: 760px) {
+  .poem-themes > div { grid-template-columns: 1fr; }
+}
+.poem-reader { margin: 0 0 1.5em; }
+.poem-reader #poem-lines {
+  margin-inline-start: clamp(.6rem, 3vw, 2.25rem);
+  font-size: 1.125em;
+}
+.poem-panel nav button {
+  min-height: 40px;
+  padding: .35em 1em;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  color: var(--ink);
+  background: var(--card);
+  font: inherit;
+  cursor: pointer;
+}
+.poem-panel nav button:enabled:hover { border-color: var(--accent); }
+.poem-reader .poem-stanza + .poem-stanza { margin-top: 1em; }
+.poem-reader figcaption { margin-top: 1em; font-size: .85em; color: var(--muted); }
+.poem-phrase {
+  display: inline;
+  background: transparent;
+  border: 0;
+  border-radius: 2px;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  text-align: inherit;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+.poem-phrase:enabled {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .17em;
+}
+.poem-phrase:enabled:hover, .poem-phrase[aria-pressed="true"] {
+  background: var(--mark); color: var(--mark-ink);
+}
+.poem-phrase:disabled { opacity: 1; }
+.poem-study :is(button, a, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.poem-panel {
+  align-self: start;
+  position: sticky;
+  top: calc(var(--header-h) + 18px);
+  max-height: calc(100dvh - var(--header-h) - 36px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px 20px;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--accent);
+  background: var(--card);
+  font-size: max(1rem, .9em);
+  line-height: 1.5;
+}
+.poem-panel header { display: flex; align-items: center; justify-content: space-between; }
+.poem-panel [data-line] { font: 12px var(--mono); color: var(--muted); }
+.poem-panel [data-close] { background: none; border: 0; font-size: 23px; cursor: pointer; min-width: 36px; }
+.content .poem-panel h3 { font: var(--hw) 1.35em/1.2 var(--head); margin: .25em 0 .6em; }
+.poem-panel details { border-top: 1px solid var(--rule); margin-top: 1em; }
+.poem-panel summary { padding: .6em 0; cursor: pointer; color: var(--accent); font-weight: 600; }
+.poem-panel nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1em; }
+.poem-panel nav button:disabled { opacity: .5; cursor: default; }
+@media (min-width: 761px) {
+  .poem-study:has(.poem-panel:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(200px, 32%);
+    align-items: start;
+    gap: 20px;
+  }
+}
+@media (min-width: 1181px) {
+  .has-margin .poem-study:has(.poem-panel:not([hidden])) {
+    grid-template-columns: minmax(0, 1fr) var(--margin-w);
+    gap: var(--gap);
+    margin-right: calc(-1 * (var(--margin-w) + var(--gap)));
+  }
+}
+@media (max-width: 760px) {
+  .poem-panel { display: none; }
+  .poem-panel:is(.has-selection, .is-open) {
+    display: block;
+    position: fixed;
+    z-index: 40;
+    inset: auto 10px 0;
+    max-height: 43dvh;
+    border-radius: 9px 9px 0 0;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    box-shadow: 0 -8px 32px rgb(0 0 0 / .15);
+  }
+  body:has(.poem-panel:is(.has-selection, .is-open)) { padding-bottom: 44dvh; }
+}
+@media print {
+  .poem-study .poem-panel { display: none; }
+  .has-margin .poem-study:has(.poem-panel:not([hidden])) { display: block; margin-right: 0; }
+  .poem-phrase:enabled { background: none; text-decoration: none; }
+}
+
+[data-embedded-essay] { --reader-top-h: var(--header-h); --reader-toolbar-h: 8rem; }
+[data-embedded-essay] .essay-toolbar { top: var(--header-h); }
+[data-embedded-essay] .note-source, [data-embedded-essay] #note-position { color: var(--muted); font-size: .85em; }
+[data-embedded-essay] .note-quote { margin-inline: 0; padding-inline-start: .7em; border-inline-start: 2px solid var(--rule); }
+[data-embedded-essay] .essay-chunk:focus-visible { outline: 2px solid var(--accent); }
+[data-embedded-essay] .poem-panel nav { align-items: center; }
+@media (max-width: 760px) {
+  [data-embedded-essay] .essay-toolbar { position: static; }
+  [data-embedded-essay] { --reader-toolbar-h: 0px; }
+}
+@media print {
+  [data-embedded-essay] .essay-toolbar { display: none; }
+}
+
+.poem-essay-details { margin-block: 1.5em; border-block: 1px solid var(--rule); }
+.poem-essay-details summary { padding-block: .8em; cursor: pointer; color: var(--accent); font-weight: 600; }
+.poem-essay-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

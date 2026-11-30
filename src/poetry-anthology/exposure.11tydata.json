@@ -1,0 +1,1221 @@
+{
+  "modelEssay": {
+    "author": "Owen",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "exposure-author-1-1",
+            "text": "Exposure was written by Wilfred Owen, who fought on the front line of the Somme during the First World War.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A title that names a condition and a disclosure",
+            "note": "The double reading of the title gives the essay a useful direction. Exposure to cold can also expose what a heroic public story leaves out. Support that larger argument through the difference between the men’s suffering and “nothing happens”. Owen’s service gives the account a biographical connection, but the poem’s collective voice is a crafted perspective rather than a transcript of every soldier’s experience.",
+            "highlights": [
+              {
+                "text": "Exposure was written by Wilfred Owen, who fought on the front line of the Somme during the First World War.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-1-2",
+            "text": "The title not only refers to the idea of ‘exposure’ to the elements (the poem explores how the soldier’s biggest enemy has become the weather) but also, through this, it exposes the harsh truth of the war, as a counter to the propaganda that was so ubiquitous back home.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A title that names a condition and a disclosure",
+            "note": "The double reading of the title gives the essay a useful direction. Exposure to cold can also expose what a heroic public story leaves out. Support that larger argument through the difference between the men’s suffering and “nothing happens”. Owen’s service gives the account a biographical connection, but the poem’s collective voice is a crafted perspective rather than a transcript of every soldier’s experience.",
+            "highlights": [
+              {
+                "text": "The title not only refers to the idea of ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘exposure’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to the elements (the poem explores how the soldier’s biggest enemy has become the weather) but also, through this, it exposes the harsh truth of the war, as a counter to the propaganda that was so ubiquitous back home.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-2-1",
+            "text": "The tone of the poem is initially set out in the first couple of verses through the use of words like “wearied,” “twitching” and “nervous”.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Waiting is already an ordeal",
+            "note": "The chosen words support the argument about continuing strain. Notice a small distinction: “twitching” belongs to a simile about gusts and wire in stanza two, rather than simply naming a soldier’s mood. That displacement is useful to the argument. The environment seems to carry the men’s distress. The refrain can make the absence of a recognised military event expose suffering, rather than mean that literally nothing occurs.",
+            "highlights": [
+              {
+                "text": "The tone of the poem is initially set out in the first couple of verses ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "through the use of words like",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“wearied,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "“twitching”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "“nervous”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-2-2",
+            "text": "These words connote a continuing sense of stress and tension, as the men are fearful for their lives but unable to do anything about it.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Waiting is already an ordeal",
+            "note": "The chosen words support the argument about continuing strain. Notice a small distinction: “twitching” belongs to a simile about gusts and wire in stanza two, rather than simply naming a soldier’s mood. That displacement is useful to the argument. The environment seems to carry the men’s distress. The refrain can make the absence of a recognised military event expose suffering, rather than mean that literally nothing occurs.",
+            "highlights": [
+              {
+                "text": "These words connote a continuing sense of stress and tension, as the men are fearful for their lives but unable to do anything about it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-2-3",
+            "text": "This sets a dramatically different tone to the heroic and exciting images of war that were used in the recruitment campaigns.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Waiting is already an ordeal",
+            "note": "The chosen words support the argument about continuing strain. Notice a small distinction: “twitching” belongs to a simile about gusts and wire in stanza two, rather than simply naming a soldier’s mood. That displacement is useful to the argument. The environment seems to carry the men’s distress. The refrain can make the absence of a recognised military event expose suffering, rather than mean that literally nothing occurs.",
+            "highlights": [
+              {
+                "text": "This sets a dramatically different tone to ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the heroic and exciting images of war that were used in the recruitment campaigns",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-2-4",
+            "text": "The war here is slow, drawn-out, painful – like a strange kind of torture – that is best summarised by the repeated refrain: “But nothing happens.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Waiting is already an ordeal",
+            "note": "The chosen words support the argument about continuing strain. Notice a small distinction: “twitching” belongs to a simile about gusts and wire in stanza two, rather than simply naming a soldier’s mood. That displacement is useful to the argument. The environment seems to carry the men’s distress. The refrain can make the absence of a recognised military event expose suffering, rather than mean that literally nothing occurs.",
+            "highlights": [
+              {
+                "text": "The war here is slow, drawn-out, painful – like a strange kind of torture – that is best summarised by the repeated refrain: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“But nothing happens.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-2-5",
+            "text": "This is as far from the hyper-masculine images of charging and fighting as you are going to get.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Waiting is already an ordeal",
+            "note": "The chosen words support the argument about continuing strain. Notice a small distinction: “twitching” belongs to a simile about gusts and wire in stanza two, rather than simply naming a soldier’s mood. That displacement is useful to the argument. The environment seems to carry the men’s distress. The refrain can make the absence of a recognised military event expose suffering, rather than mean that literally nothing occurs.",
+            "highlights": [
+              {
+                "text": "This is as far from the hyper-masculine images of charging and fighting as you are going to get.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-3-1",
+            "text": "During the opening of the poem, Owen personifies the “merciless iced east winds that knive us.”",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Sound, attack and the limits of intention",
+            "note": "The personification is convincing: weather takes on the action of a knife and the absence of mercy. The s sounds can suggest wind or whispered apprehension, and the two effects can coexist. Test the claim about a single E sound by saying the words aloud. Those spellings produce different vowel sounds; a particular sound pattern needs a phonetic explanation. “Inevitable” also needs to grow from rhythm, recurrence or syntax, rather than from the existence of several vowels alone.",
+            "highlights": [
+              {
+                "text": "During the opening of the poem, Owen ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "personifies",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " the ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“merciless iced east winds that knive us.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-3-2",
+            "text": "Here, the wind is the killer.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Sound, attack and the limits of intention",
+            "note": "The personification is convincing: weather takes on the action of a knife and the absence of mercy. The s sounds can suggest wind or whispered apprehension, and the two effects can coexist. Test the claim about a single E sound by saying the words aloud. Those spellings produce different vowel sounds; a particular sound pattern needs a phonetic explanation. “Inevitable” also needs to grow from rhythm, recurrence or syntax, rather than from the existence of several vowels alone.",
+            "highlights": [
+              {
+                "text": "Here, the wind is the killer.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-3-3",
+            "text": "It is merciless – without reason or compassion or regret – while the sibilance of the phrase makes the readers voice echo the sounds of the wind as it whips across the trenches; or it mimics the stealth of a whisper, as though it can creep upon you unseen and unknown.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Sound, attack and the limits of intention",
+            "note": "The personification is convincing: weather takes on the action of a knife and the absence of mercy. The s sounds can suggest wind or whispered apprehension, and the two effects can coexist. Test the claim about a single E sound by saying the words aloud. Those spellings produce different vowel sounds; a particular sound pattern needs a phonetic explanation. “Inevitable” also needs to grow from rhythm, recurrence or syntax, rather than from the existence of several vowels alone.",
+            "highlights": [
+              {
+                "text": "It is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "merciless",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – without reason or compassion or regret – while the sibilance of the phrase makes the readers voice echo the sounds of the wind as it whips across the trenches; or it mimics the stealth of a whisper, as though it can creep upon you unseen and unknown.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-3-4",
+            "text": "Equally, there is a strange unity about the phrase through the way it plays on the E sound – e, i, eh, and er all appear – and this gives the phrase a strange kind of completeness that makes it seem inevitable.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Spellings and spoken vowel sounds",
+            "note": "The personification is convincing: weather takes on the action of a knife and the absence of mercy. The s sounds can suggest wind or whispered apprehension, and the two effects can coexist. Test the claim about a single E sound by saying the words aloud. Those spellings produce different vowel sounds; a particular sound pattern needs a phonetic explanation. “Inevitable” also needs to grow from rhythm, recurrence or syntax, rather than from the existence of several vowels alone.",
+            "highlights": [
+              {
+                "text": "Equally, there is a strange unity about the phrase through the way it plays on the E sound – e, i, eh, and er all appear – and this gives the phrase a strange kind of completeness that makes it seem inevitable.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-4-1",
+            "text": "He also talks about how his “brain aches” – the cold, the fatigue, the loneliness and despair all come together into something that is clearly horrible and offers no chance of the heroism that men may have entered into the war to find.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Pain in a shared consciousness",
+            "note": "The reading of combined physical and mental distress is worth developing. The opening actually says “Our brains ache”, so its plural pronoun and body part matter. A collective consciousness begins the poem. Could the ache include the strain of trying to find a purpose in an ordeal which keeps being described as a non-event? That would connect emotional suffering with the later questions about why they remain.",
+            "highlights": [
+              {
+                "text": "He also talks about how his "
+              },
+              {
+                "text": "“brain aches”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – the cold, the fatigue, the loneliness and despair all come together into something that is clearly horrible and offers no chance of the heroism that men may have entered into the war to find.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-5-1",
+            "text": "At one point he references “dawn massing in the east with her melancholy army.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "When a promise of renewal becomes an army",
+            "note": "The reversal of dawn’s usual promise is a strong reading. The poem’s exact phrase is “Dawn massing in the east her melancholy army”, without “with”. “Melancholy” can describe the soldiers’ projected feeling, rather than prove that nature itself has a motive. The essay’s large claim about natural power becomes more interesting beside “nonchalance”: can the weather feel like a deliberate attack while remaining indifferent to the people it harms?",
+            "highlights": [
+              {
+                "text": "At one point he references "
+              },
+              {
+                "text": "“dawn massing in the east with her melancholy army.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-5-2",
+            "text": "Here he is playing with images of hope: dawn often symbolises the return of daylight, but even she has an army – as though even their hopes and dreams are turning away from them.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "When a promise of renewal becomes an army",
+            "note": "The reversal of dawn’s usual promise is a strong reading. The poem’s exact phrase is “Dawn massing in the east her melancholy army”, without “with”. “Melancholy” can describe the soldiers’ projected feeling, rather than prove that nature itself has a motive. The essay’s large claim about natural power becomes more interesting beside “nonchalance”: can the weather feel like a deliberate attack while remaining indifferent to the people it harms?",
+            "highlights": [
+              {
+                "text": "Here he is playing with images of hope",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ": "
+              },
+              {
+                "text": "dawn often symbolises the return of daylight",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", but even she has an army – as though even their hopes and dreams are turning away from them.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-5-3",
+            "text": "Equally, dawn represents a change when humans and animals rise from their sleep.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a promise of renewal becomes an army",
+            "note": "The reversal of dawn’s usual promise is a strong reading. The poem’s exact phrase is “Dawn massing in the east her melancholy army”, without “with”. “Melancholy” can describe the soldiers’ projected feeling, rather than prove that nature itself has a motive. The essay’s large claim about natural power becomes more interesting beside “nonchalance”: can the weather feel like a deliberate attack while remaining indifferent to the people it harms?",
+            "highlights": [
+              {
+                "text": "Equally, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "dawn represents a change when humans and animals rise from their sleep",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-5-4",
+            "text": "However, unlike us, the weather never ceases; it’s relentless and the power it has means it will simply repeat its attack day after day.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a promise of renewal becomes an army",
+            "note": "The reversal of dawn’s usual promise is a strong reading. The poem’s exact phrase is “Dawn massing in the east her melancholy army”, without “with”. “Melancholy” can describe the soldiers’ projected feeling, rather than prove that nature itself has a motive. The essay’s large claim about natural power becomes more interesting beside “nonchalance”: can the weather feel like a deliberate attack while remaining indifferent to the people it harms?",
+            "highlights": [
+              {
+                "text": "However, unlike us, the weather never ceases; it’s relentless and the power it has means it will simply repeat its attack day after day.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-5-5",
+            "text": "Her army is described as “melancholy,” which refers to a state of pensive sadness often with no obvious cause.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a promise of renewal becomes an army",
+            "note": "The reversal of dawn’s usual promise is a strong reading. The poem’s exact phrase is “Dawn massing in the east her melancholy army”, without “with”. “Melancholy” can describe the soldiers’ projected feeling, rather than prove that nature itself has a motive. The essay’s large claim about natural power becomes more interesting beside “nonchalance”: can the weather feel like a deliberate attack while remaining indifferent to the people it harms?",
+            "highlights": [
+              {
+                "text": "Her army is described as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“melancholy,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which refers to a state of pensive sadness often with no obvious cause.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-5-6",
+            "text": "Owen extends this: Nature has no vendetta, no obvious reason to turn on them; but it can and it does.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a promise of renewal becomes an army",
+            "note": "The reversal of dawn’s usual promise is a strong reading. The poem’s exact phrase is “Dawn massing in the east her melancholy army”, without “with”. “Melancholy” can describe the soldiers’ projected feeling, rather than prove that nature itself has a motive. The essay’s large claim about natural power becomes more interesting beside “nonchalance”: can the weather feel like a deliberate attack while remaining indifferent to the people it harms?",
+            "highlights": [
+              {
+                "text": "Owen extends this: Nature has no vendetta, no obvious reason to turn on them; but it can and it does.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-6-1",
+            "text": "Though the poem is generally quite still – stagnant even – Owen reflects the reality of war by introducing moments of sudden drama.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Gunfire fails to restore a familiar war story",
+            "note": "The brief burst of movement is well selected. Sound effects are possible interpretations to test aloud; sibilance does not have only one automatic meaning. The explicit “Less deadly” gives strong evidence for the argument that exposure rivals combat. The poem prints “the air that shudders black”, so the essay’s “shuddering black” changes the quoted wording. The claim about every civilian’s shock is too uniform. A Christmas association can be a reader’s cultural response to snow, but is not something this stanza itself identifies as the soldiers’ memory.",
+            "highlights": [
+              {
+                "text": "Though the poem is generally quite still – stagnant even – Owen reflects the reality of war by introducing moments of sudden drama.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-6-2",
+            "text": "“Sudden successive flights of bullets streak the silence” opens verse four.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Gunfire fails to restore a familiar war story",
+            "note": "The brief burst of movement is well selected. Sound effects are possible interpretations to test aloud; sibilance does not have only one automatic meaning. The explicit “Less deadly” gives strong evidence for the argument that exposure rivals combat. The poem prints “the air that shudders black”, so the essay’s “shuddering black” changes the quoted wording. The claim about every civilian’s shock is too uniform. A Christmas association can be a reader’s cultural response to snow, but is not something this stanza itself identifies as the soldiers’ memory.",
+            "highlights": [
+              {
+                "text": "“Sudden successive flights of bullets streak the silence”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " opens verse four.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-6-3",
+            "text": "Here, the sibilance (repeated S sounds) mimic the sound of the bullets streaking through the air, though they could also be the sharp intake of breath of the shocked soldiers.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Gunfire fails to restore a familiar war story",
+            "note": "The brief burst of movement is well selected. Sound effects are possible interpretations to test aloud; sibilance does not have only one automatic meaning. The explicit “Less deadly” gives strong evidence for the argument that exposure rivals combat. The poem prints “the air that shudders black”, so the essay’s “shuddering black” changes the quoted wording. The claim about every civilian’s shock is too uniform. A Christmas association can be a reader’s cultural response to snow, but is not something this stanza itself identifies as the soldiers’ memory.",
+            "highlights": [
+              {
+                "text": "Here, the sibilance (repeated S sounds) mimic the sound of the bullets streaking through the air, though they could also be the sharp intake of breath of the shocked soldiers.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-6-4",
+            "text": "The poems main theme returns as we are reminded that the bullets are described as being ‘less deadly’ than the snow.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Gunfire fails to restore a familiar war story",
+            "note": "The brief burst of movement is well selected. Sound effects are possible interpretations to test aloud; sibilance does not have only one automatic meaning. The explicit “Less deadly” gives strong evidence for the argument that exposure rivals combat. The poem prints “the air that shudders black”, so the essay’s “shuddering black” changes the quoted wording. The claim about every civilian’s shock is too uniform. A Christmas association can be a reader’s cultural response to snow, but is not something this stanza itself identifies as the soldiers’ memory.",
+            "highlights": [
+              {
+                "text": "The poems main theme returns as we are reminded that the bullets are described as being ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘less deadly’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " than the snow.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-6-5",
+            "text": "People at home in Britain would have been shocked to hear that their brave soldiers were being killed by harsh conditions rather than combat.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Gunfire fails to restore a familiar war story",
+            "note": "The brief burst of movement is well selected. Sound effects are possible interpretations to test aloud; sibilance does not have only one automatic meaning. The explicit “Less deadly” gives strong evidence for the argument that exposure rivals combat. The poem prints “the air that shudders black”, so the essay’s “shuddering black” changes the quoted wording. The claim about every civilian’s shock is too uniform. A Christmas association can be a reader’s cultural response to snow, but is not something this stanza itself identifies as the soldiers’ memory.",
+            "highlights": [
+              {
+                "text": "People at home in Britain",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " would have been shocked to hear that their brave soldiers were being killed by harsh conditions rather than combat.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-6-6",
+            "text": "The image of the air ‘shuddering black’ with snow contrasts with joyful images of Christmas back home in England.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Gunfire fails to restore a familiar war story",
+            "note": "The brief burst of movement is well selected. Sound effects are possible interpretations to test aloud; sibilance does not have only one automatic meaning. The explicit “Less deadly” gives strong evidence for the argument that exposure rivals combat. The poem prints “the air that shudders black”, so the essay’s “shuddering black” changes the quoted wording. The claim about every civilian’s shock is too uniform. A Christmas association can be a reader’s cultural response to snow, but is not something this stanza itself identifies as the soldiers’ memory.",
+            "highlights": [
+              {
+                "text": "The image of the air ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘shuddering black’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " with snow contrasts with ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "joyful images of Christmas back home in England",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-7-1",
+            "text": "Later in the poem, the writer personifies the snow which comes as “pale flakes with fingering stealth … feeling” for their faces.”",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An intelligent enemy or an indifferent environment?",
+            "note": "The stealth reading develops the personification thoughtfully. Check the quotation: the poem has “our faces”, keeping the voice inside the group, and “come feeling for” makes the movement tactile. The essay’s shift from a physical enemy to an apparently conscious power is an interpretation worth exploring. Set it beside the wind’s “nonchalance”. The tension between imagined intention and indifference can enrich the larger argument instead of forcing us to choose one simple account of nature.",
+            "highlights": [
+              {
+                "text": "Later in the poem, the writer ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "personifies",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " the snow which comes as ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“pale flakes with fingering stealth … feeling” for their faces.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-7-2",
+            "text": "The noun “stealth” shows the snow is capable of moving undetected and furtively – like a spy or an assassin, traits only we consider the most intelligent beings to possess.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An intelligent enemy or an indifferent environment?",
+            "note": "The stealth reading develops the personification thoughtfully. Check the quotation: the poem has “our faces”, keeping the voice inside the group, and “come feeling for” makes the movement tactile. The essay’s shift from a physical enemy to an apparently conscious power is an interpretation worth exploring. Set it beside the wind’s “nonchalance”. The tension between imagined intention and indifference can enrich the larger argument instead of forcing us to choose one simple account of nature.",
+            "highlights": [
+              {
+                "text": "The noun ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“stealth”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " shows the snow is capable of moving undetected and furtively – like a spy or an assassin, traits only we consider the most intelligent beings to possess.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-7-3",
+            "text": "This emphasises nature’s grasp over Owen he has been so bombarded with nature’s strength, he now views it on a level playing field to living beings – it’s almost conscious or sentient.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An intelligent enemy or an indifferent environment?",
+            "note": "The stealth reading develops the personification thoughtfully. Check the quotation: the poem has “our faces”, keeping the voice inside the group, and “come feeling for” makes the movement tactile. The essay’s shift from a physical enemy to an apparently conscious power is an interpretation worth exploring. Set it beside the wind’s “nonchalance”. The tension between imagined intention and indifference can enrich the larger argument instead of forcing us to choose one simple account of nature.",
+            "highlights": [
+              {
+                "text": "This emphasises nature’s grasp over Owen he has been so bombarded with nature’s strength, he now views it on a level playing field to living beings – it’s almost conscious or sentient.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-7-4",
+            "text": "It is an enemy which creeps and crawls into every crevice and always remains one step ahead.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An intelligent enemy or an indifferent environment?",
+            "note": "The stealth reading develops the personification thoughtfully. Check the quotation: the poem has “our faces”, keeping the voice inside the group, and “come feeling for” makes the movement tactile. The essay’s shift from a physical enemy to an apparently conscious power is an interpretation worth exploring. Set it beside the wind’s “nonchalance”. The tension between imagined intention and indifference can enrich the larger argument instead of forcing us to choose one simple account of nature.",
+            "highlights": [
+              {
+                "text": "It is an enemy which creeps and crawls into every crevice and always remains one step ahead.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-8-1",
+            "text": "At the end of Exposure, a metaphor is used to describe how all the corpses “eyes are ice.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Can frozen eyes suggest a frozen inner life?",
+            "note": "The metaphysical reading gives the image more than a literal temperature. The cultural idea of eyes as windows to the soul can make ice suggest an inner life made inaccessible. Keep that possibility while attending to “their”: the preceding burying-party also has a “shaking grasp”, so numbness can connect the living with the dead. The image need not prove that Owen believed a soul could literally be captured by nature. A powerful reading can remain a proposition the wording invites us to test.",
+            "highlights": [
+              {
+                "text": "At the end of Exposure, "
+              },
+              {
+                "text": "a metaphor is used",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to describe how all the corpses "
+              },
+              {
+                "text": "“eyes are ice.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-8-2",
+            "text": "Since the eyes are commonly considered windows to the soul, you can see here how nature has blocked this window behind a glass wall, so that even our souls – which hold the essence of our being – are now overpowered and are being claimed by nature itself.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Can frozen eyes suggest a frozen inner life?",
+            "note": "The metaphysical reading gives the image more than a literal temperature. The cultural idea of eyes as windows to the soul can make ice suggest an inner life made inaccessible. Keep that possibility while attending to “their”: the preceding burying-party also has a “shaking grasp”, so numbness can connect the living with the dead. The image need not prove that Owen believed a soul could literally be captured by nature. A powerful reading can remain a proposition the wording invites us to test.",
+            "highlights": [
+              {
+                "text": "Since ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the eyes are commonly considered windows to the soul",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", you can see here how nature has blocked this window behind a glass wall, so that even our souls – which hold the essence of our being – are now overpowered and are being claimed by nature itself.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-9-1",
+            "text": "In many respects, like a lot of the romantic poems, a modern audience could see this poem as a warning: in the past year we’ve seen the Amazon and Australia burning, floods appearing on record scales, and the climate turning against us.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Dating the modern comparison",
+            "note": "A contemporary environmental reading can make the poem’s treatment of human vulnerability newly resonant. Distinguish that application from Owen’s reason for writing during the First World War. “In the past year” belongs to the time this essay was written and should not be read as a claim about the current year. Also test “absolute”: the poem imagines kind fires and sustaining sunlight elsewhere, suggesting that war has placed these men in an especially exposed relationship with the natural world.",
+            "highlights": [
+              {
+                "text": "In many respects, like a lot of the romantic poems, a modern audience could see this poem as a warning:",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "in the past year we’ve seen the Amazon and Australia burning, floods appearing on record scales, and the climate turning against us.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-9-2",
+            "text": "Surely the time is right that we ask ourselves whether we should really be challenging nature when, ultimately, its power is absolute – even, as Owen observes here, against the soldiers in our armies.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A modern application with a different historical setting",
+            "note": "A contemporary environmental reading can make the poem’s treatment of human vulnerability newly resonant. Distinguish that application from Owen’s reason for writing during the First World War. “In the past year” belongs to the time this essay was written and should not be read as a claim about the current year. Also test “absolute”: the poem imagines kind fires and sustaining sunlight elsewhere, suggesting that war has placed these men in an especially exposed relationship with the natural world.",
+            "highlights": [
+              {
+                "text": "Surely the time is right that we ask ourselves whether we should really be challenging nature when, ultimately, its power is absolute – even, as Owen observes here, against the soldiers in our armies.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "exposure-author-10-1",
+            "text": "Though Owen was writing during the Edwardian period, his poems – like so many of the great War Poets – were often considered structurally radical in their day.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Deliberate pattern and unsettled rhyme",
+            "note": "Owen wrote this war poem during the reign of George V; calling its composition Edwardian is inaccurate. The stanza has five lines. ABBA describes the sound relationships of the first four; the shortened fifth line adds a separate ending, often represented as C. Half-rhyme or pararhyme can preserve consonant patterns while changing vowel sounds. That can make an expected resolution feel incomplete. Calling the pattern laissez-faire misses its deliberate recurrence, while claims about childhood reading or authorial intentions need evidence.",
+            "highlights": [
+              {
+                "text": "Though ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Owen was writing during the Edwardian period",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "his poems – like so many of the great War Poets – were often considered structurally radical in their day.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-10-2",
+            "text": "He was most probably raised on the traditional greats of the Victorian period, but here he chooses to use a strict ABBA rhyme scheme, though it’s so soft that it’s often barely perceptible.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Four long lines and a fifth ending",
+            "note": "Owen wrote this war poem during the reign of George V; calling its composition Edwardian is inaccurate. The stanza has five lines. ABBA describes the sound relationships of the first four; the shortened fifth line adds a separate ending, often represented as C. Half-rhyme or pararhyme can preserve consonant patterns while changing vowel sounds. That can make an expected resolution feel incomplete. Calling the pattern laissez-faire misses its deliberate recurrence, while claims about childhood reading or authorial intentions need evidence.",
+            "highlights": [
+              {
+                "text": "He was most probably raised on the traditional greats of the Victorian period",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", but here he chooses to use a strict ABBA rhyme scheme, though it’s so soft that it’s often barely perceptible.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-10-3",
+            "text": "Rhymes like knive us / nervous, grow / grey or silence / nonchalance show an almost laissez faire approach to the rhyme scheme – as though he wants to show that he can do it, but he won’t allow his meaning to be compromised; and he certainly won’t allow any of sing-song rhymes creep in.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Quoted evidence without quotation marks",
+            "note": "Owen wrote this war poem during the reign of George V; calling its composition Edwardian is inaccurate. The stanza has five lines. ABBA describes the sound relationships of the first four; the shortened fifth line adds a separate ending, often represented as C. Half-rhyme or pararhyme can preserve consonant patterns while changing vowel sounds. That can make an expected resolution feel incomplete. Calling the pattern laissez-faire misses its deliberate recurrence, while claims about childhood reading or authorial intentions need evidence.",
+            "highlights": [
+              {
+                "text": "Rhymes like ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "knive us",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " / "
+              },
+              {
+                "text": "nervous",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "grow",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " / "
+              },
+              {
+                "text": "grey",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " or "
+              },
+              {
+                "text": "silence",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " / "
+              },
+              {
+                "text": "nonchalance",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " show an almost laissez faire approach to the rhyme scheme – as though he wants to show that he can do it, but he won’t allow his meaning to be compromised; and he certainly won’t allow any of sing-song rhymes creep in.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exposure-author-10-4",
+            "text": "This is a serious, dark poem and the decision to soften the rhymes is clearly a key part of maintaining this tone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Deliberate pattern and unsettled rhyme",
+            "note": "Owen wrote this war poem during the reign of George V; calling its composition Edwardian is inaccurate. The stanza has five lines. ABBA describes the sound relationships of the first four; the shortened fifth line adds a separate ending, often represented as C. Half-rhyme or pararhyme can preserve consonant patterns while changing vowel sounds. That can make an expected resolution feel incomplete. Calling the pattern laissez-faire misses its deliberate recurrence, while claims about childhood reading or authorial intentions need evidence.",
+            "highlights": [
+              {
+                "text": "This is a serious, dark poem and the decision to soften the rhymes is clearly a key part of maintaining this tone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about natural power develops",
+          "paragraphs": [
+            "Colours identify the jobs of specific phrases inside a clickable sentence. A point directs the argument; evidence supplies a quotation or precise textual reference; analysis develops its meaning; context connects the reading with circumstances or perspectives. Unquoted examples such as the rhyme words still count as evidence.",
+            "The author reads the weather as a power reaching into bodily, mental and spiritual life. The notes develop that reading and test the steps which support it. Some commentary follows a claim across neighbouring sentences. You can question the annotations as well as the essay."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        }
+      }
+    },
+    "essayLabel": "From the human-written essay"
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In Exposure, Owen makes the failure of a familiar war story part of the soldiers’ suffering. The men wait for an event that might give their ordeal a direction, while cold, exhaustion and uncertainty already work upon their bodies. The repeated “But nothing happens” gradually becomes impossible to accept literally. By returning it after an imagined burial, Owen makes the reader confront the lives lost inside what the refrain calls a non-event.",
+      "The opening establishes a shared inward experience before it offers an outward view. “Our brains ache” makes the unit’s identity reside in vulnerable bodies and a strained consciousness. The wind can “knive” them, transferring the action of a weapon to the conditions in which they wait. Yet silence also hurts. They remain awake “because” the night is quiet, unable to know whether an absence of sound means safety or an approaching threat. Waiting becomes work which damages the people required to perform it.",
+      "Nature repeatedly takes the form of an army, but the personification does not settle what kind of enemy it is. Dawn should bring relief; instead it masses a “melancholy army” and attacks “once more”. The renewed day extends an ordeal rather than beginning a different one. Later, however, the wind possesses “nonchalance”. That indifference troubles any simple account of a natural world deliberately seeking revenge. The men experience weather as an assault, while its apparent lack of concern can make their suffering feel even less answerable.",
+      "The long lines and shortened endings give that unanswered condition a recurring shape. The first four lines of a stanza build an account, often through related consonant sounds and unsettled vowels. The short fifth line then interrupts or qualifies what has preceded it. “What are we doing here?” asks for purpose; “Is it that we are dying?” asks whether they can even identify their own condition. These changes matter beside the returning refrain. The pattern is recognisable, but it does not provide the reassuring resolution that recognition might promise.",
+      "The imagined journey towards home carries the problem into a larger world of belonging. “Our ghosts” seem already separated from ordinary life, while “drag” prevents the return from becoming effortless release. Embers become “jewels” because warmth is precious to someone exposed to cold. Yet the imagined house belongs to mice, and the repeated doors close “on us”. Whether that scene suggests abandonment, estrangement or the men’s changed relation to civilian life, home fails as a secure alternative to their present. They turn back to “our dying”, a shared process rather than a completed event.",
+      "The following stanza searches for a justification beyond immediate survival. The men believe their exposure allows “kind fires” to burn and a sustaining world of children, fields and fruit to continue. That is a possible account of sacrifice, making their suffering meaningful through the lives protected elsewhere. But “For love of God seems dying” unsettles the explanation. Love for God, the felt possibility of divine care and the endurance of love itself seem difficult to distinguish in this place. The poem allows a metaphysical crisis to emerge from the same bodies and conditions with which it began.",
+      "The final image brings living and dead into disturbing proximity. Frost will fasten on “mud and us”, treating people and their surroundings as equally available to its action. The burial party’s hands shake before the description of eyes as “ice”, so the image can suggest both physical freezing and the numbness of those still working among the dead. A reading of inner life made inaccessible grows from that bodily failure of warmth and response. The returning “nothing happens” then measures a terrible distance between the event a war story expects and the suffering Owen has made us witness."
+    ]
+  }
+}

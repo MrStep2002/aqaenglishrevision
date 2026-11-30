@@ -1,0 +1,528 @@
+{
+  "modelEssay": {
+    "essayLabel": "From the site author’s human-written essay",
+    "author": "Shelley",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-1-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "What remains of human power?",
+            "text": "Ozymandias, written by the Romantic poet Shelley, describes how time has taken its toll on a hubristic symbol of power from an earlier age.",
+            "note": "The opening gives the essay a substantial argument about the limits of power. “Hubristic” becomes useful when you connect the king’s grand title with the broken body and absent works. Follow that contradiction through the poem. What exactly does time defeat, and what does it allow to survive?"
+          },
+          {
+            "id": "author-ozymandias-1-2",
+            "role": "analysis",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "Who gives time its power here?",
+            "text": "The poem explores the limits of human power and contrasts it with the indefatigable power of nature and the inevitable fact that nobody can be more powerful than time itself.",
+            "note": "The desert and decay support your reading of forces beyond human control. Shelley also lets the king’s own words expose that limit. Put “Look on my works” beside “Nothing beside remains”. Does the warning arise from nature alone, or from the way an audience can now interpret a surviving boast?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-2-1",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao2"
+            ],
+            "title": "What makes this a Petrarchan reading?",
+            "text": "It is considered to be a Petrarchan sonnet, though the rhyme scheme varies slightly from the traditional form*.",
+            "note": "The turn towards the inscription at line nine allows an eight-line and six-line division familiar from the Petrarchan sonnet. The rhyme pattern takes a different route. Reading the pattern alongside the turns gives you more to discuss than deciding whether the poem fits one fixed label."
+          },
+          {
+            "id": "author-ozymandias-2-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao3"
+            ],
+            "title": "Can an altered rhyme pattern challenge convention?",
+            "text": "Shelley’s defiance of this rhyme scheme could have been a slight dig at those who tend to cling to convention. Despite this, however, it does sit within the realm of traditional poetic forms and certainly wasn’t as dramatically unique as some of the other poems in the collection.",
+            "note": "This is an interesting possibility, especially beside a king who insists on his authority. To develop it, explain what the pattern lets the voices do. “Despair” reaches across to the traveller’s “bare”, linking the boast with its undoing. That audible effect supplies evidence for a larger reading about control."
+          },
+          {
+            "id": "author-ozymandias-2-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Who might receive the sonnet’s devotion?",
+            "text": "As a sonnet, it should be focused on love, though there is a question with this as to who Shelley’s love is directed at.",
+            "note": "Sonnets have a long association with love, while the form also accommodates political argument and many other subjects. Your question about the object of love is fruitful. Test the king’s self-praise against the attention Shelley gives to the desert. Could readers hear admiration, unease or both in the ending?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-3-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Let the ruin stand for something larger",
+            "text": "Ozymandias is really an extended metaphor that runs throughout the entire poem. All around the traveller is desert—nothing is green or growing; the land is barren. The statue, however, still boasts of the accomplishments this civilization had in the past. The desert represents the fall of all empires—nothing powerful and rich can ever stay that strong forever.",
+            "note": "The surviving fragment of one civilisation can invite a reading about the fate of empires generally. That is a substantial symbolic use of the setting. The strongest support comes from the movement between one named king and the address to “ye Mighty”. What gives those other rulers a reason to recognise their own possible future?"
+          },
+          {
+            "id": "author-ozymandias-3-2",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Bringing Egypt home to Britain",
+            "text": "Though Shelley focuses on a ruler of ancient Egypt, the poem could just as easily have been written as a veiled threat against the rulers of the British Empire who Shelley saw as being corrupt and destructive.",
+            "note": "The possibility of a British application has a useful contemporary connection. Horace Smith’s companion sonnet, written in the same friendly contest, explicitly imagines the ruins of London. That makes a warning to present rulers worth pursuing here too. Which parts of Shelley’s more open address allow a British reader to feel implicated?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-4-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How does the story enter the sonnet?",
+            "text": "The sonnet itself reads more like a story than a poem, although the line rhymes do help to remind the reader that this is not prose.",
+            "note": "The opening sounds conversational, and the report from a traveller makes the poem feel like a tale passed on. Its tightly arranged sequence matters as much as that apparent ease. We inspect the king’s face before hearing his introduction. What judgement has the story allowed us to form before the inscription speaks?"
+          },
+          {
+            "id": "author-ozymandias-4-2",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Listen for the distance between the voices",
+            "text": "The speaker in the poem, perhaps Percy Bysshe Shelley, tells the story from his point of view, using the pronoun “I.”",
+            "note": "The “I” is a speaker Shelley creates, who introduces a traveller’s account. Identifying that speaker directly with Shelley needs care. Following the voices is already rewarding. The king’s claim to authority reaches us only because other people choose to repeat it. How much control does that leave him over its meaning?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-5-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What does antique do to the meeting?",
+            "text": "The first line reads, “I met a traveller from an antique land…” At first, this line is a tad ambiguous: Is the traveller from an antique land, or did he just come back from visiting one?",
+            "note": "The opening leaves the traveller’s precise relationship to the land lightly sketched. “Antique” makes the account reach beyond the speaker’s immediate world into a much older one. That distance gives the brief meeting an unusual scale. Could it make the king’s apparently permanent claim already sound remote?"
+          },
+          {
+            "id": "author-ozymandias-5-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What can we infer about a traveller?",
+            "text": "The noun is interesting too – a “traveller” is a journeyman, someone with a purpose to explore and discover, someone who will or has experienced life in its richness. Here, the traveller has been struck by one thing he saw: A statue of the ancient Egyptian Pharaoh Ramses II, who the Greeks called Ozymandias.",
+            "note": "The traveller brings another place into the conversation, so the noun helps the poem move between worlds. A “journeyman” usually means a trained worker, and the poem gives little evidence about this traveller’s purpose or experience. A more secure question is why this particular sight becomes the story they pass on. What has the ruined image made memorable?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-6-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Great size and a missing centre",
+            "text": "The statue is originally described as being “Two vast and trunkless legs of stone.” This image is almost oxymoronic: the adjective “vast” gives us an idea of the impressive scale of Ozymandias, while the fact that they are “trunkless” confirms that they are missing something important – their heart, their spine, or their links to the ground.",
+            "note": "“Vast” sustains the monument’s impressive scale, while “trunkless” makes its missing body impossible to ignore. Those qualities can exist together, so describing their tension carefully will do more than the term “oxymoronic” alone. Your suggestions about an absent heart or spine could develop a further reading. Which would the rest of the portrait support?"
+          },
+          {
+            "id": "author-ozymandias-6-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A ruler without a surrounding world",
+            "text": "The fact that these legs “stand in the desert,” gives an image of isolation and remind us how alone he is now.",
+            "note": "The legs still “stand”, giving the ruin a remnant of upright power. The desert then leaves that stance with little visible society to command. Later “Nothing beside remains” strengthens the isolation you notice. What happens to a king’s authority when the people, buildings and works that gave his title meaning have disappeared?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-7-1",
+            "role": "evidence",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "The surviving face and its expression",
+            "text": "He describes how the statues “shattered visage” lies “half sunk” in the sand. This is telling as our visage – our face – is the most memorable thing about us. It is how we are recognised and how we are known.",
+            "note": "The juxtaposition of a “shattered visage” with a still-readable “frown” gives your argument a useful complication. The face is damaged, yet its expression remains available to a stranger. What aspects of the king’s identity can the portrait still preserve, even while the monument loses its wholeness?"
+          },
+          {
+            "id": "author-ozymandias-7-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What is being consumed?",
+            "text": "But here, this statues face is being buried – almost consumed – by the sand around it.",
+            "note": "“Half sunk” makes burial an unfinished process, so the suggestion of consumption has textual support. Keep the remaining half in view too. The sand conceals the face and leaves enough exposed for the traveller to read its contempt. Could nature’s erosion also make a more intimate inspection of the ruler possible?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-8-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What does a sneer make power feel like?",
+            "text": "The statue boasted a “sneer of cold command.” Here, Shelley begins to reveal his feelings for the subject – and for the whole concept of top-down leadership. To “sneer” is to look down on something with a kind of disgust. The statue looked down his people, who he ruled with “cold command.”",
+            "note": "The description gives the ruler a visible habit of contempt. “Cold” can suggest emotional distance, and “command” makes the expression part of an unequal relationship. That supports your reading of oppressive leadership. Ask what the portrait implies about a ruler who expects obedience before he needs to speak."
+          },
+          {
+            "id": "author-ozymandias-8-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Give the sound an effect to explain",
+            "text": "The coldness suggests a lack of emotion or care, while the alliteration of the harsh, plosive K sound makes the phrase seem even more aggressive.",
+            "note": "The repeated k sound makes “cold command” feel clipped and forceful when spoken. Your attention to sound can help a reader hear the authority in the phrase. Try it quietly as well as loudly. Could a small, controlled gesture be threatening precisely because this man is so accustomed to being obeyed?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-9-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Whose reading of the king survives?",
+            "text": "He says that the facial expressions suggest that the sculptor read “well those passions” of the subject. This line suggests that somehow the traveller knew that the statue was so accurate that the sculptor could tell exactly what the subject felt.",
+            "note": "“Read” gives the sculptor an interpretive task before the traveller or reader arrives. We encounter a portrait shaped by that earlier judgement. This complicates the main argument about power. The king may have commissioned the monument, while the artist’s understanding determines the character that future observers can recognise."
+          },
+          {
+            "id": "author-ozymandias-9-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Could art belong at the centre of the argument?",
+            "text": "Since this line isn’t necessary to the appreciation of the core theme of the poem, it is almost worth suggesting another theory: The romantic poets, of whom Shelley was a leading light, celebrated art and creativity as being central to life, and this line – the reference to the fact that the piece of art which celebrated the ruler lasted millennia longer than the ruler himself – seems to be a celebration of art over matter.",
+            "note": "Your reading of art’s endurance gives the essay another kind of power to explore. Try making the artist’s endurance part of the central argument. The empire has vanished, but an artist still gives a stranger access to the king’s expression. What would that make the poem celebrate, or question, about a lasting work of art?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-10-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Trace them back through the sentence",
+            "text": "Shelley goes on to say refer to the “hand that mocked them,” suggesting that the hands of Ozymandias mocked his people – a people Shelley refers to using the slightly insulting “them.”",
+            "note": "Follow “them” back to “those passions”. The hand belongs to the sculptor who represented those feelings in stone. “Mocked” can suggest copying as well as ridicule. This grammatical reading changes the argument. A portrait intended to preserve authority can also reveal the contempt on which that authority depended."
+          },
+          {
+            "id": "author-ozymandias-10-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What did the heart feed?",
+            "text": "However, Ozymandias also had a “heart that fed” suggesting that he wasn’t all bad! This line provides an interesting dichotomy often found in even the most terrible of leaders.",
+            "note": "The idea of a complicated ruler is worth exploring, but this quotation needs a different explanation. The king’s heart can be read as feeding the passions the sculptor caught. The line offers little evidence of his generosity to subjects. What happens if both the artist’s hand and the ruler’s heart have died, while the expression they produced survives?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-11-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A name attached to wreckage",
+            "text": "The words written on the pedestal on which the leader sits also tells of Ozymandias’ personality. “My name is Ozymandias” and it is clear from the poem that his power was demonstrated by the sheer scale of the original statue though now it is the name of the wreckage.",
+            "note": "Calling the inscription the name of the wreckage is a productive turn in your argument. The name remains legible while its material setting changes. The next step is to ask how the surrounding ruin makes the title sound. Does survival preserve the reputation the king wanted, or expose it to a judgement he could never control?"
+          },
+          {
+            "id": "author-ozymandias-11-2",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao2"
+            ],
+            "title": "Let the title reach its later readers",
+            "text": "Also, he sees himself as the “King of Kings” which was a title that the ancient Pharaoh’s used to use but is now better known as the title of Jesus suggesting that Ozymandias sees himself as a kind of God.",
+            "note": "“King of Kings” magnifies the ruler by placing him above other rulers. Its biblical associations could also affect Shelley’s British readers. That is a reading of the title’s later resonance. How might the poem make a claim to almost divine supremacy sound when it is voiced from a broken monument?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-12-1",
+            "role": "evidence",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "Who is commanded to despair?",
+            "text": "Despite it being centuries since Ozymandias’s death, the monument to him consists of a hubristic boast of devastating power and works: “look on my works ye mighty, and despair!” This shows what the leader really wanted to convey: fear in his people. He wanted them – and anyone who saw the statue – to fear him.",
+            "note": "The imperative supports your interpretation of intimidating power. Keep its named audience, “ye Mighty”, in view. The king appears to challenge other powerful people to match his achievements. Fear among ordinary subjects may follow from the portrait, but the inscription’s address gives the poem a further reach beyond them."
+          },
+          {
+            "id": "author-ozymandias-12-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The warning changes its audience",
+            "text": "Now, however, only a “colossal wreckage” remains and the works are nowhere to be seen only the immeasurably vast desert. And perhaps this is what Ozymandias should have really feared.",
+            "note": "The reversal you notice is persuasive. A ruler invited to look can now find a warning about their own future in the empty scene. Check the quotation as you develop it. Shelley writes “colossal wreck”. That compact collision of grandeur and ruin helps the monument become evidence against its own boast."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-13-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Can the ending become an act of admiration?",
+            "text": "The final lines focus our attention on the real ‘hero’ of the poem – and the recipient of Shelley’s love: time and the vastness of the natural world.",
+            "note": "Making time and nature the objects of the sonnet’s devotion gives your formal reading a destination. Consider the shift in scale. The king has two lines to praise himself, followed by three lines in which the landscape fills the view. How might that allocation of attention make the final scene feel worthy of contemplation?"
+          },
+          {
+            "id": "author-ozymandias-13-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Does bareness imply vulnerability?",
+            "text": "He describes the desert that surround the statue as “boundless and bare” as an image this suggests infinite space and a complete lack of restrictions; time and space are everything. And this is true despite the fact that they are “bare” – even exposed and vulnerable they are still infinite.",
+            "note": "“Boundless” makes the scene seem to exceed the limits of the monument and the observer’s view. “Bare” emphasises its emptiness. Exposure and vulnerability are possible associations, but ask whether anything in this scene threatens the desert. Its bareness might instead make the absence of the king’s works more devastating."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-14-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How does the last line sound to you?",
+            "text": "“The lone and level sands stretch far away” closes the poem with a calm and measured image of nature: it is alone, it needs nothing; but it is “level” – meaning calm, settled, and secure – and they stretch “far away” – this reference surely picks up on distance over time as well as space.",
+            "note": "The repeated l sounds and the long movement towards “far away” can support the calm you hear. “Level” first gives us a flat surface. A reader might also connect that levelling with the loss of royal hierarchy. Test the feeling of security against another possibility in “lone”, the loneliness of an emptied world."
+          },
+          {
+            "id": "author-ozymandias-14-2",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Let the final claim carry its complication",
+            "text": "It goes on and on and on… unlike Ozymandias!",
+            "note": "Your final sentence gives the difference in scale a memorable force. The desert appears to continue beyond sight. Yet Ozymandias also continues in a name, a carved expression and the poem we are reading. Could acknowledging that limited survival make the argument about the defeat of human power more exact?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-ozymandias-22-1",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao2"
+            ],
+            "title": "A sonnet’s form and its possibilities",
+            "text": "* As all sonnets are, this poem contains fourteen lines and is written in iambic pentameter.",
+            "note": "Fourteen lines and an underlying iambic pentameter describe this poem. Sonnets can vary their metre, and the form has accommodated many subjects. Treat these features as choices to interpret. How does the compact space make the vastness of the king’s claim, and the desert that follows it, feel different?"
+          },
+          {
+            "id": "author-ozymandias-22-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What does the altered pattern let us hear?",
+            "text": "The rhyme scheme of Ozymandias is ababacdcedefef. This rhyme scheme differs from the rhyme scheme of a traditional Petrarchan sonnet, whose octave (the first eight lines of the poem) usually has a rhyme scheme of abbaabba; its sestet (the final six lines of the sonnet) does not have an assigned rhyme scheme, but it usually rhymes every other line, or contains three different rhymes.",
+            "note": "The pattern you give can be used to compare the poem with a conventional Petrarchan octave. Look also at the quality of the individual rhymes. “Stone” and “frown” make an imperfect pairing, while “despair” and “bare” carry an echo between two voices. Which connection most clearly develops your argument about the king’s limits?"
+          }
+        ],
+        "isFootnote": true
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "Follow the argument and question its claims",
+          "paragraphs": [
+            "The essay explores the limits of human power and asks whether time and nature receive the sonnet’s admiration. The colours identify the claims, references, analysis and context used to develop that reading.",
+            "The margin notes invite you to develop or challenge the interpretation. You can question the annotations too. Return to the poem to explain what convinces you and where the wording suggests another possibility."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "point": {
+          "title": "Point · Give the larger reading something to pursue",
+          "paragraphs": [
+            "The opening proposes that time and nature outlast human power. Follow how the ruined body, surviving portrait and inscription test that proposition.",
+            "A claim can become more interesting when it accommodates a complication. What does the survival of the king’s name or the sculptor’s art do to the argument?"
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "evidence": {
+          "title": "Evidence · Read what the quotation allows",
+          "paragraphs": [
+            "Look closely at the words surrounding each quotation. “Ye Mighty” names an audience, and “them” reaches back to the passions the sculptor represented.",
+            "A passage’s Evidence label identifies its job in the essay. The note helps you test its accuracy and the interpretation built on it."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "analysis": {
+          "title": "Analysis · Let the pattern sustain the idea",
+          "paragraphs": [
+            "The essay connects a damaged statue with the decline of empires and a vast desert with the limits of human ambition. Test those connections through individual words and the way the whole scene develops.",
+            "The ending may invite admiration, loneliness or unease. Which reading can you best defend through “boundless”, “bare”, “lone” and “level”?"
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "context": {
+          "title": "Context · Ask what a later reader might hear",
+          "paragraphs": [
+            "The British setting of the poem’s first publication makes a warning about empire a worthwhile possibility. Explain how the address to other rulers brings that context into the words.",
+            "The biblical resonance of “King of Kings” can also matter to Shelley’s readers. Think about how the later audience’s knowledge affects the title’s claim."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives and an arguable reading",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks. AO1 rewards a supported response (12), AO2 analysis of the poets’ methods (12), and AO3 relationships between texts and contexts (6).",
+            "The colours identify what passages attempt. Use the notes to evaluate the evidence, develop the ideas and explain any disagreement through the poem."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao1": {
+          "title": "AO1 · Sustain an interpretation and test it",
+          "paragraphs": [
+            "The essay makes a case for time and nature as the powers that endure. Follow how it uses the monument and desert to support that case.",
+            "Which claims would you keep, qualify or revise? The survival of art offers a substantial complication to explore."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao2": {
+          "title": "AO2 · Explain the significance of Shelley’s choices",
+          "paragraphs": [
+            "The notes explore the relation between “vast” and “trunkless”, the interpretation built into the sculptor’s portrait, and the irony of the surviving inscription.",
+            "Check grammar and quotations as well as associations. Tracing “them” back to “passions” can change an argument about who acts in the poem."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao3": {
+          "title": "AO3 · Give a contextual reading a textual route",
+          "paragraphs": [
+            "The essay considers the British Empire, the sonnet tradition and the religious resonance of the king’s title. Explain which words make those connections worthwhile.",
+            "A contextual claim is open to scrutiny too. Ask how much it illuminates a reading and what evidence would be needed to make it more precise."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written essay · Who controls a reputation?",
+    "paragraphs": [
+      "Ozymandias has one extraordinary success. Thousands of years after his death, a stranger still stops to read his name. Yet the king wanted that stranger to feel inferior, and here his monument lets him down. Shelley gives the traveller time to study the face before he reads the inscription. By the time the king tells him what to think, he has an opinion of his own.",
+      "The king’s first claim on the traveller is through sheer size. A statue on this scale would once have made a visitor tilt their head back to see the face. The traveller sees “Two vast and trunkless legs of stone”. For an instant “vast” seems a tribute to the man the stone represents. Then “trunkless” makes us look for the missing body. We find the head at our feet. A subject might once have bowed before Ozymandias out of fear. Now a stranger might bend just as low out of curiosity.",
+      "Looking closely brings a second kind of power into view. Somebody had to decide which expression this king would wear for ever. The traveller can still make out a “sneer of cold command” and the “hand that mocked” those passions. A sneer takes so little effort that one curl of the king’s lip might once have sent a servant hurrying. It took skill and patience to give stone that same curl. “Mocked” can suggest a faithful copy or a joke at somebody’s expense. The sculptor could have meant to flatter the king and still have left a later audience with a remarkably exact portrait of cruelty.",
+      "On the pedestal Ozymandias finally gets to describe himself. Here he takes a risk the sculptor avoided. He tells the visitor exactly where to look. “Look on my works, ye Mighty, and despair!” is followed immediately by “Nothing beside remains.” “Look” is an imperative the traveller can obey to the letter. The difficulty comes with “despair”. A rival king looking at a living empire might despair of ever equalling it. A rival king looking at these ruins might despair at the thought of his own monument coming to much the same end. For Shelley’s first readers in London in 1818, that rival need hardly have been ancient. Horace Smith, who wrote a companion sonnet in friendly competition with Shelley, imagined a future hunter among the remains of London itself. That possibility gives “ye Mighty” an uncomfortable reach. A reader at the centre of the British Empire could find their own rulers among the people being addressed.",
+      "Shelley allows the king one more echo. His “despair” rhymes with the traveller’s “bare”, so that when we hear the boast again we are already looking across empty sand. Even within the small space of a sonnet, the king cannot keep the last word for himself. The name survives, just as Ozymandias wished. What it now calls to mind is a man powerful enough to have his likeness carved and powerless to choose what a stranger will see in it."
+    ]
+  }
+}

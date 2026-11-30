@@ -17,20 +17,132 @@
             "aos": [
               "ao1"
             ],
-            "title": "Making an argument about power",
-            "text": "In London, the people with the greatest power have remarkably little to say. We hear the people who suffer under their authority, while the church and palace enter the poem as buildings.",
-            "note": "The claim begins with a choice Blake makes about whose voices we hear. The child cries and the soldier sighs, while the Church and Palace are presented as buildings. That difference gives the essay a way to question whether institutions with authority listen to the people they are meant to serve."
+            "title": "Who gets a voice?",
+            "text": "In London, the people with the greatest power have remarkably little to say.",
+            "note": "The argument begins with an apparent paradox. The institutions have authority, yet the poem gives us the cries and sighs of people who suffer. Keep testing the claim against what Blake actually lets the reader hear. The silence of those in power becomes meaningful through that contrast.",
+            "highlights": [
+              {
+                "text": "In London, the people with the greatest power have remarkably little to say.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-1-1-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "People heard, institutions seen",
+            "text": "We hear the people who suffer under their authority, while the church and palace enter the poem as buildings.",
+            "note": "The Church and Palace stand for institutions as well as buildings. Their physical presence gives authority a location, while the cries and sighs make suffering audible. The sentence brings these different kinds of presence together to ask whether power responds to the people beneath it.",
+            "highlights": [
+              {
+                "text": "We hear the people who suffer under their authority, while ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the church and palace enter the poem as buildings",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-1-2",
             "role": "analysis",
             "aos": [
-              "ao1",
-              "ao2"
+              "ao2",
+              "ao1"
             ],
-            "title": "Setting up the argument",
-            "text": "Blake’s walker turns the sounds of the street into a way of questioning those institutions. As his walk progresses, their apparent distance from suffering becomes increasingly difficult to maintain. Even the promise of a new life at the end carries the damage the city has already done.",
-            "note": "The introduction anticipates the walk’s movement from public institutions to an infant and a marriage. That sequence matters to the argument. If suffering reaches even a newborn child, the effects of power extend into a future the child has had no opportunity to shape."
+            "title": "The walker turns hearing into judgement",
+            "text": "Blake’s walker turns the sounds of the street into a way of questioning those institutions.",
+            "note": "The speaker does more than report street sounds. By placing the child’s cry beside the Church and the soldier’s sigh beside the Palace, he makes us consider responsibility. This is an interpretation of Blake’s arrangement of the voices, so it belongs to analysis.",
+            "highlights": [
+              {
+                "text": "Blake’s walker turns the sounds of the street into a way of questioning those institutions.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-1-2-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Following a developing accusation",
+            "text": "As his walk progresses, their apparent distance from suffering becomes increasingly difficult to maintain.",
+            "note": "The sentence makes a claim about the poem’s movement. Test it against the later blood on the Palace walls. The suffering that might first seem to belong only to vulnerable individuals is brought onto the surface of an institution with power.",
+            "highlights": [
+              {
+                "text": "As his walk progresses, their apparent distance from suffering becomes increasingly difficult to maintain.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-1-2-s3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Anticipating the damaged future",
+            "text": "Even the promise of a new life at the end carries the damage the city has already done.",
+            "note": "The introduction looks ahead to the infant and the “Marriage hearse”. Birth and marriage usually suggest a beginning, but Blake makes them carry the city’s suffering. That anticipated ending gives the essay a direction which the final body paragraph will need to demonstrate.",
+            "highlights": [
+              {
+                "text": "Even ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the promise of a new life at the end",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " carries the damage the city has already done.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -42,9 +154,18 @@
             "aos": [
               "ao1"
             ],
-            "title": "A person moving through an ordered city",
+            "title": "Turning a setting into a question of power",
             "text": "The opening suggests how much of ordinary life is shaped by arrangements the walker has had no part in making.",
-            "note": "“Arrangements” becomes a precise claim when the paragraph reaches “charter’d”. A charter establishes rights or privileges through legal authority. Applying that word to the street makes an ordinary walk raise a question about who has the power to organise the space everyone shares."
+            "note": "This point asks who can organise a shared city and who must live within its arrangements. The paragraph needs “charter’d” to make that argument precise. Without the word’s legal associations, the claim about the walker’s lack of authority would be much harder to support.",
+            "highlights": [
+              {
+                "text": "The opening suggests how much of ordinary life is shaped by arrangements the walker has had no part in making.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-2-2",
@@ -52,9 +173,44 @@
             "aos": [
               "ao1"
             ],
-            "title": "Movement and restriction",
+            "title": "“Charter’d” streets and a “charter’d” river",
             "text": "He begins “I wander”, yet immediately encounters a “charter’d street” and the “charter’d Thames”.",
-            "note": "“Charter’d” carries the authority of a legal document. Repeating it for both street and Thames extends the language of rights and control even to a flowing river. Beside “I wander”, it makes the walker’s apparent freedom questionable. These quotations let the next passage ask whose freedom the city’s arrangements protect."
+            "note": "A charter confers rights or privileges through legal authority. Repeating “charter’d” for the street and the Thames extends that vocabulary across the city and even into nature. Set beside “I wander”, it makes the walker’s apparent freedom uneasy. Whose rights are protected by these arrangements?",
+            "highlights": [
+              {
+                "text": "He begins "
+              },
+              {
+                "text": "“I wander”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", yet immediately encounters a "
+              },
+              {
+                "text": "“charter’d street”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and the "
+              },
+              {
+                "text": "“charter’d Thames”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
           },
           {
             "id": "london-2-3",
@@ -63,9 +219,97 @@
               "ao2",
               "ao1"
             ],
-            "title": "Giving the river a legal description",
-            "text": "“Wander” suggests the freedom to choose a route. A charter, however, grants particular rights or privileges, so the repeated adjective makes the landscape sound already allocated. Even a river that keeps flowing has been described through human paperwork. Blake makes the reader wonder who benefits from that order and how it feels to walk through it without any authority of one’s own.",
-            "note": "The analysis develops the repeated “charter’d” into a question about access and privilege. A charter can protect rights, but those rights may belong to particular people or organisations. Describing the Thames this way brings a common natural feature under that vocabulary. The argument about power grows from the repetition and its unexpected application to water."
+            "title": "How free is wandering?",
+            "text": "“Wander” suggests the freedom to choose a route.",
+            "note": "“Wander” can suggest a route chosen freely, but it can also imply aimlessness. The essay develops the first possibility because it makes a sharp contrast with “charter’d”. A strong reading can acknowledge that uncertainty while explaining what the contrast allows us to notice.",
+            "highlights": [
+              {
+                "text": "“Wander”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " suggests the freedom to choose a route.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-2-3-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A legal meaning becomes a reading",
+            "text": "A charter, however, grants particular rights or privileges, so the repeated adjective makes the landscape sound already allocated.",
+            "note": "The explanation of a charter supplies the background meaning. The move to a landscape that sounds “already allocated” is the essay’s inference from Blake’s repeated adjective. Notice how the sentence turns knowledge of a word’s use into analysis of its unexpected placement.",
+            "highlights": [
+              {
+                "text": "A charter, however, grants particular rights or privileges",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", so the repeated adjective makes the landscape sound already allocated.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-2-3-s3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Can flowing water be allocated?",
+            "text": "Even a river that keeps flowing has been described through human paperwork.",
+            "note": "A river keeps moving, while a charter fixes rights in a document. That tension makes “charter’d Thames” more disturbing than an ordinary description of a street. The interpretation follows the extension of a legal adjective to a natural feature which seems to resist fixed boundaries.",
+            "highlights": [
+              {
+                "text": "Even a river that keeps flowing has been described through human paperwork.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-2-3-s4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Who benefits from order?",
+            "text": "Blake makes the reader wonder who benefits from that order and how it feels to walk through it without any authority of one’s own.",
+            "note": "This question develops the argument about power from the repeated “charter’d”. Rights and privileges invite us to ask who holds them. The poem does not give the walker’s legal status, so the final phrase is an inference about his position, rather than a fact the speaker explicitly states.",
+            "highlights": [
+              {
+                "text": "Blake makes the reader wonder who benefits from that order and how it feels to walk through it without any authority of one’s own.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -77,9 +321,18 @@
             "aos": [
               "ao1"
             ],
-            "title": "Learning the limits of freedom",
+            "title": "From the city into the mind",
             "text": "By the second stanza, the restrictions seem to reach inside the people who live with them.",
-            "note": "The transition connects “charter’d” places with “mind-forg’d” restraints. The argument becomes more troubling when control reaches a person’s expectations about their own life. This gives the next paragraph a new question to pursue. How can authority make someone feel confined even when there is no visible chain?"
+            "note": "The point connects the legally organised streets with the later “mind-forg’d manacles”. Power now seems to shape what people can imagine as well as where they can walk. The following evidence needs to show how Blake gives an inward restriction a physical image.",
+            "highlights": [
+              {
+                "text": "By the second stanza, the restrictions seem to reach inside the people who live with them.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-3-2",
@@ -87,9 +340,44 @@
             "aos": [
               "ao1"
             ],
-            "title": "Listening to invisible restraints",
+            "title": "Hearing a chain that cannot be seen",
             "text": "The speaker hears “mind-forg’d manacles” in “every voice” and “every ban”.",
-            "note": "“Manacles” makes the restriction bodily and painful. “Mind-forg’d” then asks us to imagine that restraint being manufactured within thought. Including “every ban” gives the analysis a possible connection between public prohibitions and private beliefs about what is possible. The evidence contains the steps needed to develop that reading."
+            "note": "“Manacles” makes confinement tangible, while “mind-forg’d” locates its manufacture in thought. “Every voice” extends the experience across people, and “every ban” brings prohibitions into the pattern. The metaphor lets the speaker hear a restraint that no observer could simply point to.",
+            "highlights": [
+              {
+                "text": "The speaker hears "
+              },
+              {
+                "text": "“mind-forg’d manacles”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " in "
+              },
+              {
+                "text": "“every voice”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "“every ban”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
           },
           {
             "id": "london-3-3",
@@ -98,9 +386,162 @@
               "ao2",
               "ao1"
             ],
-            "title": "How the metaphor works",
-            "text": "Manacles would restrain the hands, while a forge would give the metal its shape. Placing the forge in the mind suggests that people can learn to accept their own confinement. The repeated “every” then makes each new voice seem to confirm the same limit. A ban can teach somebody what they must never attempt, until the restriction seems to be part of how the world works. Through this metaphor, authority acquires a presence even in the thoughts of the people it governs.",
-            "note": "The passage joins the metaphor to the repeated “every”. If each voice sounds restrained, the speaker seems unable to find an exception to the city’s rules. Reading the bans alongside the manacles suggests how people might learn to accept those rules. That interpretation explains how the poem makes authority feel both widespread and intimate."
+            "title": "Taking the metaphor apart",
+            "text": "Manacles would restrain the hands, while a forge would give the metal its shape.",
+            "note": "The sentence starts with the literal functions of manacles and a forge. Restraints limit movement; forging manufactures and shapes them. Establishing those meanings gives the next sentence a basis for asking what happens when Blake places the process of manufacture inside the mind.",
+            "highlights": [
+              {
+                "text": "Manacles",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " would restrain the hands, while ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "a forge",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " would give the metal its shape.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-3-3-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Who forges the restraint?",
+            "text": "Placing the forge in the mind suggests that people can learn to accept their own confinement.",
+            "note": "Learning to accept confinement is a persuasive reading of “mind-forg’d”. It leaves a difficult question open. Do people make their own restraints, or have powerful institutions taught them what to believe? The compound can suggest internalised control without making the sufferers solely responsible for it.",
+            "highlights": [
+              {
+                "text": "Placing ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the forge in the mind",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " suggests that people can learn to accept their own confinement.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-3-3-s3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Repetition becomes enclosure",
+            "text": "The repeated “every” then makes each new voice seem to confirm the same limit.",
+            "note": "“Every” makes successive voices sound like further instances of the same suffering. An exception never arrives. Linking that repetition with the manacles explains how the poem’s verbal pattern can make confinement feel universal, even though we are following only one speaker’s walk.",
+            "highlights": [
+              {
+                "text": "The repeated ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“every”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " then makes each new voice seem to confirm the same limit.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-3-3-s4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a prohibition becomes an expectation",
+            "text": "A ban can teach somebody what they must never attempt, until the restriction seems to be part of how the world works.",
+            "note": "A ban limits what someone may do. The essay extends that idea to what a person comes to believe they can do. That connection helps explain the “mind-forg’d” metaphor. It is a possible account of how control becomes inward, rather than a process the poem directly narrates.",
+            "highlights": [
+              {
+                "text": "A ban",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " can teach somebody what they must never attempt, until the restriction seems to be part of how the world works.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-3-3-s5",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The consequence of the metaphor",
+            "text": "Through this metaphor, authority acquires a presence even in the thoughts of the people it governs.",
+            "note": "This sentence gathers the paragraph’s analysis into a larger claim about authority. The idea depends on the movement from public bans to restraints made in the mind. Referring back to that chain of reasoning gives the conclusion more force than simply repeating that the city is oppressive.",
+            "highlights": [
+              {
+                "text": "Through this metaphor, authority acquires a presence even in the thoughts of the people it governs.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -112,9 +553,18 @@
             "aos": [
               "ao1"
             ],
-            "title": "Finding the institutions behind the suffering",
+            "title": "Placing suffering beside authority",
             "text": "Blake then brings those thoughts back into the street by placing vulnerable workers beside imposing buildings.",
-            "note": "The paragraph moves from an invisible restraint to two recognisable relationships. A child works beside a Church, and a soldier serves a state represented by its Palace. Those pairings give the argument about authority institutions to scrutinise and people whose suffering makes that scrutiny necessary."
+            "note": "The point identifies a pattern in Blake’s arrangement. A chimney-sweeper appears beside the Church, and a soldier beside the Palace. The pairing gives an argument about power specific relationships to examine. The paragraph can now ask what responsibility each institution has towards the person alongside it.",
+            "highlights": [
+              {
+                "text": "Blake then brings those thoughts back into the street by placing vulnerable workers beside imposing buildings.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-4-2",
@@ -122,9 +572,44 @@
             "aos": [
               "ao1"
             ],
-            "title": "The child and the soldier",
+            "title": "Where the cry and sigh arrive",
             "text": "The “Chimney-sweeper’s cry” appals a “black’ning Church”, while the soldier’s sigh runs “in blood down Palace walls”.",
-            "note": "Blake places each vulnerable person beside an institution with power. The cry reaches the Church, and the sigh becomes blood on the Palace. Choosing both pairs supports a claim about how the city is organised. The following analysis can examine why the consequences of suffering appear on the institutions’ own walls."
+            "note": "The quoted phrases bring vulnerable people into contact with powerful institutions. The sweep’s cry “appalls” the Church, while the soldier’s sigh becomes blood on Palace walls. Choosing both pairs lets the essay explore a shared pattern of responsibility through two different images.",
+            "highlights": [
+              {
+                "text": "The "
+              },
+              {
+                "text": "“Chimney-sweeper’s cry”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " appals a "
+              },
+              {
+                "text": "“black’ning Church”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", while the soldier’s sigh runs "
+              },
+              {
+                "text": "“in blood down Palace walls”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
           },
           {
             "id": "london-4-3",
@@ -133,9 +618,48 @@
               "ao3",
               "ao1"
             ],
-            "title": "Why the sweep matters",
-            "text": "Children were employed to climb inside chimneys, and the regulations introduced in 1788 had gone unenforced. A London reader in 1794 could recognise a form of suffering that the authorities already knew about.",
-            "note": "The failed regulations sharpen the accusation against the “black’ning Church”. Child labour was a recognised problem, so the cry could remind a contemporary reader of harm that public authority had already failed to prevent. The context makes the child’s proximity to an institution claiming moral authority more uncomfortable."
+            "title": "Context with a purpose",
+            "text": "Children were employed to climb inside chimneys, and the regulations introduced in 1788 had gone unenforced.",
+            "note": "The history of chimney-sweeping explains why the child’s cry could carry a public accusation. The essay’s claim about failed regulation makes the suffering appear to be a known problem that authority had not adequately prevented. That connection gives the historical detail a job within the argument.",
+            "highlights": [
+              {
+                "text": "Children were employed to climb inside chimneys, and the regulations introduced in 1788 had gone unenforced.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-4-3-s2",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A contemporary reader’s recognition",
+            "text": "A London reader in 1794 could recognise a form of suffering that the authorities already knew about.",
+            "note": "The date places the poem’s reader in the world of the child’s labour. The essay then infers what that reader might recognise. This is a connection between text and context, so it supports AO3. A possible contemporary response should be presented as a possibility, rather than as something all readers shared.",
+            "highlights": [
+              {
+                "text": "A London reader in 1794",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " could recognise a form of suffering that the authorities already knew about.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-4-4",
@@ -144,9 +668,111 @@
               "ao2",
               "ao1"
             ],
-            "title": "An accusation made visible",
-            "text": "“Black’ning” can make the church’s walls look stained with the consequences of its failure to protect the child. The soldier’s sigh is quieter still, yet Blake turns it into blood. That impossible change makes the palace display the human cost of military service on its own walls. The institutions may stay silent, but the speaker gives their surroundings something to say about responsibility.",
-            "note": "The analysis follows what happens to a sound. A soldier’s sigh is easy to overlook, but blood running down a palace wall would demand attention. The location makes the image an accusation about responsibility. Reading “black’ning” as a moral stain gives the Church a similarly visible connection to the suffering beside it."
+            "title": "A stain on the Church",
+            "text": "“Black’ning” can make the church’s walls look stained with the consequences of its failure to protect the child.",
+            "note": "“Black’ning” can describe physical darkening, including soot, and suggest moral corruption. The essay develops the second association through the Church’s proximity to the sweep. The literal and figurative meanings strengthen one another: the child’s polluted working world seems to leave its stain on an institution claiming moral authority.",
+            "highlights": [
+              {
+                "text": "“Black’ning”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " can make the church’s walls look stained with the consequences of its failure to protect the child.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-4-4-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A sigh made visible",
+            "text": "The soldier’s sigh is quieter still, yet Blake turns it into blood.",
+            "note": "A sigh seems slight and easily missed, but blood makes harm bodily and visible. Blake’s impossible transformation intensifies the complaint. Reading the two together helps explain how a quiet individual sound becomes an accusation that the Palace cannot so easily contain or ignore.",
+            "highlights": [
+              {
+                "text": "The soldier’s sigh",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is quieter still, yet Blake turns it into ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "blood",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-4-4-s3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The cost appears on the Palace",
+            "text": "That impossible change makes the palace display the human cost of military service on its own walls.",
+            "note": "The location matters as much as the transformation into blood. The Palace represents the authority the soldier serves, so its own walls display the consequences. The reading of military cost grows from that relationship between the suffering person and the place where Blake makes his suffering appear.",
+            "highlights": [
+              {
+                "text": "That impossible change makes the palace display the human cost of military service on its own walls.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-4-4-s4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Surroundings that accuse",
+            "text": "The institutions may stay silent, but the speaker gives their surroundings something to say about responsibility.",
+            "note": "This returns to the opening argument about institutional silence. Neither Church nor Palace speaks, yet their surfaces seem to testify against them. The essay reads the imagery as a way of making responsibility visible even when those with authority offer no answer.",
+            "highlights": [
+              {
+                "text": "The institutions may stay silent, but the speaker gives their surroundings something to say about responsibility.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -158,9 +784,18 @@
             "aos": [
               "ao1"
             ],
-            "title": "Power entering private life",
+            "title": "Moving the argument into the future",
             "text": "The final stanza makes the damage reach people who might hope for a future together.",
-            "note": "The point extends the argument from public authority into intimate relationships. A young woman, an infant and a marriage bring the possibility of a shared future into view. If the final image damages that promise, the city’s power reaches beyond the immediate suffering of the workers in stanza three."
+            "note": "The point prepares a shift from workers and institutions to youth, birth and marriage. Each might suggest a life still unfolding. This gives the paragraph a precise question: how does the final stanza make the city’s existing suffering threaten the possibility of a different future?",
+            "highlights": [
+              {
+                "text": "The final stanza makes the damage reach people who might hope for a future together.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-5-2",
@@ -168,9 +803,44 @@
             "aos": [
               "ao1"
             ],
-            "title": "A beginning and an ending",
+            "title": "Beginnings beside a funeral",
             "text": "The “youthful Harlot”, the “new born Infant” and the “Marriage hearse” occupy the last three lines.",
-            "note": "The quotation sequence makes the ending’s collision visible. “Youthful”, “new born” and “Marriage” suggest lives beginning or taking a new direction. “Hearse” interrupts that expectation with a funeral. Selecting the surrounding words lets the essay explain why the oxymoron is disturbing within this particular stanza."
+            "note": "“Youthful”, “new born” and “Marriage” bring possible beginnings together. “Hearse” gives the sequence a funeral vehicle instead of the expected prospect of life together. Selecting the surrounding phrases makes the contradiction meaningful within this particular stanza, rather than merely identifying an oxymoron.",
+            "highlights": [
+              {
+                "text": "The "
+              },
+              {
+                "text": "“youthful Harlot”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", the "
+              },
+              {
+                "text": "“new born Infant”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and the "
+              },
+              {
+                "text": "“Marriage hearse”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " occupy the last three lines."
+              }
+            ]
           },
           {
             "id": "london-5-3",
@@ -179,9 +849,170 @@
               "ao2",
               "ao1"
             ],
-            "title": "The future inside the final image",
-            "text": "“Youthful” makes the woman’s age matter before we hear the term by which society judges her. The infant is younger still. By putting them beside “Marriage”, Blake gathers several possible beginnings, only for “hearse” to bring a funeral into the same image. “Plagues” allows the suggestion of disease entering the household too. The oxymoron makes it hard to imagine a private happiness untouched by what has happened outside its doors.",
-            "note": "The analysis earns its reading of the oxymoron by tracing the promises that lead up to it. The young woman and infant make the future feel vulnerable before “hearse” closes it down. “Plagues” adds a possible route through which the street’s suffering enters a household. That makes the reading about private happiness grow from the language."
+            "title": "Age before a social label",
+            "text": "“Youthful” makes the woman’s age matter before we hear the term by which society judges her.",
+            "note": "“Youthful” makes us encounter the woman’s vulnerability before the noun “Harlot”. The essay reads that noun as a social judgement, which connects the language with attitudes towards the woman. Notice how a short quotation can support analysis and a contextual perspective within the same sentence.",
+            "highlights": [
+              {
+                "text": "“Youthful”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes the woman’s age matter before we hear ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the term by which society judges her",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-5-3-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Vulnerability intensifies",
+            "text": "The infant is younger still.",
+            "note": "This brief sentence links the woman’s youth with the infant’s even greater vulnerability. Its force depends on the preceding quotation “new born Infant”. It helps the argument move towards a life that has had no opportunity to cause the suffering into which it is born.",
+            "highlights": [
+              {
+                "text": "The infant",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is younger still.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-5-3-s3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The expectation that “hearse” overturns",
+            "text": "By putting them beside “Marriage”, Blake gathers several possible beginnings, only for “hearse” to bring a funeral into the same image.",
+            "note": "“Marriage” can promise a shared future, especially beside youth and a newborn child. “Hearse” overturns that expectation within a single phrase. The analysis explains the effect of the oxymoron by establishing what the reader might have hoped for before the funeral image arrives.",
+            "highlights": [
+              {
+                "text": "By putting them beside ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Marriage”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", Blake gathers several possible beginnings, only for ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hearse”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to bring a funeral into the same image.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-5-3-s4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A possible route into the household",
+            "text": "“Plagues” allows the suggestion of disease entering the household too.",
+            "note": "“Plagues” permits a reading of physical disease, while also suggesting something that afflicts or destroys more broadly. “Allows the suggestion” keeps that reading appropriately open. The word can connect public suffering with damage to intimate relationships without requiring the poem to specify a single diagnosis.",
+            "highlights": [
+              {
+                "text": "“Plagues”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " allows the suggestion of disease entering the household too.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-5-3-s5",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Why the oxymoron matters to power",
+            "text": "The oxymoron makes it hard to imagine a private happiness untouched by what has happened outside its doors.",
+            "note": "The sentence takes the contrast between marriage and death back to the essay’s question. If the city’s suffering contaminates even a hoped-for private future, the effects of power reach beyond the public institutions. The claim depends on the stanza’s sequence, rather than on the term “oxymoron” alone.",
+            "highlights": [
+              {
+                "text": "The oxymoron makes it hard to imagine a private happiness untouched by what has happened outside its doors.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -193,20 +1024,167 @@
             "aos": [
               "ao1"
             ],
-            "title": "Returning to the argument",
+            "title": "Returning with evidence for the claim",
             "text": "By the end of the walk, the church and palace seem implicated in the suffering that fills the street.",
-            "note": "The conclusion can now give a reason for implicating the Church and Palace. Both have been placed where suffering becomes visible, through blackening walls and the image of blood. Returning to those details supports the opening claim that powerful institutions are being questioned even though they never speak."
+            "note": "The conclusion revisits the Church and Palace after explaining the blackening and blood. “Implicated” is now supported by the locations Blake gives the suffering. Returning to the opening institutions helps the essay feel like a developing argument, with a judgement earned through the body paragraphs.",
+            "highlights": [
+              {
+                "text": "By the end of the walk, ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the church and palace",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " seem implicated in the suffering that fills the street.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "london-6-2",
             "role": "analysis",
             "aos": [
-              "ao1",
-              "ao2"
+              "ao2",
+              "ao1"
             ],
-            "title": "The significance of the walk",
-            "text": "The speaker’s repeated “every” is an insistent judgement, and readers can question whether any walk could reveal a whole city. Yet the poem makes that claim difficult to dismiss. It has taken us from faces to voices, from a worker to an institution, and finally to an infant whose life is just beginning. The speaker can keep walking. The people he hears seem caught in a pattern that will continue after he has passed.",
-            "note": "Questioning “every” acknowledges the walker’s forceful point of view. The conclusion then explains why that judgement carries weight by following the poem from faces and voices to institutions and a newborn child. The pattern makes suffering seem able to continue into another generation, giving a structural reason for the essay’s final judgement."
+            "title": "Can one walker speak for everyone?",
+            "text": "The speaker’s repeated “every” is an insistent judgement, and readers can question whether any walk could reveal a whole city.",
+            "note": "The repeated “every” gives the speaker’s judgement an absolute force. Questioning that scope distinguishes Blake’s crafted speaker from a neutral survey of the city. It also invites a productive disagreement: does the sweeping claim expose a shared injustice, or close off differences between individual lives?",
+            "highlights": [
+              {
+                "text": "The speaker’s repeated ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“every”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is an insistent judgement, and readers can question whether any walk could reveal a whole city.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-6-2-s2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A judgement still needs its reasons",
+            "text": "Yet the poem makes that claim difficult to dismiss.",
+            "note": "This short qualification promises to explain why the speaker’s sweeping account remains compelling. On its own it is an assertion. The next sentence earns it by returning to the poem’s movement and the vulnerable people Blake places along the walk.",
+            "highlights": [
+              {
+                "text": "Yet the poem makes that claim difficult to dismiss.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-6-2-s3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A structural pattern supports the ending",
+            "text": "It has taken us from faces to voices, from a worker to an institution, and finally to an infant whose life is just beginning.",
+            "note": "The sentence traces the sequence from faces and voices to institutional relationships and finally a newborn life. That progression makes the final judgement rest on structure as well as individual words. The arrival of an infant lets the essay ask whether the pattern will outlast the present generation.",
+            "highlights": [
+              {
+                "text": "It has taken us ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "from faces to voices, from a worker to an institution, and finally to an infant whose life is just beginning",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-6-2-s4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The observer can move on",
+            "text": "The speaker can keep walking.",
+            "note": "The poem does not narrate the speaker’s departure, so this is an inference from “I wander”. It gives the conclusion a contrast to develop. The observer has mobility, while the people he describes appear bound into recurring forms of suffering.",
+            "highlights": [
+              {
+                "text": "The speaker can keep walking.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-6-2-s5",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ending that imagines continuation",
+            "text": "The people he hears seem caught in a pattern that will continue after he has passed.",
+            "note": "The infant and “Marriage hearse” support the fear that suffering can extend into another generation. “Seem” acknowledges that the essay is interpreting the speaker’s vision. The final sentence turns the walk into a larger question about whose lives can change after an observer has passed by.",
+            "highlights": [
+              {
+                "text": "The people he hears seem caught in a pattern that will continue after he has passed.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       }
@@ -222,13 +1200,21 @@
             "title": "AQA’s annotated anthology poetry question",
             "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
           }
+        },
+        "all": {
+          "title": "How the argument develops",
+          "paragraphs": [
+            "Colours identify the roles of particular words and phrases inside each clickable sentence. A quotation can supply evidence while the surrounding words analyse it, and context can contribute to the same sentence.",
+            "Follow the argument from the charter’d city to inward restraints, public institutions and the threatened future of the final stanza. Select a sentence to examine how its evidence supports the interpretation. You can question both the essay and its notes."
+          ]
         }
       },
       "aos": {
         "all": {
           "title": "Assessment objectives for anthology poetry",
           "paragraphs": [
-            "The exam comparison carries 30 marks. AO1 rewards a supported reading of the poems (12), AO2 analysis of the poets’ methods (12), and AO3 the relationship between the poems and their contexts (6). Here you can follow each skill in a reading of Blake."
+            "The exam comparison carries 30 marks. AO1 rewards a supported reading of the poems (12), AO2 analysis of the poets’ methods (12), and AO3 the relationship between the poems and their contexts (6). Here you can follow each skill in a reading of Blake.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",

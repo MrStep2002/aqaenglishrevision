@@ -6,9 +6,9 @@ poemReader: true
 templateEngineOverride: njk
 permalink: /poetry-anthology/the-prelude.html
 ---
-<section class="banner">
+<section class="banner prelude-hero" style="--banner:url('/poetry-anthology/images/the-prelude-hero-v2.jpg')">
   <div class="wrap">
-    <h1>Extract from The Prelude</h1>
+    <h1><span class="prelude-title-prefix">Extract from</span> The Prelude</h1>
     <ul class="front-facts" aria-label="At a glance">
       <li>William Wordsworth</li>
       <li>Book I · First published 1850</li>
@@ -290,7 +290,7 @@ permalink: /poetry-anthology/the-prelude.html
               <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
-            <p id="view-explanation" class="view-explanation">Select a passage to explore or question its interpretation.</p>
+            <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
           </div>
           <article class="essay-text" aria-label="The site author’s essay on civilisation and nature">
             {% for paragraph in modelEssay.paragraphs %}
@@ -307,7 +307,12 @@ permalink: /poetry-anthology/the-prelude.html
         </aside>
       </div>
     </section>
-    <details class="poem-alternative-essay">
+    <details class="poem-essay-details" id="recommended-comparisons">
+      <summary>Recommended Comparisons</summary>
+      <p><strong><a href="/poetry-anthology/ozymandias">Ozymandias</a> or <a href="/poetry-anthology/storm-on-the-island">Storm on the Island</a>: Safe bets</strong><br>All these poems present nature as a power that we should be humble before.</p>
+      <p><strong><a href="/poetry-anthology/tissue">Tissue</a>: Stretch</strong><br>Tissue celebrates the fragility of humanity and I could almost imagine Imtiaz Dharker as wanting to put an arm around Wordsworth during his depression and reminding him that the fear he felt was right and that he should embrace the fear and not run from it.</p>
+    </details>
+    <details class="poem-essay-details poem-alternative-essay">
       <summary>{{ alternativeEssay.title | escape }}</summary>
       <p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p>
       <p>This essay follows the adult poet’s memory of his changing childhood perception. Read it alongside the civilisation interpretation. Where do the two accounts help each other, and where would you take a different view?</p>
@@ -317,7 +322,7 @@ permalink: /poetry-anthology/the-prelude.html
     </details>
     <p><a href="/poetry-anthology">← Back to the anthology</a></p>
     <script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script>
-    <script defer src="/assets/js/essay-reader-mockup.js?v=5"></script>
+    <script defer src="/assets/js/essay-reader-mockup.js?v=7"></script>
     <script type="module" src="/assets/js/poem-reader.js?v=4"></script>
   </div>
 </section>

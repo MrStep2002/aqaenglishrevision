@@ -1,4 +1,74 @@
-@import url("./essay-highlights.css");
+@import url("./essay-highlights.css?v=3");
+
+@media screen {
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) { background: #143a42; }
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero)::before { opacity: 1; background-position: center; }
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero)::after {
+    background: linear-gradient(90deg, rgb(8 30 36 / 78%), transparent 36%);
+  }
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .plate-inner {
+    min-height: calc(100vw / 2.75);
+    padding: clamp(40px, 4vw, 72px) clamp(32px, 4vw, 72px) 24px;
+  }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) h1 { font-size: clamp(40px, 4.2vw, 68px); }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .wrap { max-width: 30%; }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .front-facts,
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .plate-meta { color: #fff; }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .hero-caption {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 14px;
+    max-width: min(42%, 36rem);
+    padding: .45rem .7rem;
+    border-radius: 3px;
+    background: rgb(16 29 30 / 86%);
+    color: white;
+    font: .85rem/1.35 var(--body);
+    overflow-wrap: anywhere;
+  }
+  .hero-caption p { margin: 0; }
+}
+
+@media screen and (max-width: 820px) {
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) { display: flex; flex-direction: column; padding-block: 30px 0; }
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .plate-inner { display: contents; }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .plate-eyebrow,
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .wrap,
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .plate-meta { margin-inline: 24px; }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .wrap { max-width: none; }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .plate-meta { order: 1; margin-bottom: 20px; }
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero)::before {
+    position: static;
+    order: 2;
+    aspect-ratio: 11 / 4;
+    background-size: cover;
+    background-position: center;
+  }
+  .plate:is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero)::after { content: none; }
+  :is(.ozymandias-hero, .london-hero, .prelude-hero, .duchess-hero) .hero-caption {
+    position: relative;
+    inset: auto;
+    order: 3;
+    align-self: flex-end;
+    max-width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .plate.london-hero::before { aspect-ratio: 1.7; background-position: 70% center; }
+}
+
+@media screen {
+  .prelude-hero .prelude-title-prefix {
+    display: block;
+    margin-bottom: .25em;
+    font: italic .5em/1.2 var(--body);
+  }
+  .prelude-hero h1 { font-size: clamp(36px, 3.7vw, 62px); }
+}
+
 .poem-context-sources summary { width: fit-content; cursor: pointer; color: var(--accent); }
 .poem-context-sources ul { padding-block-start: .5em; }
 .poem-themes { margin: 0 0 1.5em; }
@@ -128,6 +198,6 @@
   [data-embedded-essay] .essay-toolbar { display: none; }
 }
 
-.poem-alternative-essay { margin-block: 1.5em; border-block: 1px solid var(--rule); }
-.poem-alternative-essay summary { padding-block: .8em; cursor: pointer; color: var(--accent); font-weight: 600; }
-.poem-alternative-essay summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.poem-essay-details { margin-block: 1.5em; border-block: 1px solid var(--rule); }
+.poem-essay-details summary { padding-block: .8em; cursor: pointer; color: var(--accent); font-weight: 600; }
+.poem-essay-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

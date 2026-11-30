@@ -7,6 +7,7 @@
   const textNoun = data.textNoun || 'novella';
   const modernText = data.assessmentContext === 'modern-text';
   const segments = data.paragraphs.flatMap(p => p.segments);
+  const hasPhraseHighlights = segments.some(segment => Array.isArray(segment.highlights));
   const segmentById = new Map(segments.map(s => [s.id, s]));
   const extractIds = Object.keys(data.extractNotes);
   const roles = { point: 'Point', evidence: 'Evidence', analysis: 'Analysis', context: 'Context' };
@@ -62,7 +63,7 @@
         paragraphs: [
           'AO1 concerns your interpretation and supporting references. AO2 explores how the writer creates meanings. AO3 connects the text with relevant contexts and perspectives.',
           `For this ${modernText ? "modern-text" : "19th-century novel"} question, AO1 and AO2 carry 12 marks each; AO3 carries 6. That gives more emphasis to argument and analysis, with relevant context woven through.`,
-          'A passage can contribute to several AOs. The background shows its main emphasis; an underline shows another contribution. The colours help you notice the balance.'
+          'A single line can support multiple AOs. The background colour shows its main emphasis, and the note identifies the objectives it supports.'
         ],
         source: markScheme
       },
@@ -185,15 +186,23 @@
     const fragments = [sourceLabel, title, quote];
     if (kind === 'essay') {
       const roleRow = element('div', 'note-chips');
-      roleRow.append(chip(roles[item.role], item.role));
+      const highlightedParts = item.highlights?.filter(part => part.role);
+      const passageRoles = highlightedParts
+        ? [...new Set(highlightedParts.map(part => part.role))]
+        : [item.role];
+      const passageAos = highlightedParts
+        ? [...new Set(highlightedParts.flatMap(part => part.aos))]
+        : item.aos;
+      passageRoles.forEach(role => roleRow.append(chip(roles[role], role)));
       const aoRow = element('div', 'note-chips');
-      item.aos.forEach(ao => {
+      passageAos.forEach(ao => {
         const aoChip = chip(aos[ao], ao);
         aoChip.title = aoDescriptions[ao];
         aoRow.append(aoChip);
       });
       fragments.push(roleRow, aoRow, body);
-      if (item.aos.length > 1) fragments.push(element('p', 'ao-note', `Main emphasis: ${aos[item.aos[0]]}. This passage also contributes to ${item.aos.slice(1).map(a => aos[a]).join(' and ')}.`));
+      if (highlightedParts) fragments.push(element('p', 'ao-note', 'The colours identify the roles and assessment objectives of particular words and phrases within this passage.'));
+      else if (item.aos.length > 1) fragments.push(element('p', 'ao-note', `Main emphasis: ${aos[item.aos[0]]}. This passage also contributes to ${item.aos.slice(1).map(a => aos[a]).join(' and ')}.`));
     } else {
       fragments.push(body);
     }
@@ -264,13 +273,25 @@
   });
   document.querySelectorAll('.essay-chunk').forEach(button => {
     const s = segmentById.get(button.dataset.segment);
-    const otherAos = s.aos.slice(1);
-    if (otherAos.length) {
-      const stops = otherAos.map((ao, i) => `var(--${ao}-ink) ${i * 100 / otherAos.length}% ${(i + 1) * 100 / otherAos.length}%`).join(', ');
-      button.style.setProperty('--secondary-gradient', `linear-gradient(to right, ${stops})`);
+    if (Array.isArray(s.highlights)) {
+      const content = document.createDocumentFragment();
+      s.highlights.forEach(part => {
+        if (!part.role) {
+          content.append(document.createTextNode(part.text));
+          return;
+        }
+        const highlight = element('span', 'essay-highlight', part.text);
+        highlight.dataset.role = part.role;
+        highlight.dataset.aos = part.aos.join(' ');
+        highlight.dataset.mainAo = part.aos[0];
+        content.append(highlight);
+      });
+      button.replaceChildren(content);
+      button.classList.add('has-highlights');
     }
     button.addEventListener('click', () => showNote('essay', s.id));
   });
+  const colourPassages = [...document.querySelectorAll('.essay-chunk:not(.has-highlights), .essay-highlight')];
   document.querySelectorAll('.essay-chunk, .extract-phrase').forEach(passage => {
     passage.addEventListener('keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') {
@@ -287,7 +308,7 @@
   });
 
   function applyFilter() {
-    document.querySelectorAll('.essay-chunk').forEach(button => {
+    colourPassages.forEach(button => {
       const matches = filter === 'all' || (view === 'structure' ? button.dataset.role === filter : button.dataset.aos.split(' ').includes(filter));
       button.classList.toggle('category-excluded', !matches);
     });
@@ -300,10 +321,14 @@
     document.querySelectorAll('[data-view-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.viewChoice === view)));
     legend.replaceChildren();
     legend.hidden = view === 'plain';
-    document.getElementById('view-explanation').textContent = {
+    document.getElementById('view-explanation').textContent = hasPhraseHighlights ? {
+      plain: 'Select a sentence to read its annotation.',
+      structure: 'Colours mark the roles of specific words and phrases. Select a sentence for its note.',
+      aos: 'Colours mark the AOs of specific phrases. A single line can support multiple AOs.'
+    }[view] : {
       plain: 'Select any sentence to read its annotation.',
       structure: 'Colours show each passage’s main job. Choose a category for guidance, or a sentence for a closer look.',
-      aos: 'Colour shows the main AO; an underline shows another. Choose an AO for guidance, or a sentence for a closer look.'
+      aos: 'Colour shows the main AO. A single line can support multiple AOs. Choose an AO for guidance, or a sentence for a closer look.'
     }[view];
     if (view !== 'plain') {
       const categories = view === 'structure' ? roles : aos;

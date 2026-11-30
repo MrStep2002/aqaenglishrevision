@@ -19,7 +19,33 @@
             ],
             "title": "How far does this context explain the poem?",
             "text": "Wordsworth was a Romantic Poet and was keen to promote the power of nature over humanity. He was alive during The Enlightenment, a period when scientists thought they could answer everything, and the romantic poets wanted to remind us that there was more to life than just understanding the way things worked.",
-            "note": "The context gives the essay a large question about human knowledge and its limits. Keep that ambition, but test the account of the Enlightenment. Its thinkers held many different views. What in “Proud”, “unswerving” and “fixed” would allow you to connect this particular boy’s confidence with a wider confidence in reason?"
+            "note": "The context gives the essay a large question about human knowledge and its limits. Keep that ambition, but test the account of the Enlightenment. Its thinkers held many different views. What in “Proud”, “unswerving” and “fixed” would allow you to connect this particular boy’s confidence with a wider confidence in reason?",
+            "highlights": [
+              {
+                "text": "Wordsworth was a Romantic Poet",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and was keen to promote the power of nature over humanity. ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "He was alive during The Enlightenment, a period when scientists thought they could answer everything, and the romantic poets wanted to remind us that there was more to life than just understanding the way things worked.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -33,7 +59,16 @@
             ],
             "title": "Begin with an accurate account of the journey",
             "text": "The poem describes how the poet, while sailing in a small boat down a river, saw an enormous mountain which terrified him and haunted his dreams for days afterwards.",
-            "note": "The frightening encounter and its aftermath are a sound starting point. Two details need correcting. The boy rows on a lake, as “I dipped my oars into the silent lake” establishes. Attending to the repeated rowing strokes will also give the argument evidence for his feeling of control."
+            "note": "The frightening encounter and its aftermath are a sound starting point. Two details need correcting. The boy rows on a lake, as “I dipped my oars into the silent lake” establishes. Attending to the repeated rowing strokes will also give the argument evidence for his feeling of control.",
+            "highlights": [
+              {
+                "text": "The poem describes how the poet, while sailing in a small boat down a river, saw an enormous mountain which terrified him and haunted his dreams for days afterwards.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-2-2",
@@ -43,7 +78,16 @@
             ],
             "title": "Can a boat carry a civilisation?",
             "text": "The poem itself is a metaphor: the boat represents human civilisation; and the mountain represents the power of nature; and the man has realised just how small we really are.",
-            "note": "This is a substantial interpretive proposition. The boat is a human craft that depends on the natural world to carry it. That relationship can support an allegory about civilisation. Now ask how the chosen course, the unexpected peak and the return to shelter develop the proposition. A pattern across the episode will give the large claim its force."
+            "note": "This is a substantial interpretive proposition. The boat is a human craft that depends on the natural world to carry it. That relationship can support an allegory about civilisation. Now ask how the chosen course, the unexpected peak and the return to shelter develop the proposition. A pattern across the episode will give the large claim its force.",
+            "highlights": [
+              {
+                "text": "The poem itself is a metaphor: the boat represents human civilisation; and the mountain represents the power of nature; and the man has realised just how small we really are.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -57,7 +101,19 @@
             ],
             "title": "What has been set free?",
             "text": "At the beginning of the poem, the poet steals a boat – “I unloosed her chain.”",
-            "note": "“Unloosed her chain” supplies a physical action that can become symbolic. Releasing the boat can suggest an attempt to escape a limit. Yet “stealth” and “troubled pleasure” also make this freedom morally uneasy. Could the civilisation reading include appropriation or guilt as well as progress?"
+            "note": "“Unloosed her chain” supplies a physical action that can become symbolic. Releasing the boat can suggest an attempt to escape a limit. Yet “stealth” and “troubled pleasure” also make this freedom morally uneasy. Could the civilisation reading include appropriation or guilt as well as progress?",
+            "highlights": [
+              {
+                "text": "At the beginning of the poem, the poet steals a boat – "
+              },
+              {
+                "text": "“I unloosed her chain.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-3-2",
@@ -68,7 +124,48 @@
             ],
             "title": "What can the feminine pronoun establish?",
             "text": "(As a note, it’s interesting that the boat is personified as a woman, which could be seen as a challenge to the traditional view as civilisation as being patriarchal, or it could just be that men have always called boats ‘she’.)",
-            "note": "Using “she” for a vessel is a familiar convention. To develop a reading about patriarchal civilisation, you would need another reason for this pronoun to matter. Consider the opening “led by her”, where a feminine presence seems to guide the adventure. How might a guiding Nature complicate the rower’s claim to independence?"
+            "note": "Using “she” for a vessel is a familiar convention. To develop a reading about patriarchal civilisation, you would need another reason for this pronoun to matter. Consider the opening “led by her”, where a feminine presence seems to guide the adventure. How might a guiding Nature complicate the rower’s claim to independence?",
+            "highlights": [
+              {
+                "text": "(As a note, it’s interesting that the boat is personified as a woman, which could be seen as a challenge to ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the traditional view as civilisation as being patriarchal",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", or it could just be that men have always called boats ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘she’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".)",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-3-3",
@@ -79,7 +176,17 @@
             ],
             "title": "Which kind of development?",
             "text": "By setting the boat free from its mooring, he is releasing humanity down its evolutionary path.",
-            "note": "The voyage can represent humanity setting out to develop its powers. “Evolutionary” adds a particular claim about the kind of development involved. What would the rest of the poem make that word mean? Try tracing the movement from confidence to fear and ask whether it resembles progress, a correction, or an education."
+            "note": "The voyage can represent humanity setting out to develop its powers. “Evolutionary” adds a particular claim about the kind of development involved. What would the rest of the poem make that word mean? Try tracing the movement from confidence to fear and ask whether it resembles progress, a correction, or an education.",
+            "highlights": [
+              {
+                "text": "By setting the boat free from its mooring, he is releasing humanity down its evolutionary path.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -94,7 +201,37 @@
             ],
             "title": "A home within nature",
             "text": "The boat’s “usual home” is beneath a “willow tree within a rocky cove.” Here, the usual home for the boat is a natural place, as though humanity’s usual home is within nature.",
-            "note": "“Usual home” gives the craft a settled place within the landscape, so it provides a persuasive foothold for the civilisation reading. The later return to the willow develops the same relationship. Human departure and return both depend on a natural shelter. What changes in the boy’s understanding between those two visits?"
+            "note": "“Usual home” gives the craft a settled place within the landscape, so it provides a persuasive foothold for the civilisation reading. The later return to the willow develops the same relationship. Human departure and return both depend on a natural shelter. What changes in the boy’s understanding between those two visits?",
+            "highlights": [
+              {
+                "text": "The boat’s "
+              },
+              {
+                "text": "“usual home”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is beneath a "
+              },
+              {
+                "text": "“willow tree within a rocky cove.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " Here, the usual home for the boat is a natural place, as though humanity’s usual home is within nature.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-4-2",
@@ -105,7 +242,27 @@
             ],
             "title": "Hearing the landscape answer",
             "text": "As he sails away, he says that it still carries “the voice of mountain echoes” which suggests that the boat – humanity – will never really be free from its natural home.",
-            "note": "The idea that the boat cannot leave its natural world behind grows from the “voice” of mountain-echoes. The boy’s own movement may produce a sound the landscape returns. That makes the relationship reciprocal. Could the later seeming pursuit develop an answer that was already present in this gentler form?"
+            "note": "The idea that the boat cannot leave its natural world behind grows from the “voice” of mountain-echoes. The boy’s own movement may produce a sound the landscape returns. That makes the relationship reciprocal. Could the later seeming pursuit develop an answer that was already present in this gentler form?",
+            "highlights": [
+              {
+                "text": "As he sails away, he says that it still carries "
+              },
+              {
+                "text": "“the voice of mountain echoes”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which suggests that the boat – humanity – will never really be free from its natural home.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -120,7 +277,27 @@
             ],
             "title": "Human achievement borrowing its light",
             "text": "As it sails along, the boat leaves behind it “Small circles glittering idly in the moon” which could be seen as the achievements of humanity, though even these are just reflections of the moon which is natural, and shines with a light that could be seen as divine.",
-            "note": "The ripples make the boy’s passing visible, so they can support a reading about human achievement leaving a mark. Their dependence on moonlight strengthens your idea of dependence on nature. Calling that light divine introduces a further possibility. Which words here, or elsewhere in the extract, would help you defend that spiritual reading?"
+            "note": "The ripples make the boy’s passing visible, so they can support a reading about human achievement leaving a mark. Their dependence on moonlight strengthens your idea of dependence on nature. Calling that light divine introduces a further possibility. Which words here, or elsewhere in the extract, would help you defend that spiritual reading?",
+            "highlights": [
+              {
+                "text": "As it sails along, the boat leaves behind it "
+              },
+              {
+                "text": "“Small circles glittering idly in the moon”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which could be seen as the achievements of humanity, though even these are just reflections of the moon which is natural, and shines with a light that could be seen as divine.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-5-2",
@@ -131,7 +308,47 @@
             ],
             "title": "What becomes of the separate circles?",
             "text": "In the end all humanity’s achievements “melded into one track of sparkling light.” Here, all the little achievements of humanity become one “track,” one path, that we call history.",
-            "note": "Reading separate ripples as achievements gathered into history is an imaginative extension of “one track”. Test it against their disappearance. Does “melted” suggest a unified legacy, or how briefly any individual mark lasts? The exact wording is “Until they melted all into one track / Of sparkling light”. Let that verb complicate the attractive idea."
+            "note": "Reading separate ripples as achievements gathered into history is an imaginative extension of “one track”. Test it against their disappearance. Does “melted” suggest a unified legacy, or how briefly any individual mark lasts? The exact wording is “Until they melted all into one track / Of sparkling light”. Let that verb complicate the attractive idea.",
+            "highlights": [
+              {
+                "text": "In the end all humanity’s achievements ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“melded into one track of sparkling light.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " Here, all the little achievements of humanity become one ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“track,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " one path, that we call history.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -146,7 +363,43 @@
             ],
             "title": "A reason to question human confidence",
             "text": "The rower is said to be “proud of his skill” which represents the way that scientists of the Enlightenment felt about what they did, but there is also arrogance here.",
-            "note": "“Proud of his skill” gives the large argument a recognisable human attitude to work with. Connecting that pride to scientific confidence is possible, but the passage needs to show how the analogy grows. Would a claim about human mastery give you a firmer starting point from which to explore a particular historical example?"
+            "note": "“Proud of his skill” gives the large argument a recognisable human attitude to work with. Connecting that pride to scientific confidence is possible, but the passage needs to show how the analogy grows. Would a claim about human mastery give you a firmer starting point from which to explore a particular historical example?",
+            "highlights": [
+              {
+                "text": "The rower is said to be "
+              },
+              {
+                "text": "“proud of his skill”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which represents the way that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "scientists of the Enlightenment felt about what they did",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", but there is also arrogance here.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-6-2",
@@ -157,7 +410,50 @@
             ],
             "title": "When determination becomes a limit",
             "text": "The rower approaches “a chosen point, with an unswerving line” which shows how Wordsworth felt that the arrogance of the Enlightenment scientists made them fixated and stubborn, with views that are “fixed upon the summit of a craggy ridge, the horizon’s upmost boundary.”",
-            "note": "“Chosen”, “unswerving” and “fixed” form a pattern of deliberate control. That makes the reading of stubbornness worth pursuing. Each word can also describe a competent rower. What makes the later appearance of the peak change how we hear the earlier confidence? Your interpretation becomes stronger when it explains that change."
+            "note": "“Chosen”, “unswerving” and “fixed” form a pattern of deliberate control. That makes the reading of stubbornness worth pursuing. Each word can also describe a competent rower. What makes the later appearance of the peak change how we hear the earlier confidence? Your interpretation becomes stronger when it explains that change.",
+            "highlights": [
+              {
+                "text": "The rower approaches "
+              },
+              {
+                "text": "“a chosen point, with an unswerving line”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which shows how Wordsworth felt that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the arrogance of the Enlightenment scientists",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " made them fixated and stubborn, with views that are ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“fixed upon the summit of a craggy ridge, the horizon’s upmost boundary.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-6-3",
@@ -168,7 +464,17 @@
             ],
             "title": "An edge of the view or an edge of knowledge?",
             "text": "It’s as though scientists have a view of what they think is the most amazing thing that humans can be and they focus on it and won’t change their direction.",
-            "note": "The poem calls the ridge the horizon’s “utmost boundary”. That word makes it sound like a final limit, even though the peak will appear beyond it. This supplies a textual route into your larger argument about the limits of human knowledge. How much more would you need before assigning that mistake specifically to scientists?"
+            "note": "The poem calls the ridge the horizon’s “utmost boundary”. That word makes it sound like a final limit, even though the peak will appear beyond it. This supplies a textual route into your larger argument about the limits of human knowledge. How much more would you need before assigning that mistake specifically to scientists?",
+            "highlights": [
+              {
+                "text": "It’s as though scientists have a view of what they think is the most amazing thing that humans can be and they focus on it and won’t change their direction.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -181,20 +487,79 @@
               "ao2",
               "ao1"
             ],
-            "title": "Check the word and its subject",
-            "text": "The “craggy ridge” that is their focus is described as an “elfin pinnacle” which makes it seem small and almost childlike – Wordsworth is being rude about it here –",
-            "note": "The poem says “elfin pinnace”. A pinnace is a small boat, so this description belongs to the craft. That correction can actually develop your civilisation reading. The human craft is delicate and apparently enchanted before it meets the “huge” peak. How does this difference in scale alter the allegory?"
-          },
-          {
-            "id": "author-prelude-7-2",
-            "role": "analysis",
-            "aos": [
-              "ao2",
-              "ao1"
-            ],
-            "title": "What kind of pleasure does the swan suggest?",
-            "text": "and the rower dips his oars in “lustily” – craving the chance to approach the mountain – in a boat that is now compared to a “swan” – a symbol of purity and pride.",
-            "note": "“Lustily” suggests vigour, and “like a swan” makes the boat’s motion graceful. Purity and pride are possible associations, but connect them to this rower’s situation. A swan also belongs on the water. Could the simile show humanity briefly feeling at home within nature before discovering how little it understands?"
+            "title": "The little boat and the swan",
+            "text": "The “craggy ridge” that is their focus is described as an “elfin pinnacle” which makes it seem small and almost childlike – Wordsworth is being rude about it here – and the rower dips his oars in “lustily” – craving the chance to approach the mountain – in a boat that is now compared to a “swan” – a symbol of purity and pride.",
+            "note": "The poem says “elfin pinnace”. A pinnace is a small boat, so this description belongs to the craft. That correction can develop the civilisation reading. The human craft is delicate and apparently enchanted before it meets the huge peak. “Lustily” supplies energy, while “like a swan” makes the effort graceful. Purity and pride are possible associations. Could the swan also show humanity briefly feeling at home within nature before discovering how little it understands?",
+            "highlights": [
+              {
+                "text": "The ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“craggy ridge”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " that is their focus is described as an ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“elfin pinnacle”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which makes it seem small and almost childlike – Wordsworth is being rude about it here – and the rower dips his oars in ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“lustily”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – craving the chance to approach the mountain – in a boat that is now compared to a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“swan”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – a symbol of purity and pride.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -209,7 +574,77 @@
             ],
             "title": "A mountain that overwhelms the description",
             "text": "But then, from behind the pinnacle, comes another peak, a bigger peak, “a huge peak, black and huge” which comes with a “voluntary power instinct.” The repetition of “huge” suggests the poet is so shocked their almost lost for words, while the fact that it is “black” suggests evil, and dark intentions, and contrasts directly with the swan that is human evolution.",
-            "note": "The repeated “huge” convincingly supports a reading of overwhelmed perception. “Black” makes the peak an obscure presence against the stars. Evil is a possible impression the frightened boy gives it, but darkness alone leaves several possibilities open. Could the fear arise from being unable to see and understand what is there?"
+            "note": "The repeated “huge” convincingly supports a reading of overwhelmed perception. “Black” makes the peak an obscure presence against the stars. Evil is a possible impression the frightened boy gives it, but darkness alone leaves several possibilities open. Could the fear arise from being unable to see and understand what is there?",
+            "highlights": [
+              {
+                "text": "But then, from behind the pinnacle, comes another peak, a bigger peak, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“a huge peak, black and huge”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which comes with a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“voluntary power instinct.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " The repetition of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“huge”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " suggests the poet is so shocked their almost lost for words, while the fact that it is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“black”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " suggests evil, and dark intentions, and contrasts directly with the swan that is human evolution.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-8-2",
@@ -220,7 +655,32 @@
             ],
             "title": "The older meaning of instinct",
             "text": "The “voluntary power instinct” is almost an oxymoron, as you cannot have voluntary instincts, and this makes the power of the peak seem almost beyond understanding.",
-            "note": "Here “instinct” is an adjective meaning imbued or animated. The peak appears filled with a will of its own, so the proposed oxymoron needs revising. Keep the larger question about nature’s agency. “As if”, immediately before the phrase in the poem, invites us to examine the observer’s part in perceiving that will."
+            "note": "Here “instinct” is an adjective meaning imbued or animated. The peak appears filled with a will of its own, so the proposed oxymoron needs revising. Keep the larger question about nature’s agency. “As if”, immediately before the phrase in the poem, invites us to examine the observer’s part in perceiving that will.",
+            "highlights": [
+              {
+                "text": "The ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“voluntary power instinct”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is almost an oxymoron, as you cannot have voluntary instincts, and this makes the power of the peak seem almost beyond understanding.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-8-3",
@@ -231,7 +691,27 @@
             ],
             "title": "Giving the peak a body",
             "text": "It is also described as “uprearing its head,” which personifies it and makes it more threatening.",
-            "note": "“Upreared its head” gives the mountain an animal or giant’s bodily movement. This is strong evidence for the claim that nature acquires an active presence. Put it beside the rower’s “I rose” a few lines earlier. What happens when nature seems to perform the boy’s own rising movement on a vastly greater scale?"
+            "note": "“Upreared its head” gives the mountain an animal or giant’s bodily movement. This is strong evidence for the claim that nature acquires an active presence. Put it beside the rower’s “I rose” a few lines earlier. What happens when nature seems to perform the boy’s own rising movement on a vastly greater scale?",
+            "highlights": [
+              {
+                "text": "It is also described as "
+              },
+              {
+                "text": "“uprearing its head,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which personifies it and makes it more threatening.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -246,7 +726,63 @@
             ],
             "title": "How far can the darkness reach?",
             "text": "It has a “grim shape” which connects it to the Grim Reaper of death, and it “towered up between me and the stars” – almost blocking off the route to the real light of truth that humanity seeks.",
-            "note": "The peak blocks space that previously contained only stars and sky, so the loss of an open view supports a reading of interrupted aspiration. “Grim” contributes menace. A connection with the Grim Reaper or stars as truth needs further support. Which surrounding words would make death or revelation the most persuasive emphasis?"
+            "note": "The peak blocks space that previously contained only stars and sky, so the loss of an open view supports a reading of interrupted aspiration. “Grim” contributes menace. A connection with the Grim Reaper or stars as truth needs further support. Which surrounding words would make death or revelation the most persuasive emphasis?",
+            "highlights": [
+              {
+                "text": "It has a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“grim shape”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which connects it to ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the Grim Reaper of death",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao2"
+                ]
+              },
+              {
+                "text": ", and it ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“towered up between me and the stars”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – almost blocking off the route to the real light of truth that humanity seeks.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-9-2",
@@ -257,7 +793,39 @@
             ],
             "title": "A will of its own, as it seemed",
             "text": "It’s described as having a “purpose of its own” and a “measured motion like a living thing” and it “strode after me.”",
-            "note": "The sequence of “purpose”, “measured motion” and “strode” sustains the sense of an independent being. Keep the qualification “For so it seemed” with that evidence. It permits a challenging question. Is nature asserting an independent will, or is the boy beginning to imagine purposes beyond his own?"
+            "note": "The sequence of “purpose”, “measured motion” and “strode” sustains the sense of an independent being. Keep the qualification “For so it seemed” with that evidence. It permits a challenging question. Is nature asserting an independent will, or is the boy beginning to imagine purposes beyond his own?",
+            "highlights": [
+              {
+                "text": "It’s described as having a "
+              },
+              {
+                "text": "“purpose of its own”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and a "
+              },
+              {
+                "text": "“measured motion like a living thing”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and it "
+              },
+              {
+                "text": "“strode after me.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-9-3",
@@ -268,7 +836,40 @@
             ],
             "title": "Can nature retaliate?",
             "text": "All of this brings this peak to life, like some kind of natural monster from an ancient, Pagan tale. The whole thing is designed to make nature seem alive and real, as though it’s ready to attack. Nature is a living thing that will retaliate against humanity, which now seems small and as insignificant as a boat in the night.",
-            "note": "The allegory makes human intrusion and nature’s response morally charged. The theft and the boy’s troubled pleasure give that reading a foothold. “Retaliate” also assigns an intention. How would you account for “As if” and “seemed”? Nature’s apparent will and the boy’s fearful imagination might remain in tension throughout your argument."
+            "note": "The allegory makes human intrusion and nature’s response morally charged. The theft and the boy’s troubled pleasure give that reading a foothold. “Retaliate” also assigns an intention. How would you account for “As if” and “seemed”? Nature’s apparent will and the boy’s fearful imagination might remain in tension throughout your argument.",
+            "highlights": [
+              {
+                "text": "All of this brings this peak to life, like some kind of natural monster from ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "an ancient, Pagan tale",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao2"
+                ]
+              },
+              {
+                "text": ". The whole thing is designed to make nature seem alive and real, as though it’s ready to attack. ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Nature is a living thing that will retaliate against humanity, which now seems small and as insignificant as a boat in the night.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -283,7 +884,31 @@
             ],
             "title": "The journey back changes the meaning of home",
             "text": "“With trembling oars” the poet turns back, no longer proud of his achievements but afraid, and returns to the “covert of the willow tree.”",
-            "note": "The return to the willow is one of the strongest supports for your larger reading. The craft began in nature’s shelter and comes back needing that shelter. “Trembling oars” registers a change in the human who controls it. Returning the boat does little to restore the rower’s former confidence."
+            "note": "The return to the willow is one of the strongest supports for your larger reading. The craft began in nature’s shelter and comes back needing that shelter. “Trembling oars” registers a change in the human who controls it. Returning the boat does little to restore the rower’s former confidence.",
+            "highlights": [
+              {
+                "text": "“With trembling oars”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " the poet turns back, no longer proud of his achievements but afraid, and returns to the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“covert of the willow tree.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-10-2",
@@ -294,7 +919,32 @@
             ],
             "title": "Does shelter make the boy prey?",
             "text": "A “covert” is a thicket in which prey animals can hide in, and so humanity has now become prey to nature – hunted by the bigger form – and through this Wordsworth reminds us of our place in a bigger picture.",
-            "note": "“Covert” establishes cover or shelter. The sense of a hunted creature grows when you connect it with the peak that “Strode after me”. That connection matters. It makes prey a developed interpretation of the journey rather than something the single word establishes by itself. What does the willow now offer that the open lake cannot?"
+            "note": "“Covert” establishes cover or shelter. The sense of a hunted creature grows when you connect it with the peak that “Strode after me”. That connection matters. It makes prey a developed interpretation of the journey rather than something the single word establishes by itself. What does the willow now offer that the open lake cannot?",
+            "highlights": [
+              {
+                "text": "A ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“covert”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is a thicket in which prey animals can hide in, and so humanity has now become prey to nature – hunted by the bigger form – and through this Wordsworth reminds us of our place in a bigger picture.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -309,7 +959,24 @@
             ],
             "title": "Measuring the encounter by its aftermath",
             "text": "“For many days” Wordsworth cannot shake this image, as though something deep in his subconscious has been troubled.",
-            "note": "“For many days” turns a brief encounter into something with a long inward life. This supports your claim that the event unsettles the rower’s understanding. Follow how the poem leaves the mooring behind and continues through thought. Why would the adult poet give that aftermath so much space?"
+            "note": "“For many days” turns a brief encounter into something with a long inward life. This supports your claim that the event unsettles the rower’s understanding. Follow how the poem leaves the mooring behind and continues through thought. Why would the adult poet give that aftermath so much space?",
+            "highlights": [
+              {
+                "text": "“For many days”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " Wordsworth cannot shake this image, as though something deep in his subconscious has been troubled.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-11-2",
@@ -320,7 +987,48 @@
             ],
             "title": "Making room for another kind of existence",
             "text": "There are “unknown modes of being” at work here, reminding us and the scientists of the Enlightenment that there are still unknowns out there, things that even they, with all their new-fangled ideas, cannot comprehend.",
-            "note": "“Unknown modes of being” gives your metaphysical reading a substantial basis. The difficulty concerns ways of existing beyond the boy’s familiar understanding. Explore that phrase before specifying which thinkers it rebukes. Could nature educate the imagination through a mystery the adult poet still allows to remain unresolved?"
+            "note": "“Unknown modes of being” gives your metaphysical reading a substantial basis. The difficulty concerns ways of existing beyond the boy’s familiar understanding. Explore that phrase before specifying which thinkers it rebukes. Could nature educate the imagination through a mystery the adult poet still allows to remain unresolved?",
+            "highlights": [
+              {
+                "text": "There are ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“unknown modes of being”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " at work here, reminding us and ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the scientists of the Enlightenment",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " that there are still unknowns out there, things that even they, with all their new-fangled ideas, cannot comprehend.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -335,7 +1043,32 @@
             ],
             "title": "A disturbance that resists a name",
             "text": "From then on he talks about how there “hung a kind of darkness, call it solitude or blank desertion.” It’s almost as though the mountain has inspired a depression in Wordsworth, it’s as though his understanding of the enormity leaves him beaten down and small and lost.",
-            "note": "The emotional disturbance is clear, and “solitude” and “blank desertion” can support a reading of isolation or loss. Treat depression as a possible description of a feeling here. The adult’s attempt to name the experience is part of what the passage stages. What does choosing between those two descriptions allow you to hear?"
+            "note": "The emotional disturbance is clear, and “solitude” and “blank desertion” can support a reading of isolation or loss. Treat depression as a possible description of a feeling here. The adult’s attempt to name the experience is part of what the passage stages. What does choosing between those two descriptions allow you to hear?",
+            "highlights": [
+              {
+                "text": "From then on he talks about how there ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hung a kind of darkness, call it solitude or blank desertion.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " It’s almost as though the mountain has inspired a depression in Wordsworth, it’s as though his understanding of the enormity leaves him beaten down and small and lost.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-12-2",
@@ -346,7 +1079,47 @@
             ],
             "title": "Test the association against the sentence",
             "text": "The fact that it “hung” has connotations of suicide, and the use of “kind of” further emphasises how he cannot quite define it.",
-            "note": "The darkness hangs over his thoughts, which supports a sense of persistent oppression. The suicide inference would need more textual evidence. There is also a quotation slip. “Kind of” is absent from AQA’s extract. “Call it” does the work of trying out a name for an experience that remains difficult to explain."
+            "note": "The darkness hangs over his thoughts, which supports a sense of persistent oppression. The suicide inference would need more textual evidence. There is also a quotation slip. “Kind of” is absent from AQA’s extract. “Call it” does the work of trying out a name for an experience that remains difficult to explain.",
+            "highlights": [
+              {
+                "text": "The fact that it ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hung”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " has connotations of suicide, and the use of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“kind of”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " further emphasises how he cannot quite define it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-12-3",
@@ -357,7 +1130,47 @@
             ],
             "title": "What has disappeared?",
             "text": "There are “no familiar shapes” or “pleasant images” left in nature, and the whole thing has become a threat.",
-            "note": "The trees remain available in the landscape. It is their familiar, pleasant “images” that no longer remain in the mind. Attending to that word can deepen your argument. Nature’s power has altered the way humanity can imagine its home, even after the physical place has become safe to return to."
+            "note": "The trees remain available in the landscape. It is their familiar, pleasant “images” that no longer remain in the mind. Attending to that word can deepen your argument. Nature’s power has altered the way humanity can imagine its home, even after the physical place has become safe to return to.",
+            "highlights": [
+              {
+                "text": "There are ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“no familiar shapes”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " or ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“pleasant images”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " left in nature, and the whole thing has become a threat.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -372,7 +1185,32 @@
             ],
             "title": "A world beyond human terms",
             "text": "There are only “huge and mighty forms that do not live like living men.” This sense of difference is very clear here: they are not quite like us – nature is not quite like us; it is present and around us, but we do not understand it.",
-            "note": "This is a fruitful place to develop the essay’s larger world. The forms move, yet their existence exceeds comparison with “living men”. That unsettles the habit of measuring everything by human life. What does personifying the mountain reveal, and where does the poem itself suggest that human comparison reaches a limit?"
+            "note": "This is a fruitful place to develop the essay’s larger world. The forms move, yet their existence exceeds comparison with “living men”. That unsettles the habit of measuring everything by human life. What does personifying the mountain reveal, and where does the poem itself suggest that human comparison reaches a limit?",
+            "highlights": [
+              {
+                "text": "There are only ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“huge and mighty forms that do not live like living men.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " This sense of difference is very clear here: they are not quite like us – nature is not quite like us; it is present and around us, but we do not understand it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-13-2",
@@ -383,7 +1221,32 @@
             ],
             "title": "What purpose can the poem sustain?",
             "text": "And it was this that he wanted to remind the Enlightenment scientists of more than anything else: nature is deep and unknowable, and threatening, and we should fear it.",
-            "note": "The reading of an encounter with the unknowable grows from the wording. Saying this was what Wordsworth wanted to tell scientists “more than anything else” makes a stronger historical claim. Consider the whole episode as a remembered education of the imagination. How might fear, wonder and continuing inquiry all contribute to that education?"
+            "note": "The reading of an encounter with the unknowable grows from the wording. Saying this was what Wordsworth wanted to tell scientists “more than anything else” makes a stronger historical claim. Consider the whole episode as a remembered education of the imagination. How might fear, wonder and continuing inquiry all contribute to that education?",
+            "highlights": [
+              {
+                "text": "And it was this that he wanted to remind the Enlightenment scientists of more than anything else:",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "nature is deep and unknowable, and threatening, and we should fear it.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -398,7 +1261,42 @@
             ],
             "title": "Two possibilities within dreams",
             "text": "He says it was a “trouble to my dreams.” Here, the dreams represent both the nightly dreams while we sleep, which connect to ideas of the subconscious, but also it connects with “dreams” like aspirations, hopes for the future, as the reality of nature will affect them as well – can we really be who we want to be, if we don’t understand who we are?",
-            "note": "“By day” followed by “dreams” clearly carries the disturbance from waking thought into sleep. Your proposed sense of aspirations opens a further reading. Connect it with the earlier “chosen point” and “fixed my view”. Does the encounter trouble a future the boy thought he could direct? Make that connection visible for a reader who begins with the literal dreams."
+            "note": "“By day” followed by “dreams” clearly carries the disturbance from waking thought into sleep. Your proposed sense of aspirations opens a further reading. Connect it with the earlier “chosen point” and “fixed my view”. Does the encounter trouble a future the boy thought he could direct? Make that connection visible for a reader who begins with the literal dreams.",
+            "highlights": [
+              {
+                "text": "He says it was a "
+              },
+              {
+                "text": "“trouble to my dreams.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " Here, the dreams represent both the nightly dreams while we sleep, which connect to ideas of the subconscious, but also it connects with ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“dreams”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " like aspirations, hopes for the future, as the reality of nature will affect them as well – can we really be who we want to be, if we don’t understand who we are?",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -412,7 +1310,16 @@
             ],
             "title": "Let a present reader enter the argument",
             "text": "It is also worth saying that I think, possibly more than any other in the collection, this poem is still relevant today.",
-            "note": "This is a personal response worth developing. The earlier image of a human craft within a larger natural world gives you a reason to ask contemporary questions about confidence and dependence. Identify the particular pattern in the poem that changes how you think about those questions."
+            "note": "This is a personal response worth developing. The earlier image of a human craft within a larger natural world gives you a reason to ask contemporary questions about confidence and dependence. Identify the particular pattern in the poem that changes how you think about those questions.",
+            "highlights": [
+              {
+                "text": "It is also worth saying that I think, possibly more than any other in the collection, this poem is still relevant today.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           },
           {
             "id": "author-prelude-15-2",
@@ -423,7 +1330,32 @@
             ],
             "title": "Reading the poem in a later world",
             "text": "As humans we have continued down the Enlightenment path, believing that science can always save us, but as we face the reality of climate change alongside an understanding of just how young we are as a galactic species, we are seeing that the unknown powers of nature, powers we are only just beginning to understand, would have been far better respected than defeated. And in this respect, Wordsworth’s poem could be seen as being prophetic.",
-            "note": "The environmental reading gives the allegory a present consequence. Frame it as something a later reader can bring to Wordsworth’s account of human limits. Calling the poem prophetic raises a separate claim about prediction. How would you explain its continuing force through the relationship between craft, landscape and power already established in your essay?"
+            "note": "The environmental reading gives the allegory a present consequence. Frame it as something a later reader can bring to Wordsworth’s account of human limits. Calling the poem prophetic raises a separate claim about prediction. How would you explain its continuing force through the relationship between craft, landscape and power already established in your essay?",
+            "highlights": [
+              {
+                "text": "As humans we have continued down the Enlightenment path, believing that science can always save us, but as we face the reality of climate change alongside an understanding of just how young we are as a galactic species",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", we are seeing that the unknown powers of nature, powers we are only just beginning to understand, would have been far better respected than defeated. ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "And in this respect, Wordsworth’s poem could be seen as being prophetic.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
           }
         ]
       }
@@ -433,8 +1365,8 @@
         "all": {
           "title": "Follow an interpretation and test it",
           "paragraphs": [
-            "This essay develops a reading of the boat as civilisation. The colours let you follow its claims, evidence, analysis and context.",
-            "The notes ask how particular words support that larger reading. You can challenge those notes too. Return to the poem and explain what makes an interpretation persuasive or what would make you revise it."
+            "A sentence can combine a quotation, an interpretation and contextual information. The colours identify the role of each phrase, while clicking the sentence opens its note.",
+            "Follow how the boat-as-civilisation reading moves from a small detail to a larger claim. You can question both the essay and the annotations. Return to Wordsworth’s wording to explain what persuades you and where you would read differently."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -491,7 +1423,7 @@
           "title": "Assessing a reading of the poem",
           "paragraphs": [
             "The anthology comparison carries 30 marks. AO1 rewards a supported response (12), AO2 analysis of the poets’ methods (12), and AO3 relationships between texts and contexts (6).",
-            "These colours identify what the passages attempt. The margin notes help you judge the strength of the interpretation, the accuracy of the evidence and the relevance of the context."
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs. The margin note identifies the objectives involved and helps you judge the interpretation, evidence and contextual claims."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",

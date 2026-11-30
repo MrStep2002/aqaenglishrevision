@@ -28,6 +28,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy(publicBankFiles({ registry: revisionTexts }));
   // The new pictures (web-sized copies, made from the originals kept outside this folder)
   eleventyConfig.addPassthroughCopy({ "src/assets/pictures": "assets/pictures" });
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/ozymandias-walter-hero-cascade.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/london-hero-v2.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/london-main-v2.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/the-prelude-hero-v2.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/the-prelude-main-v2.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/my-last-duchess-hero.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/my-last-duchess-main.jpg");
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse.svg": "assets/images/site/mouse.svg" });
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse-white.svg": "assets/images/site/mouse-white.svg" });
   eleventyConfig.ignores.add("src/assets/**");
