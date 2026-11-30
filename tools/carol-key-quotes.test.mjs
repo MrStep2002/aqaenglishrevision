@@ -112,7 +112,10 @@ test('Quotes that Link filters complete comparison sets, retains repetitions and
 test('Top Quotes, theme, character and search combine and legacy quote links reveal hidden entries', () => {
   const ui = setup();
   ui.theme.value = 'top-quotes'; ui.theme.dispatch('change');
-  assert.equal(ui.visible().length, 7);
+  assert.equal(ui.visible().length, 12);
+  for (const id of ['ACC-020', 'ACC-021', 'ACC-038', 'ACC-048', 'ACC-049']) {
+    assert(ui.visible().some(node => node.dataset.quoteId === id));
+  }
   assert(ui.visible().every(node => node.dataset.topQuote === 'true' && node.querySelector('.quote-top-tag').textContent === 'TOP QUOTE'));
   ui.character.value = 'jacob-marley'; ui.character.dispatch('change');
   assert.equal(ui.visible().length, 1);

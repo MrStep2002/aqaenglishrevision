@@ -296,6 +296,99 @@
     ]
   },
   {
+    "title": "Power and Conflict",
+    "url": "/poetry-anthology",
+    "children": [
+      {
+        "title": "Ozymandias",
+        "url": "/poetry-anthology/ozymandias",
+        "poet": "Percy Bysshe Shelley"
+      },
+      {
+        "title": "London",
+        "url": "/poetry-anthology/london",
+        "poet": "William Blake"
+      },
+      {
+        "title": "Extract from The Prelude",
+        "url": "/poetry-anthology/the-prelude",
+        "poet": "William Wordsworth"
+      },
+      {
+        "title": "My Last Duchess",
+        "url": "/poetry-anthology/my-last-duchess",
+        "poet": "Robert Browning"
+      },
+      {
+        "title": "The Charge of the Light Brigade",
+        "url": "/poetry-anthology/the-charge-of-the-light-brigade",
+        "poet": "Alfred, Lord Tennyson"
+      },
+      {
+        "title": "Exposure",
+        "url": "/poetry-anthology/exposure",
+        "poet": "Wilfred Owen"
+      },
+      {
+        "title": "Storm on the Island",
+        "url": "/poetry-anthology/storm-on-the-island",
+        "poet": "Seamus Heaney"
+      },
+      {
+        "title": "Bayonet Charge",
+        "url": "/poetry-anthology/bayonet-charge",
+        "poet": "Ted Hughes"
+      },
+      {
+        "title": "Remains",
+        "url": "/poetry-anthology/remains",
+        "poet": "Simon Armitage"
+      },
+      {
+        "title": "Poppies",
+        "url": "/poetry-anthology/poppies",
+        "poet": "Jane Weir"
+      },
+      {
+        "title": "War Photographer",
+        "url": "/poetry-anthology/war-photographer",
+        "poet": "Carol Ann Duffy"
+      },
+      {
+        "title": "Tissue",
+        "url": "/poetry-anthology/tissue",
+        "poet": "Imtiaz Dharker"
+      },
+      {
+        "title": "The Émigrée",
+        "url": "/poetry-anthology/the-emigree",
+        "poet": "Carol Rumens"
+      },
+      {
+        "title": "Checking Out Me History",
+        "url": "/poetry-anthology/checking-out-me-history",
+        "poet": "John Agard"
+      },
+      {
+        "title": "Kamikaze",
+        "url": "/poetry-anthology/kamikaze",
+        "poet": "Beatrice Garland"
+      },
+      {
+        "title": "Comparisons",
+        "url": "/poetry-anthology/comparisons"
+      },
+      {
+        "title": "Essays",
+        "url": "/poetry-anthology/essays"
+      },
+      {
+        "title": "Key Quotes",
+        "url": "/poetry-anthology/key-quotes"
+      }
+    ]
+  },
+  {
     "title": "Unseen Poetry",
     "url": "/unseen-poetry",
     "children": [
@@ -327,7 +420,17 @@
       },
       {
         "title": "Q3: Structure",
-        "url": "/lang-paper-1/q3-structure"
+        "url": "/lang-paper-1/q3-structure",
+        "children": [
+          {
+            "title": "For Sale: Baby Shoes",
+            "url": "/lang-paper-1/q3-structure/for-sale-baby-shoes"
+          },
+          {
+            "title": "A Cold Kitchen",
+            "url": "/lang-paper-1/q3-structure/a-cold-kitchen"
+          }
+        ]
       },
       {
         "title": "Q4: Personal Response",

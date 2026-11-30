@@ -1,0 +1,260 @@
+{
+  "modelEssay": {
+    "author": "Blake",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "london-1-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Making an argument about power",
+            "text": "In London, the people with the greatest power have remarkably little to say. We hear the people who suffer under their authority, while the church and palace enter the poem as buildings.",
+            "note": "The claim begins with a choice Blake makes about whose voices we hear. The child cries and the soldier sighs, while the Church and Palace are presented as buildings. That difference gives the essay a way to question whether institutions with authority listen to the people they are meant to serve."
+          },
+          {
+            "id": "london-1-2",
+            "role": "analysis",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "Setting up the argument",
+            "text": "Blake’s walker turns the sounds of the street into a way of questioning those institutions. As his walk progresses, their apparent distance from suffering becomes increasingly difficult to maintain. Even the promise of a new life at the end carries the damage the city has already done.",
+            "note": "The introduction anticipates the walk’s movement from public institutions to an infant and a marriage. That sequence matters to the argument. If suffering reaches even a newborn child, the effects of power extend into a future the child has had no opportunity to shape."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "london-2-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A person moving through an ordered city",
+            "text": "The opening suggests how much of ordinary life is shaped by arrangements the walker has had no part in making.",
+            "note": "“Arrangements” becomes a precise claim when the paragraph reaches “charter’d”. A charter establishes rights or privileges through legal authority. Applying that word to the street makes an ordinary walk raise a question about who has the power to organise the space everyone shares."
+          },
+          {
+            "id": "london-2-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Movement and restriction",
+            "text": "He begins “I wander”, yet immediately encounters a “charter’d street” and the “charter’d Thames”.",
+            "note": "“Charter’d” carries the authority of a legal document. Repeating it for both street and Thames extends the language of rights and control even to a flowing river. Beside “I wander”, it makes the walker’s apparent freedom questionable. These quotations let the next passage ask whose freedom the city’s arrangements protect."
+          },
+          {
+            "id": "london-2-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Giving the river a legal description",
+            "text": "“Wander” suggests the freedom to choose a route. A charter, however, grants particular rights or privileges, so the repeated adjective makes the landscape sound already allocated. Even a river that keeps flowing has been described through human paperwork. Blake makes the reader wonder who benefits from that order and how it feels to walk through it without any authority of one’s own.",
+            "note": "The analysis develops the repeated “charter’d” into a question about access and privilege. A charter can protect rights, but those rights may belong to particular people or organisations. Describing the Thames this way brings a common natural feature under that vocabulary. The argument about power grows from the repetition and its unexpected application to water."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "london-3-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Learning the limits of freedom",
+            "text": "By the second stanza, the restrictions seem to reach inside the people who live with them.",
+            "note": "The transition connects “charter’d” places with “mind-forg’d” restraints. The argument becomes more troubling when control reaches a person’s expectations about their own life. This gives the next paragraph a new question to pursue. How can authority make someone feel confined even when there is no visible chain?"
+          },
+          {
+            "id": "london-3-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Listening to invisible restraints",
+            "text": "The speaker hears “mind-forg’d manacles” in “every voice” and “every ban”.",
+            "note": "“Manacles” makes the restriction bodily and painful. “Mind-forg’d” then asks us to imagine that restraint being manufactured within thought. Including “every ban” gives the analysis a possible connection between public prohibitions and private beliefs about what is possible. The evidence contains the steps needed to develop that reading."
+          },
+          {
+            "id": "london-3-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How the metaphor works",
+            "text": "Manacles would restrain the hands, while a forge would give the metal its shape. Placing the forge in the mind suggests that people can learn to accept their own confinement. The repeated “every” then makes each new voice seem to confirm the same limit. A ban can teach somebody what they must never attempt, until the restriction seems to be part of how the world works. Through this metaphor, authority acquires a presence even in the thoughts of the people it governs.",
+            "note": "The passage joins the metaphor to the repeated “every”. If each voice sounds restrained, the speaker seems unable to find an exception to the city’s rules. Reading the bans alongside the manacles suggests how people might learn to accept those rules. That interpretation explains how the poem makes authority feel both widespread and intimate."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "london-4-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Finding the institutions behind the suffering",
+            "text": "Blake then brings those thoughts back into the street by placing vulnerable workers beside imposing buildings.",
+            "note": "The paragraph moves from an invisible restraint to two recognisable relationships. A child works beside a Church, and a soldier serves a state represented by its Palace. Those pairings give the argument about authority institutions to scrutinise and people whose suffering makes that scrutiny necessary."
+          },
+          {
+            "id": "london-4-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The child and the soldier",
+            "text": "The “Chimney-sweeper’s cry” appals a “black’ning Church”, while the soldier’s sigh runs “in blood down Palace walls”.",
+            "note": "Blake places each vulnerable person beside an institution with power. The cry reaches the Church, and the sigh becomes blood on the Palace. Choosing both pairs supports a claim about how the city is organised. The following analysis can examine why the consequences of suffering appear on the institutions’ own walls."
+          },
+          {
+            "id": "london-4-3",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Why the sweep matters",
+            "text": "Children were employed to climb inside chimneys, and the regulations introduced in 1788 had gone unenforced. A London reader in 1794 could recognise a form of suffering that the authorities already knew about.",
+            "note": "The failed regulations sharpen the accusation against the “black’ning Church”. Child labour was a recognised problem, so the cry could remind a contemporary reader of harm that public authority had already failed to prevent. The context makes the child’s proximity to an institution claiming moral authority more uncomfortable."
+          },
+          {
+            "id": "london-4-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An accusation made visible",
+            "text": "“Black’ning” can make the church’s walls look stained with the consequences of its failure to protect the child. The soldier’s sigh is quieter still, yet Blake turns it into blood. That impossible change makes the palace display the human cost of military service on its own walls. The institutions may stay silent, but the speaker gives their surroundings something to say about responsibility.",
+            "note": "The analysis follows what happens to a sound. A soldier’s sigh is easy to overlook, but blood running down a palace wall would demand attention. The location makes the image an accusation about responsibility. Reading “black’ning” as a moral stain gives the Church a similarly visible connection to the suffering beside it."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "london-5-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Power entering private life",
+            "text": "The final stanza makes the damage reach people who might hope for a future together.",
+            "note": "The point extends the argument from public authority into intimate relationships. A young woman, an infant and a marriage bring the possibility of a shared future into view. If the final image damages that promise, the city’s power reaches beyond the immediate suffering of the workers in stanza three."
+          },
+          {
+            "id": "london-5-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A beginning and an ending",
+            "text": "The “youthful Harlot”, the “new born Infant” and the “Marriage hearse” occupy the last three lines.",
+            "note": "The quotation sequence makes the ending’s collision visible. “Youthful”, “new born” and “Marriage” suggest lives beginning or taking a new direction. “Hearse” interrupts that expectation with a funeral. Selecting the surrounding words lets the essay explain why the oxymoron is disturbing within this particular stanza."
+          },
+          {
+            "id": "london-5-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The future inside the final image",
+            "text": "“Youthful” makes the woman’s age matter before we hear the term by which society judges her. The infant is younger still. By putting them beside “Marriage”, Blake gathers several possible beginnings, only for “hearse” to bring a funeral into the same image. “Plagues” allows the suggestion of disease entering the household too. The oxymoron makes it hard to imagine a private happiness untouched by what has happened outside its doors.",
+            "note": "The analysis earns its reading of the oxymoron by tracing the promises that lead up to it. The young woman and infant make the future feel vulnerable before “hearse” closes it down. “Plagues” adds a possible route through which the street’s suffering enters a household. That makes the reading about private happiness grow from the language."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "london-6-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Returning to the argument",
+            "text": "By the end of the walk, the church and palace seem implicated in the suffering that fills the street.",
+            "note": "The conclusion can now give a reason for implicating the Church and Palace. Both have been placed where suffering becomes visible, through blackening walls and the image of blood. Returning to those details supports the opening claim that powerful institutions are being questioned even though they never speak."
+          },
+          {
+            "id": "london-6-2",
+            "role": "analysis",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "The significance of the walk",
+            "text": "The speaker’s repeated “every” is an insistent judgement, and readers can question whether any walk could reveal a whole city. Yet the poem makes that claim difficult to dismiss. It has taken us from faces to voices, from a worker to an institution, and finally to an infant whose life is just beginning. The speaker can keep walking. The people he hears seem caught in a pattern that will continue after he has passed.",
+            "note": "Questioning “every” acknowledges the walker’s forceful point of view. The conclusion then explains why that judgement carries weight by following the poem from faces and voices to institutions and a newborn child. The pattern makes suffering seem able to continue into another generation, giving a structural reason for the essay’s final judgement."
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "context": {
+          "title": "Context and the argument",
+          "paragraphs": [
+            "Look for the move from the chimney-sweeper’s cry to the history of child labour. The historical detail explains why the walker’s sight of the church can become an accusation."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The exam comparison carries 30 marks. AO1 rewards a supported reading of the poems (12), AO2 analysis of the poets’ methods (12), and AO3 the relationship between the poems and their contexts (6). Here you can follow each skill in a reading of Blake."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao2": {
+          "title": "AO2 · How Blake shapes meaning",
+          "paragraphs": [
+            "Follow the walk from faces to voices, then look at how the speaker pairs vulnerable people with powerful institutions. The essay explains how repetition, metaphor and the order of images develop that argument."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao3": {
+          "title": "AO3 · What the sweep’s cry means in 1794",
+          "paragraphs": [
+            "The essay connects the chimney-sweeper to the history of child labour. That detail helps explain why Blake’s decision to place a child’s cry beside a church carries such force."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        }
+      }
+    }
+  }
+}

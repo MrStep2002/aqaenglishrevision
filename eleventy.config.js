@@ -21,6 +21,8 @@ module.exports = function (eleventyConfig) {
   // Images, styles and scripts are copied across untouched.
   // Only our own files are published. The old pictures in src/assets/images/ (other people's, from
   // the Google Sites version) are no longer used or published; only the mouse logo in images/site/ is.
+  // Read static assets from source during local preview. Production builds still copy them.
+  eleventyConfig.setServerPassthroughCopyBehavior("passthrough");
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
   eleventyConfig.addPassthroughCopy(publicBankFiles({ registry: revisionTexts }));

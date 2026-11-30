@@ -93,6 +93,9 @@
       }
     }
   };
+  for (const [mode, guides] of Object.entries(data.guides || {})) {
+    Object.assign(readingGuides[mode], guides);
+  }
   const panel = document.getElementById('annotation-panel');
   const noteContent = document.getElementById('note-content');
   const placeholder = noteContent.innerHTML;
@@ -329,6 +332,26 @@
     button.setAttribute('aria-controls', 'note-content');
     button.addEventListener('click', () => setView(button.dataset.viewChoice, { trigger: button }));
   });
+
+  // An essay inside a study page uses the host navigation and reading settings.
+  if (essaySection.hasAttribute('data-embedded-essay')) {
+    for (const passage of essaySection.querySelectorAll('.essay-chunk')) {
+      passage.setAttribute('role', 'button');
+      passage.tabIndex = 0;
+      passage.setAttribute('aria-controls', 'note-content');
+      passage.setAttribute('aria-pressed', 'false');
+    }
+    essaySection.querySelector('.essay-toolbar').hidden = false;
+    panel.hidden = false;
+    document.addEventListener('focusin', event => {
+      if (!essaySection.contains(event.target) && (selected || panel.classList.contains('is-open'))) {
+        clearSelection();
+        selected = null;
+        resetAnnotationPanel();
+      }
+    });
+    return;
+  }
 
   const explored = new Set();
   function updateQuestionProgress() {

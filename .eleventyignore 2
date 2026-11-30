@@ -1,0 +1,15 @@
+# Keep the user's original Key Quotes backup without publishing a duplicate URL.
+src/an-inspector-calls/key-quotes copy.html
+
+# Preserve the original essay collection as an unpublished backup.
+src/an-inspector-calls/essays-copy.html
+
+# The original Staff Room landing page, retained as a backup.
+src/teachers-corner/index-2.html
+
+# Numbered local copies use the same permalinks as the current pages.
+src/lang-paper-1/q1-comprehension 2.html
+src/teachers-corner/index 2.html
+src/lang-paper-1/p1-short-story/for-sale-baby-shoes 2.html
+src/lang-paper-1/q3-structure/for-sale-baby-shoes 2.html
+src/lang-paper-1/q3-structure/a-cold-kitchen 2.html

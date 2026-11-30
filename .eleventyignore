@@ -10,3 +10,8 @@ src/teachers-corner/index-2.html
 # Numbered local copies use the same permalinks as the current pages.
 src/lang-paper-1/q1-comprehension 2.html
 src/teachers-corner/index 2.html
+src/lang-paper-1/p1-short-story/for-sale-baby-shoes 2.html
+src/lang-paper-1/q3-structure/for-sale-baby-shoes [0-9]*.html
+src/lang-paper-1/q3-structure/a-cold-kitchen [0-9]*.html
+src/poetry-anthology/ozymandias [0-9]*.html
+src/poetry-anthology/london [0-9]*.html

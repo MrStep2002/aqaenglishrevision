@@ -1,0 +1,94 @@
+.poem-reader { margin: 0 0 1.5em; }
+.poem-controls { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.poem-controls button, .poem-panel nav button {
+  min-height: 40px;
+  padding: .35em 1em;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  color: var(--ink);
+  background: var(--card);
+  font: inherit;
+  cursor: pointer;
+}
+.poem-controls button:hover, .poem-panel nav button:enabled:hover { border-color: var(--accent); }
+.poem-controls button[aria-pressed="true"] { color: white; background: var(--world); }
+.poem-reader figcaption { margin-top: 1em; font-size: .85em; color: var(--muted); }
+.poem-phrase {
+  display: inline;
+  background: transparent;
+  border: 0;
+  border-radius: 2px;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  text-align: inherit;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+.poem-phrase:enabled {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .17em;
+}
+.poem-phrase:enabled:hover, .poem-phrase[aria-pressed="true"] {
+  background: var(--mark); color: var(--mark-ink);
+}
+.poem-phrase:disabled { opacity: 1; }
+.poem-study :is(button, a):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.poem-panel {
+  align-self: start;
+  position: sticky;
+  top: calc(var(--header-h) + 18px);
+  max-height: calc(100dvh - var(--header-h) - 36px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px 20px;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--accent);
+  background: var(--card);
+  font-size: max(1rem, .9em);
+  line-height: 1.5;
+}
+.poem-panel header { display: flex; align-items: center; justify-content: space-between; }
+.poem-panel [data-line] { font: 12px var(--mono); color: var(--muted); }
+.poem-panel [data-close] { background: none; border: 0; font-size: 23px; cursor: pointer; min-width: 36px; }
+.content .poem-panel h3 { font: var(--hw) 1.35em/1.2 var(--head); margin: .25em 0 .6em; }
+.poem-panel nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1em; }
+.poem-panel nav button:disabled { opacity: .5; cursor: default; }
+@media (min-width: 761px) {
+  .poem-study:not([data-view="plain"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(200px, 32%);
+    align-items: start;
+    gap: 20px;
+  }
+}
+@media (min-width: 1181px) {
+  .has-margin .poem-study:not([data-view="plain"]) {
+    grid-template-columns: minmax(0, 1fr) var(--margin-w);
+    gap: var(--gap);
+    margin-right: calc(-1 * (var(--margin-w) + var(--gap)));
+  }
+}
+@media (max-width: 760px) {
+  .poem-panel { display: none; }
+  .poem-panel.has-selection {
+    display: block;
+    position: fixed;
+    z-index: 40;
+    inset: auto 10px 0;
+    max-height: 43dvh;
+    border-radius: 9px 9px 0 0;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    box-shadow: 0 -8px 32px rgb(0 0 0 / .15);
+  }
+  body:has(.poem-panel.has-selection) { padding-bottom: 44dvh; }
+}
+@media print {
+  .poem-controls, .poem-study .poem-panel { display: none; }
+  .has-margin .poem-study:not([data-view="plain"]) { display: block; margin-right: 0; }
+  .poem-phrase:enabled { background: none; text-decoration: none; }
+}

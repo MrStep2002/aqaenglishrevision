@@ -3,6 +3,7 @@
     "a-christmas-carol",
     "macbeth",
     "an-inspector-calls",
+    "poetry-anthology",
     "unseen-poetry",
     "lang-paper-1",
     "lang-paper-2",
@@ -27,6 +28,12 @@
       "eyebrow": "Paper 2 · Section A",
       "world": "port",
       "banner": "/assets/pictures/aic/AIC-23.jpg"
+    },
+    "poetry-anthology": {
+      "label": "Power and Conflict",
+      "short": "Anthology",
+      "eyebrow": "Paper 2 · Section B",
+      "world": "ink"
     },
     "unseen-poetry": {
       "label": "Unseen Poetry",

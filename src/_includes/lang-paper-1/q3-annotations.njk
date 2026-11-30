@@ -1,0 +1,28 @@
+{% macro marginNote(key) %}
+  {% set note = readingNotes[key] %}
+    <aside class="q3-annotation" id="note-{{ key }}" aria-labelledby="label-{{ key }}">
+      <strong id="label-{{ key }}">{{ note.label }}</strong>
+      <p class="q3-question">{{ note.question }}</p>
+      <p class="q3-answer">{{ note.answer }}</p>
+    </aside>
+{% endmacro %}
+
+{% macro passage(key) %}
+{% if q3GuidedReading %}
+  <div class="q3-row" id="passage-{{ key }}">
+    <div class="q3-prose">{{ caller() }}</div>
+    {{ marginNote(key) }}
+  </div>
+{% else %}{{ caller() }}{% endif %}
+{% endmacro %}
+{% macro focus(key) %}{% if q3NoteBox %}<a class="q3-note-link" href="#note-{{ key }}">{{ caller() }}</a>{% elif q3GuidedReading %}<span class="q3-evidence"{% if key %} aria-details="note-{{ key }}"{% endif %}>{{ caller() }}</span>{% else %}{{ caller() }}{% endif %}{% endmacro %}
+
+{% macro anchored(key, lead) %}
+{% if q3GuidedReading and not q3NoteBox %}
+  <div class="q3-row q3-anchored" id="passage-{{ key }}">
+    <div class="q3-lead">{{ lead | safe }}</div>
+    {{ marginNote(key) }}
+    <div class="q3-follow">{{ caller() }}</div>
+  </div>
+{% else %}{{ lead | safe }}{{ caller() }}{% endif %}
+{% endmacro %}

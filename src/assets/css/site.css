@@ -444,6 +444,20 @@ div.slot::after { content: none; }
 .is-slot { position: relative; border: 1px dashed color-mix(in srgb, var(--accent) 40%, var(--rule)); border-radius: 8px;
   background: repeating-linear-gradient(135deg, transparent 0 10px, color-mix(in srgb, var(--accent) 7%, transparent) 10px 11px), color-mix(in srgb, var(--accent) 5%, var(--bg)); }
 .cards .pic.is-slot::after { content: "Picture to come"; position: absolute; left: 10px; bottom: 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.cards.anthology-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  --pic: 3 / 2;
+}
+.anthology-grid .pic.is-slot::after { content: none; }
+.anthology-grid .card-name { min-height: 1.2em; }
+.anthology-grid a .card-name { text-decoration: underline; text-underline-offset: .15em; }
+.anthology-grid .poet-name { display: block; color: var(--ink2); font-size: .88em; }
+@media (max-width: 900px) {
+  .cards.anthology-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .cards.anthology-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 /* rows of links with a line each */
 .link-rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 0 32px; }
 .link-rows > li { margin: 0; border-bottom: 1px solid var(--rule); }

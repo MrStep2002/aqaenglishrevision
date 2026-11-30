@@ -1,0 +1,225 @@
+{
+  "modelEssay": {
+    "author": "Shelley",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "power-1-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A claim about power",
+            "text": "Ozymandias has one extraordinary success. Thousands of years after his death, a stranger still stops to read his name.",
+            "note": "The opening grants the king a real achievement. That makes the argument about the limits of his power harder to dismiss."
+          },
+          {
+            "id": "power-1-2",
+            "role": "analysis",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "Qualifying the claim",
+            "text": "Yet the king wanted that stranger to feel inferior, and here his monument lets him down. Shelley gives the traveller time to study the face before he reads the inscription. By the time the king tells him what to think, he has an opinion of his own.",
+            "note": "The thesis identifies the limit of the king’s authority and connects it to the order in which Shelley tells the story."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "power-2-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The height of the statue",
+            "text": "The king’s first claim on the traveller is through sheer size. A statue on this scale would once have made a visitor tilt their head back to see the face.",
+            "note": "This paragraph asks what it would feel like to stand in front of the monument. That gives the choice of adjectives a purpose."
+          },
+          {
+            "id": "power-2-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The first sight of the ruin",
+            "text": "The traveller sees “Two vast and trunkless legs of stone”.",
+            "note": "These two adjectives supply evidence for both the statue’s original grandeur and its present condition."
+          },
+          {
+            "id": "power-2-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Making the eye change direction",
+            "text": "For an instant “vast” seems a tribute to the man the stone represents. Then “trunkless” makes us look for the missing body. We find the head at our feet. A subject might once have bowed before Ozymandias out of fear. Now a stranger might bend just as low out of curiosity.",
+            "note": "The analysis follows the traveller’s gaze. The same physical gesture can express two quite different relationships to authority."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "power-3-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The maker of the portrait",
+            "text": "Looking closely brings a second kind of power into view. Somebody had to decide which expression this king would wear for ever.",
+            "note": "This point introduces the sculptor as someone with the power to shape a reputation."
+          },
+          {
+            "id": "power-3-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A gesture caught in stone",
+            "text": "The traveller can still make out a “sneer of cold command” and the “hand that mocked” those passions.",
+            "note": "The first quotation identifies the expression. The second gives the essay a verb with which to explore the sculptor’s part in preserving it."
+          },
+          {
+            "id": "power-3-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Two possible readings",
+            "text": "A sneer takes so little effort that one curl of the king’s lip might once have sent a servant hurrying. It took skill and patience to give stone that same curl. “Mocked” can suggest a faithful copy or a joke at somebody’s expense. The sculptor could have meant to flatter the king and still have left a later audience with a remarkably exact portrait of cruelty.",
+            "note": "The double meaning supports two readings. Both explain why a portrait can reveal more than the sitter intended."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "power-4-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Testing the command",
+            "text": "On the pedestal Ozymandias finally gets to describe himself. Here he takes a risk the sculptor avoided. He tells the visitor exactly where to look.",
+            "note": "The change from portrait to inscription allows the essay to test the earlier claim about what the king can control."
+          },
+          {
+            "id": "power-4-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An order and its answer",
+            "text": "“Look on my works, ye Mighty, and despair!” is followed immediately by “Nothing beside remains.”",
+            "note": "Putting these adjacent sentences together preserves the timing of Shelley’s reversal."
+          },
+          {
+            "id": "power-4-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The audience changes the meaning",
+            "text": "“Look” is an imperative the traveller can obey to the letter. The difficulty comes with “despair”. A rival king looking at a living empire might despair of ever equalling it. A rival king looking at these ruins might despair at the thought of his own monument coming to much the same end.",
+            "note": "The argument distinguishes obeying the instruction from feeling the emotion the king intended."
+          },
+          {
+            "id": "power-4-4",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "London as an imagined ruin",
+            "text": "For Shelley’s first readers in London in 1818, that rival need hardly have been ancient. Horace Smith, who wrote a companion sonnet in friendly competition with Shelley, imagined a future hunter among the remains of London itself. That possibility gives “ye Mighty” an uncomfortable reach. A reader at the centre of the British Empire could find their own rulers among the people being addressed.",
+            "note": "The companion poem makes a historically grounded reading of the address possible. The context explains why these particular words might trouble an early reader."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "power-5-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Who gets the last sound?",
+            "text": "Shelley allows the king one more echo. His “despair” rhymes with the traveller’s “bare”, so that when we hear the boast again we are already looking across empty sand. Even within the small space of a sonnet, the king cannot keep the last word for himself.",
+            "note": "The conclusion brings sound and structure together. The rhyme connects two voices while giving each a different view of the same landscape."
+          },
+          {
+            "id": "power-5-2",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Returning to the opening",
+            "text": "The name survives, just as Ozymandias wished. What it now calls to mind is a man powerful enough to have his likeness carved and powerless to choose what a stranger will see in it.",
+            "note": "The closing judgement returns to the survival of the king’s name and spells out what has happened to its meaning."
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "context": {
+          "title": "Context and the argument",
+          "paragraphs": [
+            "Look for the point where the essay moves from the inscription to its first readers. The historical detail explains who else might hear a warning in the king’s words."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The exam comparison carries 30 marks. AO1 rewards a supported reading of the poems (12), AO2 analysis of the poets’ methods (12), and AO3 the relationship between the poems and their contexts (6). Here you can follow each skill in a reading of Shelley."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao2": {
+          "title": "AO2 · How Shelley shapes meaning",
+          "paragraphs": [
+            "Follow the order in which the traveller sees the statue, then listen to the rhyme across the two voices. Both choices change the meaning of the king’s boast."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao3": {
+          "title": "AO3 · Why the inscription matters in 1818",
+          "paragraphs": [
+            "The essay considers what the address to other rulers might have meant to a London reader in 1818. Look for the link between the historical detail and Shelley’s words."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        }
+      }
+    }
+  }
+}

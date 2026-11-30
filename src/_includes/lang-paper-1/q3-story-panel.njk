@@ -1,0 +1,18 @@
+<div class="q3-reading-layout">
+  <article id="q3-story" aria-labelledby="reading-questions">
+    {% include storyTemplate %}
+  </article>
+  <aside class="q3-note-box" aria-labelledby="annotation-heading">
+    <h3 id="annotation-heading">Annotations</h3>
+    {% for key, note in readingNotes %}
+    <div id="note-{{ key }}" class="q3-panel-note">
+      <strong>{{ note.label }}</strong>
+      <p>{{ note.question }}</p>
+      <details>
+        <summary>Answer</summary>
+        <p>{{ note.answer }}</p>
+      </details>
+    </div>
+    {% endfor %}
+  </aside>
+</div>

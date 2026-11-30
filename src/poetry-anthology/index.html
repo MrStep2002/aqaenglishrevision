@@ -1,0 +1,37 @@
+---
+title: "Power and Conflict"
+seoTitle: "Power and Conflict Poetry Anthology | AQA GCSE English Literature"
+description: "Explore the Power and Conflict poetry anthology for AQA GCSE English Literature, starting with Shelley's Ozymandias."
+templateEngineOverride: njk
+permalink: /poetry-anthology.html
+---
+<section class="banner">
+  <div class="wrap">
+    <h1>Power and Conflict</h1>
+    <ul class="front-facts" aria-label="At a glance">
+      <li>Poetry anthology</li>
+      <li>15 poems</li>
+      <li>One comparison worth 30 marks</li>
+    </ul>
+  </div>
+</section>
+
+<div class="front">
+  <section class="front-block" aria-labelledby="poems-heading">
+    <div class="front-head"><h2 id="poems-heading">The poems</h2></div>
+    {% set anthology = nav | findUrl("/poetry-anthology") %}
+    <ul class="cards anthology-grid">
+      {% for item in anthology.children %}
+      {% if item.poet %}
+      <li>
+        <a href="{{ item.url }}">
+          <span class="pic is-slot" aria-hidden="true"></span>
+          <span class="card-name">{{ item.title | escape }}</span>
+          <span class="poet-name">{{ item.poet | escape }}</span>
+        </a>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+</div>
