@@ -127,3 +127,7 @@
 @media print {
   [data-embedded-essay] .essay-toolbar { display: none; }
 }
+
+.poem-alternative-essay { margin-block: 1.5em; border-block: 1px solid var(--rule); }
+.poem-alternative-essay summary { padding-block: .8em; cursor: pointer; color: var(--accent); font-weight: 600; }
+.poem-alternative-essay summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

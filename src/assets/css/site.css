@@ -196,6 +196,10 @@ body { font-size: 16px; }
 .content .nb, .content h2.nb, .content h3.nb { font-weight: 400; }
 .content .tc { text-align: left; }
 .content p.sm { font-size: .94em; }
+.essay-authorship { margin: .5em 0 1.2em; font-size: .9em; color: var(--muted); }
+.essay-authorship strong { color: var(--ink); font-weight: 600; }
+.essay-origin { font-size: .85em; color: var(--muted); }
+
 .content :is(p, li) > a { overflow-wrap: anywhere; }
 .content hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
 .content blockquote { padding: .2em 0 .2em 1em; border-left: 3px solid var(--accent); font-style: italic; }

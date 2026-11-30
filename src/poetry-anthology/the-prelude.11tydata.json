@@ -11,211 +11,474 @@
       {
         "segments": [
           {
-            "id": "prelude-1-1",
-            "role": "point",
-            "aos": [
-              "ao1"
-            ],
-            "title": "Defining the encounter",
-            "text": "In this extract from The Prelude, nature changes what the boy believes he can control. At first the lake seems to answer the movement of his oars. By the end, the mountain’s apparent movement continues inside his mind.",
-            "note": "The argument follows the change from rowing a boat to being unable to settle a memory. That gives “power” a precise meaning. Nature can affect the boy’s sense of himself long after he has returned safely."
-          },
-          {
-            "id": "prelude-1-2",
-            "role": "analysis",
-            "aos": [
-              "ao1",
-              "ao2"
-            ],
-            "title": "The adult remembering the boy",
-            "text": "Wordsworth lets the adult remember both the pleasure of that early confidence and the difficulty of losing it. The frightening encounter becomes a moment in the education of his imagination.",
-            "note": "The adult chooses to tell this particular childhood episode. Reading it as an education explains why the poem attends so closely to what the boy thinks and feels after the outward action has ended."
-          }
-        ]
-      },
-      {
-        "segments": [
-          {
-            "id": "prelude-2-1",
-            "role": "point",
-            "aos": [
-              "ao1"
-            ],
-            "title": "The first sense of command",
-            "text": "Before the peak appears, the boy enjoys making a small craft move through a landscape he thinks he understands.",
-            "note": "This point prepares the evidence about steering and vision. His later fear matters partly because the opening allows him a convincing experience of competence."
-          },
-          {
-            "id": "prelude-2-2",
-            "role": "evidence",
-            "aos": [
-              "ao1"
-            ],
-            "title": "Confidence in the course",
-            "text": "He is “Proud of his skill” and says “I fixed my view” as he rows towards a “chosen point”.",
-            "note": "“Proud”, “fixed” and “chosen” make his command sound deliberate. Together they suggest that controlling his movement has become a way of feeling certain about the place around him."
-          },
-          {
-            "id": "prelude-2-3",
-            "role": "analysis",
-            "aos": [
-              "ao2",
-              "ao1"
-            ],
-            "title": "A boundary in the boy’s knowledge",
-            "text": "The first-person verbs give him the decisions. Yet the ridge he selects is only the limit of what he can see. Calling it the “utmost boundary” makes that personal viewpoint sound absolute. When another peak appears behind it, the landscape exposes how much his confidence depended on an incomplete view.",
-            "note": "The reading grows from the force of “utmost”. The boy treats a visible limit as a final one. Discovering something beyond it unsettles the relationship between his skill and his understanding."
-          }
-        ]
-      },
-      {
-        "segments": [
-          {
-            "id": "prelude-3-1",
-            "role": "point",
-            "aos": [
-              "ao1"
-            ],
-            "title": "The pleasure nature already offers",
-            "text": "Wordsworth makes that incomplete view attractive enough for us to understand the boy’s confidence.",
-            "note": "The paragraph gives the early beauty a place in the argument. Nature can delight him before it disturbs him, which makes the later change more affecting."
-          },
-          {
-            "id": "prelude-3-2",
-            "role": "evidence",
-            "aos": [
-              "ao1"
-            ],
-            "title": "The scale of the early beauty",
-            "text": "The boat leaves “Small circles glittering” and moves “like a swan”. Wordsworth calls the craft an “elfin pinnace”.",
-            "note": "The tiny circles and small boat bring the scene within the boy’s scale. The swan simile makes his effort seem graceful, while “elfin” lends the craft an enchanted delicacy."
-          },
-          {
-            "id": "prelude-3-3",
-            "role": "analysis",
-            "aos": [
-              "ao2",
-              "ao1"
-            ],
-            "title": "Feeling at home in the landscape",
-            "text": "A swan belongs on the water, so the simile allows his rowing to feel almost instinctively at home there. The little circles briefly make his own passing beautiful. His sense of belonging has a physical basis in things he can see. That makes the later return to the willow’s shelter feel like an attempt to recover a relationship the mountain has disturbed.",
-            "note": "The swan suggests a creature at ease in its surroundings. Connecting that image with the return to shelter gives the argument a reason to follow the journey in both directions."
-          }
-        ]
-      },
-      {
-        "segments": [
-          {
-            "id": "prelude-4-1",
-            "role": "point",
-            "aos": [
-              "ao1"
-            ],
-            "title": "When the mountain seems to act",
-            "text": "The peak takes over the language of movement just as it takes over the boy’s view.",
-            "note": "This point locates the change in who becomes the subject of the poem’s verbs. The boy’s sense of losing control is expressed through the grammar of the description."
-          },
-          {
-            "id": "prelude-4-2",
-            "role": "evidence",
-            "aos": [
-              "ao1"
-            ],
-            "title": "Size and apparent intention",
-            "text": "A “huge peak, black and huge” rises “As if with voluntary power instinct”. It eventually “Strode after me”.",
-            "note": "The repeated “huge” makes size dominate the description. “As if” introduces the impression of independent will. Keeping that qualification allows the analysis to distinguish the mountain from the intention the boy perceives in it."
-          },
-          {
-            "id": "prelude-4-3",
-            "role": "analysis",
-            "aos": [
-              "ao2",
-              "ao1"
-            ],
-            "title": "The effort of the pursuer and the rower",
-            "text": "The repetition seems to measure the peak and then have to measure it again. Giving it a head and a stride makes it a possible pursuer. Its “measured motion” sounds deliberate beside the boy’s repeated “struck”. Even rowing harder cannot make him feel safely in command of the scene. Yet “For so it seemed” preserves the adult’s awareness that terror can shape perception.",
-            "note": "“Measured” gives the imagined pursuer a steadiness the frightened rower has lost. Returning to “seemed” makes the personification more complex. The mountain’s power is experienced through a mind actively interpreting what it sees."
-          },
-          {
-            "id": "prelude-4-4",
+            "id": "author-prelude-1-1",
             "role": "context",
             "aos": [
               "ao3",
               "ao1"
             ],
-            "title": "The sublime as a way of understanding fear",
-            "text": "This mixture of vastness, darkness and imagined danger belongs to the tradition of the sublime explored by Edmund Burke in the eighteenth century. A landscape could overwhelm the observer through the emotion it produced. The boy’s disturbed imagination makes that possibility visible.",
-            "note": "The context explains why the description dwells on “huge” and “black”. The mountain needs no physical attack to change the observer. Its scale and obscurity supply material for an experience of overwhelming fear."
+            "title": "How far does this context explain the poem?",
+            "text": "Wordsworth was a Romantic Poet and was keen to promote the power of nature over humanity. He was alive during The Enlightenment, a period when scientists thought they could answer everything, and the romantic poets wanted to remind us that there was more to life than just understanding the way things worked.",
+            "note": "The context gives the essay a large question about human knowledge and its limits. Keep that ambition, but test the account of the Enlightenment. Its thinkers held many different views. What in “Proud”, “unswerving” and “fixed” would allow you to connect this particular boy’s confidence with a wider confidence in reason?"
           }
         ]
       },
       {
         "segments": [
           {
-            "id": "prelude-5-1",
+            "id": "author-prelude-2-1",
             "role": "point",
             "aos": [
               "ao1"
             ],
-            "title": "Putting the boat back",
-            "text": "The return reverses the journey’s confident movement, but leaves the boy with a problem he cannot solve by rowing.",
-            "note": "The point distinguishes getting home from recovering his former confidence. That distinction gives the final part of the extract a necessary role in the argument."
+            "title": "Begin with an accurate account of the journey",
+            "text": "The poem describes how the poet, while sailing in a small boat down a river, saw an enormous mountain which terrified him and haunted his dreams for days afterwards.",
+            "note": "The frightening encounter and its aftermath are a sound starting point. Two details need correcting. The boy rows on a lake, as “I dipped my oars into the silent lake” establishes. Attending to the repeated rowing strokes will also give the argument evidence for his feeling of control."
           },
           {
-            "id": "prelude-5-2",
+            "id": "author-prelude-2-2",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Can a boat carry a civilisation?",
+            "text": "The poem itself is a metaphor: the boat represents human civilisation; and the mountain represents the power of nature; and the man has realised just how small we really are.",
+            "note": "This is a substantial interpretive proposition. The boat is a human craft that depends on the natural world to carry it. That relationship can support an allegory about civilisation. Now ask how the chosen course, the unexpected peak and the return to shelter develop the proposition. A pattern across the episode will give the large claim its force."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-3-1",
             "role": "evidence",
             "aos": [
               "ao1"
             ],
-            "title": "Returning to a familiar shelter",
-            "text": "He retreats with “trembling oars” to the “covert of the willow tree”, yet for “many days” his mind works with an “undetermined sense”.",
-            "note": "The trembling passes from the boy into his equipment. “Covert” gives the willow a protective function, while “undetermined” shows that reaching shelter has left the experience unresolved."
+            "title": "What has been set free?",
+            "text": "At the beginning of the poem, the poet steals a boat – “I unloosed her chain.”",
+            "note": "“Unloosed her chain” supplies a physical action that can become symbolic. Releasing the boat can suggest an attempt to escape a limit. Yet “stealth” and “troubled pleasure” also make this freedom morally uneasy. Could the civilisation reading include appropriation or guilt as well as progress?"
           },
           {
-            "id": "prelude-5-3",
+            "id": "author-prelude-3-2",
             "role": "analysis",
             "aos": [
               "ao2",
               "ao1"
             ],
-            "title": "A journey that continues inwardly",
-            "text": "The willow offers the same cover it did at the beginning. What has changed is the need with which he approaches it. The continuous blank verse carries us beyond the return of the boat into thought, where the earlier precision of “fixed my view” gives way to “unknown modes of being”. He can describe where he went far more easily than what the encounter now means.",
-            "note": "The analysis relates the circular route to a lasting change. Following the verse beyond the mooring shows why the return cannot complete the story. The change from “fixed” to “unknown” makes that incompleteness audible in the vocabulary."
+            "title": "What can the feminine pronoun establish?",
+            "text": "(As a note, it’s interesting that the boat is personified as a woman, which could be seen as a challenge to the traditional view as civilisation as being patriarchal, or it could just be that men have always called boats ‘she’.)",
+            "note": "Using “she” for a vessel is a familiar convention. To develop a reading about patriarchal civilisation, you would need another reason for this pronoun to matter. Consider the opening “led by her”, where a feminine presence seems to guide the adventure. How might a guiding Nature complicate the rower’s claim to independence?"
+          },
+          {
+            "id": "author-prelude-3-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Which kind of development?",
+            "text": "By setting the boat free from its mooring, he is releasing humanity down its evolutionary path.",
+            "note": "The voyage can represent humanity setting out to develop its powers. “Evolutionary” adds a particular claim about the kind of development involved. What would the rest of the poem make that word mean? Try tracing the movement from confidence to fear and ask whether it resembles progress, a correction, or an education."
           }
         ]
       },
       {
         "segments": [
           {
-            "id": "prelude-6-1",
-            "role": "point",
+            "id": "author-prelude-4-1",
+            "role": "analysis",
             "aos": [
+              "ao2",
               "ao1"
             ],
-            "title": "The lasting effect of nature",
-            "text": "Nature’s most lasting power here is its ability to leave the familiar world feeling unfamiliar.",
-            "note": "The conclusion turns the mountain’s apparent pursuit into a claim about how the boy’s imagination has changed."
+            "title": "A home within nature",
+            "text": "The boat’s “usual home” is beneath a “willow tree within a rocky cove.” Here, the usual home for the boat is a natural place, as though humanity’s usual home is within nature.",
+            "note": "“Usual home” gives the craft a settled place within the landscape, so it provides a persuasive foothold for the civilisation reading. The later return to the willow develops the same relationship. Human departure and return both depend on a natural shelter. What changes in the boy’s understanding between those two visits?"
           },
           {
-            "id": "prelude-6-2",
+            "id": "author-prelude-4-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Hearing the landscape answer",
+            "text": "As he sails away, he says that it still carries “the voice of mountain echoes” which suggests that the boat – humanity – will never really be free from its natural home.",
+            "note": "The idea that the boat cannot leave its natural world behind grows from the “voice” of mountain-echoes. The boy’s own movement may produce a sound the landscape returns. That makes the relationship reciprocal. Could the later seeming pursuit develop an answer that was already present in this gentler form?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-5-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Human achievement borrowing its light",
+            "text": "As it sails along, the boat leaves behind it “Small circles glittering idly in the moon” which could be seen as the achievements of humanity, though even these are just reflections of the moon which is natural, and shines with a light that could be seen as divine.",
+            "note": "The ripples make the boy’s passing visible, so they can support a reading about human achievement leaving a mark. Their dependence on moonlight strengthens your idea of dependence on nature. Calling that light divine introduces a further possibility. Which words here, or elsewhere in the extract, would help you defend that spiritual reading?"
+          },
+          {
+            "id": "author-prelude-5-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What becomes of the separate circles?",
+            "text": "In the end all humanity’s achievements “melded into one track of sparkling light.” Here, all the little achievements of humanity become one “track,” one path, that we call history.",
+            "note": "Reading separate ripples as achievements gathered into history is an imaginative extension of “one track”. Test it against their disappearance. Does “melted” suggest a unified legacy, or how briefly any individual mark lasts? The exact wording is “Until they melted all into one track / Of sparkling light”. Let that verb complicate the attractive idea."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-6-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A reason to question human confidence",
+            "text": "The rower is said to be “proud of his skill” which represents the way that scientists of the Enlightenment felt about what they did, but there is also arrogance here.",
+            "note": "“Proud of his skill” gives the large argument a recognisable human attitude to work with. Connecting that pride to scientific confidence is possible, but the passage needs to show how the analogy grows. Would a claim about human mastery give you a firmer starting point from which to explore a particular historical example?"
+          },
+          {
+            "id": "author-prelude-6-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When determination becomes a limit",
+            "text": "The rower approaches “a chosen point, with an unswerving line” which shows how Wordsworth felt that the arrogance of the Enlightenment scientists made them fixated and stubborn, with views that are “fixed upon the summit of a craggy ridge, the horizon’s upmost boundary.”",
+            "note": "“Chosen”, “unswerving” and “fixed” form a pattern of deliberate control. That makes the reading of stubbornness worth pursuing. Each word can also describe a competent rower. What makes the later appearance of the peak change how we hear the earlier confidence? Your interpretation becomes stronger when it explains that change."
+          },
+          {
+            "id": "author-prelude-6-3",
             "role": "analysis",
             "aos": [
               "ao1",
               "ao2"
             ],
-            "title": "What the final movement reveals",
-            "text": "The peak disappears from view, but “huge and mighty forms” continue to move through his thoughts and trouble his dreams. Wordsworth ends the extract with that difficulty still present. The adult poet can give the experience a shape in verse while allowing its meaning to remain unsettling. His memory shows how a few moments in a landscape can become part of a mind’s continuing growth.",
-            "note": "“Huge” returns from the first sight of the mountain, now attached to forms moving within thought. That verbal return supports the argument about a lasting effect. The adult’s telling makes the disturbance part of his history without pretending that he has fully explained it."
+            "title": "An edge of the view or an edge of knowledge?",
+            "text": "It’s as though scientists have a view of what they think is the most amazing thing that humans can be and they focus on it and won’t change their direction.",
+            "note": "The poem calls the ridge the horizon’s “utmost boundary”. That word makes it sound like a final limit, even though the peak will appear beyond it. This supplies a textual route into your larger argument about the limits of human knowledge. How much more would you need before assigning that mistake specifically to scientists?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-7-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Check the word and its subject",
+            "text": "The “craggy ridge” that is their focus is described as an “elfin pinnacle” which makes it seem small and almost childlike – Wordsworth is being rude about it here –",
+            "note": "The poem says “elfin pinnace”. A pinnace is a small boat, so this description belongs to the craft. That correction can actually develop your civilisation reading. The human craft is delicate and apparently enchanted before it meets the “huge” peak. How does this difference in scale alter the allegory?"
+          },
+          {
+            "id": "author-prelude-7-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What kind of pleasure does the swan suggest?",
+            "text": "and the rower dips his oars in “lustily” – craving the chance to approach the mountain – in a boat that is now compared to a “swan” – a symbol of purity and pride.",
+            "note": "“Lustily” suggests vigour, and “like a swan” makes the boat’s motion graceful. Purity and pride are possible associations, but connect them to this rower’s situation. A swan also belongs on the water. Could the simile show humanity briefly feeling at home within nature before discovering how little it understands?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-8-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A mountain that overwhelms the description",
+            "text": "But then, from behind the pinnacle, comes another peak, a bigger peak, “a huge peak, black and huge” which comes with a “voluntary power instinct.” The repetition of “huge” suggests the poet is so shocked their almost lost for words, while the fact that it is “black” suggests evil, and dark intentions, and contrasts directly with the swan that is human evolution.",
+            "note": "The repeated “huge” convincingly supports a reading of overwhelmed perception. “Black” makes the peak an obscure presence against the stars. Evil is a possible impression the frightened boy gives it, but darkness alone leaves several possibilities open. Could the fear arise from being unable to see and understand what is there?"
+          },
+          {
+            "id": "author-prelude-8-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The older meaning of instinct",
+            "text": "The “voluntary power instinct” is almost an oxymoron, as you cannot have voluntary instincts, and this makes the power of the peak seem almost beyond understanding.",
+            "note": "Here “instinct” is an adjective meaning imbued or animated. The peak appears filled with a will of its own, so the proposed oxymoron needs revising. Keep the larger question about nature’s agency. “As if”, immediately before the phrase in the poem, invites us to examine the observer’s part in perceiving that will."
+          },
+          {
+            "id": "author-prelude-8-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Giving the peak a body",
+            "text": "It is also described as “uprearing its head,” which personifies it and makes it more threatening.",
+            "note": "“Upreared its head” gives the mountain an animal or giant’s bodily movement. This is strong evidence for the claim that nature acquires an active presence. Put it beside the rower’s “I rose” a few lines earlier. What happens when nature seems to perform the boy’s own rising movement on a vastly greater scale?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-9-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "How far can the darkness reach?",
+            "text": "It has a “grim shape” which connects it to the Grim Reaper of death, and it “towered up between me and the stars” – almost blocking off the route to the real light of truth that humanity seeks.",
+            "note": "The peak blocks space that previously contained only stars and sky, so the loss of an open view supports a reading of interrupted aspiration. “Grim” contributes menace. A connection with the Grim Reaper or stars as truth needs further support. Which surrounding words would make death or revelation the most persuasive emphasis?"
+          },
+          {
+            "id": "author-prelude-9-2",
+            "role": "evidence",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "A will of its own, as it seemed",
+            "text": "It’s described as having a “purpose of its own” and a “measured motion like a living thing” and it “strode after me.”",
+            "note": "The sequence of “purpose”, “measured motion” and “strode” sustains the sense of an independent being. Keep the qualification “For so it seemed” with that evidence. It permits a challenging question. Is nature asserting an independent will, or is the boy beginning to imagine purposes beyond his own?"
+          },
+          {
+            "id": "author-prelude-9-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Can nature retaliate?",
+            "text": "All of this brings this peak to life, like some kind of natural monster from an ancient, Pagan tale. The whole thing is designed to make nature seem alive and real, as though it’s ready to attack. Nature is a living thing that will retaliate against humanity, which now seems small and as insignificant as a boat in the night.",
+            "note": "The allegory makes human intrusion and nature’s response morally charged. The theft and the boy’s troubled pleasure give that reading a foothold. “Retaliate” also assigns an intention. How would you account for “As if” and “seemed”? Nature’s apparent will and the boy’s fearful imagination might remain in tension throughout your argument."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-10-1",
+            "role": "evidence",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "The journey back changes the meaning of home",
+            "text": "“With trembling oars” the poet turns back, no longer proud of his achievements but afraid, and returns to the “covert of the willow tree.”",
+            "note": "The return to the willow is one of the strongest supports for your larger reading. The craft began in nature’s shelter and comes back needing that shelter. “Trembling oars” registers a change in the human who controls it. Returning the boat does little to restore the rower’s former confidence."
+          },
+          {
+            "id": "author-prelude-10-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Does shelter make the boy prey?",
+            "text": "A “covert” is a thicket in which prey animals can hide in, and so humanity has now become prey to nature – hunted by the bigger form – and through this Wordsworth reminds us of our place in a bigger picture.",
+            "note": "“Covert” establishes cover or shelter. The sense of a hunted creature grows when you connect it with the peak that “Strode after me”. That connection matters. It makes prey a developed interpretation of the journey rather than something the single word establishes by itself. What does the willow now offer that the open lake cannot?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-11-1",
+            "role": "evidence",
+            "aos": [
+              "ao1",
+              "ao2"
+            ],
+            "title": "Measuring the encounter by its aftermath",
+            "text": "“For many days” Wordsworth cannot shake this image, as though something deep in his subconscious has been troubled.",
+            "note": "“For many days” turns a brief encounter into something with a long inward life. This supports your claim that the event unsettles the rower’s understanding. Follow how the poem leaves the mooring behind and continues through thought. Why would the adult poet give that aftermath so much space?"
+          },
+          {
+            "id": "author-prelude-11-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Making room for another kind of existence",
+            "text": "There are “unknown modes of being” at work here, reminding us and the scientists of the Enlightenment that there are still unknowns out there, things that even they, with all their new-fangled ideas, cannot comprehend.",
+            "note": "“Unknown modes of being” gives your metaphysical reading a substantial basis. The difficulty concerns ways of existing beyond the boy’s familiar understanding. Explore that phrase before specifying which thinkers it rebukes. Could nature educate the imagination through a mystery the adult poet still allows to remain unresolved?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-12-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A disturbance that resists a name",
+            "text": "From then on he talks about how there “hung a kind of darkness, call it solitude or blank desertion.” It’s almost as though the mountain has inspired a depression in Wordsworth, it’s as though his understanding of the enormity leaves him beaten down and small and lost.",
+            "note": "The emotional disturbance is clear, and “solitude” and “blank desertion” can support a reading of isolation or loss. Treat depression as a possible description of a feeling here. The adult’s attempt to name the experience is part of what the passage stages. What does choosing between those two descriptions allow you to hear?"
+          },
+          {
+            "id": "author-prelude-12-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Test the association against the sentence",
+            "text": "The fact that it “hung” has connotations of suicide, and the use of “kind of” further emphasises how he cannot quite define it.",
+            "note": "The darkness hangs over his thoughts, which supports a sense of persistent oppression. The suicide inference would need more textual evidence. There is also a quotation slip. “Kind of” is absent from AQA’s extract. “Call it” does the work of trying out a name for an experience that remains difficult to explain."
+          },
+          {
+            "id": "author-prelude-12-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What has disappeared?",
+            "text": "There are “no familiar shapes” or “pleasant images” left in nature, and the whole thing has become a threat.",
+            "note": "The trees remain available in the landscape. It is their familiar, pleasant “images” that no longer remain in the mind. Attending to that word can deepen your argument. Nature’s power has altered the way humanity can imagine its home, even after the physical place has become safe to return to."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-13-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A world beyond human terms",
+            "text": "There are only “huge and mighty forms that do not live like living men.” This sense of difference is very clear here: they are not quite like us – nature is not quite like us; it is present and around us, but we do not understand it.",
+            "note": "This is a fruitful place to develop the essay’s larger world. The forms move, yet their existence exceeds comparison with “living men”. That unsettles the habit of measuring everything by human life. What does personifying the mountain reveal, and where does the poem itself suggest that human comparison reaches a limit?"
+          },
+          {
+            "id": "author-prelude-13-2",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "What purpose can the poem sustain?",
+            "text": "And it was this that he wanted to remind the Enlightenment scientists of more than anything else: nature is deep and unknowable, and threatening, and we should fear it.",
+            "note": "The reading of an encounter with the unknowable grows from the wording. Saying this was what Wordsworth wanted to tell scientists “more than anything else” makes a stronger historical claim. Consider the whole episode as a remembered education of the imagination. How might fear, wonder and continuing inquiry all contribute to that education?"
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-14-1",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Two possibilities within dreams",
+            "text": "He says it was a “trouble to my dreams.” Here, the dreams represent both the nightly dreams while we sleep, which connect to ideas of the subconscious, but also it connects with “dreams” like aspirations, hopes for the future, as the reality of nature will affect them as well – can we really be who we want to be, if we don’t understand who we are?",
+            "note": "“By day” followed by “dreams” clearly carries the disturbance from waking thought into sleep. Your proposed sense of aspirations opens a further reading. Connect it with the earlier “chosen point” and “fixed my view”. Does the encounter trouble a future the boy thought he could direct? Make that connection visible for a reader who begins with the literal dreams."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "author-prelude-15-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Let a present reader enter the argument",
+            "text": "It is also worth saying that I think, possibly more than any other in the collection, this poem is still relevant today.",
+            "note": "This is a personal response worth developing. The earlier image of a human craft within a larger natural world gives you a reason to ask contemporary questions about confidence and dependence. Identify the particular pattern in the poem that changes how you think about those questions."
+          },
+          {
+            "id": "author-prelude-15-2",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Reading the poem in a later world",
+            "text": "As humans we have continued down the Enlightenment path, believing that science can always save us, but as we face the reality of climate change alongside an understanding of just how young we are as a galactic species, we are seeing that the unknown powers of nature, powers we are only just beginning to understand, would have been far better respected than defeated. And in this respect, Wordsworth’s poem could be seen as being prophetic.",
+            "note": "The environmental reading gives the allegory a present consequence. Frame it as something a later reader can bring to Wordsworth’s account of human limits. Calling the poem prophetic raises a separate claim about prediction. How would you explain its continuing force through the relationship between craft, landscape and power already established in your essay?"
           }
         ]
       }
     ],
     "guides": {
       "structure": {
-        "context": {
-          "title": "Context and the encounter",
+        "all": {
+          "title": "Follow an interpretation and test it",
           "paragraphs": [
-            "The paragraph about the sublime explains why “huge” and “black” matter together. Ideas about overwhelming scale and obscurity help illuminate the fear the boy experiences."
+            "This essay develops a reading of the boat as civilisation. The colours let you follow its claims, evidence, analysis and context.",
+            "The notes ask how particular words support that larger reading. You can challenge those notes too. Return to the poem and explain what makes an interpretation persuasive or what would make you revise it."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "point": {
+          "title": "A point offers a reading to investigate",
+          "paragraphs": [
+            "The boat-as-civilisation claim gives the essay a direction. Ask how each later point develops it through departure, pride, encounter and return.",
+            "An imaginative claim becomes more persuasive when details throughout the poem sustain it. Which of these details gives you the strongest reason to accept the argument?"
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "evidence": {
+          "title": "Evidence gives a reading something to answer to",
+          "paragraphs": [
+            "Keep the poem beside the essay when checking quotations. “Pinnace” identifies the boat, while “As if” qualifies the apparent will of the mountain. Each detail can change the argument built upon it.",
+            "The margin notes draw attention to quotation slips as well as inviting further readings. A passage’s Evidence label identifies its job in the essay. Explore the note to assess how convincingly it does that job."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "analysis": {
+          "title": "Let a small detail open a larger idea",
+          "paragraphs": [
+            "Read “chosen”, “unswerving” and “fixed” together. Their pattern can help the essay move from a boy steering a craft to a larger question about human mastery.",
+            "Then test the limits of that connection. Can the same words suggest skill or determination? What does the later appearance of the peak do to those possibilities?"
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "context": {
+          "title": "Give the historical claim a textual foothold",
+          "paragraphs": [
+            "The essay connects the rower’s confidence with the Enlightenment and its interest in reason. Ask which details make that connection persuasive, and where the account of a diverse movement needs qualifying.",
+            "The final paragraph brings a later environmental perspective to the poem. Consider how the reader’s historical position can also shape an interpretation."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -225,9 +488,21 @@
       },
       "aos": {
         "all": {
-          "title": "Assessment objectives for anthology poetry",
+          "title": "Assessing a reading of the poem",
           "paragraphs": [
-            "The exam comparison carries 30 marks. AO1 rewards a supported reading of the poems (12), AO2 analysis of the poets’ methods (12), and AO3 the relationship between the poems and their contexts (6). Here you can follow each skill in a reading of Wordsworth."
+            "The anthology comparison carries 30 marks. AO1 rewards a supported response (12), AO2 analysis of the poets’ methods (12), and AO3 relationships between texts and contexts (6).",
+            "These colours identify what the passages attempt. The margin notes help you judge the strength of the interpretation, the accuracy of the evidence and the relevance of the context."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao1": {
+          "title": "AO1 · Develop and support an interpretation",
+          "paragraphs": [
+            "The essay proposes that the boat represents civilisation. Follow how its argument uses the voyage to explore human confidence, dependence and fear.",
+            "Which claims would you keep, qualify or challenge? Support your own judgement with the poem’s words, including details a different reading might explain better."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -235,9 +510,10 @@
           }
         },
         "ao2": {
-          "title": "AO2 · How Wordsworth shapes the encounter",
+          "title": "AO2 · Explain the significance of the wording",
           "paragraphs": [
-            "Follow the change from the boy’s confident verbs to the mountain’s apparent movement. The essay also reads the qualifications “As if” and “seemed”, and asks why the blank verse continues beyond the return of the boat."
+            "The notes explore how “unloosed”, “fixed”, “huge” and “covert” might sustain a reading larger than the literal voyage. They also ask what happens when a quotation is inaccurate or a qualification is omitted.",
+            "Making an association is a beginning. Explain what the word does within its sentence, and how the poem’s developing pattern supports the connection you propose."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -245,9 +521,10 @@
           }
         },
         "ao3": {
-          "title": "AO3 · The sublime and the imagination",
+          "title": "AO3 · Test the relationship with context",
           "paragraphs": [
-            "The essay connects the dark, huge peak with discussions of the sublime. That context helps explain why an encounter with a landscape could become significant within an autobiographical poem about the growth of a mind."
+            "The essay places the voyage within an argument about humanity and nature. Its particular historical claims about scientists and the Enlightenment need support and qualification.",
+            "A later reader can also find meaning in the relationship between human craft and its environment. Consider the difference between explaining a contemporary response and establishing what Wordsworth intended."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -255,6 +532,18 @@
           }
         }
       }
-    }
+    },
+    "essayLabel": "From the site author’s human-written essay"
+  },
+  "alternativeEssay": {
+    "title": "AI-written essay · The education of the imagination",
+    "paragraphs": [
+      "In this extract from The Prelude, nature changes what the boy believes he can control. At first the lake seems to answer the movement of his oars. By the end, the mountain’s apparent movement continues inside his mind. Wordsworth lets the adult remember both the pleasure of that early confidence and the difficulty of losing it. The frightening encounter becomes a moment in the education of his imagination.",
+      "Before the peak appears, the boy enjoys making a small craft move through a landscape he thinks he understands. He is “Proud of his skill” and says “I fixed my view” as he rows towards a “chosen point”. The first-person verbs give him the decisions. Yet the ridge he selects is only the limit of what he can see. Calling it the “utmost boundary” makes that personal viewpoint sound absolute. When another peak appears behind it, the landscape exposes how much his confidence depended on an incomplete view.",
+      "Wordsworth makes that incomplete view attractive enough for us to understand the boy’s confidence. The boat leaves “Small circles glittering” and moves “like a swan”. Wordsworth calls the craft an “elfin pinnace”. A swan belongs on the water, so the simile allows his rowing to feel almost instinctively at home there. The little circles briefly make his own passing beautiful. His sense of belonging has a physical basis in things he can see. That makes the later return to the willow’s shelter feel like an attempt to recover a relationship the mountain has disturbed.",
+      "The peak takes over the language of movement just as it takes over the boy’s view. A “huge peak, black and huge” rises “As if with voluntary power instinct”. It eventually “Strode after me”. The repetition seems to measure the peak and then have to measure it again. Giving it a head and a stride makes it a possible pursuer. Its “measured motion” sounds deliberate beside the boy’s repeated “struck”. Even rowing harder cannot make him feel safely in command of the scene. Yet “For so it seemed” preserves the adult’s awareness that terror can shape perception. This mixture of vastness, darkness and imagined danger belongs to the tradition of the sublime explored by Edmund Burke in the eighteenth century. A landscape could overwhelm the observer through the emotion it produced. The boy’s disturbed imagination makes that possibility visible.",
+      "The return reverses the journey’s confident movement, but leaves the boy with a problem he cannot solve by rowing. He retreats with “trembling oars” to the “covert of the willow tree”, yet for “many days” his mind works with an “undetermined sense”. The willow offers the same cover it did at the beginning. What has changed is the need with which he approaches it. The continuous blank verse carries us beyond the return of the boat into thought, where the earlier precision of “fixed my view” gives way to “unknown modes of being”. He can describe where he went far more easily than what the encounter now means.",
+      "Nature’s most lasting power here is its ability to leave the familiar world feeling unfamiliar. The peak disappears from view, but “huge and mighty forms” continue to move through his thoughts and trouble his dreams. Wordsworth ends the extract with that difficulty still present. The adult poet can give the experience a shape in verse while allowing its meaning to remain unsettling. His memory shows how a few moments in a landscape can become part of a mind’s continuing growth."
+    ]
   }
 }
