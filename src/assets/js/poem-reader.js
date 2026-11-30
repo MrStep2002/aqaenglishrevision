@@ -24,8 +24,8 @@ function show(phrase) {
   if (links) comparisonNotes.append(links.content.cloneNode(true));
 
   if (!phrase) {
-    heading.textContent = 'Annotations';
-    detail.textContent = 'Choose an underlined phrase to read its note.';
+    heading.textContent = reader.dataset.annotationHeading || 'Annotations';
+    detail.textContent = reader.dataset.readerPrompt || 'Choose an underlined phrase to read its note.';
     panel.querySelector('[data-line]').textContent = '';
     return;
   }
@@ -33,7 +33,7 @@ function show(phrase) {
   phrase.setAttribute('aria-pressed', 'true');
   const note = row.querySelector('[data-note="analysis"]');
   heading.textContent = phrase.textContent;
-  panel.querySelector('[data-line]').textContent = 'Line ' + (phrases.indexOf(phrase) + 1);
+  panel.querySelector('[data-line]').textContent = row.dataset.location || 'Line ' + (phrases.indexOf(phrase) + 1);
   detail.replaceChildren(note.content.cloneNode(true));
   previous.disabled = phrase === phrases[0];
   next.disabled = phrase === phrases.at(-1);

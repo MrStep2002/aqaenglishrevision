@@ -1,0 +1,1112 @@
+{
+  "modelEssay": {
+    "author": "Heaney",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "storm-author-1-1",
+            "text": "Seamus Heaney’s poem Storm on the Island tells the story of a group of islanders who are defending themselves from an on-coming storm.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A political possibility that needs its chronology",
+            "note": "The storm can invite a reading about collective insecurity and political conflict. The title’s opening letters can be read as Stormont when spaces are removed, but that does not establish a confirmed code or authorial intention. The poem appeared in the 1966 collection before the late-1960s escalation of the Troubles. Stormont was already a centre of government, though calling it the Assembly building applies a later institutional label to that setting. Use Northern Ireland for the political context; the poem’s island itself remains unnamed.",
+            "highlights": [
+              {
+                "text": "Seamus Heaney’s poem Storm on the Island tells the story of a group of islanders who are defending themselves from an on-coming storm.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-1-2",
+            "text": "Ostensibly, the poem explores the power of nature, though it could also be seen as being an analogy for The Troubles in Northern Island, as referenced by its title which conceals the word Stormont, which is the name for the Northern Irish assembly building.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A political possibility that needs its chronology",
+            "note": "The storm can invite a reading about collective insecurity and political conflict. The title’s opening letters can be read as Stormont when spaces are removed, but that does not establish a confirmed code or authorial intention. The poem appeared in the 1966 collection before the late-1960s escalation of the Troubles. Stormont was already a centre of government, though calling it the Assembly building applies a later institutional label to that setting. Use Northern Ireland for the political context; the poem’s island itself remains unnamed.",
+            "highlights": [
+              {
+                "text": "Ostensibly, the poem explores the power of nature, though it could also be seen as being an analogy for ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "The Troubles in Northern Island",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", as referenced by its title which conceals the word ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Stormont, which is the name for the Northern Irish assembly building",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-2-1",
+            "text": "The poem starts with the direct statement: ‘we are prepared.’",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Human labour inside a natural world",
+            "note": "The argument about using nature against nature is an interesting starting point. Rock and slate become shelter through human building, so the contrast can also ask how far civilisation is separate from the environment it adapts. Keep the collective “we” in view rather than making the voice automatically male or identical with Heaney. The poem prints “Sink walls in rock and roof them with good slate”; the essay’s version changes those words.",
+            "highlights": [
+              {
+                "text": "The poem starts with the direct statement: "
+              },
+              {
+                "text": "‘we are prepared.’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-2-2",
+            "text": "And then goes on to explain some of the preparations the islanders have made.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Human labour inside a natural world",
+            "note": "The argument about using nature against nature is an interesting starting point. Rock and slate become shelter through human building, so the contrast can also ask how far civilisation is separate from the environment it adapts. Keep the collective “we” in view rather than making the voice automatically male or identical with Heaney. The poem prints “Sink walls in rock and roof them with good slate”; the essay’s version changes those words.",
+            "highlights": [
+              {
+                "text": "And then goes on to explain some of the preparations the islanders have made.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-2-3",
+            "text": "They’ve built their houses ‘squat’ with ‘sink walls in rock and roof them in good slate’.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Human labour inside a natural world",
+            "note": "The argument about using nature against nature is an interesting starting point. Rock and slate become shelter through human building, so the contrast can also ask how far civilisation is separate from the environment it adapts. Keep the collective “we” in view rather than making the voice automatically male or identical with Heaney. The poem prints “Sink walls in rock and roof them with good slate”; the essay’s version changes those words.",
+            "highlights": [
+              {
+                "text": "They’ve built their houses "
+              },
+              {
+                "text": "‘squat’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " with "
+              },
+              {
+                "text": "‘sink walls in rock and roof them in good slate’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "storm-author-2-4",
+            "text": "It is telling that the narrator defends himself with natural materials, as though only nature has the power to defend against nature.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Human labour inside a natural world",
+            "note": "The argument about using nature against nature is an interesting starting point. Rock and slate become shelter through human building, so the contrast can also ask how far civilisation is separate from the environment it adapts. Keep the collective “we” in view rather than making the voice automatically male or identical with Heaney. The poem prints “Sink walls in rock and roof them with good slate”; the essay’s version changes those words.",
+            "highlights": [
+              {
+                "text": "It is telling that the narrator defends himself with natural materials, as though only nature has the power to defend against nature.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-3-1",
+            "text": "He mentions that the “wizened earth” has never “troubled” them with hay which shows a strange kind of humility before nature.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "What does an absence of hay establish?",
+            "note": "The reading of humility develops the speaker’s unusual treatment of barren ground. But an absence of hay does not prove that the island can supply no food of any kind. The practical point is that there are no stacks to lose in a storm. Calling fertility a trouble makes deprivation sound like a precaution. Could that be resourceful acceptance, uneasy self-reassurance, or both? Distinguish what the speaker claims from a settled judgement by Heaney.",
+            "highlights": [
+              {
+                "text": "He mentions that the "
+              },
+              {
+                "text": "“wizened earth”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " has never "
+              },
+              {
+                "text": "“troubled”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "them with hay "
+              },
+              {
+                "text": "which shows a strange kind of humility before nature",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "storm-author-3-2",
+            "text": "He’s really saying that the ground is incapable of providing food for the islanders, though he is also suggesting that this kind of thing is almost a trouble.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What does an absence of hay establish?",
+            "note": "The reading of humility develops the speaker’s unusual treatment of barren ground. But an absence of hay does not prove that the island can supply no food of any kind. The practical point is that there are no stacks to lose in a storm. Calling fertility a trouble makes deprivation sound like a precaution. Could that be resourceful acceptance, uneasy self-reassurance, or both? Distinguish what the speaker claims from a settled judgement by Heaney.",
+            "highlights": [
+              {
+                "text": "He’s really saying that the ground is incapable of providing food for the islanders, though he is also suggesting that this kind of thing is almost a trouble.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-3-3",
+            "text": "This land is barren, and Heaney accepts that.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What does an absence of hay establish?",
+            "note": "The reading of humility develops the speaker’s unusual treatment of barren ground. But an absence of hay does not prove that the island can supply no food of any kind. The practical point is that there are no stacks to lose in a storm. Calling fertility a trouble makes deprivation sound like a precaution. Could that be resourceful acceptance, uneasy self-reassurance, or both? Distinguish what the speaker claims from a settled judgement by Heaney.",
+            "highlights": [
+              {
+                "text": "This land is barren, and Heaney accepts that.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-4-1",
+            "text": "However, this confident anticipation slowly develops into fear, as the speaker searches for some natural barrier that ‘might prove company’.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Imagined company and a collective fear",
+            "note": "The phrase names a possible kind of companionship, but the surrounding passage is conditional: the speaker imagines what trees could provide where there are none. It is therefore too definite to describe an actual search for a barrier. The isolation reading remains useful. Ask how a speaker representing a community can feel exposed even while speaking as “we”.",
+            "highlights": [
+              {
+                "text": "However, this confident anticipation slowly develops into fear",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", as the speaker searches for some natural barrier that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘might prove company’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "storm-author-4-2",
+            "text": "This indicates that the storm makes him feel isolated and vulnerable.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Imagined company and a collective fear",
+            "note": "The phrase names a possible kind of companionship, but the surrounding passage is conditional: the speaker imagines what trees could provide where there are none. It is therefore too definite to describe an actual search for a barrier. The isolation reading remains useful. Ask how a speaker representing a community can feel exposed even while speaking as “we”.",
+            "highlights": [
+              {
+                "text": "This indicates that the storm makes him feel isolated and vulnerable.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-5-1",
+            "text": "Perhaps, this explains his use of colloquial direct address to the reader, such as “you know what I mean,” as the speaker could be trying to use conversation to take his mind off the storm or build a closer relationship to the reader.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A conversation about things that are absent",
+            "note": "Direct address can invite the reader into a shared way of understanding the landscape. Distraction is a possible motive, though the poem does not tell us the speaker’s psychology directly. The leaves and their chorus belong to an imagined account of trees which the island lacks. The poem also calls that chorus tragic. Those details make the missing company more complicated than an actual warning sound growing louder outside the house.",
+            "highlights": [
+              {
+                "text": "Perhaps, this explains his use of colloquial direct address to the reader, such as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“you know what I mean,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " as the speaker could be trying to use conversation to take his mind off the storm or build a closer relationship to the reader.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-5-2",
+            "text": "Therefore, when the “leaves and branches…raise a chorus in a gale” it symbolises the growing power of the storm as tension builds with the warning call “so that you can listen to the thing you fear.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A conversation about things that are absent",
+            "note": "Direct address can invite the reader into a shared way of understanding the landscape. Distraction is a possible motive, though the poem does not tell us the speaker’s psychology directly. The leaves and their chorus belong to an imagined account of trees which the island lacks. The poem also calls that chorus tragic. Those details make the missing company more complicated than an actual warning sound growing louder outside the house.",
+            "highlights": [
+              {
+                "text": "Therefore, when the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“leaves and branches…raise a chorus in a gale”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " it symbolises the growing power of the storm as tension builds with the warning call ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“so that you can listen to the thing you fear.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-6-1",
+            "text": "In ‘Storm on the Island’, Seamus Heaney presents the storm as violent and wild in nature.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A threat at the boundary of home",
+            "note": "The precise verb supports the reading of force directed against the house. The poem has plural windows, rather than the essay’s singular quotation. The martial vocabulary becomes especially concentrated near the end, but describe the attack as a figurative construction rather than assuming the poem records a destroyed house. Its power can lie in making a familiar boundary suddenly seem insecure.",
+            "highlights": [
+              {
+                "text": "In "
+              },
+              {
+                "text": "‘Storm on the Island’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Seamus Heaney presents the storm as violent and wild in nature.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-6-2",
+            "text": "When describing the tempest, particularly in the last six lines, he uses a semantic field that connotes danger and aggression to personify the weather attacking.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A threat at the boundary of home",
+            "note": "The precise verb supports the reading of force directed against the house. The poem has plural windows, rather than the essay’s singular quotation. The martial vocabulary becomes especially concentrated near the end, but describe the attack as a figurative construction rather than assuming the poem records a destroyed house. Its power can lie in making a familiar boundary suddenly seem insecure.",
+            "highlights": [
+              {
+                "text": "When describing the tempest, particularly in the last six lines, he uses a semantic field that connotes danger and aggression to personify the weather attacking.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-6-3",
+            "text": "For example, the use of the verb ‘hits’ in ‘the flung spray hits’ illustrates the storm being naturally forceful, but also causing harm and distress to the speaker as the image of it hitting ‘the very window’ makes it appear as if it’s threatening him from outside.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A threat at the boundary of home",
+            "note": "The precise verb supports the reading of force directed against the house. The poem has plural windows, rather than the essay’s singular quotation. The martial vocabulary becomes especially concentrated near the end, but describe the attack as a figurative construction rather than assuming the poem records a destroyed house. Its power can lie in making a familiar boundary suddenly seem insecure.",
+            "highlights": [
+              {
+                "text": "For example, the use of the verb ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘hits’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " in "
+              },
+              {
+                "text": "‘the flung spray hits’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " illustrates the storm being naturally forceful, but also causing harm and distress to the speaker as the image of it hitting ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘the very window’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes it appear as if it’s threatening him from outside.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-7-1",
+            "text": "Heaney also uses the simile ‘spits like a tame cat turned savage’ to display the shock caused by the change in the sea’s natural behaviour.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a familiar relationship becomes unreliable",
+            "note": "The cat simile gives an intelligible domestic form to an otherwise difficult force. The interpretation of tameness as human control is persuasive. Another possibility is that the animal image exposes how much of that control depended on trusting a familiar relationship. “Turned” makes a change abrupt; it does not require the poem to narrate an entire history of nature being civilised and then returning to an original state.",
+            "highlights": [
+              {
+                "text": "Heaney also uses the simile ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘spits like a tame cat turned savage’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to display the shock caused by the change in the sea’s natural behaviour.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-7-2",
+            "text": "The cat was “tame” – suggesting that it is under the control of man, almost like it was civilised – though it has now turned “savage” which clearly has connotations of wildness and a lack of control.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "When a familiar relationship becomes unreliable",
+            "note": "The cat simile gives an intelligible domestic form to an otherwise difficult force. The interpretation of tameness as human control is persuasive. Another possibility is that the animal image exposes how much of that control depended on trusting a familiar relationship. “Turned” makes a change abrupt; it does not require the poem to narrate an entire history of nature being civilised and then returning to an original state.",
+            "highlights": [
+              {
+                "text": "The cat was "
+              },
+              {
+                "text": "“tame”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – suggesting that it is under the control of man, almost like it was civilised – though it has now turned ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“savage”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which clearly has connotations of wildness and a lack of control.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-7-3",
+            "text": "It is as though the cat – like the sea that it is representing – has returned to its wild state after being temporarily under the control of man.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When a familiar relationship becomes unreliable",
+            "note": "The cat simile gives an intelligible domestic form to an otherwise difficult force. The interpretation of tameness as human control is persuasive. Another possibility is that the animal image exposes how much of that control depended on trusting a familiar relationship. “Turned” makes a change abrupt; it does not require the poem to narrate an entire history of nature being civilised and then returning to an original state.",
+            "highlights": [
+              {
+                "text": "It is as though the cat – like the sea that it is representing – has returned to its wild state after being temporarily under the control of man.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-8-1",
+            "text": "Similarly, the poet uses a strange image to describe the sea in line 13: “exploding comfortably.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Whose comfort does the phrase describe?",
+            "note": "The tension between explosive force and comfort is worth exploring. To defend “oxymoron”, explain why the two seem incompatible from a particular viewpoint. An observer at a safe distance might find powerful waves reassuring. The phrase belongs to a possibility addressed to “you”, which is then withdrawn. This makes the clash part of an unstable perspective, rather than merely proof that nature changes its character.",
+            "highlights": [
+              {
+                "text": "Similarly, the poet uses a strange image to describe the sea in line 13: "
+              },
+              {
+                "text": "“exploding comfortably.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-8-2",
+            "text": "This oxymoron could be presenting the naïve idea that nature can present comfort and “company” and then the juxtaposed reality: nature has a forceful, temperamental and ever-changing presence.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Whose comfort does the phrase describe?",
+            "note": "The tension between explosive force and comfort is worth exploring. To defend “oxymoron”, explain why the two seem incompatible from a particular viewpoint. An observer at a safe distance might find powerful waves reassuring. The phrase belongs to a possibility addressed to “you”, which is then withdrawn. This makes the clash part of an unstable perspective, rather than merely proof that nature changes its character.",
+            "highlights": [
+              {
+                "text": "This oxymoron could be presenting the naïve idea that nature can present comfort and ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“company”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and then the juxtaposed reality: nature has a forceful, temperamental and ever-changing presence.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-9-1",
+            "text": "The poem presents the storm as powerful and prevailing over man and his influence.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Military language without a visible attacker",
+            "note": "The fighter-plane reading makes the wind’s movement specific and threatening. The metaphors then extend the attack across the space around the islanders. That can support a political analogy or a larger reading about humans facing a power they cannot answer directly. The poem does not describe the aftermath of destroyed buildings. Distinguish a language of bombardment from proof of the particular physical damage that language might make us imagine.",
+            "highlights": [
+              {
+                "text": "The poem presents the storm as powerful and prevailing over man and his influence.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-9-2",
+            "text": "For instance, the speaker writes: ‘We just sit tight while wind dives and strafes invisibly’.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Military language without a visible attacker",
+            "note": "The fighter-plane reading makes the wind’s movement specific and threatening. The metaphors then extend the attack across the space around the islanders. That can support a political analogy or a larger reading about humans facing a power they cannot answer directly. The poem does not describe the aftermath of destroyed buildings. Distinguish a language of bombardment from proof of the particular physical damage that language might make us imagine.",
+            "highlights": [
+              {
+                "text": "For instance, the speaker writes: "
+              },
+              {
+                "text": "‘We just sit tight while wind dives and strafes invisibly’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "storm-author-9-3",
+            "text": "This personified metaphor of the wind creates the image of it being like an enemy fighter plane attacking the speaker.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Military language without a visible attacker",
+            "note": "The fighter-plane reading makes the wind’s movement specific and threatening. The metaphors then extend the attack across the space around the islanders. That can support a political analogy or a larger reading about humans facing a power they cannot answer directly. The poem does not describe the aftermath of destroyed buildings. Distinguish a language of bombardment from proof of the particular physical damage that language might make us imagine.",
+            "highlights": [
+              {
+                "text": "This personified metaphor of the wind creates the image of it being like an enemy fighter plane attacking the speaker.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-9-4",
+            "text": "Likewise, this military semantic field is continued by the personified metaphors: ‘space is a salvo’ and ‘bombarded by the empty air’.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Military language without a visible attacker",
+            "note": "The fighter-plane reading makes the wind’s movement specific and threatening. The metaphors then extend the attack across the space around the islanders. That can support a political analogy or a larger reading about humans facing a power they cannot answer directly. The poem does not describe the aftermath of destroyed buildings. Distinguish a language of bombardment from proof of the particular physical damage that language might make us imagine.",
+            "highlights": [
+              {
+                "text": "Likewise, this military semantic field is continued by the personified metaphors: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘space is a salvo’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "‘bombarded by the empty air’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "id": "storm-author-9-5",
+            "text": "Therefore, suggesting that the storm is in a wake of destruction like the commencement of a military attack.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Military language without a visible attacker",
+            "note": "The fighter-plane reading makes the wind’s movement specific and threatening. The metaphors then extend the attack across the space around the islanders. That can support a political analogy or a larger reading about humans facing a power they cannot answer directly. The poem does not describe the aftermath of destroyed buildings. Distinguish a language of bombardment from proof of the particular physical damage that language might make us imagine.",
+            "highlights": [
+              {
+                "text": "Therefore, suggesting that the storm is in a wake of destruction like the commencement of a military attack.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-10-1",
+            "text": "However, the last line: “Strange, it is a huge nothing we fear” shows the speaker becoming strangely reflective of what he has been through.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Fear persists without a completed ending",
+            "note": "The distinction between feeling fear and recognising its strange object is strong. The closing line does not clearly establish that the storm is over: the present tense continues. In the anthology wording, the final description includes “that” after “nothing”. Air can be invisible or difficult to grasp while still having physical force. The reading of an intangible power becomes more convincing when it holds together that real force and the absence of an enemy the islanders can see.",
+            "highlights": [
+              {
+                "text": "However, the last line: "
+              },
+              {
+                "text": "“Strange, it is a huge nothing we fear”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " shows the speaker becoming strangely reflective of what he has been through.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-10-2",
+            "text": "It’s not that he no longer feels the fear – he acknowledges that “we fear” but seems calm enough to be aware that the wind, which is made up of air, is something that humans refer to as being “nothing.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Fear persists without a completed ending",
+            "note": "The distinction between feeling fear and recognising its strange object is strong. The closing line does not clearly establish that the storm is over: the present tense continues. In the anthology wording, the final description includes “that” after “nothing”. Air can be invisible or difficult to grasp while still having physical force. The reading of an intangible power becomes more convincing when it holds together that real force and the absence of an enemy the islanders can see.",
+            "highlights": [
+              {
+                "text": "It’s not that he no longer feels the fear – he acknowledges that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“we fear”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " but seems calm enough to be aware that the wind, which is made up of air, is something that humans refer to as being ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“nothing.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-10-3",
+            "text": "But perhaps this is the ultimate power of the storm: it is unknown and intangible and that is what makes it so terrifying.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Fear persists without a completed ending",
+            "note": "The distinction between feeling fear and recognising its strange object is strong. The closing line does not clearly establish that the storm is over: the present tense continues. In the anthology wording, the final description includes “that” after “nothing”. Air can be invisible or difficult to grasp while still having physical force. The reading of an intangible power becomes more convincing when it holds together that real force and the absence of an enemy the islanders can see.",
+            "highlights": [
+              {
+                "text": "But perhaps this is the ultimate power of the storm: it is unknown and intangible and that is what makes it so terrifying.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-11-1",
+            "text": "The title echoes this because it’s blunt and explicit, but doesn’t refer to any single storm, thus suggesting that it could be multiple similar storms or in fact an extended metaphor for something separate – such as The Northern Irish Troubles.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An extended metaphor is a reading to test",
+            "note": "An unspecified storm can suggest a recurring condition rather than a single dated incident. That openness makes a political reading possible, but does not prove one. The military vocabulary gives the argument stronger evidence than the fact that the title lacks a date. Keep the chronology and the unnamed island in view, and ask what the analogy adds without requiring every weather detail to have a political equivalent.",
+            "highlights": [
+              {
+                "text": "The title echoes this because it’s blunt and explicit, but doesn’t refer to any single storm, thus suggesting that it could be multiple similar storms or in fact an extended metaphor for something separate – such as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "The Northern Irish Troubles",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "storm-author-12-1",
+            "text": "The poem is structured as blank verse, which makes it read almost like a conversation or an anecdote.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "One stanza, a verse pattern and a crafted conversation",
+            "note": "Blank verse is unrhymed iambic pentameter, with variations, rather than simply verse that sounds conversational. Direct address, pauses and enjambment help create the anecdotal voice. The poem forms one nineteen-line block; the comparison with the houses is a visual interpretation worth testing against the unsettled syntax within it. Present tense can make danger immediate or recurrent, without proving a simple narrative of a storm approaching and then passing.",
+            "highlights": [
+              {
+                "text": "The poem is structured as blank verse, which makes it read almost like a conversation or an anecdote.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-12-2",
+            "text": "It has the air of an old sea farer’s tale rather than a grand, sweeping poetic masterpiece.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "One stanza, a verse pattern and a crafted conversation",
+            "note": "Blank verse is unrhymed iambic pentameter, with variations, rather than simply verse that sounds conversational. Direct address, pauses and enjambment help create the anecdotal voice. The poem forms one nineteen-line block; the comparison with the houses is a visual interpretation worth testing against the unsettled syntax within it. Present tense can make danger immediate or recurrent, without proving a simple narrative of a storm approaching and then passing.",
+            "highlights": [
+              {
+                "text": "It has the air of an old sea farer’s tale rather than a grand, sweeping poetic masterpiece.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-12-3",
+            "text": "The blocks of text make the poem seem robust, like the squat houses that the islanders live in.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "One stanza, a verse pattern and a crafted conversation",
+            "note": "Blank verse is unrhymed iambic pentameter, with variations, rather than simply verse that sounds conversational. Direct address, pauses and enjambment help create the anecdotal voice. The poem forms one nineteen-line block; the comparison with the houses is a visual interpretation worth testing against the unsettled syntax within it. Present tense can make danger immediate or recurrent, without proving a simple narrative of a storm approaching and then passing.",
+            "highlights": [
+              {
+                "text": "The blocks of text make the poem seem robust, like the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "squat",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " houses that the islanders live in.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "storm-author-12-4",
+            "text": "Throughout the poem, Heaney uses present tense which increases the sense of suspense and apprehension over the storm’s arrival.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "One stanza, a verse pattern and a crafted conversation",
+            "note": "Blank verse is unrhymed iambic pentameter, with variations, rather than simply verse that sounds conversational. Direct address, pauses and enjambment help create the anecdotal voice. The poem forms one nineteen-line block; the comparison with the houses is a visual interpretation worth testing against the unsettled syntax within it. Present tense can make danger immediate or recurrent, without proving a simple narrative of a storm approaching and then passing.",
+            "highlights": [
+              {
+                "text": "Throughout the poem, Heaney uses present tense which increases the sense of suspense and apprehension over the storm’s arrival.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the reading of natural power develops",
+          "paragraphs": [
+            "Colours mark the roles of particular phrases. A point directs the argument, evidence provides quoted wording or a precise reference, analysis explains a method or meaning, and context connects the reading with relevant perspectives or circumstances.",
+            "The essay explores both natural force and a possible political analogy. The notes develop and test those claims, sometimes across neighbouring sentences. A highlighted quotation shows its function as evidence; the accompanying commentary may still question its accuracy or interpretation."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        }
+      }
+    },
+    "essayLabel": "From the human-written essay"
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In Storm on the Island, Heaney makes practical preparedness coexist with a less containable fear. The speaker can explain how a community builds and why certain features of the landscape spare it particular losses. Yet explanation repeatedly imagines comfort only to withdraw it. By the end, the community’s physical precautions remain possible while its understanding of the threat has become uncertain. The poem explores what shelter can protect and what it cannot make entirely knowable.",
+      "The opening announcement “we are prepared” gives the speaker authority through collective experience. Its confidence seems supported by practical work with rock and slate. Those materials come from the environment which also produces the danger, making adaptation a more useful idea than complete independence from nature. The community can shape its exposure through labour. It cannot arrange the whole surrounding world on the same terms.",
+      "The account of barren land then makes deprivation sound like an advantage: what has not grown cannot become a crop lost to the storm. That is a resourceful argument, but also a form of reassurance that has to work with absence. The imagined company of trees develops the difficulty. Their sounds might give fear something audible and familiar to attend to, yet the island has no such trees. The speaker’s conversation creates and withdraws an alternative landscape while describing the one the community actually inhabits.",
+      "The sea offers another possibility of companionship. The troubling adverb “comfortably” allows powerful waves to seem reassuring from a particular distance. The cat comparison then makes that familiar relation unreliable. A creature associated with domestic life can suddenly seem savage, so the comparison carries the threat towards the scale of a home and a body. The point need not be that nature has changed from wholly good to wholly bad. What changes is the confidence with which a person can regard a familiar force as safely understood.",
+      "The closing military vocabulary gives that force intention and coordination, but also withholds a visible attacker. The islanders remain a collective subject whose principal action is to stay in place. The surrounding space becomes the apparent source of an assault. A political reading can develop from that language and from Heaney’s Northern Irish setting, provided the poem’s early publication and its unnamed island remain in view. The analogy becomes an argument about how insecurity is experienced, rather than a code which settles every image in advance.",
+      "The single stanza holds the speech within a continuous shape, while pauses and enjambment let its reassurances become qualifications. Blank verse supplies a continuing measure without a regular rhyme repeatedly sealing off its claims. The final admission preserves fear even as the speaker recognises how strange its object is. An invisible force can have real effects; recognising that difficulty does not remove it. Heaney leaves the community able to speak together without making collective speech a guarantee that uncertainty can be mastered."
+    ]
+  }
+}

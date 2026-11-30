@@ -1,0 +1,894 @@
+{
+  "modelEssay": {
+    "author": "Hughes",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "bayonet-1-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "In Bayonet Charge, Hughes presents conflict as a collapse in the soldier’s ability to give his own movement a stable meaning.",
+            "title": "An argument about meaning and movement",
+            "note": "The opening identifies a particular effect of conflict: the soldier cannot make his action feel intelligible. This gives the essay a question to pursue through grammar, the imagined mechanism, the animal and the final movement.",
+            "highlights": [
+              {
+                "text": "In Bayonet Charge, Hughes presents conflict as a collapse in the soldier’s ability to give his own movement a stable meaning.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-1-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "His body is already acting when conscious understanding tries to catch up, and the reasons that might once have justified a charge become difficult to hold onto.",
+            "title": "Following a change across the poem",
+            "note": "This anticipates a sequence rather than listing unrelated techniques. It needs the later paragraphs to demonstrate how physical movement, reflection and renewed action alter the relationship between an ideal and an immediate danger.",
+            "highlights": [
+              {
+                "text": "His body is already acting when conscious understanding tries to catch up, and the reasons that might once have justified a charge become difficult to hold onto.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-1-3",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The poem makes survival urgent without giving us a safe ending or a final judgement on everything the soldier once believed.",
+            "title": "Qualifying the main claim",
+            "note": "A qualification keeps an ambitious reading precise. The poem gives access to one man under extreme pressure; it cannot establish what every soldier believes or whether an ideal has no value outside this moment.",
+            "highlights": [
+              {
+                "text": "The poem makes survival urgent without giving us a safe ending or a final judgement on everything the soldier once believed.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-2-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The opening makes bodily action seem to precede an explanation of it.",
+            "title": "Giving the paragraph a direction",
+            "note": "The point asks us to examine the relationship between action and awareness. The following grammar and sensory language should make that relationship visible, rather than simply assert that the opening is exciting.",
+            "highlights": [
+              {
+                "text": "The opening makes bodily action seem to precede an explanation of it.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-2-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The phrase “was running” puts movement in progress before the narrative has supplied a reason or an order.",
+            "title": "A verb phrase already in progress",
+            "note": "The progressive construction places the action in progress when we encounter it. That gives a grammatical basis for the interpretation of awareness lagging behind movement. The poem does not require us to imagine a literal waking from sleep.",
+            "highlights": [
+              {
+                "text": "The phrase "
+              },
+              {
+                "text": "“was running”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " puts movement in progress before the narrative has supplied a reason or an order.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-2-3",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The repeated “raw” makes the opening feel exposed and painfully immediate, while the uniform’s seams bring that discomfort against his skin.",
+            "title": "Repetition that makes the body difficult to ignore",
+            "note": "The word returns within the compound describing the uniform. It can suggest soreness, vulnerability and an experience not softened by reflection. Those associations are possibilities to explain, rather than separate meanings which must all be true.",
+            "highlights": [
+              {
+                "text": "The repeated "
+              },
+              {
+                "text": "“raw”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes the opening feel exposed and painfully immediate, while the uniform’s seams bring that discomfort against his skin.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-2-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Hughes’s enjambment carries the account beyond line endings, making the reader continue through a scene the soldier has had little opportunity to assess.",
+            "title": "Why the line endings matter",
+            "note": "A formal observation becomes analysis when it explains the reader’s experience. Read where a clause continues beyond a line: the sentence asks us to keep processing movement before a boundary can offer a settled pause.",
+            "highlights": [
+              {
+                "text": "Hughes’s enjambment",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " carries the account beyond line endings, making the reader continue through a scene the soldier has had little opportunity to assess.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-3-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "Even the weapon complicates his ability to act as a confident agent.",
+            "title": "A tool that unsettles the idea of mastery",
+            "note": "The point connects equipment with the essay’s question about agency. A rifle ought to extend the soldier’s capacity to act; the next sentence tests how the simile complicates that expectation.",
+            "highlights": [
+              {
+                "text": "Even the weapon complicates his ability to act as a confident agent.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-3-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "He carries a rifle described as “numb as a smashed arm”, a simile which makes equipment seem part of an injured body.",
+            "title": "A bodily comparison for the rifle",
+            "note": "The comparison transfers bodily sensation and damage to equipment. The simile does not establish that the soldier’s actual arm is broken. It makes the weapon feel implicated in a vulnerable body rather than simply available for its use.",
+            "highlights": [
+              {
+                "text": "He carries a rifle described as "
+              },
+              {
+                "text": "“numb as a smashed arm”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", a simile which makes equipment seem part of an injured body.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-3-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The object intended to extend his power instead feels burdensome and difficult to separate from his own vulnerability.",
+            "title": "Reading the effect of the comparison",
+            "note": "This moves from the simile’s physical implications towards the argument about control. It is a reading of how the object feels within the scene, not a claim that the rifle has literally stopped working.",
+            "highlights": [
+              {
+                "text": "The object intended to extend his power instead feels burdensome and difficult to separate from his own vulnerability.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-3-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "That disturbance does not require a literal wound: the comparison makes the distinction between a person and a weapon feel insecure.",
+            "title": "Keeping the inference within the wording",
+            "note": "The distinction stops the essay from treating figurative language as a medical report. An apparent fusion of body and weapon can be disturbing even when the narrative gives no confirmed injury to the arm.",
+            "highlights": [
+              {
+                "text": "That disturbance does not require a literal wound: the comparison makes the distinction between a person and a weapon feel insecure.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-4-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The change in patriotic feeling makes the same uncertainty reach beyond the soldier’s equipment.",
+            "title": "An ideal acquires a bodily cost",
+            "note": "This point connects the emotional image with the developing argument. The paragraph should explain what changes when a feeling associated with national purpose becomes something physically oppressive.",
+            "highlights": [
+              {
+                "text": "The change in patriotic feeling makes the same uncertainty reach beyond the soldier’s equipment.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-4-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "A “patriotic tear” becomes “molten iron”, turning an apparently tender sign of national feeling into something hot, heavy and industrial.",
+            "title": "Tracing a transformation",
+            "note": "The two short quotations let the analysis stay attached to the change in material. One belongs to emotion; the other gives that emotion heat and a hard industrial association. The sentence explains the relationship between the selected words.",
+            "highlights": [
+              {
+                "text": "A "
+              },
+              {
+                "text": "“patriotic tear”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " becomes "
+              },
+              {
+                "text": "“molten iron”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", turning an apparently tender sign of national feeling into something hot, heavy and industrial.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-4-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Patriotism seems to press upon the body rather than lift it above danger, although the image does not settle whether every ideal has become worthless.",
+            "title": "An interpretation rather than an unlimited verdict",
+            "note": "The sentence develops the metaphor while keeping the claim proportionate. Bodily danger may make an ideal feel unusable in the moment without proving that the poem dismisses every possible form of commitment.",
+            "highlights": [
+              {
+                "text": "Patriotism seems to press upon the body rather than lift it above danger, although the image does not settle whether every ideal has become worthless.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-4-4",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "text": "Hughes published the poem in The Hawk in the Rain in 1957, decades after the First World War.",
+            "title": "Context that establishes distance from the event",
+            "note": "The publication date helps distinguish a later imaginative treatment of war from a contemporary battlefield record. It becomes useful context because the essay is examining the relation between a public account of fighting and bodily experience.",
+            "highlights": [
+              {
+                "text": "Hughes published the poem in The Hawk in the Rain in 1957, decades after the First World War.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-4-5",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "text": "Born in 1930, with a father who had served in that conflict, Hughes imaginatively approaches a soldier’s experience rather than recording his own service in that war.",
+            "title": "Connecting inheritance with the reading",
+            "note": "Hughes’s birth date and his father’s military experience provide a biographical context, not proof that this soldier represents his father. The interpretation should still depend on the scene Hughes writes.",
+            "highlights": [
+              {
+                "text": "Born in 1930, with a father who had served in that conflict, Hughes",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " imaginatively approaches a soldier’s experience rather than recording his own service in that war.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-5-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The middle stanza enlarges the question of agency when the soldier tries to understand what moves him.",
+            "title": "The argument reaches a larger scale",
+            "note": "The pause opens an opportunity to ask how an individual action relates to a system. This develops the essay beyond an account of immediate fright while retaining the soldier’s limited and bewildered perspective.",
+            "highlights": [
+              {
+                "text": "The middle stanza enlarges the question of agency when the soldier tries to understand what moves him.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-5-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "His question imagines “cold clockwork”, a metaphor for an order that might continue without concern for an individual’s fear.",
+            "title": "A mechanism as an image of power",
+            "note": "The mechanical metaphor invites a reading of a system with an order of its own. The adjective makes that order seem remote from personal feeling. The question remains the soldier’s uncertain speculation, rather than a narrator’s confirmed explanation of the universe.",
+            "highlights": [
+              {
+                "text": "His question imagines "
+              },
+              {
+                "text": "“cold clockwork”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", a metaphor for an order that might continue without concern for an individual’s fear.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-5-3",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "Seeing himself as its “hand” can make him an instrument within a system whose movement he does not determine.",
+            "title": "An individual part of a vast mechanism",
+            "note": "A clock hand moves and indicates a position while receiving movement from the mechanism. That makes the image useful for asking about agency. The soldier’s question about a second also connects his brief life to an immense imagined scale.",
+            "highlights": [
+              {
+                "text": "Seeing himself as its "
+              },
+              {
+                "text": "“hand”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " can make him an instrument within a system whose movement he does not determine.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-5-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The imagined scale reaches from political organisation to the universe, suggesting that a human life might become a temporary part of forces too large to understand.",
+            "title": "A political and metaphysical possibility",
+            "note": "The interpretation joins the two scales named in the question: the heavens and organised states. It is deliberately framed as a possibility because the poem voices bewilderment and gives no definitive answer to it.",
+            "highlights": [
+              {
+                "text": "The imagined scale reaches from political organisation to the universe, suggesting that a human life might become a temporary part of forces too large to understand.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-5-5",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Yet the interrogative form keeps that explanation uncertain: the soldier can ask what his movement means without discovering an answer that stops it.",
+            "title": "How a question shapes our access to the scene",
+            "note": "The interrogative form matters. It opens a large explanation and then refuses to verify it. The essay can explore that possibility without turning the soldier’s uncertainty into a confident statement about fate.",
+            "highlights": [
+              {
+                "text": "Yet the interrogative form",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " keeps that explanation uncertain: the soldier can ask what his movement means without discovering an answer that stops it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-6-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The hare brings this uncertainty back to another vulnerable body in the field.",
+            "title": "The animal belongs to the argument",
+            "note": "The point gives the hare a role within the essay’s account of power, rather than treating an animal image as an unrelated technique. The paragraph must show what the encounter makes available to the soldier and the reader.",
+            "highlights": [
+              {
+                "text": "The hare brings this uncertainty back to another vulnerable body in the field.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-6-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The “yellow hare” struggles within the same violence as the man, making military identity seem less secure than their shared capacity to be hurt.",
+            "title": "Selecting a small piece of evidence",
+            "note": "The short quotation identifies the animal, while the rest of the sentence interprets its relation to the human figure. The poem does not need to state that the two are identical for their parallel exposure to be significant.",
+            "highlights": [
+              {
+                "text": "The "
+              },
+              {
+                "text": "“yellow hare”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " struggles within the same violence as the man, making military identity seem less secure than their shared capacity to be hurt.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-6-3",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The description of its mouth as “silent” makes suffering visible without supplying the cry a reader might expect.",
+            "title": "A failed expectation within the animal image",
+            "note": "The word qualifies the animal’s open mouth. Its force can come from an expected cry which the description does not provide. It need not mean that a supernatural power has deliberately silenced the hare.",
+            "highlights": [
+              {
+                "text": "The description of its mouth as "
+              },
+              {
+                "text": "“silent”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes suffering visible without supplying the cry a reader might expect.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-6-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The encounter can suggest a natural world wounded by human conflict, while remaining an animal’s particular distress rather than a symbol with only one permitted meaning.",
+            "title": "A symbolic reading with limits",
+            "note": "The animal can invite meanings such as damaged innocence or a wounded natural world, but a reading should acknowledge how those meanings grow from its bodily situation. The text does not confirm an exact symbolic identity or explicitly narrate its death.",
+            "highlights": [
+              {
+                "text": "The encounter can suggest a natural world wounded by human conflict, while remaining an animal’s particular distress rather than a symbol with only one permitted meaning.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-7-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "As the charge resumes, inherited ideals lose their immediate power to explain why he runs.",
+            "title": "Returning from a mechanism to a motive",
+            "note": "This point links the earlier search for an explanation with the later list of ideals. It distinguishes a loss of access to a motive from the wider claim that no motive could ever justify action.",
+            "highlights": [
+              {
+                "text": "As the charge resumes, inherited ideals lose their immediate power to explain why he runs.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-7-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The list of patriotic and moral principles ends with “etcetera”, a word which makes further noble reasons seem easy to add and equally easy to leave unnamed.",
+            "title": "Why the end of a list matters",
+            "note": "The apparently casual final word is a precise choice worth examining. It can make further ideals seem interchangeable, as though enumeration itself can no longer establish which one matters under this pressure.",
+            "highlights": [
+              {
+                "text": "The list of patriotic and moral principles ends with "
+              },
+              {
+                "text": "“etcetera”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", a word which makes further noble reasons seem easy to add and equally easy to leave unnamed.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-7-3",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The ideals are compared with luxuries being dropped, making those principles seem unusable under the immediate demand to survive.",
+            "title": "Explaining a comparison without reproducing it at length",
+            "note": "The essay paraphrases the surrounding image and explains its relation to the point. Evidence can be a precise reference as well as a quotation; the force lies in showing why these ideals become difficult to carry at this moment.",
+            "highlights": [
+              {
+                "text": "The ideals are compared with luxuries being dropped",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", making those principles seem unusable under the immediate demand to survive.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-7-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "He may still act courageously, but the poem makes that action difficult to explain through the public language that once promised it meaning.",
+            "title": "What kind of courage can remain?",
+            "note": "A difficult moment can unsettle a public vocabulary of honour without proving an absence of courage. This inference becomes more persuasive because the soldier continues towards danger rather than entering a scene of safety.",
+            "highlights": [
+              {
+                "text": "He may still act courageously, but the poem makes that action difficult to explain through the public language that once promised it meaning.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-8-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "At the end, fear acquires a power of its own.",
+            "title": "Fear becomes an active force",
+            "note": "The point develops the contrast between the soldier’s question about agency and the force which now seems to propel him. It also prepares the final paragraph to consider what the poem leaves unresolved.",
+            "highlights": [
+              {
+                "text": "At the end, fear acquires a power of its own.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-8-2",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The metaphor “terror’s touchy dynamite” makes his movement feel charged with an unstable force, even as the narrative offers no safe place in which that energy can settle.",
+            "title": "An explosive metaphor rather than a safe escape",
+            "note": "The final metaphor gives terror both energy and instability. The physical act of running on is available to the reader, while the narrative offers no completed escape from the battlefield. That distinction limits an easy account of a problem solved by instinct.",
+            "highlights": [
+              {
+                "text": "The metaphor "
+              },
+              {
+                "text": "“terror’s touchy dynamite”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes his movement feel charged with an unstable force, even as the narrative offers no safe place in which that energy can settle.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-8-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "By ending while he is still caught in the charge, Hughes leaves physical action continuing beyond the understanding which might justify it.",
+            "title": "What continues beyond the last line",
+            "note": "An unresolved ending is a structural choice, not simply an omission to fill with an imagined outcome. It keeps the reader inside a relation between movement and uncertainty which the essay has followed from the opening.",
+            "highlights": [
+              {
+                "text": "By ending while he is still caught in the charge, Hughes leaves physical action continuing beyond the understanding which might justify it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "bayonet-9-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "Ultimately, Hughes presents conflict as a struggle over what can direct a person’s action when an immediate threat breaks the connection between belief and experience.",
+            "title": "A conclusion earned by the reading",
+            "note": "The conclusion returns to the initial question about the meaning of movement. Its larger claim has now been supported by grammar, figurative transformations, the question of a mechanism, the hare and the final propulsion.",
+            "highlights": [
+              {
+                "text": "Ultimately, Hughes presents conflict as a struggle over what can direct a person’s action when an immediate threat breaks the connection between belief and experience.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bayonet-9-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The poem’s movements between bodily sensation, bewildered questioning and renewed motion make the soldier’s uncertainty part of the action itself.",
+            "title": "Bringing the methods together",
+            "note": "The final judgement remains attached to the sequence of the poem. It allows fear, courage and the inadequacy of an explanation to coexist, rather than reducing the soldier to a single judgement about bravery or cowardice.",
+            "highlights": [
+              {
+                "text": "The poem’s movements between bodily sensation, bewildered questioning and renewed motion make the soldier’s uncertainty part of the action itself.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about action and meaning develops",
+          "paragraphs": [
+            "Colours identify particular phrases rather than an entire paragraph’s supposed job. Points direct the argument, quotations and precise references provide evidence, analysis explains how a method makes meaning, and context connects the reading with relevant circumstances.",
+            "Follow how the opening claim develops through the body, weapon, emotion, imagined mechanism and hare. A sentence can combine more than one role. Select it for a note explaining the reasoning and the limits of the interpretation."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        }
+      }
+    },
+    "essayLabel": "From the AI-written model essay"
+  }
+}
