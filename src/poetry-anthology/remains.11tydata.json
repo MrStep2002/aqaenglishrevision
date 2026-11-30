@@ -1,0 +1,1653 @@
+{
+  "modelEssay": {
+    "author": "Armitage",
+    "textNoun": "poem",
+    "essayLabel": "From the human-written essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "remains-author-1-1",
+            "text": "Remains by Simon Armitage tells the story of a soldier fighting in the Gulf who casually shoots a bank robber but is haunted by the event long after he returns home.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A story about killing and its aftermath",
+            "note": "This opening establishes the essay’s central movement from an incident to its continuing effects. The documentary context connects the account with Iraq, but the poem itself leaves the location unnamed. Calling the man a bank robber follows the speaker’s account of looting; it does not settle whether he posed a lethal threat. The apparently casual telling and the suffering already coexist: later lines make us reconsider the opening voice.",
+            "highlights": [
+              {
+                "text": "Remains by Simon Armitage tells the story of a soldier ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "fighting in the Gulf",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " who casually shoots a bank robber but is haunted by the event long after he returns home.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "The Not Dead: documentary record",
+                "url": "https://www.idfa.nl/en/film/4e70829d-f07c-45b7-a7dd-cd6d2eca27b6/the-not-dead/"
+              }
+            ]
+          },
+          {
+            "id": "remains-author-1-2",
+            "text": "Armitage – who later became Poet Laureate – wrote the poem as a part of a collection based on soldier’s experiences in war.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A later Laureateship and an earlier testimonial project",
+            "note": "Armitage became Poet Laureate in May 2019, after the 2007 documentary project and the 2008 collection. The context relevant to this poem is the project’s use of veterans’ testimony. That gives the monologue a relationship with an actual account without making every feature an unedited transcript.",
+            "highlights": [
+              {
+                "text": "Armitage – who later became Poet Laureate – wrote the poem as a part of a collection based on soldier’s experiences in war.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Armitage’s appointment as Poet Laureate: 10 May 2019",
+                "url": "https://www.gov.uk/government/news/simon-armitage-appointed-new-uk-poet-laureate"
+              }
+            ]
+          },
+          {
+            "id": "remains-author-1-3",
+            "text": "In his research he spoke to soldiers in an attempt to write authentically about their experiences.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Testimony shaped into a poem",
+            "note": "The interviews matter because an individual veteran’s experience enters a public literary form. Authenticity here involves a relationship between testimony and poetic selection: stanza breaks, repetitions and the ending are crafted. Distinguish the speaker from Armitage, and ask how the shaping of a voice helps a reader hear experiences that may otherwise remain private.",
+            "highlights": [
+              {
+                "text": "In his research he spoke to soldiers in an attempt to write authentically about their experiences.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Armitage on The Not Dead",
+                "url": "https://www.simonarmitage.com/works/the-not-dead/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-2-1",
+            "text": "The poem is written as a monologue from the point of view of the speaker.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An individual voice with an implied listener",
+            "note": "Monologue identifies the sustained first-person voice. The conversational cues also imply someone being addressed, although the poem does not identify that listener as a therapist or interviewer. A dramatic monologue lets a reader notice tensions the speaker may not fully resolve: shared action can sound like both ordinary recollection and an attempt to distribute responsibility.",
+            "highlights": [
+              {
+                "text": "The poem is written as a monologue from the point of view of the speaker.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-2-2",
+            "text": "The poem has the feel of fast-paced natural speech – like an anecdote.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Speech is an effect of craft",
+            "note": "The anecdotal feel depends on conversational openings, loose coordination and colloquial vocabulary. At first these features can make the incident sound routine. They later carry an admission of continuing distress. Find the moments where the speed changes: a speech-like voice does not remain emotionally or rhythmically uniform.",
+            "highlights": [
+              {
+                "text": "The poem has the feel of fast-paced natural speech – like an anecdote.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-2-3",
+            "text": "Though there are rhymes present in the poem, they are often half-rhymes or they appear in the middle of lines so that the poem keeps an unstructured, authentic, almost conversational feel to it.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Irregular sound without an absence of structure",
+            "note": "The distinction between a conversational effect and an unstructured poem matters. Seven quatrains and a final couplet create a visible design, while enjambment and recurring sounds move across those divisions. Half-rhyme can provide an incomplete sense of closure. Explain a particular sound pattern and its position rather than treating irregular rhyme as proof of unmediated testimony.",
+            "highlights": [
+              {
+                "text": "Though there are rhymes present in the poem, they are often half-rhymes or they appear in the middle of lines so that the poem keeps an unstructured, authentic, almost conversational feel to it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-3-1",
+            "text": "The first four stanzas describe the shooting while the second half of the poem describes the after-effects of this action on the speaker.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An account divided, then carried across its division",
+            "note": "The fourth stanza ends with the body’s removal; stanza five explicitly tries to close the story and then retracts that closure. The bloodstain and patrols make the change gradual before the return home. The first section also contains intense attention to suffering, so the psychological consequences are not wholly absent until the second half.",
+            "highlights": [
+              {
+                "text": "The first four stanzas describe the shooting while the second half of the poem describes the after-effects of this action on the speaker.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-3-2",
+            "text": "Both parts of the poem are told very differently: the first is riddled with masculine bravado, while the second is laced with a bitter emotion that seems painfully real.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Bravado is a reading to test",
+            "note": "The contrast offers a useful argument about masculine self-presentation, but examine whether the early language also betrays horror. The speaker’s detailed memory of the damaged body interrupts the possibility of an uncomplicated boast. The vocabulary remains colloquial later: the poem may expose hurt within that register rather than exchange a false voice for a wholly different, truthful one.",
+            "highlights": [
+              {
+                "text": "Both parts of the poem are told very differently: ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the first is riddled with masculine bravado, while the second is laced with a bitter emotion that seems painfully real.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-4-1",
+            "text": "He opens the poem with “On another occasion.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An opening which implies earlier stories",
+            "note": "The introductory phrase presents this as one incident within a larger sequence. That can make killing appear part of an accustomed working life, while also suggesting how much experience lies outside this short poem. Notice the tension between an apparently ordinary anecdote and the exceptional hold this incident has on its teller.",
+            "highlights": [
+              {
+                "text": "He opens the poem with "
+              },
+              {
+                "text": "“On another occasion.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-4-2",
+            "text": "This use of media res suggests that this account is just one of many – as though the narrator is in the middle of a longer set of stories.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Beginning in the middle of a telling",
+            "note": "The usual term is in medias res. Here it describes entry into an ongoing account, not simply an opening with rapid physical action. The effect is that we seem to arrive after a conversation has already begun. That implied continuity becomes troubling when the speaker later finds he cannot bring this particular story to an end.",
+            "highlights": [
+              {
+                "text": "This use of media res suggests that this account is just one of many – as though the narrator is in the middle of a longer set of stories.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-4-3",
+            "text": "This story is about a looter who “legs it up the road.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A colloquial description of flight",
+            "note": "The idiom gives the account immediacy and an informal speaking voice. It also keeps the fleeing man’s motives outside our knowledge: he is described through the soldiers’ view of his movement. Consider how language of an almost familiar pursuit sits beside the later graphic violence.",
+            "highlights": [
+              {
+                "text": "This story is about a looter who "
+              },
+              {
+                "text": "“legs it up the road.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-4-4",
+            "text": "The use of colloquialisms help us hear the poem as though it was dictated rather than written.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An apparently dictated voice",
+            "note": "This is analysis of a literary effect, not evidence that Armitage merely wrote down a recording. The spoken idiom can reduce distance between reader and speaker, while its placement in verse lets pauses and line endings expose uncertainty. Show how the chosen language produces the impression of speech.",
+            "highlights": [
+              {
+                "text": "The use of colloquialisms help us hear the poem as though it was dictated rather than written.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-4-5",
+            "text": "It also suggests something of the age of the narrator as “legs it” is a phrase more associated with young men.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Slang does not establish an age",
+            "note": "An association with a youthful, masculine register is possible, but the idiom alone cannot prove the speaker’s age. It may equally suggest everyday British speech or a group’s shared vocabulary. Keep the claim proportionate and connect it to the essay’s larger argument about the pressure to sound unaffected.",
+            "highlights": [
+              {
+                "text": "It also suggests something of the age of the narrator as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“legs it”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is a phrase more associated with young men.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-5-1",
+            "text": "He says that he saw a looter running away – “probably armed possibly not.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A doubt present before the shooting",
+            "note": "The author’s quotation omits the comma between the two alternatives in AQA’s text. That pause matters: the second possibility follows immediately and qualifies the first. The repeated phrasing later returns the unresolved question to the speaker. The poem never supplies the information that would finally settle whether the man carried a weapon.",
+            "highlights": [
+              {
+                "text": "He says that he saw a looter running away – "
+              },
+              {
+                "text": "“probably armed possibly not.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-5-2",
+            "text": "As a phrase this exposes the extent to which the narrator is unclear about what was happening – his judgement is impaired, he’s not in a position to be making the decision to kill someone; but we know that war makes these kinds of decisions inevitable and we feel a degree of sympathy for him.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Uncertainty, responsibility and sympathy",
+            "note": "The phrase establishes uncertainty, but it does not prove clinically impaired judgement or that killing was inevitable. The force of the poem lies partly in refusing to resolve the decision for us. A reader can recognise the pressures on the soldier while questioning the shooting. Sympathy and ethical judgement can remain in tension rather than one cancelling the other.",
+            "highlights": [
+              {
+                "text": "As a phrase this exposes the extent to which the narrator is unclear about what was happening – his judgement is impaired, he’s not in a position to be making the decision to kill someone; but we know that war makes these kinds of decisions inevitable and we feel a degree of sympathy for him.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-6-1",
+            "text": "He then references the two men he’s with as “somebody else and somebody else” – so three randoms – but says that they’re all of the “same mind.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Anonymous companions and apparently shared certainty",
+            "note": "The repeated indefinite references place other men beside the speaker without naming them. This can spread responsibility, suggest the flattening effect of recollection, or stress collective action. It does not establish that the men were strangers. The claim of agreement sounds especially troubling beside the uncertainty about the fleeing man.",
+            "highlights": [
+              {
+                "text": "He then references the two men he’s with as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“somebody else and somebody else”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – so three randoms – but says that they’re all of the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“same mind.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-6-2",
+            "text": "This exposes the irrational sense of bonding that goes on in conflict situations: they don’t know what’s happening, but, somehow, are all decided and so as “three of a kind” they open fire.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Agreement does not resolve the missing knowledge",
+            "note": "The group’s certainty about action contrasts with its uncertain knowledge of the target. Repetition and the card-like description can make the soldiers seem interchangeable within a shared response. Calling this irrational is an interpretation to argue for; the poem gives us a disturbing discrepancy, rather than access to each man’s reasoning.",
+            "highlights": [
+              {
+                "text": "This exposes the irrational sense of bonding that goes on in conflict situations: they don’t know what’s happening, but, somehow, are all decided and so as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“three of a kind”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " they open fire.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-6-3",
+            "text": "This image calls to mind musketeers, and teams – you can almost see the frame from the movie: the three men, opening fire together, in slow motion, and killing the bad guy.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A cinematic analogy needs a textual foothold",
+            "note": "The musketeer and film associations can help explain a familiar fantasy of coordinated heroism. They are the essay’s analogies, not named allusions in the poem. Test them against the rough colloquial voice and the subsequent focus on bodily agony, which disrupt a comfortably heroic image of the shooting.",
+            "highlights": [
+              {
+                "text": "This image calls to mind musketeers, and teams – you can almost see the frame from the movie: the three men, opening fire together, in slow motion, and killing the bad guy.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-6-4",
+            "text": "The fact that there are three of them doing this together could also be seen as an attempt by the soldier to deflect attention away from him, like a child who claims defence by saying “but we all did it.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A defence imagined by the essay",
+            "note": "The child’s appeal at the end of this sentence is invented by the essay; it is not a quotation from Armitage, so it remains analysis in the colour view. It usefully dramatises how shared action might be offered as a defence. Qualify the psychological claim: the naming of companions permits that reading without proving a conscious attempt to evade blame.",
+            "highlights": [
+              {
+                "text": "The fact that there are three of them doing this together could also be seen as an attempt by the soldier to deflect attention away from him, like a child who claims defence by saying “but we all did it.”",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare the pressure to act in Bayonet Charge",
+                "url": "/poetry-anthology/bayonet-charge"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-7-1",
+            "text": "He says, “and I swear” which continues the sense of confidence he feels, but the enjambment runs into the next verse and Armitage drops the mood by reminding us of the reality of what he’s doing: “I see every round rip through his life.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Enjambment moves from bravado to witnessing",
+            "note": "The first quoted phrase can express insistence, horror or a need to be believed as well as confidence. It crosses a stanza boundary into a vision of lethal damage. The second quotation is not exact: AQA’s wording includes “as it rips”. That grammar makes the perception seem to unfold during the shooting, rather than presenting a neatly completed retrospective fact. The forceful verb tears through a life as well as a body.",
+            "highlights": [
+              {
+                "text": "He says, "
+              },
+              {
+                "text": "“and I swear”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which continues the sense of confidence he feels, but the enjambment runs into the next verse and Armitage drops the mood by reminding us of the reality of what he’s doing: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I see every round rip through his life.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-7-2",
+            "text": "The verb here reminding us of the jagged edges and force that’s inherent in what they’re doing.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Name the verb and develop its implications",
+            "note": "The attention to tearing is useful because it connects sound, physical force and the destruction of a life. Specify the verb rather than leaving the reader to infer which one is meant. Its violence also unsettles the earlier account of three men simply acting together: the victim’s suffering becomes harder to keep at the level of military routine.",
+            "highlights": [
+              {
+                "text": "The verb here reminding us of the jagged edges and force that’s inherent in what they’re doing.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-8-1",
+            "text": "Armitage goes on to describe the dead body of the looter that had been shot: “on the ground, sort of inside out.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A body made almost impossible to describe",
+            "note": "The quotation moves from a recognisable body to an overturned relation between interior and exterior. The speaker’s approximating language struggles with the extremity of what he sees. The poem also describes agony, so be careful about assuming that every moment of this account occurs after the victim is already dead.",
+            "highlights": [
+              {
+                "text": "Armitage goes on to describe the dead body of the looter that had been shot: "
+              },
+              {
+                "text": "“on the ground, sort of inside out.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-8-2",
+            "text": "From this we imagine his guts turned inside out, perhaps like the soldiers understanding which has just been changed.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A reversal of the body and of understanding",
+            "note": "The analogy between the body’s exposed interior and the soldier’s disrupted understanding is ambitious and worth developing. The poem does not state that connection, so present it as a possible figurative relationship. The later invasion of his inner life provides stronger support than the image alone: what happens outside becomes something he cannot contain inside himself.",
+            "highlights": [
+              {
+                "text": "From this we imagine his guts turned inside out, perhaps like the soldiers understanding which has just been changed.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-8-3",
+            "text": "The fact that he says “Sort of” inside out could also be seen as childish, suggesting that the narrator has trouble processing what has happened.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Approximation can signal difficulty without childishness",
+            "note": "The qualifying phrase can suggest inadequacy in ordinary speech when faced with an extraordinary sight. A childish voice is one possible reading, but hesitation, understatement or dissociation may fit too. Explain what makes the phrase troubling in this setting, rather than assuming that informality itself establishes emotional immaturity.",
+            "highlights": [
+              {
+                "text": "The fact that he says ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Sort of”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " inside out could also be seen as childish, suggesting that the narrator has trouble processing what has happened.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-9-1",
+            "text": "The soldiers are then shown to have a profound lack of respect for the dead – which works as a kind of foreshadowing – when one of them “tosses his guts into his body / then he's carted off in the back of a lorry.”",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Removal of a body is not removal of an experience",
+            "note": "The original quotation compresses and slightly alters the poem: AQA includes “back” before the bodily container and begins the transport sentence separately. The casual verb can support the criticism of disrespect. It may also register the mechanical handling of an intolerable sight. The later haunting complicates an easy assumption that these soldiers simply feel nothing.",
+            "highlights": [
+              {
+                "text": "The soldiers are then shown to have a profound lack of respect for the dead",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – which works as a kind of foreshadowing – when one of them ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“tosses his guts into his body / then he's carted off in the back of a lorry.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-9-2",
+            "text": "These cold and casual actions show little respect.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Allow the reader to test the moral judgement",
+            "note": "This is a clear judgement, but the preceding verbs need to carry its weight. Ask whether the tone condemns callousness, reveals a defensive numbness, or allows both. A stronger version would acknowledge that a functional action in extreme conditions and an appalling effect on a reader need not have the same explanation.",
+            "highlights": [
+              {
+                "text": "These cold and casual actions show little respect.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-9-3",
+            "text": "This is also one of a number of places in the poem where Armitage introduces a soft rhyme – body / lorry – which gives the scene a strange kind of neatness that calls to mind the way that Shakespeare finishes scenes with a rhyming couplet; they often mark the end of things.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A soft rhyme offers an uneasy kind of tidying",
+            "note": "The soft rhyme here can also be called an imperfect or near-rhyme: the words share vowel sounds, while the consonants differ. Their similar endings can suggest an attempt at closure. The Shakespeare comparison is an illuminating analogy for a formal ending, rather than proof of a deliberate allusion. Because the next stanza reopens the event, an imperfect tidying is particularly useful to the essay’s argument.",
+            "highlights": [
+              {
+                "text": "This is also one of a number of places in the poem where Armitage introduces a soft rhyme – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "body",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " / ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "lorry",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – which gives the scene a strange kind of neatness that calls to mind the way that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Shakespeare finishes scenes with a rhyming couplet",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "; they often mark the end of things.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-10-1",
+            "text": "This interpretation is given added gravitas by the fact that Armitage continues the rhyme into the next verse: “end of story, except not really.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Sound continues while the story refuses to end",
+            "note": "The continuing near-rhyme links the body’s removal with the attempted narrative closure. The opening of stanza five then revises its own claim within the same line. This is more precise than saying the rhyme simply ends things: sound carries us onwards while the speaker discovers that physical removal has not brought an emotional conclusion.",
+            "highlights": [
+              {
+                "text": "This interpretation is given added gravitas by the fact that Armitage continues the rhyme into the next verse: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“end of story, except not really.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-10-2",
+            "text": "Here an internal rhyme almost seems to hound us while the presence of the continued rhyme drags us through the fact that this is not the end, “not really.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Qualification interrupts a familiar ending",
+            "note": "The short afterthought retracts a conventional way of closing an anecdote. Its ordinary tone makes the failure of closure more unsettling: the speaker has the words for finishing a story but cannot make the experience obey them. The rhyme chain is principally across line endings, so identify the particular repeated sounds before calling it internal rhyme.",
+            "highlights": [
+              {
+                "text": "Here an internal rhyme almost seems to hound us while the presence of the continued rhyme drags us through the fact that this is not the end, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“not really.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-11-1",
+            "text": "In fact, this is just the volta – the moment that marks the change.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A volta outside the sonnet",
+            "note": "Volta can describe a significant turn here even though this is not a sonnet. Explain what changes: the account moves from the disposal of the body to the persistence of the event. The correction within the preceding line performs that turn before the later move home shows its reach. Naming the device should open an explanation of structure.",
+            "highlights": [
+              {
+                "text": "In fact, this is just the volta – the moment that marks the change.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-12-1",
+            "text": "The narrator says “his blood shadow stays on the street.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A physical stain becomes a continuing presence",
+            "note": "The source quotation omits the hyphen in the compound noun used by AQA. The connection of blood with a shadow makes the residue at once material and ghostly. It marks the road, but it also prepares the transition towards a presence carried within the speaker. Do not rush past the literal trace on the street to reach symbolism.",
+            "highlights": [
+              {
+                "text": "The narrator says "
+              },
+              {
+                "text": "“his blood shadow stays on the street.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-12-2",
+            "text": "This is a visual reminder of death, which foreshadows the fact that he will be haunted by it.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A reminder which outlasts the incident",
+            "note": "This explains how the image prepares what follows. Its disturbing force also comes from the relation between the two spaces: a mark remains outside during patrols, then the man returns within the speaker’s mind at home. The poem makes geographical departure insufficient to remove that presence.",
+            "highlights": [
+              {
+                "text": "This is a visual reminder of death, which foreshadows the fact that he will be haunted by it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-12-3",
+            "text": "The noun “shadow” also describes something that follows you wherever you go, just like the memory of this incident does.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A familiar property of shadows is transformed",
+            "note": "The comparison is persuasive as an association, but this particular stain stays in one place; it does not literally travel beside him. The later memory behaves like the shadow that the essay imagines. A careful reading can explain how the compound noun prepares that movement from a fixed residue to an inescapable mental companion.",
+            "highlights": [
+              {
+                "text": "The noun ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“shadow”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " also describes something that follows you wherever you go, just like the memory of this incident does.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-13-1",
+            "text": "The narrator describes walking over it “week after week” and talks about the memory remaining even when he’s back home: “Sleep, and he’s probably armed, possibly not. Dream, and he’s torn apart by a dozen rounds.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Repetition carries uncertainty into sleep",
+            "note": "The full quotation contains two sentences, held together here because the essay presents them as one piece of evidence. Repeated temporal language first establishes exposure to the stain; then sleeping replays the uncertainty and the killing. The alternatives recur without new information, so recollection repeatedly restages a decision it cannot conclusively settle.",
+            "highlights": [
+              {
+                "text": "The narrator describes walking over it ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“week after week”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and talks about the memory remaining even when he’s back home: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Sleep, and he’s probably armed, possibly not. Dream, and he’s torn apart by a dozen rounds.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Recommended comparisons: memory and conflict",
+                "url": "#recommended-comparisons"
+              }
+            ]
+          },
+          {
+            "id": "remains-author-13-2",
+            "text": "The words sleep and dream are separated by caesura, like a gunshot; while the repetition of the previous lines in the poem emphasise the fact that he’s reliving the memory of it all.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Two different kinds of pause",
+            "note": "The comma after each opening verb creates a caesura within its line. The full stop between the two replayed experiences is a sentence ending, not itself an example of an internal pause. A gunshot analogy is possible, but develop it from the abrupt commands and repeated starts. Those features also make ordinary rest sound like a trigger for renewed violence.",
+            "highlights": [
+              {
+                "text": "The words ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "sleep",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "dream",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " are separated by caesura, like a gunshot; while the repetition of the previous lines in the poem emphasise the fact that he’s reliving the memory of it all.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-14-1",
+            "text": "He painfully describes the memory as being “dug in behind enemy lines.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The remembered victim occupies the mind",
+            "note": "The military metaphor gives memory the position of an entrenched opponent. The reversal is disturbing because the person attacked by the soldiers now seems impossible to dislodge. It also shows the limits of thinking in military terms: the speaker can describe the presence as an enemy without possessing a way to defeat it.",
+            "highlights": [
+              {
+                "text": "He painfully describes the memory as being "
+              },
+              {
+                "text": "“dug in behind enemy lines.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-14-2",
+            "text": "This metaphor shows the memory is stuck in his mind like a soldier stuck in a trench.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Entrenchment rather than a confirmed trench",
+            "note": "The phrase suggests a defended, persistent position. A literal trench is not described, so it should be treated as the essay’s explanatory image. The military vocabulary relocates the conflict within a mind, turning a former means of securing territory into a description of the speaker’s loss of inner security.",
+            "highlights": [
+              {
+                "text": "This metaphor shows the memory is stuck in his mind like a soldier stuck in a trench.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-14-3",
+            "text": "And it turns the tables: he was once dug in, in Iraq, but now his victims are dug inside his head.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A reversal of occupation",
+            "note": "This develops the powerful idea that an external conflict has moved inside the soldier. The poem remembers one victim, and it does not establish that the speaker himself previously occupied a trench. Keep that distinction while pursuing the larger reading: the person who helped exert lethal power now experiences a presence beyond his control.",
+            "highlights": [
+              {
+                "text": "And it turns the tables: he was once dug in, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "in Iraq",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", but now his victims are dug inside his head.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-14-4",
+            "text": "“And the drink and the drugs won’t flush him out” – “flush” is another piece of military vernacular, though it is also what we do with unwanted bodily waste.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Failed expulsion and a reduced idea of relief",
+            "note": "The verb suggests driving an opponent out of cover, while its everyday associations can add a degrading wish simply to dispose of what troubles him. The following sentence in the poem makes clear that the attempt fails. Treat the bodily-waste connection as an additional association, not as the word’s only or settled meaning here.",
+            "highlights": [
+              {
+                "text": "“And the drink and the drugs won’t flush him out”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“flush”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is another piece of military vernacular, though it is also what we do with unwanted bodily waste.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-14-5",
+            "text": "But he can’t get rid of this now.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Recognition without a cure",
+            "note": "This short sentence makes the failure of the attempted escape explicit. Connect it to the poem’s change of location: going home, closing the eyes and attempting chemical relief have not created a secure boundary between past and present. The experience persists across all three.",
+            "highlights": [
+              {
+                "text": "But he can’t get rid of this now.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-14-6",
+            "text": "There is no flush for this kind of thing.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The essay echoes the speaker’s frustrated logic",
+            "note": "This is the essay’s own figurative phrasing, rather than another quotation from the poem. It closes the paragraph emphatically, but a model for students should still explain what sustains the predicament: a dead man can no longer be physically confronted, while uncertainty and responsibility keep the event mentally active.",
+            "highlights": [
+              {
+                "text": "There is no flush for this kind of thing.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-15-1",
+            "text": "In the end, the narrator expresses his guilt when he describes how “his bloody life [was] in my bloody hands.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An insertion changes the time of the ending",
+            "note": "The bracketed verb is the essay’s insertion and does not appear in the final line. It risks turning a continuing burden into a past condition. The poem’s ending has no finite verb and follows emphatic language of immediate presence. The man’s life is held in the speaker’s hands as an unresolved present responsibility.",
+            "highlights": [
+              {
+                "text": "In the end, the narrator expresses his guilt when he describes how ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“his bloody life [was] in my bloody hands.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-15-2",
+            "text": "Here, “bloody” can be seen as the literal blood from the looter staining his hands and not washing away like the memory won’t wash away.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Blood as a material and moral residue",
+            "note": "The literal association with the shooting supports the figurative language of guilt. The poem does not depict an actual attempt to wash the hands, so the washing idea develops an association rather than reports an event. The earlier failed attempt at expulsion strengthens the argument that a physical model of removal cannot settle the memory.",
+            "highlights": [
+              {
+                "text": "Here, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“bloody”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " can be seen as the literal blood from the looter staining his hands and not washing away like the memory won’t wash away.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-15-3",
+            "text": "But also “bloody” is a swear word that can be seen as him expressing his anger towards himself.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An intensifier with an unsettled target",
+            "note": "The repeated word can work as swearing, intensifying frustration and distress while retaining its literal association with blood. Self-directed anger is persuasive beside the first-person possessive, but the emotion may also reach the event or the whole situation. Keep more than one pressure audible in the repetition.",
+            "highlights": [
+              {
+                "text": "But also ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“bloody”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is a swear word that can be seen as him expressing his anger towards himself.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-15-4",
+            "text": "The imagery of ‘bloody hands’ reminds us of Lady Macbeth’s struggles to remove the spot of blood that represents her guilt, an image that has now become almost an idiom.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A literary echo which sharpens the question of guilt",
+            "note": "The Macbeth connection is useful because imagined blood can make responsibility seem physically present after a killing. It is an intertextual reading, rather than evidence that Armitage explicitly names Shakespeare. The different situations matter: Lady Macbeth seeks political power, while this speaker acted among soldiers under uncertain conditions. The echo illuminates a burden without making the cases identical.",
+            "highlights": [
+              {
+                "text": "The imagery of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "‘bloody hands’",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " reminds us of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Lady Macbeth’s struggles to remove the spot of blood that represents her guilt",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", an image that has now become almost an idiom.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-16-1",
+            "text": "Also, it is telling that here – at the end – he recognises that the man’s life was in his bloody hands.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A paraphrase of the speaker’s personal responsibility",
+            "note": "The poem’s final line uses the first-person possessive “my”. This sentence paraphrases that situation in the third person, so “his” correctly refers to the soldier here. The earlier direct quotation in the essay preserves the poem’s “my”. The underlying interpretation is sound: the ending makes the burden personal after the earlier emphasis on collective action. The phrase is coloured as a precise textual reference rather than a direct quotation.",
+            "highlights": [
+              {
+                "text": "Also, it is telling that here – at the end – he recognises that the man’s life was in ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "his bloody hands",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-16-2",
+            "text": "There are no more “three of a kind” and he can’t blame “somebody else.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The group disappears from the final admission",
+            "note": "The return to the early phrases helps trace the movement from collective action to personal possession. The companions do not vanish from historical responsibility; they vanish from the grammar of the ending. That is a more precise and powerful claim than saying that only this soldier is now to blame.",
+            "highlights": [
+              {
+                "text": "There are no more ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“three of a kind”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and he can’t blame ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“somebody else.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-16-3",
+            "text": "He has to take responsibility for what he did, and this is what haunts him.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Responsibility without a completed resolution",
+            "note": "The ending makes responsibility intensely personal, but it does not narrate a successful process of accepting and resolving it. The speaker remains haunted. Distinguish recognising involvement from achieving moral or psychological closure: the final two-line stanza isolates the burden without showing it lifted.",
+            "highlights": [
+              {
+                "text": "He has to take responsibility for what he did, and this is what haunts him.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare collective remembrance in The Charge of the Light Brigade",
+                "url": "/poetry-anthology/the-charge-of-the-light-brigade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-17-1",
+            "text": "The poem was specifically designed to remind us of the damage that war does to soldiers, both inside and out.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "The project foregrounds survivors’ continuing lives",
+            "note": "The documentary context supports attention to the damage that persists after return. Yet the poem also obliges us to confront the killed man’s suffering; he is more than an instrument for teaching us about the soldier. A fuller response keeps these two claims on attention together rather than treating compassion for one as sufficient explanation of the other.",
+            "highlights": [
+              {
+                "text": "The poem was specifically designed to remind us of the damage that war does to soldiers, both inside and out.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-17-2",
+            "text": "It contrasts language that could be seen as masculine with an emotional subject matter – the colloquial dialect makes the poet seem cocky at first, as though this is no big deal; then, later, he becomes more open about his hurt, though his register remains the same.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The same idiom can expose different pressures",
+            "note": "This is a strong return to the opening discussion of masculine bravado. Distinguish the poet from the soldier-speaker: the voice is a crafted representation. Its continuing colloquial register can hold both apparent toughness and exposed distress, allowing us to hear vulnerability within a way of speaking initially associated with confidence.",
+            "highlights": [
+              {
+                "text": "It contrasts language that could be seen as masculine with an emotional subject matter – the colloquial dialect makes the poet seem cocky at first, as though this is no big deal; then, later, he becomes more open about his hurt, though his register remains the same.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "remains-author-17-3",
+            "text": "This is important as it gives a central thread to the experience – he remains the same, while the remains of what he did continue to torment him.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Continuity of voice is not an unchanged self",
+            "note": "The wordplay offers an effective link to the title, but the claim that he remains the same needs qualification. His speech habits persist while his relation to memory and responsibility changes. The poem can ask what survives of a former self when the vocabulary of ordinary life remains available but ordinary rest no longer is.",
+            "highlights": [
+              {
+                "text": "This is important as it gives a central thread to the experience – he remains the same, while the remains of what he did continue to torment him.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "remains-author-18-1",
+            "text": "The title itself could refer to the above – the fact that he remains the same regardless of what he’s done – though it more clearly references the remains of the dead man, the remains of the memory that haunts the speaker and it asks questions of what remains of his own life, now that he is riddled with guilt.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The title joins a body, a memory and survival",
+            "note": "The multiple meanings let the essay end with a wider account of what war leaves behind. Human remains connect to the victim; continuing presence connects to memory; the survivor’s altered life opens a question of identity. The most convincing synthesis keeps continuity and damage in tension rather than claiming the speaker is simply unchanged. The title is grammatically open enough to sustain those related possibilities.",
+            "highlights": [
+              {
+                "text": "The title itself could refer to the above – the fact that he remains the same regardless of what he’s done – though it more clearly references the remains of the dead man, the remains of the memory that haunts the speaker and it asks questions of what remains of his own life, now that he is riddled with guilt.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the essay builds its interpretation",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases: a point directs the argument, evidence supplies a quotation or precise textual reference, analysis develops a meaning or method, and context connects the poem with relevant circumstances or perspectives. A sentence can do several of these jobs.",
+            "The whole sentence opens its annotation. A yellow quotation shows how the essay uses it as evidence; the note can still question its accuracy or interpretation. The imagined child’s defence in the essay is analysis, not a quotation from the poem."
+          ]
+        },
+        "context": {
+          "title": "Context connected to a reading",
+          "paragraphs": [
+            "Armitage’s work with veterans helps explain the testimonial voice and the attention to life after return. Connect that project with details of the monologue rather than adding a detached biography.",
+            "A literary connection with Macbeth can illuminate the language of guilt, but needs to preserve the different circumstances of the killings. Context supports an argument; it does not supply a fixed meaning."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 explores language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: explain how the voice and structure work",
+          "paragraphs": [
+            "Explore the changing effect of colloquial speech, repeated uncertainty, military imagery and the move from collective action to individual responsibility. Naming a technique starts an explanation; it does not complete it.",
+            "Structure includes the attempted ending in stanza five, the return home and the isolated final couplet. Trace how later details change our understanding of the earlier telling."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: testimony, military experience and literary echoes",
+          "paragraphs": [
+            "Relate the voice to the documentary project and its interest in veterans’ continuing lives. Distinguish a crafted monologue from an unedited transcript and the soldier-speaker from Armitage.",
+            "The Macbeth connection is an interpretative literary echo. Explain what it adds to the final image while acknowledging the different situations."
+          ]
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In Remains, Simon Armitage explores the failure of an act of killing to remain a completed event. A soldier describes a shooting, the disposal of the body and his return home, but the narrative cannot leave the dead man behind. The poem’s movement from group action towards an intensely personal burden makes responsibility harder to distribute than gunfire. Its conversational voice offers a way to tell the experience while revealing how little command the speaker has over its recurrence.",
+      "The opening presents the incident as part of a continuing conversation. The informal reference to another occasion implies experiences before this one and gives the account an almost routine beginning. Armitage developed the poem through the testimonial project The Not Dead, yet this speaking voice is carefully shaped. Its ordinary idiom creates proximity to the soldier without guaranteeing that his account settles the moral meaning of what happened. A reader is invited to listen closely, including to what remains uncertain.",
+      "That uncertainty appears before the shooting in “probably armed, possibly not”. The first adverb offers an assessment; the second immediately admits its limits. The pause holds the two possibilities together without producing a verdict. This matters because the soldiers act decisively while the information presented to the reader remains incomplete. Later repetition does not establish what the man carried. Instead, it makes the same unanswered question capable of reopening the event each time the speaker tries to rest.",
+      "The companions initially give the action a collective grammar. Their anonymous designation makes them seem interchangeable, and their shared response can sound like confirmation that the decision was right. Yet agreement does not repair uncertainty. When the account crosses a stanza boundary from the soldier’s emphatic insistence into a graphic perception of injury, coordinated action gives way to individual witnessing. The damaged body resists the distancing language of an ordinary military anecdote. The speaker can describe the group’s conduct, but the vision belongs to him.",
+      "The removal of the body briefly promises a practical ending. The near-rhymes around the disposal and attempted closure give that promise a formal echo, before stanza five retracts it. “End of story” is a familiar conversational formula, but the qualification in the same line immediately undermines its authority. Armitage separates what can be removed from what can be concluded: the body leaves the street, while its trace persists. The compound image of a bloodstain and a shadow prepares a haunting which will no longer depend on that physical place.",
+      "Home therefore fails to become a securely separate space. The soldier’s return occurs within a stanza rather than inaugurating a clean formal beginning, and the abrupt shift back into the bank disrupts the distinction between remembering and undergoing. Sleep brings repetition rather than relief. The military metaphor “dug in” then makes the dead man an occupying presence within the mind. The original relation of power has become unstable: a man subjected to the soldiers’ force cannot now be expelled by the survivor. Military vocabulary names the predicament while supplying no adequate solution.",
+      "The poem’s seven quatrains finally give way to a two-line stanza. That contraction can isolate the speaker’s burden without resolving it. The ending’s first-person possessive takes responsibility out of the earlier collective grammar, while the repetition of “bloody” lets literal violence and frustrated swearing sound together. The image may recall Shakespearean guilt, but the uncertain circumstances here should remain visible within that connection. There is no finite verb in the final line to establish the burden as safely past. The title consequently gathers together the victim’s damaged body, the persistence of memory and the unsettled identity of the man who survives. Armitage makes the end of the poem an encounter with what has not ended."
+    ]
+  }
+}

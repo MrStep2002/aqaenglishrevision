@@ -41,6 +41,12 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/exposure-main-watercolour.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/storm-on-the-island-hero.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/storm-on-the-island-main.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/bayonet-charge-hero-running.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/bayonet-charge-main-crop.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/remains-hero.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/remains-main.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/poppies-hero.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/poppies-main.jpg");
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse.svg": "assets/images/site/mouse.svg" });
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse-white.svg": "assets/images/site/mouse-white.svg" });
   eleventyConfig.ignores.add("src/assets/**");

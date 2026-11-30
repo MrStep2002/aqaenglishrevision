@@ -1,0 +1,947 @@
+{
+  "modelEssay": {
+    "author": "Weir",
+    "textNoun": "poem",
+    "essayLabel": "From the AI-written model essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "poppies-1-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "In Poppies, Jane Weir presents a mother whose intimate knowledge of her child cannot protect her from the uncertainty of his departure.",
+            "title": "An argument about care and its limits",
+            "note": "The opening proposes a relationship to investigate, rather than treating parental love as a sufficient conclusion. The later discussion must show how particular actions of making, touching and releasing develop the mother’s position.",
+            "highlights": [
+              {
+                "text": "In Poppies, Jane Weir presents a mother whose intimate knowledge of her child cannot protect her from the uncertainty of his departure.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-1-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Acts of touching and shaping give her care a practical form, while the poem gradually tests what those acts can hold together.",
+            "title": "Following an image pattern across the poem",
+            "note": "This anticipates the essay’s route through material details, the threshold and the memorial. The argument can become larger than a discussion of individual techniques because the same question about holding and separation returns in different forms.",
+            "highlights": [
+              {
+                "text": "Acts of touching and shaping give her care a practical form, while the poem gradually tests what those acts can hold together.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-1-3",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The result is an account of separation shadowed by war and possible bereavement, in which love persists beyond the mother’s power to secure a reassuring ending.",
+            "title": "Separation and bereavement remain in tension",
+            "note": "The poem’s commemorative setting supports a reading of grief. Its absence of an explicit report of the son’s death also allows fear, remembered departure and loss to remain intertwined. An interpretation should acknowledge that openness without refusing to make a claim.",
+            "highlights": [
+              {
+                "text": "The result is an account of separation shadowed by war and possible bereavement, in which love persists beyond the mother’s power to secure a reassuring ending.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-2-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The opening brings public remembrance into a private gesture.",
+            "title": "A public symbol on a particular body",
+            "note": "This establishes the paragraph’s focus on the movement between collective remembrance and personal care. The poppy belongs to public ritual, but the mother’s hands give that ritual an intimate scale.",
+            "highlights": [
+              {
+                "text": "The opening brings public remembrance into a private gesture.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-2-2",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "text": "The poppy’s established place in British remembrance makes the act of pinning it to a lapel recall the graves mentioned just before it.",
+            "title": "Context connected to the object being handled",
+            "note": "The historical context explains why this apparently small action carries the dead into a scene of departure. It does not require the son already to be dead or the poem to describe the First World War itself.",
+            "highlights": [
+              {
+                "text": "The poppy’s established place in British remembrance",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes the act of pinning it to a lapel recall the graves mentioned just before it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Royal British Legion: the poppy and remembrance",
+                "url": "https://www.britishlegion.org.uk/get-involved/remembrance/the-poppy"
+              }
+            ]
+          },
+          {
+            "id": "poppies-2-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The noun “spasms” makes the paper petals suggest a vulnerable body, so a commemorative object begins to carry an apprehension of injury.",
+            "title": "Paper seems to acquire a body",
+            "note": "The noun belongs more naturally to an involuntary bodily movement than to a paper flower. Its transfer makes the object seem to anticipate pain. Read this as an unsettling association created by language, rather than proof of a future wound.",
+            "highlights": [
+              {
+                "text": "The noun ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“spasms”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes the paper petals suggest a vulnerable body, so a commemorative object begins to carry an apprehension of injury.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-2-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Weir lets the fear of harm enter the home before any battlefield appears.",
+            "title": "An association with danger is not a prediction",
+            "note": "This qualification preserves the distinction between the reader’s apprehension and the story’s confirmed events. The language brings bodily harm into the domestic scene without narrating a battle.",
+            "highlights": [
+              {
+                "text": "Weir lets the fear of harm enter the home before any battlefield appears.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-3-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "Military language then unsettles the ordinary work of getting someone ready to leave.",
+            "title": "Domestic care takes on a second vocabulary",
+            "note": "The paragraph develops the opening’s relation between home and war. Look for a pattern across several words rather than assuming one isolated term establishes an extended metaphor.",
+            "highlights": [
+              {
+                "text": "Military language then unsettles the ordinary work of getting someone ready to leave.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-3-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The tape is “bandaged” around her hand, making a tool for removing cat hairs resemble a dressing for a wound.",
+            "title": "A bandage without a literal wound",
+            "note": "The tape is used to pick up cat hairs; the poem does not report that the mother’s hand is injured. The verb superimposes a possible medical or military scene on practical care. The effect is an overlap between familiar action and feared harm.",
+            "highlights": [
+              {
+                "text": "The tape is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“bandaged”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " around her hand, making a tool for removing cat hairs resemble a dressing for a wound.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-3-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "When she “steeled the softening” of her face, the hardness of the verb struggles against the tenderness it is trying to contain.",
+            "title": "Strength and tenderness within the same phrase",
+            "note": "The verb suggests an effort to harden or strengthen the face, while the noun preserves tenderness as the thing being restrained. Attend to that simultaneous pressure instead of treating the mother as first weak and then strong.",
+            "highlights": [
+              {
+                "text": "When she ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“steeled the softening”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " of her face, the hardness of the verb struggles against the tenderness it is trying to contain.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-3-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Her restraint makes courage an emotional labour: she tries to let him go without making him carry all her fear.",
+            "title": "Bravery can consist in allowing departure",
+            "note": "This connects the verbal tension with the mother’s behaviour. Her restraint may protect the son from the full force of her anxiety or recognise his independence. The poem does not explicitly state a single motive, so the explanation remains an inference.",
+            "highlights": [
+              {
+                "text": "Her restraint makes courage an emotional labour: she tries to let him go without making him carry all her fear.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-4-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The mother’s withheld gestures also reveal the distance between childhood intimacy and an older child’s independence.",
+            "title": "Hands can recognise a boundary as well as offer care",
+            "note": "The remembered childhood game and the wish to touch the son’s hair make physical affection important. The act of checking an impulse can show an awareness that the relationship has changed. It need not establish rejection or a loss of love.",
+            "highlights": [
+              {
+                "text": "The mother’s withheld gestures also reveal the distance between childhood intimacy and an older child’s independence.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-4-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Her admission “I resisted” makes affection visible as an impulse she checks, suggesting that the familiar right to touch can no longer be taken for granted.",
+            "title": "Evidence and interpretation within one sentence",
+            "note": "The short quotation identifies the mother as actively restraining herself. The explanation then distinguishes an impulse from an action and develops what that distinction might mean within the relationship.",
+            "highlights": [
+              {
+                "text": "Her admission ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I resisted”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes affection visible as an impulse she checks, suggesting that the familiar right to touch can no longer be taken for granted.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-4-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Her words are then “turned into felt”, transforming attempted speech into something compressed and material.",
+            "title": "A textile process becomes a model for speech",
+            "note": "Felt is a material produced through the binding of fibres; the preceding verbs make the words seem subjected to pressure and handling. The word can also recall feeling. That ambiguity connects emotion with making, but an account of the transformation should begin with the stated fabric image.",
+            "highlights": [
+              {
+                "text": "Her words are then ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“turned into felt”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", transforming attempted speech into something compressed and material.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-4-4",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "text": "Weir’s work as a designer and her writing about textile makers illuminate this image of language being worked like fabric, yet the making seems to leave the mother unable to say what she needs.",
+            "title": "Use biography to illuminate a specific choice",
+            "note": "Weir’s work with design and the history of textile makers gives this comparison a relevant context. It does not prove that the speaker is Weir or that the poem is an account of her own child’s military service.",
+            "highlights": [
+              {
+                "text": "Weir’s work as a designer and her writing about textile makers",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " illuminate this image of language being worked like fabric, yet the making seems to leave the mother unable to say what she needs.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Poetry Archive: Weir’s work with design and makers",
+                "url": "https://poetryarchive.org/poet/jane-weir/"
+              }
+            ]
+          },
+          {
+            "id": "poppies-4-5",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The sentence crosses a stanza boundary, allowing the process to continue beyond the space which first appears to contain it.",
+            "title": "The sentence outlasts the stanza",
+            "note": "The transformation of words begins at the end of stanza two and continues into stanza three. The syntax requires a reader to cross the visible division. This supports an account of feeling exceeding a formal boundary; it does not mean that every instance of enjambment necessarily represents a loss of control.",
+            "highlights": [
+              {
+                "text": "The sentence crosses a stanza boundary, allowing the process to continue beyond the space which first appears to contain it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-5-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The departure places two experiences of the same threshold beside each other.",
+            "title": "A threshold shared in space, differently experienced",
+            "note": "The mother participates in opening the door, while the imagined opportunities beyond it are associated with the departing child. The contrast grows from their different relationships to the same moment, rather than requiring either person to be wholly happy or wholly afraid.",
+            "highlights": [
+              {
+                "text": "The departure places two experiences of the same threshold beside each other.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-5-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The mother states “I was brave”, claiming courage for the person who opens the door and remains behind.",
+            "title": "A civilian claim to courage",
+            "note": "The statement brings the language of bravery into a domestic scene. In a poem framed by military remembrance, this expands the reader’s attention to the courage required of someone who stays behind. It does not establish that her experience and a combatant’s danger are identical.",
+            "highlights": [
+              {
+                "text": "The mother states ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I was brave”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", claiming courage for the person who opens the door and remains behind.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-5-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The world appears “like a treasure chest”, a simile which makes departure an opening into abundance even as the short account of his leaving makes their shared moment disappear.",
+            "title": "Opportunity seen through a remembered perspective",
+            "note": "The simile makes the world appear rich in possibility. It is voiced by the mother as she remembers the departure, rather than quoted from a speech by the child. She can recognise his attraction to that world while feeling its cost to herself.",
+            "highlights": [
+              {
+                "text": "The world appears ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“like a treasure chest”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", a simile which makes departure an opening into abundance even as the short account of his leaving makes their shared moment disappear.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-5-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The poem spends far longer on preparation and recollection than on the instant of separation.",
+            "title": "The speed of departure and the length of recollection",
+            "note": "The account gives substantial attention to preparation, then lets the child leave rapidly. That uneven allocation of narrative time can make the small gestures seem newly precious. The poem’s form sustains the mother’s attention after the actual contact ends.",
+            "highlights": [
+              {
+                "text": "The poem spends far longer on preparation and recollection than on the instant of separation.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-6-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The release of the caged bird develops the possibility that loving someone involves relinquishing the wish to keep them close.",
+            "title": "An opened cage allows several connected readings",
+            "note": "The bird is released in the narrative and can also become symbolic. The essay links that action with the departure because both involve an opening and a movement beyond the home. A symbol should retain these textual relationships rather than acquire a fixed meaning from a list.",
+            "highlights": [
+              {
+                "text": "The release of the caged bird develops the possibility that loving someone involves relinquishing the wish to keep them close.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-6-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The action can echo the son’s departure or the mother’s own release of feeling; neither possibility requires us to declare that a soul has literally left a body.",
+            "title": "Freedom can carry both hope and pain",
+            "note": "Neither the song bird nor the later dove must be identified as the son’s soul. Release can suggest independence, emotional expression or loss. The poem’s lack of a confirmed death keeps those meanings in relation rather than settling the image as a literal supernatural event.",
+            "highlights": [
+              {
+                "text": "The action can echo the son’s departure or the mother’s own release of feeling; neither possibility requires us to declare that a soul has literally left a body.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-6-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Later, “tucks, darts, pleats” transfer the vocabulary of shaping cloth into her stomach, where careful making becomes involuntary bodily tension.",
+            "title": "Craft vocabulary becomes an involuntary sensation",
+            "note": "The tailoring terms describe the stomach’s activity, so the body seems to perform the mother’s familiar processes of making without her choosing them. This is more specific than saying that textile imagery automatically represents comfort or repair.",
+            "highlights": [
+              {
+                "text": "Later, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“tucks, darts, pleats”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " transfer the vocabulary of shaping cloth into her stomach, where careful making becomes involuntary bodily tension.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-6-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "She can arrange fabric, but cannot arrange her inner life with the same assurance.",
+            "title": "A pattern connecting agency and vulnerability",
+            "note": "The sentence synthesises several examples without adding a fresh unsupported event. Its claim concerns a change in the function of the making imagery: from actions performed on clothing towards effects undergone within the body.",
+            "highlights": [
+              {
+                "text": "She can arrange fabric, but cannot arrange her inner life with the same assurance.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-7-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "At the memorial, private longing meets a public form of remembrance.",
+            "title": "A public place receives an individual need",
+            "note": "The memorial extends the commemorative setting announced at the beginning. The mother’s movement towards it links personal separation with collective histories of war, while leaving the particular circumstances of the absent child unreported.",
+            "highlights": [
+              {
+                "text": "At the memorial, private longing meets a public form of remembrance.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-7-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Leaning “like a wishbone” makes the mother seem fragile and dependent on a wish, even while the stone offers physical support.",
+            "title": "Material support and the uncertainty of wishing",
+            "note": "A wishbone is fragile and traditionally associated with making a wish. The simile places those associations beside a solid monument. The mother can lean on the memorial physically, yet its permanence cannot guarantee the future or restore contact.",
+            "highlights": [
+              {
+                "text": "Leaning ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“like a wishbone”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes the mother seem fragile and dependent on a wish, even while the stone offers physical support.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-7-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The dove becomes “an ornamental stitch”, so the language of fabric returns as a way of imagining a connection across the open sky.",
+            "title": "Making returns as a way of seeing",
+            "note": "The bird’s flight is interpreted through a textile comparison. That brings the domestic vocabulary into the open landscape, suggesting a continuing habit of perceiving and making meaning. The dove remains free to move; the comparison does not literally sew it in place.",
+            "highlights": [
+              {
+                "text": "The dove becomes ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“an ornamental stitch”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", so the language of fabric returns as a way of imagining a connection across the open sky.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-7-4",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The image can suggest that memory makes a pattern where physical closeness has been lost, without giving the mother possession of what she watches.",
+            "title": "A larger claim grounded in a repeated material pattern",
+            "note": "The essay moves from a small image towards a question about what making and memory can accomplish. The opposition is between establishing a meaningful connection and securing physical possession. The final act of listening will test that distinction.",
+            "highlights": [
+              {
+                "text": "The image can suggest that memory makes a pattern where physical closeness has been lost, without giving the mother possession of what she watches.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "poppies-8-1",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "The ending finally moves from touch towards listening.",
+            "title": "The ending changes the dominant sense",
+            "note": "Earlier passages emphasise hands, clothing and touch. The final lines make hearing important, giving the essay a structural change in sensory emphasis to explain. Touch has become unavailable, while a voice is sought at a distance.",
+            "highlights": [
+              {
+                "text": "The ending finally moves from touch towards listening.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-8-2",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "The word “hoping” leaves the desired sound unconfirmed, while “your playground voice” recalls the child she knew before the departure.",
+            "title": "Hoping is not the same as hearing",
+            "note": "The participle establishes an ongoing desire. The poem ends without reporting that the voice is heard, so an account of consolation must remain qualified. The possessive and the childhood setting make the wished-for sound intensely particular.",
+            "highlights": [
+              {
+                "text": "The word ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hoping”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " leaves the desired sound unconfirmed, while ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“your playground voice”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " recalls the child she knew before the departure.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-8-3",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "text": "Weir brings the mother to a monument for the remembered dead, but ends with her desire for the unrepeatable voice of one person.",
+            "title": "A single person within collective remembrance",
+            "note": "The essay returns to its opening distinction between the public symbol and the particular relationship. A memorial can preserve names and shared recognition, but the remembered voice represents a form of presence that an inscription cannot fully supply.",
+            "highlights": [
+              {
+                "text": "Weir brings the mother to a monument for the remembered dead, but ends with her desire for the unrepeatable voice of one person.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "poppies-8-4",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "text": "Love survives in that act of attention, even as the poem withholds the reunion or certainty that might make it less painful.",
+            "title": "A conclusion which preserves the poem’s open question",
+            "note": "This returns to the thesis without reducing the poem to a confirmed narrative of death or a simple moral about letting go. The mother’s continued address is itself a form of attachment. The poem gives that attachment a voice while withholding the response she seeks.",
+            "highlights": [
+              {
+                "text": "Love survives in that act of attention, even as the poem withholds the reunion or certainty that might make it less painful.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about care and separation develops",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases. Points direct the argument, evidence supplies quotations or precise textual references, analysis explains meanings and methods, and context connects those readings with relevant circumstances. A sentence can combine several roles.",
+            "Follow the movement from hands and clothing through the open door to the bird, memorial and remembered voice. Select the whole sentence to explore its annotation; the colours identify the functions of smaller phrases within it."
+          ]
+        },
+        "context": {
+          "title": "Context which helps explain an image",
+          "paragraphs": [
+            "British remembrance gives the poppy and memorial public meanings which interact with the mother’s private experience. Weir’s work with design and textile history offers a context for the recurring processes of making.",
+            "Neither context fixes the speaker as the poet or proves that the son has died. Use a contextual connection to deepen a particular reading and test it against the words."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 explores language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: follow the changing image pattern",
+          "paragraphs": [
+            "Explore how textile and military vocabularies overlap, how touch gives way to listening, and how the syntax crosses stanza boundaries. Explain what each choice contributes to the reading.",
+            "A metaphor can sustain several related meanings. Annotations test the essay’s interpretations rather than provide a single compulsory explanation of every image."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: remembrance and the work of making",
+          "paragraphs": [
+            "Connect the commemorative objects with British practices of remembrance. Relate the textile imagery to Weir’s interests in design and makers when that connection helps explain its particular effect.",
+            "Avoid turning a publication context into proof of a specific fictional event. The poem does not identify a particular campaign or explicitly report the son’s death."
+          ]
+        }
+      }
+    }
+  }
+}
