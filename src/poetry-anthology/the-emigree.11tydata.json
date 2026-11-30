@@ -1,0 +1,1933 @@
+{
+  "modelEssay": {
+    "author": "Rumens",
+    "textNoun": "poem",
+    "essayLabel": "From the human-written essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "emigree-author-1-1",
+            "text": "In The Émigrée, an unnamed and unknown narrator (who is presumably female as the title takes a feminine form) remembers the city that she left as a child and still harbours a deep love for.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A speaker whose identity is partly withheld",
+            "note": "The feminine French form in the title supports the account of a female speaker. Her name, homeland and destination remain unspecified. That openness allows the poem to speak beyond one biography without making every experience of migration identical. Distinguish Rumens from the first-person figure she creates.",
+            "highlights": [
+              {
+                "text": "In The Émigrée, an unnamed and unknown narrator (",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "who is presumably female as the title takes a feminine form",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ") remembers the city that she left as a child and still harbours a deep love for.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-1-2",
+            "text": "During the poem she explores her recollections and we, as readers, come to question whether her recollections are real or myth, and also, ultimately, whether it matters.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Memory as a form of belonging",
+            "note": "This opening question gives the essay an ambitious direction: a memory can sustain an identity even when its accuracy is uncertain. The poem lets the speaker acknowledge troubling reports while preserving her own view. Ask what kind of truth that view claims, and whether the value of belonging depends entirely on a complete historical account.",
+            "highlights": [
+              {
+                "text": "During the poem she explores her recollections and we, as readers, come to question whether her recollections are real or myth, and also, ultimately, whether it matters.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-2-1",
+            "text": "The Émigrée is structured as a piece of free verse, with no noticeable rhymes and no overriding rhythm.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Free verse still has a visible architecture",
+            "note": "There is no regular rhyme scheme or consistently repeated metre, but that does not mean the poem lacks rhythm or structure. Three stanzas of eight, eight and nine lines give the speech a recurring shape. Their final word provides a particularly important pattern which the added note below identifies.",
+            "highlights": [
+              {
+                "text": "The Émigrée is structured as a piece of free verse, with no noticeable rhymes and no overriding rhythm.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-2-2",
+            "text": "Caesura and enjambment are used liberally to give the poem a serious, calm and reflective tone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Pauses and continuations can create different pressures",
+            "note": "A reflective tone is a reasonable account of much of the opening. The effects of caesura and enjambment need to be demonstrated locally, however: later pauses and accusations can produce tension, while the line break before the walls delays an obstruction. The same device does not guarantee one tone throughout.",
+            "highlights": [
+              {
+                "text": "Caesura and enjambment are used liberally to give the poem a serious, calm and reflective tone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-2-3",
+            "text": "We don’t feel that the poet is being driven by convention or structure, perhaps as a comment on her desire for personal freedom, or perhaps as a simple desire to focus on the truths she feels.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A chosen form can enact freedom",
+            "note": "The connection between an exploratory voice and personal freedom is worth developing. A shaped poem need not be opposed to that freedom: the repeated stanza endings can give an act of resistance its own pattern. The speaker’s emotional truth also remains a crafted perspective, rather than an unmediated statement by the poet.",
+            "highlights": [
+              {
+                "text": "We don’t feel that the poet is being driven by convention or structure, perhaps as a comment on her desire for personal freedom, or perhaps as a simple desire to focus on the truths she feels.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-3-1",
+            "text": "Structural note: Each of the three stanzas ends with sunlight.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An added structural observation",
+            "note": "This is the AI structural note added with the author’s agreement. Each stanza returns to the same final word, although the surrounding images and threats change. That recurrence provides evidence for an argument about persistence across the whole poem, beyond the identification of separate light images.",
+            "highlights": [
+              {
+                "text": "Structural note: Each of the three stanzas ends with ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "sunlight",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-3-2",
+            "text": "That repeated ending gives memory a point of return, even as the poem moves towards barriers and hostility.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A repeated destination under changing pressure",
+            "note": "The endings connect a lasting impression, a bodily taste and finally a shadow with light. The recurrence can make memory feel resistant without making the speaker untouched by hostility. Compare the changing route to each ending as well as the destination which remains available.",
+            "highlights": [
+              {
+                "text": "That repeated ending gives memory a point of return, even as the poem moves towards barriers and hostility.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-4-1",
+            "text": "The Émigrée begins with a cliché, straight out of a fairy tale: “There once was a country…”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A familiar opening makes the place story-like",
+            "note": "The beginning echoes a conventional story formula. That can lend the country enchantment, but also place it at a narrative distance, as something reconstructed in the telling. Calling the phrase a cliché need not dismiss its craft: its familiarity makes the subsequent interruption and personal qualification significant.",
+            "highlights": [
+              {
+                "text": "The Émigrée begins with a cliché, straight out of a fairy tale: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“There once was a country…”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-4-2",
+            "text": "This immediately romanticises the narrator’s memory of her city, as though it is from some fictional, magical land.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Idealisation is possible, not an automatic verdict",
+            "note": "The fairy-tale association supports the essay’s account of imaginative transformation. It does not prove the remembered place is wholly invented or the affection false. The poem can keep a genuine childhood attachment and the adult shaping of its memory in view together.",
+            "highlights": [
+              {
+                "text": "This immediately romanticises the narrator’s memory of her city, as though it is from some fictional, magical land.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-4-3",
+            "text": "Tellingly, she never mentions the name of the city – perhaps it is too painful to recall, or perhaps this is a deliberate ambiguity that helps the poem apply to anyone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An unnamed city can invite several kinds of identification",
+            "note": "The essay appropriately offers more than one explanation for the absence of a name. Pain and a wider applicability are possibilities rather than confirmed intentions. The lack of geographical specificity also prevents an outside reader from using a ready-made political history to settle the speaker’s account in advance.",
+            "highlights": [
+              {
+                "text": "Tellingly, she never mentions the name of the city – perhaps it is too painful to recall, or perhaps this is a deliberate ambiguity that helps the poem apply to anyone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-5-1",
+            "text": "In the second line there is the first of many references to sunlight.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An image which becomes a structural pattern",
+            "note": "The placement near the opening establishes light before the news of war and tyranny. Its importance then grows through recurrence, especially at stanza endings. A useful next step is to ask what each later appearance adds to the first association with a clear childhood memory.",
+            "highlights": [
+              {
+                "text": "In the second line there is the first of many references to sunlight.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-5-2",
+            "text": "Here, she says that her memory of the city is “sunlight clear.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Clarity asserted through a compound image",
+            "note": "AQA prints the description as a hyphenated compound. That binding joins the memory’s apparent clarity to an image of light. It is a claim made within the speaker’s account: later uncertainty can complicate it without requiring us to treat the speaker as simply dishonest or deluded.",
+            "highlights": [
+              {
+                "text": "Here, she says that her memory of the city is "
+              },
+              {
+                "text": "“sunlight clear.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-5-3",
+            "text": "This suggests that it is bright, strong and warm – and “clear” which suggests that it is easily understood.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Sensory confidence and historical knowledge can differ",
+            "note": "Brightness, warmth and ease of understanding are related associations, but clarity can name the vividness of a perception as well as the accuracy of an explanation. A childhood memory might remain intensely available while its adult historical setting is incompletely known.",
+            "highlights": [
+              {
+                "text": "This suggests that it is bright, strong and warm – and ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“clear”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which suggests that it is easily understood.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-5-4",
+            "text": "We may come to doubt this later.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A useful question to carry forward",
+            "note": "The essay allows its opening impression to be tested by later details. Keep that movement open: the poem may complicate what the memory knows while affirming what it makes possible for the speaker. Doubt about completeness need not cancel the value of attachment.",
+            "highlights": [
+              {
+                "text": "We may come to doubt this later.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-6-1",
+            "text": "She says that she never saw the city “in that November.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A month with seasonal and political possibilities",
+            "note": "The month can suggest the darkening of a season, loss or a particular historical turning point. The verse does not identify an event. Its reported quality matters: the speaker’s childhood perception is set beside something she is told arrives even in a place associated with mildness.",
+            "highlights": [
+              {
+                "text": "She says that she never saw the city "
+              },
+              {
+                "text": "“in that November.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-6-2",
+            "text": "Though we don’t learn the significance of “that” date, we suspect it refers to some kind of rebellion or revolution (Russia might spring to mind for some, though this is never suggested elsewhere) which changed the city irrevocably.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A historical association is not a location established by the poem",
+            "note": "The Russian association is explicitly offered as a possibility, which is a useful qualification. Rumens’s interest in Russian literature provides a relevant wider context, but does not identify this unnamed city with one revolution. A seasonal reading of the month also remains available.",
+            "highlights": [
+              {
+                "text": "Though we don’t learn the significance of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“that”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " date, we suspect it refers to some kind of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "rebellion or revolution (Russia might spring to mind for some, though this is never suggested elsewhere)",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which changed the city irrevocably.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Poetry Archive: Rumens’s literary and translation interests",
+                "url": "https://poetryarchive.org/poet/carol-rumens/"
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-6-3",
+            "text": "She is determined to emphasise the fact that whatever happened in “that November” could come to even the “mildest” city.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The reach of change beyond an exceptional place",
+            "note": "The interpretation makes the city’s vulnerability a condition other places might share. Preserve the uncertainty over what the month represents: the poem need not narrate one confirmed uprising for the image to disturb an earlier sense of safety or gentleness.",
+            "highlights": [
+              {
+                "text": "She is determined to emphasise the fact that whatever happened in ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“that November”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " could come to even the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“mildest”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " city.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-6-4",
+            "text": "The adjective here is one of many instances of the city being personified – here it is presented as mild, which suggests it is peaceful, placid and calm.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A quality shared between climate and character",
+            "note": "The adjective can describe temperate weather as well as a gentle temperament, so personification is one possible part of its effect. That double reach lets the seasonal and political readings interact. Explain which meaning is being activated rather than assuming that the weather-related sense has disappeared.",
+            "highlights": [
+              {
+                "text": "The adjective here is one of many instances of the city being personified – here it is presented as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "mild",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", which suggests it is peaceful, placid and calm.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-7-1",
+            "text": "She says that the nothing she could hear could break her original view of it, which she describes using the metaphor of a “bright, filled paperweight.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A memory given weight and a contained brightness",
+            "note": "The paperweight makes an inward view into an imagined material object. Its brightness and fullness coexist with the weight which can hold something steady. This supplies a strong basis for the essay’s larger concern with a memory resistant to disturbing reports.",
+            "highlights": [
+              {
+                "text": "She says that the nothing she could hear could break her original view of it, which she describes using the metaphor of a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“bright, filled paperweight.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-7-2",
+            "text": "This is an interesting and complex image.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Complexity becomes useful when its tensions are named",
+            "note": "The following reading needs to explain what is being held, preserved or contained. Brightness, fullness and weight offer different starting points. Students can learn from following one relationship through the image rather than treating complexity itself as an explanation.",
+            "highlights": [
+              {
+                "text": "This is an interesting and complex image.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-7-3",
+            "text": "It could be that the paperweight of her memory of her city is keeping down the papers of her love for it; as though the paperweight is protecting her feelings from blowing away in the winds of time.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An imaginative extension of the object’s function",
+            "note": "The papers of love and winds of time are the essay’s metaphors, not additional objects described in the poem. They develop the paperweight’s ordinary function into a reading of emotional preservation. That is a productive extension when its status remains clear and it returns to the poem’s contrast between the original view and later news.",
+            "highlights": [
+              {
+                "text": "It could be that the paperweight of her memory of her city is keeping down the papers of her love for it; as though the paperweight is protecting her feelings from blowing away in the winds of time.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-7-4",
+            "text": "But, like some of the best images in poetry, the meaning is only suggested and the reader can see in it what they may.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Interpretations remain accountable to the words",
+            "note": "The essay recognises that a poetic image can sustain several readings. Those possibilities are not unlimited: they should explain features of the image and its position. A different reading might stress something sealed or fixed within the object, asking whether the same weight which preserves memory also resists revision.",
+            "highlights": [
+              {
+                "text": "But, like some of the best images in poetry, the meaning is only suggested and the reader can see in it what they may.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-8-1",
+            "text": "She personifies her city again by saying that it is “sick with tyrants.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Political power enters the language of a body",
+            "note": "The disease metaphor imagines tyranny as something affecting the city rather than constituting its whole identity. Notice the modal framing of the original line: the speaker raises a possibility about the place as it now is. The figure can preserve a distinction between a loved place, its people and an oppressive authority.",
+            "highlights": [
+              {
+                "text": "She personifies her city again by saying that it is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“sick with tyrants.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-8-2",
+            "text": "This is a powerful image of the way a dictatorial political process can make a city or a culture ill.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Illness makes a political condition feel pervasive",
+            "note": "The metaphor can suggest damage spreading through a shared life, or a condition from which a community might recover. The poem does not guarantee recovery. Its force comes from letting a political problem acquire bodily vulnerability while the remembered place remains worthy of attachment.",
+            "highlights": [
+              {
+                "text": "This is a powerful image of the way a dictatorial political process can make a city or a culture ill.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-8-3",
+            "text": "Often, we look at cultures who fall to dystopia as being failed, though the experiences of Germany during the 30s would suggest that this kind of period is only passing.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Historical comparison needs to preserve lasting consequences",
+            "note": "The German example is the essay’s comparison, not an identified setting for Rumens’s city. A regime can end while its harms continue, so the argument should avoid treating oppression as harmless because it is temporary. The useful distinction is between condemning an oppressive system and dismissing the people and culture subjected to it.",
+            "highlights": [
+              {
+                "text": "Often, we look at cultures who fall to dystopia as being failed, though ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the experiences of Germany during the 30s",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " would suggest that this kind of period is only passing.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-8-4",
+            "text": "In this case, a sickness would seem a powerful and fitting metaphor; it is also one that might make people think twice about the way we deal with countries that have fallen to oppressive rulers.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A metaphor can alter an ethical response",
+            "note": "This develops the political implications of the illness reading. It asks whether a place damaged by its rulers should still be regarded as capable of life and value. That is a substantial question to bring to the image, provided the essay distinguishes its proposed response from a policy or solution explicitly stated by the poem.",
+            "highlights": [
+              {
+                "text": "In this case, a sickness would seem a powerful and fitting metaphor; it is also one that might make people think twice about the way we deal with countries that have fallen to oppressive rulers.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-9-1",
+            "text": "Still, she has been “branded by an impression of sunlight.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A lasting mark with a violent verb",
+            "note": "The image makes memory something which has acted upon the speaker. The verb can suggest a painful or imposed mark as well as permanence, complicating a wholly comfortable account of sunlight. An attachment can be sustaining while also impossible simply to choose away.",
+            "highlights": [
+              {
+                "text": "Still, she has been "
+              },
+              {
+                "text": "“branded by an impression of sunlight.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-9-2",
+            "text": "Here, the memory of her city has branded her – marked her forever – with an “impression” of “sunlight.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Two senses of an impression",
+            "note": "The word can mean an inward perception and a mark left by pressure, which connects it closely with the branding. Those senses let an apparently intangible memory have a lasting effect on identity. The essay’s attention to marking is therefore worth carrying alongside its question about reliability.",
+            "highlights": [
+              {
+                "text": "Here, the memory of her city has branded her – marked her forever – with an ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“impression”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“sunlight.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-9-3",
+            "text": "The “impression” is powerful as it’s not real sunlight, but just a suggestion of it – is her memory reliable or just an impression?",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An impression need not be merely a weak copy",
+            "note": "The question usefully opens uncertainty, but an impression can be vivid and consequential as well as incomplete. The poem does not force a choice between a perfectly accurate record and a worthless illusion. Ask what the image preserves and how that differs from complete knowledge of a place.",
+            "highlights": [
+              {
+                "text": "The ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“impression”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is powerful as it’s not real sunlight, but just a suggestion of it – is her memory reliable or just an impression?",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-9-4",
+            "text": "While the symbolism of sunlight as representing her memories is important as sunlight is bright, strong, warm – the source of all life in fact – but it is also intangible.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Light is both physical and figuratively available",
+            "note": "The description of sunlight as intangible identifies something difficult to grasp or hold. Its warmth and brightness give the metaphor a sensory basis, while the remembered light can remain available elsewhere. The larger question is how an experience can shape a person without remaining physically present in its original setting.",
+            "highlights": [
+              {
+                "text": "While the symbolism of sunlight as representing her memories is important as sunlight is bright, strong, warm – the source of all life in fact – but it is also intangible.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-9-5",
+            "text": "It powerfully affects all life on earth but is not something we can hold.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A material analogy for an inward effect",
+            "note": "This continues the essay’s account of something powerful which cannot be possessed like a solid object. Its usefulness lies in the relationship between light and memory, rather than a scientific claim about how every form of life works. Connect the analogy with the poem’s particular effects of marking, taste and shadow.",
+            "highlights": [
+              {
+                "text": "It powerfully affects all life on earth but is not something we can hold.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-10-1",
+            "text": "The second verse begins by describing the city in romantic terms again, as in the opening – “white streets, graceful slopes” that “glow” – and she argues that even as “time rolls its tanks” she will feel the streets “close” around her, embracing her.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The frontier, rather than the street, closes",
+            "note": "The opening description compresses the poem’s wording. More substantially, the closing movement belongs to the frontiers which rise between the speaker and the old city; it does not describe streets embracing her. That is a genuine distinction in the sentence’s grammar. Memory can still offer protection, but this image supplies the opposing pressure of separation and obstruction.",
+            "highlights": [
+              {
+                "text": "The second verse begins by describing the city in romantic terms again, as in the opening – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“white streets, graceful slopes”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“glow”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – and she argues that even as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“time rolls its tanks”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " she will feel the streets ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“close”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " around her, embracing her.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-10-2",
+            "text": "She is protected by her memory of it.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The broader claim survives a local correction",
+            "note": "The remembered city can sustain or protect an identity under pressure. The preceding frontier image needs correcting as evidence for that claim, while the final stanza’s intimate personification offers another route to developing it. An interpretation can retain its central insight even when one supporting step needs revision.",
+            "highlights": [
+              {
+                "text": "She is protected by her memory of it.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-11-1",
+            "text": "She remembers her “child’s vocabulary” and compares it to a “hollow doll.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A childhood possession becomes a model for language",
+            "note": "The doll makes the early vocabulary portable and associated with childhood. Its hollowness can suggest incompleteness, but the following actions also let it open and release something. Consider the comparison’s whole movement before deciding that the object only represents emptiness or a lost capacity.",
+            "highlights": [
+              {
+                "text": "She remembers her ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“child’s vocabulary”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and compares it to a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hollow doll.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-2",
+            "text": "This is a complex simile.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Explain what makes the comparison complex",
+            "note": "Portability, childhood, an interior space and the possibility of opening all contribute to the image. A strong analysis can follow the relationship between two of those features and the speaker’s language. Naming complexity alone should lead to that more specific exploration.",
+            "highlights": [
+              {
+                "text": "This is a complex simile.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-3",
+            "text": "To me, it suggests that she arrived from her city with just a child’s understanding of her native language; I can almost see her carrying words like a ragged doll in her hands.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A vivid personal response grounded in portability",
+            "note": "The imagined ragged doll belongs to the essay’s response; the poem does not describe it as ragged. The account of a child carrying a language is well supported by the grammar. It makes culture something intimate which can travel with a person rather than depend entirely on continued residence in one place.",
+            "highlights": [
+              {
+                "text": "To me, it suggests that she arrived from her city with just a child’s understanding of her native language; I can almost see her carrying words like a ragged doll in her hands.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-4",
+            "text": "But the doll is hollow now, as she never developed her understanding of it – or her culture – and now it spills its grammar and leaves her empty.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Emptiness and generation are competing readings",
+            "note": "The essay’s interpretation gives hollowness a negative force. The verbs which open the doll and release grammar can also suggest language unfolding, with the subsequent statement of future possession reinforcing that possibility. The poem does not explicitly report that the speaker leaves herself empty. This is a useful place for two interpretations to test one another.",
+            "highlights": [
+              {
+                "text": "But the doll is hollow now, as she never developed her understanding of it – or her culture – and now it spills its grammar and leaves her empty.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-5",
+            "text": "Here, language represents her culture and as an adult she vows to “have every coloured molecule of it.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A future claim to linguistic or cultural possession",
+            "note": "The expressed future tense makes the speaker active rather than wholly depleted. The colour and minute material scale let language become something imagined as richly recoverable or knowable. This can support the essay’s account of cultural attachment while complicating its preceding emphasis on permanent loss.",
+            "highlights": [
+              {
+                "text": "Here, language represents her culture and as an adult she vows to ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“have every coloured molecule of it.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-6",
+            "text": "She will gather it again, even though it has been “banned by the state.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A possibility about the present, not a confirmed report",
+            "note": "The original line introduces what the language or remembered account may now have become. That uncertainty matters: the speaker has no direct access which conclusively settles its status. The possibility of prohibition gives culture political stakes, without identifying a particular state or establishing every detail of its policy.",
+            "highlights": [
+              {
+                "text": "She will gather it again, even though it has been ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“banned by the state.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-7",
+            "text": "The culture she knew has changed, in a way that may remind anyone who’s read Persopolis of how the author felt after the Iranian revolution of 1979.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A literary parallel without assigning a homeland",
+            "note": "The memoir comparison can illuminate a culture transformed by political upheaval. Its title is spelled Persepolis. The parallel does not locate Rumens’s unnamed city in Iran or turn the poem into a report of that revolution. Keep it as an additional perspective brought by a reader, which the poem’s details can support or resist.",
+            "highlights": [
+              {
+                "text": "The culture she knew has changed, in a way that may remind anyone who’s read ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Persopolis",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " of how the author felt after ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the Iranian revolution of 1979",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-11-8",
+            "text": "But she can’t get it off her tongue, she can’t lose the culture she loved, because to her it “tastes of sunlight;” the memory of her language, her culture, is now as eternal, as life affirming, and as intangible as the sunlight.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Language joins taste, memory and light",
+            "note": "The sensory crossing makes a spoken language feel physically present while connecting it with the recurring sunlight. It can express an attachment which persists despite distance and threatening reports. Eternal is the essay’s emphasis; the poem demonstrates continued presence at this moment rather than proving a memory can never change.",
+            "highlights": [
+              {
+                "text": "But she can’t get it off her tongue, she can’t lose the culture she loved, because to her it ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“tastes of sunlight;”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " the memory of her language, her culture, is now as eternal, as life affirming, and as intangible as the sunlight.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare light and attachment in Tissue",
+                "url": "/poetry-anthology/tissue"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-12-1",
+            "text": "By the third verse, she has accepted that there is “no way back” to her city, though she claims it comes to her on “its own white plane.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A blocked journey and a reversed arrival",
+            "note": "The absence of a passport limits a literal return, while the personified city becomes the traveller. That reversal gives imagination a mobility which official documents do not provide. The poem can therefore preserve attachment without pretending that the speaker has simply overcome the practical conditions of exile.",
+            "highlights": [
+              {
+                "text": "By the third verse, she has accepted that there is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“no way back”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to her city, though she claims it comes to her on ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“its own white plane.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-12-2",
+            "text": "This references back to the first verse where she has created a mythical, fairy tale city.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A story-like city becomes an active companion",
+            "note": "The link to the opening is productive because the city increasingly behaves within an imaginative scene. This does not require its earlier existence to have been fictional. The poem can make a remembered place newly animate while keeping the distinction between an inner encounter and a physical journey.",
+            "highlights": [
+              {
+                "text": "This references back to the first verse where she has created a mythical, fairy tale city.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-12-3",
+            "text": "The “white plane” here could be a dreamscape or a land of memory, and it is here where her city now lives.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The plane can sustain several linked associations",
+            "note": "The essay’s dreamscape or plane of memory is a plausible reading. The surrounding journey and passport also keep an aircraft association available, while whiteness recalls the remembered streets. The ambiguity allows the city to arrive without one literal mechanism being settled. Explain what each possibility adds to the reversal of movement.",
+            "highlights": [
+              {
+                "text": "The ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“white plane”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " here could be a dreamscape or a land of memory, and it is here where her city now lives.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-13-1",
+            "text": "For a few key lines, she uses personification to turn the city into a well-loved pet or a child for her – it lies down, docile, while she combs its hair and loves its shining eyes.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Intimacy without one fixed identity for the city",
+            "note": "The verbs make the city a body which can receive affection. A child, pet or beloved companion can all inform the relationship, so the essay’s alternatives are useful. The paper comparison also makes this body seem manageable or receptive, before the closing scene tests how securely it can remain protected.",
+            "highlights": [
+              {
+                "text": "For a few key lines, she uses personification to turn the city into a well-loved pet or a child for her – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "it lies down, docile, while she combs its hair and loves its shining eyes",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-13-2",
+            "text": "Then it takes her dancing and we get a real understanding of the joy her memories bring.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The companion acquires agency",
+            "note": "The movement towards dancing makes the city more than an object passively cared for: it can lead the speaker into an experience. That reciprocity supports the essay’s account of joy. The following obstruction then matters because the companionship exists within, rather than outside, a hostile environment.",
+            "highlights": [
+              {
+                "text": "Then it ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "takes her dancing",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and we get a real understanding of the joy her memories bring.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-13-3",
+            "text": "However, tellingly, it takes her dancing through a “city / of walls.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The line ending delays an obstruction",
+            "note": "The break lets a phrase about dancing through a city continue into the revelation of walls. That juxtaposition can make freedom and enclosure coexist within one movement. The original city’s imaginative companionship has not made every boundary in the speaker’s present life disappear.",
+            "highlights": [
+              {
+                "text": "However, tellingly, it takes her dancing through a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“city / of walls.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-13-4",
+            "text": "The enjambment here emphasises the fact that her new city has walls and the poem takes a significant shift in tone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A change in pressure made through syntax",
+            "note": "This identifies a structural effect rather than merely naming enjambment. The new city is a reasonable reading beside the subsequent possessive claim made by others. Keep the walls available as both an environmental image and a possible figure for social exclusion, rather than assuming one building plan is being documented.",
+            "highlights": [
+              {
+                "text": "The enjambment here emphasises the fact that her new city has walls and the poem takes a significant shift in tone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-14-1",
+            "text": "Here, for the first time, she introduces a shadowy and unknown “They” who accuse her of absence.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A collective pressure without individual names",
+            "note": "The capitalisation here follows the essay’s quotation; the poem’s repeated pronoun introduces a group without identifying its members. That anonymity can make hostility pervasive or difficult to answer. The surrounding accusations give us access to how the pressure is experienced, rather than a complete account of who applies it.",
+            "highlights": [
+              {
+                "text": "Here, for the first time, she introduces a shadowy and unknown ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“They”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " who accuse her of absence.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-14-2",
+            "text": "“They” could be the people from her old city who rage at her leaving, or those from her new home who ask why she doesn’t just go back there!",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Two possible sources of accusation, with different textual support",
+            "note": "The competing readings make the speaker’s divided belonging visible. The nearby possessive description of a free city especially supports hostility in her present surroundings. The imagined demand to go back is the essay’s explanation, not a spoken line in the poem. Distinguish that inference from what the repeated pronoun explicitly tells us.",
+            "highlights": [
+              {
+                "text": "“They”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " could be the people from her old city who rage at her leaving, or those from her new home who ask why she doesn’t just go back there!",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-14-3",
+            "text": "They circle and trap her.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Movement becomes enclosure",
+            "note": "The group’s circling makes the speaker the object of a surrounding action. The verb can suggest surveillance, intimidation or a narrowing space for belonging. This develops the earlier walls through human behaviour, while leaving the precise membership of the group unspecified.",
+            "highlights": [
+              {
+                "text": "They circle",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and trap her.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-14-4",
+            "text": "They accuse her of being “dark” – a clear reference to race, but also, ironically, a contrast to the brightness of the sunlight of her home.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A racialised judgement within the light pattern",
+            "note": "The contrast supports a strong reading of racial exclusion, especially beside the possessive claim to a supposedly free city. The poem does not identify the speaker’s ethnicity. Darkness also enters the established pattern of light and shadow, allowing a judgement imposed by others to be challenged by the way the speaker understands herself.",
+            "highlights": [
+              {
+                "text": "They accuse her of being ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“dark”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "a clear reference to race",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", but also, ironically, a contrast to the brightness of the sunlight of her home.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare the making of identity in Checking Out Me History",
+                "url": "/poetry-anthology/checking-out-me-history"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-15-1",
+            "text": "“They” talk about “their free city.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Freedom claimed by a possessive group",
+            "note": "The phrase joins an assertion of freedom with a claim of ownership. That combination makes a political value look unevenly distributed. The repeated pronoun places the speaker outside the group which claims to define the place, even while she is physically within it.",
+            "highlights": [
+              {
+                "text": "“They”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " talk about ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“their free city.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-15-2",
+            "text": "This line both emphasises the extent to which the new city is not hers, it is “theirs.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A valid paraphrase of the possessive, with a quotation distinction",
+            "note": "The poem uses the possessive adjective their within the phrase about the city. The essay adapts that into the standalone pronoun theirs. Its interpretation of ownership is sound, but students should distinguish the paraphrase from the exact word to memorise as evidence.",
+            "highlights": [
+              {
+                "text": "This line both emphasises the extent to which the new city is not hers, it is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“theirs.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-15-3",
+            "text": "The claim that it is “free” is also contradicted by the way that they have circled her and accused her – maybe it is free for them, but not for the narrator.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ethical contradiction made visible by behaviour",
+            "note": "The accusation and circling supply evidence for the claim that the city’s freedom excludes this speaker. The essay’s qualification about different access to freedom makes the reading precise. It questions who can belong to a public ideal rather than assuming that naming the ideal establishes its equal reality.",
+            "highlights": [
+              {
+                "text": "The claim that it is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“free”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is also contradicted by the way that they have circled her and accused her – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "maybe it is free for them, but not for the narrator.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "emigree-author-16-1",
+            "text": "The final two lines solidify the narrator’s feelings for her original home: it hides behind her, seeking her protection from those who “mutter death.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The direction of protection reverses",
+            "note": "The remembered place first helps sustain the speaker, but now seems to need her shelter. That reciprocal relationship makes attachment an active responsibility as well as a source of comfort. The threatening speech belongs to the surrounding group; the city’s vulnerability is represented through personification.",
+            "highlights": [
+              {
+                "text": "The final two lines solidify the narrator’s feelings for her original home: it hides behind her, seeking her protection from those who ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“mutter death.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-16-2",
+            "text": "But, in another complex image from the poem, her “shadow falls as evidence of sunlight.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The final image turns an apparent negative into proof",
+            "note": "A shadow requires a relation to light, so the closing image can let darkness testify to what others cannot erase. The essay identifies a powerful reversal. The original first-person possessive also matters: the shadow belongs to the speaker, tying the conclusion to her own continuing presence.",
+            "highlights": [
+              {
+                "text": "But, in another complex image from the poem, her ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“shadow falls as evidence of sunlight.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-16-3",
+            "text": "Here, the abuse that the narrator is receiving may create a “shadow” – a form of darkness – but all that proves is how bright her city is.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Several meanings of shadow can remain in play",
+            "note": "Hostility can make darkness an emotional or social condition, while the physical logic of a shadow supplies the image’s reversal. The poem does not explicitly say that abuse manufactures the shadow. Treat that link as the essay’s interpretation, then consider what it adds to a reading of survival, identity or resistance.",
+            "highlights": [
+              {
+                "text": "Here, the abuse that the narrator is receiving may create a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“shadow”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – a form of darkness – but all that proves is how bright her city is.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "emigree-author-16-4",
+            "text": "“They” may only see her darkness, but that only emphasises the power of the sunlight from her homeland.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A resilient ending which still contains a threat",
+            "note": "The essay ends by affirming the remembered city’s continuing power. The repeated sunlight supports that account, while the circling and muttered threat prevent an entirely comfortable resolution. Memory can remain valuable without removing danger, and the final claim can sound defiant precisely because that danger persists.",
+            "highlights": [
+              {
+                "text": "“They”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " may only see her darkness, but that only emphasises the power of the sunlight from her homeland.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about memory and belonging develops",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases. Points direct the argument, evidence supplies quotations or precise references, analysis develops meanings and methods, and context connects those readings with relevant perspectives or circumstances. One sentence can combine several roles.",
+            "The whole sentence opens its annotation. A yellow phrase shows how the essay uses a quotation or reference as evidence; its accuracy and interpretation can still be questioned in the note. The author’s imaginative readings are preserved, alongside alternative explanations and distinctions in the wording."
+          ]
+        },
+        "context": {
+          "title": "A contextual parallel is not an identified setting",
+          "paragraphs": [
+            "Rumens’s interests in other literary cultures and her work in translation can illuminate the attention to language, displacement and belonging. They do not identify the speaker’s unnamed homeland.",
+            "The essay’s Russian, German and Iranian associations are readerly comparisons. Use them to develop a relevant idea while preserving the difference between a parallel and a historical event confirmed by the poem."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 explores language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: changing images, recurring light and a shift in pressure",
+          "paragraphs": [
+            "Follow the relation between an image’s material properties and its figurative meaning. The paperweight, brand, doll and personified city can develop several connected readings.",
+            "Explain how the stanza-ending word persists while the surrounding grammar and threats change. Enjambment can also delay a revelation or obstacle; naming it does not by itself establish an effect."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: belonging, exclusion and language",
+          "paragraphs": [
+            "Political authority can determine borders, documents and public definitions of belonging. The speaker’s language and remembered city offer other resources for identity.",
+            "The poem’s unnamed places invite a wider reading while withholding a confirmed national history. Distinguish an interpretative parallel from a factual claim about where the poem takes place."
+          ]
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In The Émigrée, Carol Rumens makes a remembered city a continuing participant in the life of someone who can no longer return to it. The speaker does not possess complete knowledge of its present condition, yet her childhood attachment retains an authority which later reports cannot simply replace. The poem tests that attachment through objects, language and an increasingly intimate personification. Memory can sustain belonging while remaining exposed to questions about what it preserves and what it leaves outside.",
+      "The story-like opening places the country at a narrative distance before the speaker identifies herself as someone who left it in childhood. That movement joins imaginative telling with personal experience. The unnamed place resists a reader’s attempt to supply one settled history, while the contrast between her original view and news from elsewhere makes the limits of knowledge explicit. She is preserving a perspective, rather than demonstrating that nothing beyond it has changed.",
+      "The paperweight gives that perspective a brightness held within a material form. It can suggest preservation and stability, but also something fixed against the movement around it. The following verb “branded” complicates a wholly gentle account of attachment. A memory can mark a person powerfully enough to resist revision, whether or not she would freely choose every consequence of that mark. The return to sunlight at the stanza’s end makes its persistence available as a form of confidence without removing that pressure.",
+      "The second stanza sets the remembered streets against time imagined through military force. The frontiers rise between the speaker and the city; they obstruct contact rather than offer an embrace. Memory crosses a distance which political conditions can still make materially real. The doll comparison then gives the childhood vocabulary a portable form. Its hollowness may suggest something incomplete, but its opening and release of grammar also permit a reading of language becoming newly productive. The speaker’s future claim to it is active, even while the possibility of prohibition gives that claim political stakes.",
+      "The language subsequently becomes something tasted, turning cultural attachment into a sensory presence. That movement matters because the final stanza begins by denying a literal journey back. The city instead becomes the traveller, arriving within an imaginative encounter. Its white plane can retain associations with flight while also suggesting another level on which the remembered place exists. Official documents limit movement without finally determining what the speaker can carry or encounter inwardly.",
+      "The city’s personification then creates a relationship rather than a static picture. It receives affection and leads the speaker into dancing, allowing care and companionship to move in both directions. The line break which reveals the walls interrupts any simple account of liberation. A surrounding group subsequently claims the place through “their free city”, making freedom sound conditional on who belongs to the possessive pronoun. The accusation of darkness supports a reading of racialised exclusion without requiring the poem to identify one ethnicity or country.",
+      "The remembered city finally seeks the speaker’s shelter, reversing the relation in which it seemed to protect her. Attachment becomes a responsibility as well as a resource. The closing shadow can then testify to light, turning an apparent negative into evidence of a continuing presence. Each stanza has ended at sunlight, but the last arrival includes danger and exclusion within its route. Rumens leaves memory valuable without making it a guarantee of safety. The speaker’s imaginative belonging persists where a complete recovery of the past and an uncomplicated acceptance in the present remain unavailable."
+    ]
+  }
+}

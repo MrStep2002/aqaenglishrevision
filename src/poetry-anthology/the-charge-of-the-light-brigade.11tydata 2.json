@@ -1,0 +1,1369 @@
+{
+  "modelEssay": {
+    "author": "Tennyson",
+    "textNoun": "poem",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "charge-author-1-1",
+            "text": "Hollywood don’t do war poems, but if they did they’d be Charge of the Light Brigade.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An energetic opening needs a literary argument",
+            "note": "The Hollywood analogy catches the poem’s spectacle and pace. It gives students an accessible way into the experience of reading it aloud. To turn the hook into an argument, ask what that excitement makes us feel about a charge caused by a mistake. The poem can make courage compelling while retaining the human cost of the spectacle.",
+            "highlights": [
+              {
+                "text": "Hollywood don’t do war poems, but if they did they’d be Charge of the Light Brigade.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-2-1",
+            "text": "Alfred Lord Tennyson was the Poet Laurette when he wrote Charge, in fifteen minutes, on 2nd December 1854.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Public poet, public response, debatable purpose",
+            "note": "Tennyson was Poet Laureate and wrote in response to newspaper reporting. His own published note connects the poem to a Times report and records its publication in The Examiner on 9 December 1854. The precise fifteen-minute composition story needs a source. “Propaganda” is a useful proposition to test, rather than something his office alone establishes. How does the acknowledgement of a blunder complicate the celebration?",
+            "highlights": [
+              {
+                "text": "Alfred Lord Tennyson was the Poet Laurette when he wrote Charge, in fifteen minutes, on 2nd December 1854.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-2-2",
+            "text": "Allegedly, he wrote it after reading a newspaper article about a failed military attack, and the poem was driven to make the dead soldiers seem like heroes.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Public poet, public response, debatable purpose",
+            "note": "Tennyson was Poet Laureate and wrote in response to newspaper reporting. His own published note connects the poem to a Times report and records its publication in The Examiner on 9 December 1854. The precise fifteen-minute composition story needs a source. “Propaganda” is a useful proposition to test, rather than something his office alone establishes. How does the acknowledgement of a blunder complicate the celebration?",
+            "highlights": [
+              {
+                "text": "Allegedly, "
+              },
+              {
+                "text": "he wrote it after reading a newspaper article about a failed military attack",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "and the poem was driven to make the dead soldiers seem like heroes.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-2-3",
+            "text": "Because Tennyson was the Poet Laureate at the time the poem is seen by some to be an early piece of propaganda.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Public poet, public response, debatable purpose",
+            "note": "Tennyson was Poet Laureate and wrote in response to newspaper reporting. His own published note connects the poem to a Times report and records its publication in The Examiner on 9 December 1854. The precise fifteen-minute composition story needs a source. “Propaganda” is a useful proposition to test, rather than something his office alone establishes. How does the acknowledgement of a blunder complicate the celebration?",
+            "highlights": [
+              {
+                "text": "Because "
+              },
+              {
+                "text": "Tennyson was the Poet Laureate at the time",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "the poem is seen by some to be an early piece of propaganda.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-2-4",
+            "text": "It became very popular at the time and is still celebrated today.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Public poet, public response, debatable purpose",
+            "note": "Tennyson was Poet Laureate and wrote in response to newspaper reporting. His own published note connects the poem to a Times report and records its publication in The Examiner on 9 December 1854. The precise fifteen-minute composition story needs a source. “Propaganda” is a useful proposition to test, rather than something his office alone establishes. How does the acknowledgement of a blunder complicate the celebration?",
+            "highlights": [
+              {
+                "text": "It became very popular at the time and is still celebrated today.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-3-1",
+            "text": "The poem has an incredibly fast pace – almost like early rap.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Hear the stress before naming the metre",
+            "note": "The performance analogies are lively ways of asking students to hear the poem. A dactyl, however, has a strong beat followed by two weaker beats, not the other way round. Dimeter means two feet in a line; the poem varies and shortens its dactylic movement. Repetition can resemble a drill or chant, but an imagined response at Victorian dinner tables needs evidence beyond the poem’s memorability.",
+            "highlights": [
+              {
+                "text": "The poem has an incredibly fast pace – almost like early rap.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-3-2",
+            "text": "To a Victorian audience the speed of the delivery and powerful rhythm would have blown their minds! Like the first time you heard Punk music or Eminem.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Hear the stress before naming the metre",
+            "note": "The performance analogies are lively ways of asking students to hear the poem. A dactyl, however, has a strong beat followed by two weaker beats, not the other way round. Dimeter means two feet in a line; the poem varies and shortens its dactylic movement. Repetition can resemble a drill or chant, but an imagined response at Victorian dinner tables needs evidence beyond the poem’s memorability.",
+            "highlights": [
+              {
+                "text": "To a Victorian audience",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " the speed of the delivery and powerful rhythm would have blown their minds! Like the the first time you heard punk music or Eminem.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-3-3",
+            "text": "Most of the poem is written in dactylic dimeter, with two soft beats and one strong, to mimic the sound of horse’s hooves charging or a racing heart beating.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The stress pattern needs reversing",
+            "note": "A dactyl moves STRONG–weak–weak. Two dactyls make dactylic dimeter, though Tennyson varies the pattern and uses shorter lines. The hoofbeat or heartbeat reading is worth keeping: test it by stressing “Half a league” aloud, then notice where the verse interrupts the pattern. Naming the rhythm accurately should help explain what the performance makes us feel.",
+            "highlights": [
+              {
+                "text": "Most of the poem is written in dactylic dimeter, with two soft beats and one strong, to mimic the sound of horse’s hooves charging or a racing heart beating.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-3-4",
+            "text": "The poem also uses repetition heavily, which gives it a militaristic sound, almost like a drill instructor shouting.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Hear the stress before naming the metre",
+            "note": "The performance analogies are lively ways of asking students to hear the poem. A dactyl, however, has a strong beat followed by two weaker beats, not the other way round. Dimeter means two feet in a line; the poem varies and shortens its dactylic movement. Repetition can resemble a drill or chant, but an imagined response at Victorian dinner tables needs evidence beyond the poem’s memorability.",
+            "highlights": [
+              {
+                "text": "The poem also uses repetition heavily, which gives it a militaristic sound, almost like a drill instructor shouting.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-3-5",
+            "text": "This also helped with Tennyson’s role as the Poet Laureate as it makes the poem easy to learn – like a football chant – and would have meant it was being quoted around dinner tables across the country before long.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Memorability and a claim about reception",
+            "note": "A chant-like refrain offers a convincing explanation of how the poem can be remembered and recited. The imagined dinner tables are an attractive teaching picture, but they are not established by the poem itself. Distinguish the effect the repetition makes possible from a historical claim about where people actually performed it.",
+            "highlights": [
+              {
+                "text": "This also helped with ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Tennyson’s role as the Poet Laureate",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " as it makes the poem easy to learn – like a football chant – and would have meant it was being quoted around dinner tables across the country before long.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-4-1",
+            "text": "The first really powerful image we get is when he says the soldiers are riding into the “valley of death,” an image that haunts the whole poem.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A biblical echo with more than one implication",
+            "note": "The valley can become a threatening symbolic space as well as a physical setting. Psalm 23 associates the valley of the shadow of death with a speaker who fears no evil because of divine companionship. That can dignify the riders’ courage or intensify their peril. It does not establish that the Russians are a religious horde of evil. Let the allusion enlarge the reading without converting an enemy army into demons.",
+            "highlights": [
+              {
+                "text": "The first really powerful image we get is when he says the soldiers are riding into the ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“valley of death,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "an image that haunts the whole poem.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-4-2",
+            "text": "The valley is the location of the charge, but here it almost feels supernatural.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A biblical echo with more than one implication",
+            "note": "The valley can become a threatening symbolic space as well as a physical setting. Psalm 23 associates the valley of the shadow of death with a speaker who fears no evil because of divine companionship. That can dignify the riders’ courage or intensify their peril. It does not establish that the Russians are a religious horde of evil. Let the allusion enlarge the reading without converting an enemy army into demons.",
+            "highlights": [
+              {
+                "text": "The valley is the location of the charge",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", but here it almost feels supernatural.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-4-3",
+            "text": "The line is a reference to Psalm 23, which talks about the \"valley of the shadow of death.\"",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A quotation supplying biblical context",
+            "note": "The Psalm quotation supplies evidence for the biblical connection. It appears yellow in the structure view because it is quoted evidence, and contributes primarily to AO3 because it establishes context. Psalm 23 combines the threat of death with divine companionship and protection. The connection can dignify the riders’ courage or intensify their danger; it does not establish that the Russian army represents religious evil.",
+            "highlights": [
+              {
+                "text": "The line is a reference to Psalm 23, ",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "which talks about the "
+              },
+              {
+                "text": "\"valley of the shadow of death.\"",
+                "role": "evidence",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-4-4",
+            "text": "For an audience this would have both given the soldiers’ deaths a sacred, religious feel as well as suggesting that they weren’t simply up against the Russian army – they were up against some religious hoard of evil!",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What does Psalm 23 allow us to infer?",
+            "note": "The valley can become a threatening symbolic space as well as a physical setting. Psalm 23 associates the valley of the shadow of death with a speaker who fears no evil because of divine companionship. That can dignify the riders’ courage or intensify their peril. It does not establish that the Russians are a religious horde of evil. Let the allusion enlarge the reading without converting an enemy army into demons.",
+            "highlights": [
+              {
+                "text": "For an audience this would have both given the soldiers’ deaths a sacred, religious feel as well as suggesting that they weren’t simply up against the Russian army – they were up against some religious hoard of evil!",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-5-1",
+            "text": "The image of Death as a person is repeated throughout the poem.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When danger acquires a body",
+            "note": "The “jaws” make death capable of consuming the riders, turning an abstract outcome into a bodily threat. Capitalisation reinforces Death’s personified presence, but the bodily metaphor does the main work. A large claim about soldiers meeting an almost supernatural power can grow from that combination. It is more useful to explain what the figure does than merely to identify a proper noun.",
+            "highlights": [
+              {
+                "text": "The image of ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Death",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " as a person is repeated throughout the poem.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-5-2",
+            "text": "Later, Tennyson uses personification when he says that the soldiers entered the “jaws of Death.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When danger acquires a body",
+            "note": "The “jaws” make death capable of consuming the riders, turning an abstract outcome into a bodily threat. Capitalisation reinforces Death’s personified presence, but the bodily metaphor does the main work. A large claim about soldiers meeting an almost supernatural power can grow from that combination. It is more useful to explain what the figure does than merely to identify a proper noun.",
+            "highlights": [
+              {
+                "text": "Later, Tennyson uses personification ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "when he says that the soldiers entered the "
+              },
+              {
+                "text": "“jaws of Death.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-5-3",
+            "text": "This is important because it turns death into a character.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When danger acquires a body",
+            "note": "The “jaws” make death capable of consuming the riders, turning an abstract outcome into a bodily threat. Capitalisation reinforces Death’s personified presence, but the bodily metaphor does the main work. A large claim about soldiers meeting an almost supernatural power can grow from that combination. It is more useful to explain what the figure does than merely to identify a proper noun.",
+            "highlights": [
+              {
+                "text": "This is important because it turns death into a character.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-5-4",
+            "text": "It's not just the name of a valley anymore – it becomes a living thing ready to eat these cavalry officers.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When danger acquires a body",
+            "note": "The “jaws” make death capable of consuming the riders, turning an abstract outcome into a bodily threat. Capitalisation reinforces Death’s personified presence, but the bodily metaphor does the main work. A large claim about soldiers meeting an almost supernatural power can grow from that combination. It is more useful to explain what the figure does than merely to identify a proper noun.",
+            "highlights": [
+              {
+                "text": "It's not just the name of a valley anymore – it becomes a living thing ready to eat these cavalry officers.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-5-5",
+            "text": "It's key to remember that Tennyson capitalises the word Death which turns it into a proper noun, or a name, which is an additional piece of characterisation.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "When danger acquires a body",
+            "note": "The “jaws” make death capable of consuming the riders, turning an abstract outcome into a bodily threat. Capitalisation reinforces Death’s personified presence, but the bodily metaphor does the main work. A large claim about soldiers meeting an almost supernatural power can grow from that combination. It is more useful to explain what the figure does than merely to identify a proper noun.",
+            "highlights": [
+              {
+                "text": "It's key to remember that "
+              },
+              {
+                "text": "Tennyson capitalises the word ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Death",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which turns it into a proper noun, or a name, which is an additional piece of characterisation.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-6-1",
+            "text": "Also, alongside simple repetition, Tennyson uses a lot of variations on the same theme – “Valley of Death” turns into “jaws of death”.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A refrain can change what it asks us to remember",
+            "note": "The essay notices an important feature: recurrence does not always mean identical meaning. The actual location and the imagined jaws make danger spatial and bodily. To develop the propaganda argument, follow “six hundred” as well. “Not” and “Left of” make the public refrain carry casualties, so repetition preserves loss alongside a message of honour.",
+            "highlights": [
+              {
+                "text": "Also, alongside simple repetition, Tennyson uses a lot of variations on the same theme – ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Valley of Death”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "turns into",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“jaws of death”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-6-2",
+            "text": "By gently evolving the language he is both creating a catchy refrain and offering new meaning.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A refrain can change what it asks us to remember",
+            "note": "The essay notices an important feature: recurrence does not always mean identical meaning. The actual location and the imagined jaws make danger spatial and bodily. To develop the propaganda argument, follow “six hundred” as well. “Not” and “Left of” make the public refrain carry casualties, so repetition preserves loss alongside a message of honour.",
+            "highlights": [
+              {
+                "text": "By gently evolving the language he is both creating a catchy refrain and offering new meaning.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-6-3",
+            "text": "This also helps Tennyson establish certain key elements which he then hammers home repeatedly.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A refrain can change what it asks us to remember",
+            "note": "The essay notices an important feature: recurrence does not always mean identical meaning. The actual location and the imagined jaws make danger spatial and bodily. To develop the propaganda argument, follow “six hundred” as well. “Not” and “Left of” make the public refrain carry casualties, so repetition preserves loss alongside a message of honour.",
+            "highlights": [
+              {
+                "text": "This also helps Tennyson establish certain key elements which he then hammers home repeatedly.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-6-4",
+            "text": "In many ways he’s using a traditional method of propaganda where he gets a simple message and repeatedly hammers it home, albeit with slight variations.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A refrain can change what it asks us to remember",
+            "note": "The essay notices an important feature: recurrence does not always mean identical meaning. The actual location and the imagined jaws make danger spatial and bodily. To develop the propaganda argument, follow “six hundred” as well. “Not” and “Left of” make the public refrain carry casualties, so repetition preserves loss alongside a message of honour.",
+            "highlights": [
+              {
+                "text": "In many ways he’s using ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "a traditional method of propaganda",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " where he gets a simple message and repeatedly hammers it home, albeit with slight variations.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-7-1",
+            "text": "Another piece of personification is in the image the “Mouth of Hell.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Hell as an imagined battlefield",
+            "note": "Smoke and artillery fire give the infernal reading a physical basis. The soldiers seem to enter a force larger than themselves, which can sustain a reading about a terrifying moral or metaphysical landscape. Keep the comparison grounded in the language of entry and return. Calling the battle hell does not require every detail of the poem to follow a fixed religious allegory.",
+            "highlights": [
+              {
+                "text": "Another piece of personification is in the image the ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Mouth of Hell.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-7-2",
+            "text": "When we then remember the soldiers charging into cannon, this religious image allows us to see the smoke swirling, and the fire spitting.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Hell as an imagined battlefield",
+            "note": "Smoke and artillery fire give the infernal reading a physical basis. The soldiers seem to enter a force larger than themselves, which can sustain a reading about a terrifying moral or metaphysical landscape. Keep the comparison grounded in the language of entry and return. Calling the battle hell does not require every detail of the poem to follow a fixed religious allegory.",
+            "highlights": [
+              {
+                "text": "When we then remember ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the soldiers charging into cannon",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", this religious image allows us to see the smoke swirling, and the fire spitting.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-7-3",
+            "text": "They say war is hell, and our idea of the underworld fits pretty well with what the Light Brigade must have seen.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Hell as an imagined battlefield",
+            "note": "Smoke and artillery fire give the infernal reading a physical basis. The soldiers seem to enter a force larger than themselves, which can sustain a reading about a terrifying moral or metaphysical landscape. Keep the comparison grounded in the language of entry and return. Calling the battle hell does not require every detail of the poem to follow a fixed religious allegory.",
+            "highlights": [
+              {
+                "text": "They say war is hell, and ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "our idea of the underworld",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " fits pretty well with what the Light Brigade must have seen.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-8-1",
+            "text": "Because the poem was a celebration of the soldiers, despite the fact that they failed, it was important that Tennyson made it clear that they fought as well as could be expected.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Achievement within a failed operation",
+            "note": "The active verbs are well chosen for the argument that the riders perform courageously despite the command failure. The poem says “Flash’d”, “Sabring” and “Reel’d”; the essay sometimes modernises or changes these forms. Distinguish local achievement—breaking the line—from the success of the whole operation. The final “Not the six hundred” then turns the apparent triumph into a measure of loss.",
+            "highlights": [
+              {
+                "text": "Because the poem was a celebration of the soldiers, despite the fact that they failed, it was important that Tennyson made it clear that they fought as well as could be expected.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-8-2",
+            "text": "Throughout verse four, Tennyson uses a range of well-chosen verbs to celebrate their efforts – “flashed, sabr’ing and charging” are all active verbs that show the soldiers fighting for their lives.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Achievement within a failed operation",
+            "note": "The active verbs are well chosen for the argument that the riders perform courageously despite the command failure. The poem says “Flash’d”, “Sabring” and “Reel’d”; the essay sometimes modernises or changes these forms. Distinguish local achievement—breaking the line—from the success of the whole operation. The final “Not the six hundred” then turns the apparent triumph into a measure of loss.",
+            "highlights": [
+              {
+                "text": "Throughout verse four, Tennyson uses a range of well-chosen verbs to celebrate their efforts – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“flashed, sabr’ing and charging”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " are all active verbs that show the soldiers fighting for their lives.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-8-3",
+            "text": "He even points out that “Cossak and Russian / reeled from the sabre stroke / shattered and sundered,” which almost makes it sound like the Light Brigade were winning.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Achievement within a failed operation",
+            "note": "The active verbs are well chosen for the argument that the riders perform courageously despite the command failure. The poem says “Flash’d”, “Sabring” and “Reel’d”; the essay sometimes modernises or changes these forms. Distinguish local achievement—breaking the line—from the success of the whole operation. The final “Not the six hundred” then turns the apparent triumph into a measure of loss.",
+            "highlights": [
+              {
+                "text": "He even points out that "
+              },
+              {
+                "text": "“Cossak and Russian / reeled from the sabre stroke / shattered and sundered,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which almost makes it sound like the Light Brigade were winning.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-8-4",
+            "text": "And then they rode back, “but not the six hundred.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Achievement within a failed operation",
+            "note": "The active verbs are well chosen for the argument that the riders perform courageously despite the command failure. The poem says “Flash’d”, “Sabring” and “Reel’d”; the essay sometimes modernises or changes these forms. Distinguish local achievement—breaking the line—from the success of the whole operation. The final “Not the six hundred” then turns the apparent triumph into a measure of loss.",
+            "highlights": [
+              {
+                "text": "And then "
+              },
+              {
+                "text": "they rode back",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "“but not the six hundred.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-9-1",
+            "text": "The penultimate verse reminds us that, even as they retreated, they rode back through more cannon.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The return repeats danger and praise",
+            "note": "The alliteration binds horse and rider in the fall, making an act of honour also an image of vulnerability. The repeated mouth and jaws form a parallel sequence of escape, but the exact openings of the lines differ, so anaphora needs a precise example. “Cannon” is a clearer repeated opening. A fatherly voice is a possible response to the praise; develop it through the tender retrospective “had fought so well”.",
+            "highlights": [
+              {
+                "text": "The penultimate verse reminds us that, even as they retreated, ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "they rode back through more cannon",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-9-2",
+            "text": "Using a nice piece of alliteration he exclaims that “horse and hero fell,” and, in an almost fatherly voice, he reminds us that “they fought so well.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The return repeats danger and praise",
+            "note": "The alliteration binds horse and rider in the fall, making an act of honour also an image of vulnerability. The repeated mouth and jaws form a parallel sequence of escape, but the exact openings of the lines differ, so anaphora needs a precise example. “Cannon” is a clearer repeated opening. A fatherly voice is a possible response to the praise; develop it through the tender retrospective “had fought so well”.",
+            "highlights": [
+              {
+                "text": "Using a nice piece of alliteration he exclaims that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“horse and hero fell,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and, in an almost fatherly voice, he reminds us that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“they fought so well.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-9-3",
+            "text": "Using a nice piece of anaphora he suggests that those who came back had ridden “through the jaws of Death” – they’d survived even the Reaper himself – and had returned from the “mouth of hell,” suggesting that those who returned form the battle survived the worst of all situations.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The return repeats danger and praise",
+            "note": "The alliteration binds horse and rider in the fall, making an act of honour also an image of vulnerability. The repeated mouth and jaws form a parallel sequence of escape, but the exact openings of the lines differ, so anaphora needs a precise example. “Cannon” is a clearer repeated opening. A fatherly voice is a possible response to the praise; develop it through the tender retrospective “had fought so well”.",
+            "highlights": [
+              {
+                "text": "Using a nice piece of anaphora he suggests that those who came back had ridden ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“through the jaws of Death”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – they’d survived even ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the Reaper himself",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – and had returned from the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“mouth of hell,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " suggesting that those who returned form the battle survived the worst of all situations.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-10-1",
+            "text": "Not all who charged returned, however, and Tennyson calls this group: “all that was left of them.”",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Togetherness and the lives it cannot replace",
+            "note": "The repeated plural pronouns produce a collective perspective, while “six hundred” gives that group a public name. “They” and “them” are plural personal pronouns rather than a separate grammatical category called collective pronouns. The reading of military solidarity is persuasive. Test its limits against “All that was left”: can the same collective language expose loss rather than simply erase individuality?",
+            "highlights": [
+              {
+                "text": "Not all who charged returned, however, ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "and Tennyson calls this group: "
+              },
+              {
+                "text": "“all that was left of them.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-10-2",
+            "text": "It’s important to note that throughout the poem Tennyson continually refers to those who fought using collective pronouns.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Togetherness and the lives it cannot replace",
+            "note": "The repeated plural pronouns produce a collective perspective, while “six hundred” gives that group a public name. “They” and “them” are plural personal pronouns rather than a separate grammatical category called collective pronouns. The reading of military solidarity is persuasive. Test its limits against “All that was left”: can the same collective language expose loss rather than simply erase individuality?",
+            "highlights": [
+              {
+                "text": "It’s important to note that throughout the poem Tennyson continually refers to those who fought using collective pronouns.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-10-3",
+            "text": "It’s almost as though he doesn’t see them as individuals, but as a group who exist as one.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Togetherness and the lives it cannot replace",
+            "note": "The repeated plural pronouns produce a collective perspective, while “six hundred” gives that group a public name. “They” and “them” are plural personal pronouns rather than a separate grammatical category called collective pronouns. The reading of military solidarity is persuasive. Test its limits against “All that was left”: can the same collective language expose loss rather than simply erase individuality?",
+            "highlights": [
+              {
+                "text": "It’s almost as though he doesn’t see them as individuals, but as a group who exist as one.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-10-4",
+            "text": "This is key militaristic thinking and Tennyson here promotes it very effectively.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Togetherness and the lives it cannot replace",
+            "note": "The repeated plural pronouns produce a collective perspective, while “six hundred” gives that group a public name. “They” and “them” are plural personal pronouns rather than a separate grammatical category called collective pronouns. The reading of military solidarity is persuasive. Test its limits against “All that was left”: can the same collective language expose loss rather than simply erase individuality?",
+            "highlights": [
+              {
+                "text": "This is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "key militaristic thinking",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and Tennyson here promotes it very effectively.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "charge-author-11-1",
+            "text": "However, his support of militaristic ideology and effective use of anaphora are never better demonstrated than in the poems most famous lines “Theirs not to make reply / theirs not to reason why / theirs but to do and die.”",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Obedience, error and the question of endorsement",
+            "note": "The anaphora of “Theirs” makes the assigned role inescapable. The soldiers’ prior knowledge of the blunder means obedience is not presented as ignorance. This supports the essay’s critique of a hierarchy that transfers risk downwards, but describing every rider as working class is too sweeping. The poem does not establish each man’s motive or hopes. Its fame and influence require historical evidence as well as close reading.",
+            "highlights": [
+              {
+                "text": "However, ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "his support of militaristic ideology",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "effective use of anaphora",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " are never better demonstrated than in the poems most famous lines ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Theirs not to make reply / theirs not to reason why / theirs but to do and die.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-11-2",
+            "text": "The lines perfectly summarise the celebration of the sacrifices of those members of the working class who do not ask questions of their superiors but who will fight, desperately, for their lives in hopes of surviving the fact that “someone had blundered.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "What can we know about the riders’ motives?",
+            "note": "The juxtaposition of obedience and an acknowledged mistake is a strong basis for the reading of military hierarchy. The poem does not tell us what every man hoped or whether every rider belonged to the same class. Keep the larger claim about how authority distributes danger, and distinguish it from a reconstruction of individual motives.",
+            "highlights": [
+              {
+                "text": "The lines perfectly summarise the celebration of the sacrifices of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "those members of the working class who do not ask questions of their superiors",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " but who will fight, desperately, for their lives in hopes of surviving the fact that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“someone had blundered.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "charge-author-11-3",
+            "text": "It is arguably for this reason – the fact that those lines became so central to British military thinking – that the poem became as famous as it is.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Obedience, error and the question of endorsement",
+            "note": "The anaphora of “Theirs” makes the assigned role inescapable. The soldiers’ prior knowledge of the blunder means obedience is not presented as ignorance. This supports the essay’s critique of a hierarchy that transfers risk downwards, but describing every rider as working class is too sweeping. The poem does not establish each man’s motive or hopes. Its fame and influence require historical evidence as well as close reading.",
+            "highlights": [
+              {
+                "text": "It is arguably for this reason – the fact that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "those lines became so central to British military thinking",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – that the poem became as famous as it is.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about propaganda develops",
+          "paragraphs": [
+            "Colours show what specific phrases do in the argument. Points give a paragraph direction; evidence supplies quoted words or precise textual references; analysis explains their significance; context connects the reading with relevant circumstances or perspectives.",
+            "A quotation used to establish context is still evidence. In the AO view its colour can show that contextual contribution. A single sentence can perform several jobs, and clicking it opens the annotation.",
+            "The author’s propaganda reading leads the discussion. The notes develop and challenge it, sometimes across neighbouring sentences. Use the poem to question both the essay and the commentary."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        }
+      }
+    },
+    "essayLabel": "From the human-written essay"
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In The Charge of the Light Brigade, Tennyson makes courage worthy of public remembrance while leaving the error behind the charge visible. His riders move together through a rhythm that makes their advance compelling. Yet the returning refrain becomes a record of a group that cannot come home intact. The poem’s celebration depends on recognising that the soldiers’ bravery and their commanders’ judgement are different questions.",
+      "The opening turns distance into an insistent pulse. “Half a league” recurs before we hear the brigade’s identity, making us experience forward movement before we can assess its purpose. The predominantly dactylic movement begins with a strong beat followed by weaker ones, encouraging the voice onwards. When the imperative “Forward” arrives, that movement acquires a military cause. The men follow a command whose force is clear even though its speaker remains an unnamed “he”.",
+      "The second stanza makes obedience a more difficult achievement by stating that the soldier “knew” about the blunder. Tennyson’s men do not advance because they mistake the action for a wise one. The repeated “Theirs” instead defines the limits of their permitted response. They may neither answer nor “reason why”; their role culminates in “do and die”. Those short words make action and death sound terribly close. The stanza can praise discipline while revealing how a hierarchy makes the consequences of a mistake fall upon those unable to challenge it.",
+      "The surrounding guns then give that unequal vulnerability a spatial form. Repeated “Cannon” places weapons to the right, left and front, so each line closes off another possibility of escape. The men are the objects of being “Storm’d at”, exposed to a force which seems to acquire the scale of weather. “Boldly they rode and well” interrupts that exposure with a judgement of their conduct. The evaluative “well” concerns how they act under danger; it does not undo the earlier admission that the action was misdirected.",
+      "The central fighting stanza briefly gives the riders a different position. Flashing sabres, “Sabring” and the breakthrough make their power visible. Tennyson acknowledges that the brigade reached and damaged the opposing force, rather than presenting its members simply as helpless victims. “All the world wonder’d” enlarges this action into a spectacle for a public audience. But the turn towards home is interrupted by “but not / Not the six hundred”. Enjambment makes the familiar phrase arrive as a correction. The very refrain which held the group together now measures its absence.",
+      "The fifth stanza refuses to make the return an easy release. Repeated cannon still surround the men; only “behind” replaces “in front”. The small variation changes direction without removing exposure. “Horse and hero fell” binds the honourable name to the physical fact of falling, allowing praise and loss to occupy the same line. Meanwhile “All” changes its meaning. The opening gathered the brigade into a whole; “All that was left” now gathers a remainder. Collective language preserves their solidarity while making clear that solidarity cannot restore the missing.",
+      "The final stanza turns the narrative towards its readers. “Honour” is another imperative, but this time the commanded task is remembrance. The intact “six hundred” returns as a memorial identity rather than a count of survivors. This can sustain a patriotic reading: the poem makes the brigade’s courage attractive and enduring. It can also sustain a more questioning one, because the honour does not cancel the blunder or replace the lives lost. Tennyson asks the public to remember an extraordinary performance within a disastrous act of command."
+    ]
+  }
+}

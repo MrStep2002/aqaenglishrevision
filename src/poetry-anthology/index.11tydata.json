@@ -1,0 +1,69 @@
+{
+  "anthologyArtwork": {
+    "/poetry-anthology/ozymandias": {
+      "source": "ozymandias-walter-main.jpg",
+      "src": "/poetry-anthology/images/cards/ozymandias-360.webp",
+      "srcset": "/poetry-anthology/images/cards/ozymandias-360.webp 360w, /poetry-anthology/images/cards/ozymandias-720.webp 720w"
+    },
+    "/poetry-anthology/london": {
+      "source": "london-main-v2.jpg",
+      "src": "/poetry-anthology/images/cards/london-360.webp",
+      "srcset": "/poetry-anthology/images/cards/london-360.webp 360w, /poetry-anthology/images/cards/london-720.webp 720w"
+    },
+    "/poetry-anthology/the-prelude": {
+      "source": "the-prelude-main-v2.jpg",
+      "src": "/poetry-anthology/images/cards/the-prelude-360.webp",
+      "srcset": "/poetry-anthology/images/cards/the-prelude-360.webp 360w, /poetry-anthology/images/cards/the-prelude-720.webp 720w"
+    },
+    "/poetry-anthology/my-last-duchess": {
+      "source": "my-last-duchess-main.jpg",
+      "src": "/poetry-anthology/images/cards/my-last-duchess-360.webp",
+      "srcset": "/poetry-anthology/images/cards/my-last-duchess-360.webp 360w, /poetry-anthology/images/cards/my-last-duchess-720.webp 720w"
+    },
+    "/poetry-anthology/the-charge-of-the-light-brigade": {
+      "source": "charge-light-brigade-main.jpg",
+      "src": "/poetry-anthology/images/cards/the-charge-of-the-light-brigade-360.webp",
+      "srcset": "/poetry-anthology/images/cards/the-charge-of-the-light-brigade-360.webp 360w, /poetry-anthology/images/cards/the-charge-of-the-light-brigade-720.webp 720w"
+    },
+    "/poetry-anthology/exposure": {
+      "source": "exposure-main-watercolour.jpg",
+      "src": "/poetry-anthology/images/cards/exposure-360.webp",
+      "srcset": "/poetry-anthology/images/cards/exposure-360.webp 360w, /poetry-anthology/images/cards/exposure-720.webp 720w"
+    },
+    "/poetry-anthology/storm-on-the-island": {
+      "source": "storm-on-the-island-main.jpg",
+      "src": "/poetry-anthology/images/cards/storm-on-the-island-360.webp",
+      "srcset": "/poetry-anthology/images/cards/storm-on-the-island-360.webp 360w, /poetry-anthology/images/cards/storm-on-the-island-720.webp 720w"
+    },
+    "/poetry-anthology/bayonet-charge": {
+      "source": "bayonet-charge-main-crop.jpg",
+      "src": "/poetry-anthology/images/cards/bayonet-charge-360.webp",
+      "srcset": "/poetry-anthology/images/cards/bayonet-charge-360.webp 360w, /poetry-anthology/images/cards/bayonet-charge-720.webp 720w"
+    },
+    "/poetry-anthology/remains": {
+      "source": "remains-main.jpg",
+      "src": "/poetry-anthology/images/cards/remains-360.webp",
+      "srcset": "/poetry-anthology/images/cards/remains-360.webp 360w, /poetry-anthology/images/cards/remains-720.webp 720w"
+    },
+    "/poetry-anthology/poppies": {
+      "source": "poppies-main.jpg",
+      "src": "/poetry-anthology/images/cards/poppies-360.webp",
+      "srcset": "/poetry-anthology/images/cards/poppies-360.webp 360w, /poetry-anthology/images/cards/poppies-720.webp 720w"
+    },
+    "/poetry-anthology/war-photographer": {
+      "source": "war-photographer-main.jpg",
+      "src": "/poetry-anthology/images/cards/war-photographer-360.webp",
+      "srcset": "/poetry-anthology/images/cards/war-photographer-360.webp 360w, /poetry-anthology/images/cards/war-photographer-720.webp 720w"
+    },
+    "/poetry-anthology/the-emigree": {
+      "source": "the-emigree-main.jpg",
+      "src": "/poetry-anthology/images/cards/the-emigree-360.webp",
+      "srcset": "/poetry-anthology/images/cards/the-emigree-360.webp 360w, /poetry-anthology/images/cards/the-emigree-720.webp 720w"
+    },
+    "/poetry-anthology/checking-out-me-history": {
+      "source": "checking-out-me-history-main.jpg",
+      "src": "/poetry-anthology/images/cards/checking-out-me-history-360.webp",
+      "srcset": "/poetry-anthology/images/cards/checking-out-me-history-360.webp 360w, /poetry-anthology/images/cards/checking-out-me-history-720.webp 720w"
+    }
+  }
+}

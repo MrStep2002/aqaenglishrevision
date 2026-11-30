@@ -1,0 +1,1338 @@
+{
+  "modelEssay": {
+    "author": "Garland",
+    "textNoun": "poem",
+    "essayLabel": "From the human-written essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-1-1",
+            "text": "Kamikaze explores the experiences of a Kamikaze pilot during WWII.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A historical setting, an imagined individual life",
+            "note": "The title supplies a military context before the opening gives us a father. Japanese special-attack pilots were sent to crash into enemy targets during the final phase of the Second World War. Garland imagines a particular family’s experience; the poem is not the first-person testimony of a named historical pilot or a record of how every returning pilot was treated.",
+            "highlights": [
+              {
+                "text": "Kamikaze explores the experiences of a Kamikaze pilot ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "during WWII",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-1-2",
+            "text": "In the poem, the pilot – spurred on by visions of nature and memories of his youth – opts not to see through his mission.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The daughter reconstructs a decision she did not witness",
+            "note": "Nature and childhood memory provide a persuasive explanation for the return, but the poem places the flight inside the daughter’s conjecture. That qualification matters: we receive an imagined access to his experience, while his own voice remains absent. Keep the essay’s reading of renewed attachment to life alongside that narrative limit.",
+            "highlights": [
+              {
+                "text": "In the poem, the pilot – spurred on by visions of nature and memories of his youth – opts not to see through his mission.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-1-3",
+            "text": "He returns home, however, and is shunned by his family and in the end the narrator wonders which would have been the better way to die.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Physical survival meets a loss of recognition",
+            "note": "The opening summary identifies the poem’s central reversal: returning alive does not restore the pilot’s place within his family. The final thought is attributed tentatively to him through the daughter’s report. It is not an unqualified judgement by the narrator that one death would actually have been preferable.",
+            "highlights": [
+              {
+                "text": "He returns home, however, and is shunned by his family and in the end the narrator wonders which would have been the better way to die.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-1-4",
+            "text": "Though Garland is a nurse by trade, the poem is a meditative reflection on the idea of sacrifice which holds modern significance when we think about the suicide bombers who appear so often in the news.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A contextual connection with a biographical correction",
+            "note": "The comparison with modern suicide attacks can open an ethical question about sacrifice and the pressure to die for a cause. It should preserve differences in historical circumstances and targets. The occupational claim also needs checking: Garland’s publisher describes her as an NHS clinician, teacher and researcher in psychological medicine, rather than identifying her as a nurse.",
+            "highlights": [
+              {
+                "text": "Though Garland is a nurse by trade, ",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the poem is a meditative reflection on the idea of sacrifice",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which holds modern significance when we think about the suicide bombers who appear so often in the news.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Templar Poetry: Garland’s collection and professional background",
+                "url": "https://www.youtube.com/watch?v=_FaZ_VOfbEQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-2-1",
+            "text": "The poem is told through two voices – the narrator (Garland) and the pilot’s granddaughter.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Distinguish the daughter from the framing voice",
+            "note": "The essay identifies an important change of perspective but mislabels the family relationship. The woman recounting the story is the pilot’s daughter; her children are his grandchildren. The opening third-person account is a narrative voice created by Garland, not necessarily Garland speaking autobiographically. The later first-person family recollection belongs to the daughter.",
+            "highlights": [
+              {
+                "text": "The poem is told through two voices – the narrator (Garland) and the pilot’s granddaughter.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Check the course text in AQA’s anthology",
+                "url": "https://store.aqa.org.uk/resources/english/AQA-8702-TG-POEMS.PDF#page=41"
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-2-2",
+            "text": "The first voice is the poet who tells the story of the pilot’s embarkation.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A framing narrator introduces someone else’s story",
+            "note": "A third-person voice begins the account, then reveals the daughter’s act of recounting it to her children. The later first-person passage lets her childhood experience emerge more directly. This layered telling matters because the pilot never gets to confirm or challenge the account of his motives.",
+            "highlights": [
+              {
+                "text": "The first voice is the poet who tells the story of the pilot’s embarkation.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-2-3",
+            "text": "He is armed only with “a samurai sword and a shaven head full of powerful incantations.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Ritual equipment and a quotation which needs separating",
+            "note": "The essay combines two parts of the opening and supplies a conjunction; AQA separates the sword from the head through the cockpit phrase. It also includes a flask of water, so only is too restrictive. The list joins practical preparation with the inherited meanings of warrior identity and ritual speech.",
+            "highlights": [
+              {
+                "text": "He is armed only with "
+              },
+              {
+                "text": "“a samurai sword and a shaven head full of powerful incantations.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-2-4",
+            "text": "Here, we are reminded of the importance of ritual in this process: the “powerful incantations” which probably have their roots the Japanese tradition of honourable sacrifice seem to have had an almost magical effect on the soldier.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Words which may act upon a person",
+            "note": "The essay’s magical association comes from the suggestion of a spoken formula with power. That can imply an internalised script which directs the pilot, but the poem does not quote a particular prayer or identify its religious source. The later learned silence offers a strong connection: language and its suppression can both train a person’s response.",
+            "highlights": [
+              {
+                "text": "Here, we are reminded of the importance of ritual in this process: the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“powerful incantations”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which probably have their roots ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the Japanese tradition of honourable sacrifice",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " seem to have had an almost magical effect on the soldier.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-2-5",
+            "text": "Also, the presence of the samurai sword reminds us that this kind of action often has its roots in masculinity within combat, while the shaven head calls to mind the monks of Shinto or Buddhism shaving their heads while renouncing worldly possessions.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Warrior identity and renunciation are possible associations",
+            "note": "The sword can bring inherited ideals of martial masculinity into the cockpit, where an older emblem of honour meets modern warfare. The shaven head may suggest discipline or renunciation. Buddhist monastic associations are possible, but Shinto and Buddhism are distinct traditions; do not present a general claim about Shinto monks as an established explanation of the image.",
+            "highlights": [
+              {
+                "text": "Also, the presence of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the samurai sword",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " reminds us that this kind of action often has its roots in masculinity within combat, while ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the shaven head",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " calls to mind ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the monks of Shinto or Buddhism shaving their heads while renouncing worldly possessions",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-3-1",
+            "text": "Garland notes that the pilot has enough “fuel” – possibly for the plane or possibly this represents energy, bravery, or determination – for the “one way journey into history.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A literal resource can also carry figurative pressure",
+            "note": "The fuel belongs first to the aircraft. The essay’s emotional reading can develop its place beside the charged preparations, without replacing that literal function. AQA hyphenates one-way and places a line break immediately after it. That break briefly stresses a journey from which return is not expected before the abstract destination appears.",
+            "highlights": [
+              {
+                "text": "Garland notes that the pilot has enough ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“fuel”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – possibly for the plane or possibly this represents energy, bravery, or determination – for the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“one way journey into history.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-3-2",
+            "text": "Here, Garland is reminding us that this journey – into death – has no return.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An expectation which the narrative will overturn",
+            "note": "The mission is imagined as a journey intended to end in death, rather than an ordinary departure with a homecoming. The pilot’s later survival overturns that expectation. Avoid turning the phrase into a technical claim that every such aircraft had fuel for only one direction; the poem itself gives this pilot a return.",
+            "highlights": [
+              {
+                "text": "Here, Garland is reminding us that this journey – into death – has no return.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-3-3",
+            "text": "But the fact that he is travelling into history suggests that his name will be forever recorded in the history books of his people.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Public remembrance is promised, rather than guaranteed",
+            "note": "The abstract destination can suggest entry into a national story of honour. Forever is the essay’s expansion of that possibility, not a fact established about this unnamed man. The ending tests the implied bargain: refusing physical death brings a kind of erasure within the community whose recognition he might have expected.",
+            "highlights": [
+              {
+                "text": "But the fact that he is travelling into history suggests that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "his name will be forever recorded in the history books of his people",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-3-4",
+            "text": "Again, this references the Japanese tradition of honourable sacrifice.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "An ideology of honour needs a specific context",
+            "note": "The wartime ideal of honourable self-sacrifice illuminates the opening, but it should not be treated as a timeless belief shared by every Japanese person. Keep the focus on how military and social expectations act upon this imagined individual and family. Context explains pressure; it need not make their behaviour inevitable.",
+            "highlights": [
+              {
+                "text": "Again, this references the Japanese tradition of honourable sacrifice.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-3-5",
+            "text": "Also, however, when we say someone “is history” we mean they are no more – they are done: finished.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An idiom opens a second meaning",
+            "note": "The phrase in quotation marks here is an everyday idiom introduced by the essay, not a quotation from the poem. It offers a lively counter-reading of the promised historical destination: being remembered publicly can coexist with the end of a life. Keep the idiom’s status clear while testing that tension against the eventual social erasure.",
+            "highlights": [
+              {
+                "text": "Also, however, when we say someone “is history” we mean they are no more – they are done: finished.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-4-1",
+            "text": "Here, Garland references another voice – the pilot’s daughter – who guesses at the reasons why he changed his mind.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A daughter’s speculation becomes visible",
+            "note": "This is the correct family relationship. It also revises the earlier paragraph’s account of a granddaughter. The daughter can describe the family’s later conduct from experience, but can only reconstruct what her father might have seen and remembered in flight. Those different kinds of knowledge give the change in perspective its importance.",
+            "highlights": [
+              {
+                "text": "Here, Garland references another voice – the pilot’s daughter – who guesses at the reasons why he changed his mind.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-4-2",
+            "text": "The phrase “she thought / recounting it later to her children” gives the poem a reflective feel and allows us to experience the moment with the pilot.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A pause reveals the act of telling",
+            "note": "The parenthetical report interrupts the flight to show a woman reconstructing it later. It gives the audience imaginative access while openly marking that access as mediated. The essay’s phrase compresses punctuation: AQA includes commas around the brief attribution, which reinforce the interruption within the long opening sentence.",
+            "highlights": [
+              {
+                "text": "The phrase ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“she thought / recounting it later to her children”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " gives the poem a reflective feel and allows us to experience the moment with the pilot.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-4-3",
+            "text": "Since the poem is about second thoughts, this moment of reflection is essential in allowing the reader to share the pilot’s experience.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Reflection can create sympathy without certainty",
+            "note": "This is a strong connection between subject and narrative method. The reader is invited to pause within a journey designed to be final. Yet sharing a possible experience is different from knowing exactly why the pilot returned. The uncertainty can be part of the poem’s sympathy for someone denied a direct voice.",
+            "highlights": [
+              {
+                "text": "Since the poem is about second thoughts, this moment of reflection is essential in allowing the reader to share the pilot’s experience.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-5-1",
+            "text": "While he is flying, the pilot looks down and see boats “strung out like bunting.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The scale changes from military mission to working boats",
+            "note": "The imagined view looks down towards ordinary life at sea. The boats belong to fishing and sustaining a community, which prepares the later memory of his father’s catch. The simile makes that practical world visually festive without requiring every boat to have been literally bright-coloured.",
+            "highlights": [
+              {
+                "text": "While he is flying, the pilot looks down and see boats "
+              },
+              {
+                "text": "“strung out like bunting.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-5-2",
+            "text": "This simile suggests that the boats are colourful, playful and childlike; “bunting” has connotations of birthdays, parties, celebrations, and will remind him of everything he will miss if he sees this through.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Celebration interrupts the script of sacrifice",
+            "note": "The bunting association can suggest communal pleasure, homecoming or a public celebration. Its possible patriotic associations also make it a bridge to the following flag image. The essay’s account of what he will miss is persuasive within the daughter’s reconstruction, rather than a direct statement of his thoughts.",
+            "highlights": [
+              {
+                "text": "This simile suggests that the boats are colourful, playful and childlike; ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“bunting”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " has connotations of birthdays, parties, celebrations, and will remind him of everything he will miss if he sees this through.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-6-1",
+            "text": "He also sees fish swimming and turning “like a huge flag waved.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Collective movement is made into a familiar emblem",
+            "note": "The shoal’s movement becomes a large, changing shape seen from above. The essay shortens the line: the original movement continues beyond waved, changing direction in a figure of eight. Following that motion matters because the apparent emblem is alive and mobile rather than fixed to one political meaning.",
+            "highlights": [
+              {
+                "text": "He also sees fish swimming and turning "
+              },
+              {
+                "text": "“like a huge flag waved.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-6-2",
+            "text": "This reminds us of the Japanese flags being waved in a patriotic gesture, though here it is not a nationalistic flag of a nation, but a shoal of fish.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A national symbol acquires a different allegiance",
+            "note": "The flag can activate the patriotic script established by the mission, then attach its visual force to living fish. This is a productive way to read the image: the same emblem which might summon national duty becomes a possible call towards a world of life. The poem does not identify a literal Japanese flag beneath him.",
+            "highlights": [
+              {
+                "text": "This reminds us of the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Japanese flags being waved in a patriotic gesture",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", though here it is not a nationalistic flag of a nation, but a shoal of fish.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-6-3",
+            "text": "Could it be that the fish are waving the flag of nature, calling the pilot back to a calmer, more natural time?",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ambitious reading which the later fish can complicate",
+            "note": "The question makes the interpretation available for discussion. Nature can offer an allegiance beyond military nationalism, but calmer should be tested against the dangerous tuna and the turbulent sea later in the poem. The living world is compelling without being wholly peaceful or free from struggle.",
+            "highlights": [
+              {
+                "text": "Could it be that the fish are waving the flag of nature, calling the pilot back to a calmer, more natural time?",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-7-1",
+            "text": "In the next verse the pilot remembers building “cains of pearl grey pebbles” with his brother, to see which could last against “the breaking waves” for longest.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A remembered game, with two quotation corrections",
+            "note": "AQA prints cairns, not cains, and hyphenates pearl-grey. The other phrase in quotation marks is a paraphrase of the sea’s movement, not an exact quotation. The memory involves brothers in the plural. These details do not undo the essay’s insight about childhood play, but students should take their memorised evidence from the poem.",
+            "highlights": [
+              {
+                "text": "In the next verse the pilot remembers building ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“cains of pearl grey pebbles”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " with his brother, to see which could last against ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“the breaking waves”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " for longest.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Check the course text in AQA’s anthology",
+                "url": "https://store.aqa.org.uk/resources/english/AQA-8702-TG-POEMS.PDF#page=41"
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-7-2",
+            "text": "As an image this both reminds us of the kind of play that children engage in – he is bonding with his brother here, playing with him in a way that is bound to induce nostalgia – though it also reminds us of the ways that people will build things with the desire to make them last.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Play gives endurance an intimate scale",
+            "note": "The game compares small human structures against moving water. Its competitive pleasure belongs within a remembered family life, which makes endurance something personally valued before the military mission offers a very different test. The essay’s wider idea about making things last grows from that specific material relationship.",
+            "highlights": [
+              {
+                "text": "As an image this both reminds us of the kind of play that children engage in – he is bonding with his brother here, playing with him in a way that is bound to induce nostalgia – though it also reminds us of the ways that people will build things with the desire to make them last.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-7-3",
+            "text": "In some ways this image exposes the heart of the poem: there is a natural desire for people to want to make things that last and can survive against the “breakers” – the waves that life throws at us.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The larger interpretation has a material foundation",
+            "note": "This is the essay’s imaginative centre. The cairns support a reading of making and persistence, while the breakers supply an actual force which tests them. The extension to the waves that life throws at us is the essay’s metaphor. It can illuminate the pilot’s threatened future when its relationship to the childhood scene remains clear.",
+            "highlights": [
+              {
+                "text": "In some ways this image exposes the heart of the poem: there is a natural desire for people to want to make things that last and can survive against the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“breakers”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – the waves that life throws at us.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare making and endurance in Ozymandias",
+                "url": "/poetry-anthology/ozymandias"
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-7-4",
+            "text": "However, here the pilot is preparing to throw it all away, to kill himself in a way that would be akin to kicking over the pile of pebbles he has so carefully built, and in recalling this moment it is normal that he is asking why.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A hypothetical act makes the ethical contrast vivid",
+            "note": "Kicking over the cairn is the essay’s analogy; the poem does not show him doing it. It compares deliberate destruction with a childhood investment in survival and endurance. That is a substantial interpretation, although the pilot’s direct question is not recorded here and the pressure of the mission should remain visible alongside his agency.",
+            "highlights": [
+              {
+                "text": "However, here the pilot is preparing to throw it all away, to kill himself in a way that would be akin to kicking over the pile of pebbles he has so carefully built, and in recalling this moment it is normal that he is asking why.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-8-1",
+            "text": "This theme is continued in the next verse which lists the fish that his father would have caught.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The family’s survival emerges through a list",
+            "note": "The catch joins the remembered game to the father’s return. The repeated assurance of safety and the catalogue of living things make survival abundant, sensory and particular. What the adult pilot might lose is rooted in a history of being sustained by someone else’s labour.",
+            "highlights": [
+              {
+                "text": "This theme is continued in the next verse which lists the fish that his father would have caught.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-8-2",
+            "text": "Here we are reminded that life is a struggle for survival, and how hard his father worked to out-smart the fish in the sea – even at one point catching “the dark prince” himself.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The princely fish is also muscular and dangerous",
+            "note": "The elevated description makes the tuna impressive, while its strength complicates a pastoral account of nature as simply gentle. The quotation is exact here. Its appositional position gives a caught animal an elevated title, while the surrounding adjectives preserve the force and danger which the father’s work has overcome.",
+            "highlights": [
+              {
+                "text": "Here we are reminded that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "life is a struggle for survival",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", and how hard his father worked to out-smart the fish in the sea – even at one point catching ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“the dark prince”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " himself.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-8-3",
+            "text": "But if life is a struggle to survive, and if even that Tuna gave its life in order that the pilot could grow and live, why is he throwing it away so casually now?",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ethical extension of the food chain",
+            "note": "This question gives the essay its passionate voice: sustaining a life makes its deliberate destruction feel troubling. The tuna’s gift is an imaginative interpretation, not a conscious sacrifice described by the poem. Casually is also worth challenging, since the opening ritual and later social punishment make the decision far from casual. The larger question about the value of a life remains powerful.",
+            "highlights": [
+              {
+                "text": "But if ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "life is a struggle to survive",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", and if even that Tuna gave its life in order that the pilot could grow and live, why is he throwing it away so casually now?",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-9-1",
+            "text": "At this point the poem changes narrator and we hear from the pilot’s child.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The daughter moves into the first person",
+            "note": "The shift becomes explicit through the reference to her mother and then the collective childhood pronoun. A framing narrator still returns to attribute the final thought. This is a change in how the daughter’s story is presented, rather than evidence that Garland and a granddaughter have taken turns speaking.",
+            "highlights": [
+              {
+                "text": "At this point the poem changes narrator and we hear from the pilot’s child.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-9-2",
+            "text": "We are shown how he was exorcised from the life he knew, first by his wife and then his neighbours and then, in the end, by his children who “learned to be silent.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Social exclusion is learned as well as imposed",
+            "note": "The sequence moves from wife to neighbours to children, showing a household response becoming a communal rule. Exorcised suggests a haunting or banishment, but ostracised would name the social action more directly. The children’s eventual silence matters because their first response is affectionate: the rejection has to be acquired.",
+            "highlights": [
+              {
+                "text": "We are shown how he was exorcised from the life he knew, first by his wife and then his neighbours and then, in the end, by his children who ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“learned to be silent.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-9-3",
+            "text": "This is interesting as when their father returned home they didn’t see him as any different, though over the course of time they are socialised into treating him as though he’d died.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The children expose an alternative which is gradually lost",
+            "note": "This is perceptive: their initial laughter and conversation show that the family’s rejection is not an automatic response shared by everyone. The adverb of gradual change lets the reader see a process of learning. It makes the later exclusion more disturbing because the poem has briefly allowed a different relation to survive.",
+            "highlights": [
+              {
+                "text": "This is interesting as when their father returned home they didn’t see him as any different, though over the course of time they are socialised into treating him as though he’d died.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-9-4",
+            "text": "This also calls to mind the image at the opening of the poem about the “powerful incantations” in the pilots head – it’s as though the children have now got the powerful incantations, the powerful spell, that makes them turn their backs on their father until he is “no longer the father we loved.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A strong link between ritual speech and learned silence",
+            "note": "The essay makes a convincing structural connection across the poem. Both the pilot’s early preparation and the children’s later conduct can be read as responses shaped by a shared script. The spell is the essay’s metaphor, not a literal event in the home. That distinction lets the interpretation remain imaginative while grounded in the parallel between internalised words and acquired silence.",
+            "highlights": [
+              {
+                "text": "This also calls to mind the image at the opening of the poem about the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“powerful incantations”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " in the pilots head – it’s as though the children have now got the powerful incantations, the powerful spell, that makes them turn their backs on their father until he is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“no longer the father we loved.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare learned accounts and voice in Checking Out Me History",
+                "url": "/poetry-anthology/checking-out-me-history"
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-9-5",
+            "text": "Here, in the end, it seems that it doesn’t matter whether the father actually returned or not, the fact is that he died while on the journey; he died to his family even though he came back.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A social death does not make survival meaningless",
+            "note": "The essay’s formulation names the terrible gap between being physically present and recognised as a loved person. Saying it does not matter is deliberately forceful; the initial affection of the children shows that another future briefly remained possible. The poem exposes the choices which make his survival feel like a death, rather than proving that those outcomes had to be identical.",
+            "highlights": [
+              {
+                "text": "Here, in the end, it seems that it doesn’t matter whether the father actually returned or not, the fact is that he died while on the journey; he died to his family even though he came back.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-9-6",
+            "text": "He was doomed from the moment he set foot on the plane and the only question remaining is “which had been the better way to die?”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The ending asks a question through a tentative report",
+            "note": "The idea of doom captures the pressure of the narrative but can make its choices sound predetermined. AQA’s final sentence reports what he might have wondered; it ends with a full stop, not a direct question mark. The comparison between deaths remains troubling because the poem does not supply his answer or endorse suicide as preferable to exclusion.",
+            "highlights": [
+              {
+                "text": "He was doomed from the moment he set foot on the plane and the only question remaining is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“which had been the better way to die?”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Check the course text in AQA’s anthology",
+                "url": "https://store.aqa.org.uk/resources/english/AQA-8702-TG-POEMS.PDF#page=41"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "kamikaze-author-10-1",
+            "text": "Structurally, the poem is told in free verse with no real rhyme and an almost prose-like rhythm.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Free verse still has a visible repeated shape",
+            "note": "There is no regular end-rhyme scheme or fixed metre throughout, but the poem has seven six-line stanzas. That stable shape matters beside the long, flowing syntax. Prose-like describes one aspect of the movement, not an absence of poetic control, and local sound patterns remain available for close reading.",
+            "highlights": [
+              {
+                "text": "Structurally, the poem is told in free verse with no real rhyme and an almost prose-like rhythm.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-10-2",
+            "text": "This gives the poem a seriousness and reflection that works well with its melancholic tone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A tone explained through a particular movement",
+            "note": "The reflective quality is supported by the retrospective telling and the slow accumulation of possible memories. Free verse does not produce melancholy automatically. The first long sentence allows preparation, landscape and childhood to remain connected before the later account of exclusion gives that movement a painful consequence.",
+            "highlights": [
+              {
+                "text": "This gives the poem a seriousness and reflection that works well with its melancholic tone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-10-3",
+            "text": "One interesting feature, however, is that the first five verses of the poem – the entirety of the pilot’s journey – are told in one single sentence, as though he is taken away and he returns as a part of the same thought.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A long sentence, with a limit to what it narrates",
+            "note": "The first five stanzas do form one sentence, ending with the tuna. The essay is right to notice that large syntactic span. It does not, however, explicitly narrate the whole return: the next sentence establishes that he came back. The uninterrupted movement joins the intended mission to the memories which may have interrupted it, while the turning of the aircraft itself is left unstated.",
+            "highlights": [
+              {
+                "text": "One interesting feature, however, is that the first five verses of the poem – the entirety of the pilot’s journey – are told in one single sentence, as though he is taken away and he returns as a part of the same thought.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Check the course text in AQA’s anthology",
+                "url": "https://store.aqa.org.uk/resources/english/AQA-8702-TG-POEMS.PDF#page=41"
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-10-4",
+            "text": "It gives his change of mind a kind of inevitability, as though he returned before he had time to reflect or start the thought again.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Continuity need not mean a lack of reflection",
+            "note": "The flowing syntax can make the memories feel compelling or continuous. The suggestion that he has no time to reflect is harder to square with the parenthetical thought and extended recollection. One alternative is that the long sentence makes room for a different measure of life to emerge inside the military journey, without staging a single decisive instant.",
+            "highlights": [
+              {
+                "text": "It gives his change of mind a kind of inevitability, as though he returned before he had time to reflect or start the thought again.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-10-5",
+            "text": "This also happens with the story about how his children learned to turn on him – they learned to ignore him before the sentence had even finished.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Gradual exclusion within a single sentence",
+            "note": "The second sentence carries the account from his homecoming through the family’s learned rejection. The process spans time, so it is not literally completed before anyone has time to think. The syntax can gather that gradual change into one devastating movement, while the children’s first response gives us a standard against which to judge what they learn.",
+            "highlights": [
+              {
+                "text": "This also happens with the story about how his children learned to turn on him – they learned to ignore him before the sentence had even finished.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kamikaze-author-10-6",
+            "text": "The final two lines are also one sentence, but here it is short, definite, and clear and they add emphasis to the painful reflection that is really at the heart of the poem: which had been the better way to die?",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A shorter ending, with uncertainty inside its grammar",
+            "note": "The final two lines do form one sentence. Its brevity makes it prominent after the two extended sentences, but definite and clear need qualification: the daughter imagines what he must have wondered. The reported question ends with a full stop and supplies no settled answer. The structural contrast can sharpen the ethical difficulty instead of resolving it.",
+            "highlights": [
+              {
+                "text": "The final two lines are also one sentence, but here it is short, definite, and clear and they add emphasis to the painful reflection that is really at the heart of the poem: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "which had been the better way to die?",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Check the course text in AQA’s anthology",
+                "url": "https://store.aqa.org.uk/resources/english/AQA-8702-TG-POEMS.PDF#page=41"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about survival and sacrifice develops",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases. Points direct the argument, evidence supplies quotations or precise references, analysis develops meanings and methods, and context connects those readings with relevant circumstances. One sentence can combine several roles.",
+            "The whole sentence opens its annotation. Yellow identifies evidence the essay uses, including quotations whose wording the note may correct. The invented everyday idiom in the paragraph about history remains analysis, since it is not wording taken from the poem."
+          ]
+        },
+        "context": {
+          "title": "Context: wartime expectations and a family’s response",
+          "paragraphs": [
+            "The military setting helps explain the mission and the pressure surrounding it. Avoid treating one imagined family’s response as a record of every Japanese person’s beliefs.",
+            "Keep poet, narrative voice, daughter and pilot distinct. A biographical or historical fact can be checked separately from an interpretation of an image, tone or ethical question."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 explores language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: an imagined flight and a learned silence",
+          "paragraphs": [
+            "Track what the daughter imagines, what she remembers experiencing and what she later attributes tentatively to her father. The changing pronouns and framing clauses control access to his unspoken motives.",
+            "Relate the three sentences to the seven equal stanzas, and follow how natural imagery complicates the patriotic script. The cairns, catch and learned silence allow ambitious readings grounded in precise details."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: honour, military power and social recognition",
+          "paragraphs": [
+            "Kamikaze attacks belong to the final phase of the Second World War. Connect that setting with the expectations of the mission, while preserving the poem’s status as an imagined family narrative.",
+            "Context can clarify the pressure to die and the consequences of returning. It should not flatten a culture into a single belief or turn the daughter’s reconstruction into documented testimony."
+          ]
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In Kamikaze, Beatrice Garland makes a pilot’s survival expose a conflict between public honour and intimate human value. A mission intended to end in death is interrupted by a possible rediscovery of ordinary life. The return then brings a different loss: his family learns to withhold recognition from someone who remains physically present. Through a layered narrative, living images and a carefully changing syntax, Garland asks what a community has made survival mean.",
+      "The opening names the man through his daughter before presenting the preparations for his departure. Practical equipment sits beside a warrior’s sword and ritual speech, bringing individual need into contact with a script of sacrifice. The destination is described as history, suggesting that death might secure a place in a collective story. Yet the promise already depends on whose account will preserve him and what kind of action it will honour.",
+      "The second stanza reveals that the daughter is reconstructing the flight for her own children. The framing phrase “she thought” interrupts the apparent access to the cockpit. Her account can offer reasons for the return without proving that those were his reasons. That restraint matters because the pilot never speaks directly: readers are invited to imagine an inward life which the later household will refuse to acknowledge.",
+      "The fishing boats make the view below seem festive, while the shoal becomes a moving flag. An emblem associated with national duty is attached to living creatures. The image can suggest another allegiance, but the sea is not simply a peaceful opposite to war. Its force tests the childhood cairns, and the remembered catch includes a powerful, dangerous tuna. Life appears valuable through its movement, struggle and material abundance rather than through innocence alone.",
+      "The memory of building small structures with his brothers gives endurance a personal scale. Their game tests what can withstand the water, linking pleasure with the desire for something made to last. The father’s returning boat then connects survival with care and provision. These details allow the pilot’s possible attachment to life to reach beyond self-preservation: he has been sustained by relationships, and the past gives those relationships a sensory presence.",
+      "The first sentence carries that expanding recollection across five stanzas before ending with the catch. The aircraft’s actual turn is not narrated; the next sentence establishes the return and its consequences. A first-person family voice now gives the daughter access to what she experienced herself. Her mother’s refusal to speak or meet his eyes is followed by the neighbours’ rejection, yet the children initially continue their affectionate response. That alternative makes the eventual exclusion feel acquired rather than natural.",
+      "The children’s “learned” silence can be read beside the ritual language of the opening. A shared script first directs the pilot towards sacrifice, then teaches his family how to respond when he survives. The second long sentence gathers that gradual change into a social death. Seven equal six-line stanzas hold the narrative steady even as the relations within it become devastatingly altered.",
+      "The final sentence is much shorter, but its grammar remains tentative. The daughter imagines what her father might have wondered; the poem offers neither his direct answer nor a judgement that he should have died. The comparison between physical and social death instead exposes the cruelty of the conditions imposed on him. Garland leaves the reader with the value of a life the family has ceased to recognise, and with the disturbing fact that such refusal had to be learned."
+    ]
+  }
+}

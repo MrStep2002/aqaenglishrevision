@@ -1,0 +1,1009 @@
+{
+  "modelEssay": {
+    "author": "Duffy",
+    "textNoun": "poem",
+    "essayLabel": "From the human-written essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-1-1",
+            "text": "Carol Ann Duffy’s War Photographer describes how a photojournalist develops his pictures, and explores the emotional effect of them on a range of different subjects.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A photograph has several lives",
+            "note": "The opening gives the essay a useful range: an event is witnessed, recorded, developed, selected and viewed. Distinguish the photographed subjects from the photographer and newspaper readers, whose different relations to the image become important. This is an argument about a chain of encounters rather than a simple claim that photographs show suffering.",
+            "highlights": [
+              {
+                "text": "Carol Ann Duffy’s War Photographer describes how a photojournalist develops his pictures, and explores the emotional effect of them on a range of different subjects.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-1-2",
+            "text": "Duffy writes about how photographs can transport events across time and space, taking the horrors of war into the relaxing life of England.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Making distance a question of responsibility",
+            "note": "This is the essay’s central idea: an image can travel between places and times which the people involved experience very differently. The ending will test whether that transport also produces sustained concern. Treat the comfortable England here as the poem’s pointed contrast, rather than a factual claim that everyone living in England enjoys an easy life.",
+            "highlights": [
+              {
+                "text": "Duffy writes about how photographs can transport events across time and space, taking the horrors of war into the relaxing life of England.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-2-1",
+            "text": "The opening of the poem puts the war photographer alone in a room and surrounded by “spools of suffering.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Suffering given a material form",
+            "note": "The alliterative phrase makes the rolls of film carry the suffering recorded on them. It can be read as a transfer from human experiences to the material which preserves their images. The title’s occupational identity and the solitude of the room place a person beside the objects of his work, raising the question of whether organising those objects can organise what he has witnessed.",
+            "highlights": [
+              {
+                "text": "The opening of the poem puts the war photographer alone in a room and surrounded by "
+              },
+              {
+                "text": "“spools of suffering.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-2-2",
+            "text": "Spools representing the endless reams of film he’s shot, that reveal the suffering he has witnessed.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Finite material, many experiences",
+            "note": "The image suggests accumulated experiences, but film spools are finite objects: endlessness is the essay’s emphasis rather than a literal property or an explicit claim in the poem. The larger point about suffering stored in material form is persuasive. Develop how the abstract experience becomes something handled and arranged.",
+            "highlights": [
+              {
+                "text": "Spools",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " representing the endless reams of film he’s shot, that reveal the suffering he has witnessed.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-2-3",
+            "text": "But they are laid out in “ordered rows” as though by framing them he has contained them and organised them.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Ordering an image is not mastering its subject",
+            "note": "The rows establish careful arrangement. The later trembling and returning memory test whether an ordered workspace can contain emotional experience. Framing is a useful extension of the photographic context, but this line directly describes the arrangement of the spools. Keep that distinction as the argument moves from physical order towards the limits of representation.",
+            "highlights": [
+              {
+                "text": "But they are laid out in ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“ordered rows”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " as though by framing them he has contained them and organised them.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-2-4",
+            "text": "This suggests that the photographer is trying to bring order to the chaos he has witnessed, something that lies at the heart of so much that journalists and artists try to do – bring order to the chaos of our lives.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A larger account of art grounded in the room",
+            "note": "The connection with artists and journalists opens an ambitious account of form as an attempt to make experience intelligible. It grows convincingly from the ordered material. The poem then complicates it: editorial selection and brief attention can also reduce suffering to a manageable spectacle. The ability to impose a shape has an ethical cost as well as an artistic value.",
+            "highlights": [
+              {
+                "text": "This suggests that the photographer is trying to bring order to the chaos he has witnessed, something that lies at the heart of so much that journalists and artists try to do – bring order to the chaos of our lives.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-3-1",
+            "text": "She goes on to compare him to another powerful position, that of a “priest preparing to intone a mass.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A ritual of attention to human suffering",
+            "note": "The priest comparison gives the photographer’s work solemnity and a possible duty towards others. The poem includes the church comparison and a biblical statement about mortality. Those details support a larger reading about witness, remembrance and the value of human life. They do not require the photographer to be religious or his work to achieve a priest’s authority.",
+            "highlights": [
+              {
+                "text": "She goes on to compare him to another powerful position, that of a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“priest preparing to intone a mass.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Biblical context: Isaiah 40:6",
+                "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A6&version=KJV"
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-3-2",
+            "text": "The simile offers a number of clear connotations: the light shining through the negatives could be compare to light shining through a stained glass window; also, as he is preparing his pictures for printing in newspaper, you could argue that the pictures will work like a sermon with the power to educate – perhaps he is also working like a priest at a funeral and performing an act that will help remember those who have passed on.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Several associations, with different levels of support",
+            "note": "The funeral and sermon readings develop the stated religious comparison: making suffering visible may commemorate the dead or ask an audience to respond. The stained-glass image is the essay’s additional analogy; the poem describes red light, not a window. Present these possibilities as related interpretations rather than parts of one confirmed allegory. Their value lies in what they help explain about the photographer’s obligation.",
+            "highlights": [
+              {
+                "text": "The simile offers a number of clear connotations: the light shining through the negatives could be compare to light shining through a stained glass window; also, as he is preparing his pictures for printing in newspaper, you could argue that the pictures will work like a sermon with the power to educate – perhaps he is also working like ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "a priest at a funeral",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and performing an act that will help remember those who have passed on.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-3-3",
+            "text": "Furthermore, if the dark room is his church, and he is the priest, then his pictures could be seen as his religious book.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Photographs as a secular scripture",
+            "note": "This is a productive extension of the priest metaphor: the images might preserve truths which a community ought to attend to. The ending tests whether the intended congregation will listen. The poem does not explicitly identify the pictures as a religious book, so frame that idea as a possible relationship within the image pattern rather than an object literally present in the room.",
+            "highlights": [
+              {
+                "text": "Furthermore, if the dark room is his church, and he is the priest, then his pictures could be seen as his religious book.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-4-1",
+            "text": "The short sentence that opens verse two is functional and direct – he has a job to do.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ordinary sentence with ethical pressure",
+            "note": "The brief statement can sound like a return to practical work after the first stanza’s solemn associations. Yet that practical necessity does not cancel moral purpose. Its plainness places an occupation beside the troubling circumstances which make the occupation necessary. The words are a precise textual reference even though the essay does not put quotation marks around them.",
+            "highlights": [
+              {
+                "text": "The short sentence that opens verse two is functional and direct – ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "he has a job to do",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-4-2",
+            "text": "We are reminded that he is not simply developing prints for pleasure, but that he has a mission, a goal, a responsibility perhaps.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Duty remains open to more than one account",
+            "note": "The accumulating terms help articulate an obligation to make others see. They also risk assigning a single heroic motive to an unnamed figure. The ending retains the fact that he earns his living through the work. Read professional routine, ethical commitment and economic necessity together rather than assuming only one can explain him.",
+            "highlights": [
+              {
+                "text": "We are reminded that he is not simply developing prints for pleasure, but that he has a mission, a goal, a responsibility perhaps.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-4-3",
+            "text": "His “solutions” slop in trays – here the noun refers to both the chemicals he uses to develop his pictures and also, perhaps, the idea that within his photos he sees solutions to the misery he has seen: could conflict itself be resolved if its causes and effects could be communicated clearly enough?",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A chemical process and a hoped-for answer",
+            "note": "The literal meaning names the developing chemicals. The possible second meaning is an ambitious pun: communication might offer a response to suffering. The later editor and readers test that hope without proving that photography can never achieve anything. Keep the distinction between making a problem visible and possessing an effective means of solving it.",
+            "highlights": [
+              {
+                "text": "His ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“solutions”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " slop in trays – here the noun refers to both the chemicals he uses to develop his pictures and also, perhaps, the idea that within his photos he sees solutions to the misery he has seen: could conflict itself be resolved if its causes and effects could be communicated clearly enough?",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-5-1",
+            "text": "Since he has this job to do, the language here is far more active – verbs like “slop, tremble, explode” from verse two – help bring to life the experiences of the photographer.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Verbs with different grammatical jobs",
+            "note": "These quoted words are collected from the stanza, not one continuous phrase. The chemicals move in the present; the hands are described through a contrast between then and now; the exploding fields are introduced through a negative description of safety at home. Their force matters, but grouping them as active should not obscure their different locations and times.",
+            "highlights": [
+              {
+                "text": "Since he has this job to do, the language here is far more active – verbs like ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“slop, tremble, explode”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " from verse two – help bring to life the experiences of the photographer.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-5-2",
+            "text": "By contrasting this action with the photographer’s life in “rural England” – which creates an image of a still countryside scene – we are reminded that photographs can offer us a window into a world far removed from our own.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The stillness of home does not settle the mind",
+            "note": "The geographical contrast supports the essay’s argument about images crossing distance. The hands become unsettled at home, which complicates the assumption that a peaceful landscape supplies a peaceful inner life. The reference to rural England is a setting in this poem, not evidence that all English lives or landscapes are free of suffering.",
+            "highlights": [
+              {
+                "text": "By contrasting this action with the photographer’s life in ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“rural England”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – which creates an image of a still countryside scene – we are reminded that photographs can offer us a window into a world far removed from our own.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-6-1",
+            "text": "She also pokes a playful dig at English pain “which simple weather can dispel” – reminding us that often in England a sunny day can fix all our woes.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Comfort measured against an extreme experience",
+            "note": "The contrast can carry irony or a sharp criticism of disproportionate concern. Calling the dig playful may understate the severity of the neighbouring image of endangered children. The poem does not need to claim that sunshine cures every form of English pain; it constructs a pointed comparison between kinds and scales of suffering.",
+            "highlights": [
+              {
+                "text": "She also pokes a playful dig at English pain ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“which simple weather can dispel”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – reminding us that often in England a sunny day can fix all our woes.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-6-2",
+            "text": "This is immediately contrasted by the “fields which explode beneath” the feet of running children – here, the ground is literally exploding from under them.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A missing negative reverses the setting",
+            "note": "The quotation omits the negative: the poem describes English fields which do not explode. The imagined danger belongs to the war landscape against which their safety is measured. The sentence’s final explanation therefore places the explosions in the wrong part of the contrast. Restoring the negative preserves the essay’s larger argument that photographs bring distant danger into a place protected from it.",
+            "highlights": [
+              {
+                "text": "This is immediately contrasted by the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“fields which explode beneath”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " the feet of running children – here, the ground is literally exploding from under them.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-7-1",
+            "text": "Another short sentence opens verse 3 – “something is happening.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An ordinary process becomes an encounter",
+            "note": "The short opening delays the identification of what is emerging, giving the developing photograph a moment of suspense. Its plainness also echoes the functional opening of stanza two. What begins as professional procedure becomes an experience which appears to happen to the photographer as well as through his work.",
+            "highlights": [
+              {
+                "text": "Another short sentence opens verse 3 – "
+              },
+              {
+                "text": "“something is happening.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-7-2",
+            "text": "At this point, the perspective of the poem narrows down to a single incident – a “half formed ghost” – who starts to “twist before his eyes.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An image becoming visible and a memory returning",
+            "note": "The ghost metaphor allows the printed face to appear suspended between absence and presence. The slight movement can describe the image emerging in the chemical process and the photographer’s perception of an experience returning. The essay omits the hyphen in the compound adjective; more substantially, the poem gives the features the action, rather than explicitly reporting a supernatural visitor.",
+            "highlights": [
+              {
+                "text": "At this point, the perspective of the poem narrows down to a single incident – a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“half formed ghost”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – who starts to ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“twist before his eyes.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-7-3",
+            "text": "The half-formed ghost is the slowly developing image, but also it reminds us of the death that he has captured – as though the victim that has been photographed has been caught somehow – his spirit perhaps – and is preserved in this moment of death.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An image can preserve a trace without capturing a soul",
+            "note": "The metaphysical reading is worth exploring: photography gives a dead or absent person a continuing visible presence. The qualifying idea of partial formation prevents that presence from becoming complete restoration. The suggestion of a captured spirit remains figurative. The image preserves a representation and demands attention while leaving the original life beyond recovery.",
+            "highlights": [
+              {
+                "text": "The half-formed ghost is the slowly developing image, but also it reminds us of the death that he has captured – as though the victim that has been photographed has been caught somehow – his spirit perhaps – and is preserved in this moment of death.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-7-4",
+            "text": "The fact that he “twists before his eyes” makes the image come alive in a manner that’s grotesque and horrific; it is as though he is back there again – a flashback, or an experience of PTSD.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The movement belongs to the features",
+            "note": "The source verb has no final s because its subject is the plural features. More importantly, the poem leaves the development of the image entangled with remembering. A flashback-like effect is a reasonable literary description; a clinical diagnosis is not required to explain the sudden return of a distressing scene. Keep the argument focused on perception and the relation between present work and past experience.",
+            "highlights": [
+              {
+                "text": "The fact that he ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“twists before his eyes”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes the image come alive in a manner that’s grotesque and horrific; it is as though he is back there again – a flashback, or an experience of PTSD.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-8-1",
+            "text": "This verse reminds us of the suffering off his subjects, though it also breaks it up with a reminder of the photographer’s impotence: “He remembers the cries” but can do nothing about them except ask for permission to photograph the blood which seeps into foreign dust.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Seeking consent complicates the claim of impotence",
+            "note": "The remembered cries are the wife’s, and the photographer seeks her approval without words. The poem does not report an explicit verbal request or a clear answer. Taking a photograph is presented as something he feels someone must do, so the passage holds a difficulty between witnessing, acting and possible intrusion. It does not establish that he could do nothing else in the situation.",
+            "highlights": [
+              {
+                "text": "This verse reminds us of the suffering off his subjects, though it also breaks it up with a reminder of the photographer’s impotence: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“He remembers the cries”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " but can do nothing about them except ask for permission to photograph ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the blood which seeps into foreign dust",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-8-2",
+            "text": "This calls to mind the famous line from The Soldier by Rupert Brook, in which an English soldier dies proudly in order that his blood will seep into some foreign field and make it forever England, though the memory of it here seems to mock Brooks’s patriotism.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A useful literary comparison with a factual qualification",
+            "note": "The poet’s name is Rupert Brooke. His sonnet imagines the dead English body enriching foreign earth; it does not explicitly describe blood seeping into the ground. The connection can still be illuminating: Duffy’s foreign dust belongs to another person’s suffering, which resists an easy national consolation. Describe this as a possible counter-reading beside Brooke rather than proof that Duffy deliberately mocks him.",
+            "highlights": [
+              {
+                "text": "This calls to mind the famous line from ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "The Soldier by Rupert Brook",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "in which an English soldier dies proudly in order that his blood will seep into some foreign field and make it forever England",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", though the memory of it here seems to mock Brooks’s patriotism.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Rupert Brooke Society: The Soldier",
+                "url": "https://rupertbrooke.com/poems/selected_poems/v_the_soldier/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-9-1",
+            "text": "The “hundred agonies in black and white” image leads us into the final verse of the poem, where we confront the fact that all these images are actually only there to be chosen from by an editor who will present them to their readers.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Human suffering enters a process of selection",
+            "note": "The numbered contrast between many experiences and a few chosen images exposes the limits of publication. The photographs are not only there for an editor: the photographer has also witnessed and preserved them. The editor determines what reaches a particular audience, turning the essay’s earlier idea of framing into a question about whose pain becomes publicly visible.",
+            "highlights": [
+              {
+                "text": "The ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hundred agonies in black and white”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " image leads us into the final verse of the poem, where we confront the fact that all these images are actually only there to be chosen from by an editor who will present them to their readers.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-9-2",
+            "text": "Duffy describes how the reader’s “eyeballs prick / with tears between the bath and pre-lunch beers.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Feeling fits into an uninterrupted routine",
+            "note": "The bodily response is small and placed between familiar comforts. The rhyme draws pain and leisure into an unsettling closeness. The reader may feel something real while failing to give it lasting attention; the poem’s criticism can concern the brevity and containment of feeling, rather than prove that every tear is false.",
+            "highlights": [
+              {
+                "text": "Duffy describes how the reader’s "
+              },
+              {
+                "text": "“eyeballs prick / with tears between the bath and pre-lunch beers.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-9-3",
+            "text": "Here the rhyme is so strong it almost mocks the readers’ sadness.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A conspicuous rhyme can sharpen satire",
+            "note": "The sound connection can make the leisure setting feel glib beside the subjects’ agony. Explain how the placement and contrast produce that effect rather than assuming that a strong rhyme is inherently mocking. The emotional response remains open to a reader’s interpretation: sound can make the juxtaposition uncomfortable as well as superficially easy.",
+            "highlights": [
+              {
+                "text": "Here the rhyme is so strong it almost mocks the readers’ sadness.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-9-4",
+            "text": "As readers we smile and feel warmth and reassurance from this child-like rhyme, before we are reminded that the photographer must return to his war to collect and preserve another “hundred agonies in black and white.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Readers need not share one emotional response",
+            "note": "The nursery-like association is the essay’s interpretation; the poem does not require its audience to smile or feel reassured. Some readers may feel implicated or embarrassed by the easy sound. The final aeroplane scene suggests a continuing professional cycle, while the repeated image here belongs to the essay’s synthesis rather than a repeated line at the poem’s end.",
+            "highlights": [
+              {
+                "text": "As readers we smile and feel warmth and reassurance from this child-like rhyme, before we are reminded that the photographer must return to his war to collect and preserve another ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hundred agonies in black and white.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "war-photographer-author-10-1",
+            "text": "Structurally, the poem is interesting.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Replace a general judgement with a formal claim",
+            "note": "The sentence signals a shift to structure but does not yet identify what matters. The next sentences need to name the repeated stanza form and account for the relation between end-rhyme, internal echoes and emotional pressure. Students can learn to begin a structural paragraph with that more specific argument.",
+            "highlights": [
+              {
+                "text": "Structurally, the poem is interesting.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-10-2",
+            "text": "It sticks to a relatively common ABBCDD rhyme scheme throughout, though some of the strongest rhymes appear outside of this: the “again / pain” rhyme in verse 2 for example, or the “tears / beers” rhyme in the final verse.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Internal echoes add to the end-rhyme pattern",
+            "note": "The four six-line stanzas follow the stated end-rhyme pattern. The extra pair in stanza two joins a line-ending word with one inside the next line; the final-stanza pair occurs within one line. Such internal echoes supplement the pattern rather than violate it. The first pair also depends on how the word ending in -gain is pronounced. Distinguish kinds of rhyme before explaining their effects.",
+            "highlights": [
+              {
+                "text": "It sticks to a relatively common ABBCDD rhyme scheme throughout, though some of the strongest rhymes appear outside of this: the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“again / pain”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " rhyme in verse 2 for example, or the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“tears / beers”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " rhyme in the final verse.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "war-photographer-author-10-3",
+            "text": "In doing this, Duffy seems to be showing some kind of conflict within the order; as though she is establishing a rhyme scheme but deliberately breaking it, in order to show how fragile our order is.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Preserve the argument about order, revise its evidence",
+            "note": "The insight that formal order is under pressure remains worth pursuing, but the cited internal rhymes do not break the end-rhyme scheme. A stronger version could compare the controlled stanza pattern with sentences that cross its lines, the hands’ delayed trembling, or the conflict between the solemn image and its brief public reception. An interpretation becomes stronger when its technical evidence is corrected.",
+            "highlights": [
+              {
+                "text": "In doing this, Duffy seems to be showing some kind of conflict within the order; as though she is establishing a rhyme scheme but deliberately breaking it, in order to show how fragile our order is.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about representing suffering develops",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases: a point directs the argument, evidence provides quoted wording or a precise textual reference, analysis develops meanings and methods, and context connects them with relevant circumstances or perspectives. One sentence can do several jobs.",
+            "A yellow passage shows how the essay uses a quotation or reference as evidence. It does not certify that the quotation is exact or the interpretation settled. The notes check both, while developing the essay’s larger argument about the power and limits of representation."
+          ]
+        },
+        "context": {
+          "title": "Context which helps interpret a comparison",
+          "paragraphs": [
+            "The priest simile and biblical language place the act of witnessing beside religious practices of remembrance and moral attention. A comparison with Rupert Brooke can open a further argument about how poetry represents the dead.",
+            "Distinguish a literary parallel from proof of a deliberate allusion. Use contexts to deepen a reading grounded in specific words."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: image-making, syntax and the structure of attention",
+          "paragraphs": [
+            "Explain how the poem’s religious imagery, geographical contrasts, developing face and movement towards an editor and audience change our understanding of the work.",
+            "The regular six-line stanzas and end-rhyme coexist with internal sound echoes and sentences crossing line endings. Identify what actually changes before interpreting it as a disruption of form."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: witness, publication and religious language",
+          "paragraphs": [
+            "The print-photography setting makes an image pass through physical development and editorial selection before readers encounter it. Context can illuminate the distance between witnessing suffering and consuming a report.",
+            "Religious and literary contexts help examine how the dead are represented. Keep an interpretative comparison distinct from a factual claim about the poet’s intention."
+          ]
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In War Photographer, Carol Ann Duffy explores the distance between making suffering visible and making it matter to others. The photographer transports images from places of violence into a room of apparently controlled work. Yet developing the pictures also unsettles him, while their eventual publication gives other people opportunities to reduce what they see to a brief experience. The poem follows the image through these different encounters, asking what happens to an obligation towards another human being when that person becomes a photograph.",
+      "The opening gives suffering a material form through the film and its arrangement. The photographer can order the objects of his work, but this does not establish command over what they contain. Four six-line stanzas and a recurring end-rhyme scheme give the poem a similarly deliberate shape. That parallel can suggest the work of bringing experience into form, while also opening a question about what form cannot settle. The ordered room is a place where the original events become available to consciousness again.",
+      "The comparison with a priest gives this work the seriousness of a ritual. The biblical phrase “All flesh is grass” extends the religious imagery towards a recognition of shared mortality. Placed after three sharply separated place names, it can connect people divided by geography through a vulnerability no country escapes. That ethical reach matters to the later distinction between home and the places photographed. The photographer’s task can preserve particular suffering while asking an audience to recognise a human claim beyond its own surroundings.",
+      "The next stanza makes that recognition difficult to contain within practical routine. The hands which were steady in danger become unsettled at home. The shift between then and now suggests that professional action may defer a response which safety permits to emerge. English fields are described through the violence absent from them, bringing endangered children into the very account of a protected landscape. Distance therefore becomes something the poem’s language crosses, even while the material conditions on either side remain profoundly different.",
+      "As the face develops, the metaphor “a half-formed ghost” brings absence and presence into the same image. The picture makes someone visible without restoring the life or the moment it records. Its emergence also returns the photographer to the wife’s distress and his attempt to obtain her approval without words. This complicates the idea that taking a photograph is merely mechanical capture. The action involves an encounter with another person’s vulnerability, and an obligation which the photographer can feel without being able to make uncomplicated.",
+      "The final stanza gives that obligation a different destination. An editor selects a few images from many, compressing individual experiences into a limited space for publication. Readers then respond within an ordinary routine of comfort. The rhyme connecting tears with leisure makes that arrangement painfully neat: feeling can occur without interrupting the day which contains it. Duffy’s criticism need not mean that a reader experiences no emotion. Its sharper question is whether an emotion that remains so easily accommodated can produce sustained attention or responsibility.",
+      "The ending returns the photographer to travel and to his livelihood. His apparent impassivity can suggest professional distance, exhaustion or a defence against repeated exposure; the earlier trembling prevents us from confidently equating it with an absence of feeling. The final judgement about others is harsher, leaving the work’s intended audience morally exposed. Duffy offers neither a simple triumph for witnessing nor proof that images can never matter. The photographer continues, and the poem leaves its own reader to consider how far the act of seeing has changed anything."
+    ]
+  }
+}

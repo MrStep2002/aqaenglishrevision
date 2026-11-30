@@ -1,7 +1,7 @@
 ---
 title: "Power and Conflict"
 seoTitle: "Power and Conflict Poetry Anthology | AQA GCSE English Literature"
-description: "Explore the Power and Conflict poetry anthology for AQA GCSE English Literature, starting with Shelley's Ozymandias."
+description: "Explore all fifteen Power and Conflict poems through context, annotations, essays and comparisons for AQA GCSE English Literature."
 templateEngineOverride: njk
 permalink: /poetry-anthology.html
 ---
@@ -25,7 +25,18 @@ permalink: /poetry-anthology.html
       {% if item.poet %}
       <li>
         <a href="{{ item.url }}">
+          {% set image = anthologyArtwork[item.url] %}
+          {% if image %}
+          <span class="pic" aria-hidden="true">
+            <img src="{{ image.src }}"
+                 srcset="{{ image.srcset }}"
+                 sizes="(max-width: 600px) calc((100vw - 50px) / 2), (max-width: 767px) calc((100vw - 68px) / 3), (max-width: 900px) calc((100vw - 100px) / 3), (max-width: 980px) calc((100vw - 136px) / 5), (max-width: 1180px) calc((100vw - 362px) / 5), calc((100vw - 394px) / 5)"
+                 width="360" height="240" alt="" decoding="async"
+                 loading="{{ 'eager' if loop.index <= 5 else 'lazy' }}">
+          </span>
+          {% else %}
           <span class="pic is-slot" aria-hidden="true"></span>
+          {% endif %}
           <span class="card-name">{{ item.title | escape }}</span>
           <span class="poet-name">{{ item.poet | escape }}</span>
         </a>

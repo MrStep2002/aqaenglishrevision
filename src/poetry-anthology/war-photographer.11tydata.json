@@ -469,17 +469,17 @@
           },
           {
             "id": "war-photographer-author-6-2",
-            "text": "This is immediately contrasted by the “fields which explode beneath” the feet of running children – here, the ground is literally exploding from under them.",
+            "text": "The English countryside is described through the “fields which don’t explode beneath” the feet of running children – its safety is set against the danger children face in war zones.",
             "role": "analysis",
             "aos": [
               "ao2",
               "ao1"
             ],
-            "title": "A missing negative reverses the setting",
-            "note": "The quotation omits the negative: the poem describes English fields which do not explode. The imagined danger belongs to the war landscape against which their safety is measured. The sentence’s final explanation therefore places the explosions in the wrong part of the contrast. Restoring the negative preserves the essay’s larger argument that photographs bring distant danger into a place protected from it.",
+            "title": "Safety defined by the absence of violence",
+            "note": "The negative places the fields in the protected English landscape. Describing them through what does not happen there still makes the danger elsewhere imaginable. The contrast therefore preserves a distance in material conditions while allowing the poem and the photographs to cross it in a reader’s attention.",
             "highlights": [
               {
-                "text": "This is immediately contrasted by the ",
+                "text": "The English countryside is described through the ",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -487,14 +487,14 @@
                 ]
               },
               {
-                "text": "“fields which explode beneath”",
+                "text": "“fields which don’t explode beneath”",
                 "role": "evidence",
                 "aos": [
                   "ao1"
                 ]
               },
               {
-                "text": " the feet of running children – here, the ground is literally exploding from under them.",
+                "text": " the feet of running children – its safety is set against the danger children face in war zones.",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -635,7 +635,7 @@
         "segments": [
           {
             "id": "war-photographer-author-8-1",
-            "text": "This verse reminds us of the suffering off his subjects, though it also breaks it up with a reminder of the photographer’s impotence: “He remembers the cries” but can do nothing about them except ask for permission to photograph the blood which seeps into foreign dust.",
+            "text": "This verse reminds us of the suffering of his subjects, though it also breaks it up with a reminder of the photographer’s impotence: “He remembers the cries” but can do nothing about them except ask for permission to photograph the blood which stains foreign dust.",
             "role": "analysis",
             "aos": [
               "ao2",
@@ -645,7 +645,7 @@
             "note": "The remembered cries are the wife’s, and the photographer seeks her approval without words. The poem does not report an explicit verbal request or a clear answer. Taking a photograph is presented as something he feels someone must do, so the passage holds a difficulty between witnessing, acting and possible intrusion. It does not establish that he could do nothing else in the situation.",
             "highlights": [
               {
-                "text": "This verse reminds us of the suffering off his subjects, though it also breaks it up with a reminder of the photographer’s impotence: ",
+                "text": "This verse reminds us of the suffering of his subjects, though it also breaks it up with a reminder of the photographer’s impotence: ",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -668,7 +668,7 @@
                 ]
               },
               {
-                "text": "the blood which seeps into foreign dust",
+                "text": "the blood which stains foreign dust",
                 "role": "evidence",
                 "aos": [
                   "ao1"
@@ -686,17 +686,17 @@
           },
           {
             "id": "war-photographer-author-8-2",
-            "text": "This calls to mind the famous line from The Soldier by Rupert Brook, in which an English soldier dies proudly in order that his blood will seep into some foreign field and make it forever England, though the memory of it here seems to mock Brooks’s patriotism.",
+            "text": "This calls to mind The Soldier by Rupert Brooke, in which the dead English body is imagined as enriching foreign soil and making it forever England, though Duffy’s image of another person’s blood staining foreign dust can be read as a challenge to Brooke’s patriotic consolation.",
             "role": "analysis",
             "aos": [
               "ao2",
               "ao1"
             ],
-            "title": "A useful literary comparison with a factual qualification",
-            "note": "The poet’s name is Rupert Brooke. His sonnet imagines the dead English body enriching foreign earth; it does not explicitly describe blood seeping into the ground. The connection can still be illuminating: Duffy’s foreign dust belongs to another person’s suffering, which resists an easy national consolation. Describe this as a possible counter-reading beside Brooke rather than proof that Duffy deliberately mocks him.",
+            "title": "A literary contrast in the meaning of foreign soil",
+            "note": "Brooke’s sonnet imagines the English body enriching foreign earth; the blood imagery belongs to Duffy’s scene. Putting the two poems beside one another makes an illuminating contrast between national consolation and attention to another person’s suffering. The essay presents that connection as a possible reading, without requiring proof that Duffy deliberately alludes to Brooke.",
             "highlights": [
               {
-                "text": "This calls to mind the famous line from ",
+                "text": "This calls to mind ",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -704,7 +704,7 @@
                 ]
               },
               {
-                "text": "The Soldier by Rupert Brook",
+                "text": "The Soldier by Rupert Brooke",
                 "role": "context",
                 "aos": [
                   "ao3",
@@ -720,7 +720,7 @@
                 ]
               },
               {
-                "text": "in which an English soldier dies proudly in order that his blood will seep into some foreign field and make it forever England",
+                "text": "in which the dead English body is imagined as enriching foreign soil and making it forever England",
                 "role": "context",
                 "aos": [
                   "ao3",
@@ -728,7 +728,7 @@
                 ]
               },
               {
-                "text": ", though the memory of it here seems to mock Brooks’s patriotism.",
+                "text": ", though Duffy’s image of another person’s blood staining foreign dust can be read as a challenge to Brooke’s patriotic consolation.",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -860,18 +860,26 @@
         "segments": [
           {
             "id": "war-photographer-author-10-1",
-            "text": "Structurally, the poem is interesting.",
+            "text": "Structurally, the poem gives disturbing experiences a controlled and repeated form.",
             "role": "point",
             "aos": [
               "ao1"
             ],
-            "title": "Replace a general judgement with a formal claim",
-            "note": "The sentence signals a shift to structure but does not yet identify what matters. The next sentences need to name the repeated stanza form and account for the relation between end-rhyme, internal echoes and emotional pressure. Students can learn to begin a structural paragraph with that more specific argument.",
+            "title": "A formal pattern which holds disturbing experience",
+            "note": "This topic sentence identifies the structural tension the paragraph will explain. The stanza and rhyme patterns provide an ordered form, while the memories and responses within that form remain unsettling. The argument concerns the limits of arrangement rather than a break in the stated rhyme scheme.",
             "highlights": [
               {
-                "text": "Structurally, the poem is interesting.",
+                "text": "Structurally, the poem gives disturbing experiences ",
                 "role": "point",
                 "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "a controlled and repeated form.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
                   "ao1"
                 ]
               }
@@ -879,17 +887,17 @@
           },
           {
             "id": "war-photographer-author-10-2",
-            "text": "It sticks to a relatively common ABBCDD rhyme scheme throughout, though some of the strongest rhymes appear outside of this: the “again / pain” rhyme in verse 2 for example, or the “tears / beers” rhyme in the final verse.",
+            "text": "It uses an ABBCDD end-rhyme scheme throughout, with additional internal echoes such as “again / pain” in verse 2 and “tears / beers” in the final verse.",
             "role": "analysis",
             "aos": [
               "ao2",
               "ao1"
             ],
-            "title": "Internal echoes add to the end-rhyme pattern",
-            "note": "The four six-line stanzas follow the stated end-rhyme pattern. The extra pair in stanza two joins a line-ending word with one inside the next line; the final-stanza pair occurs within one line. Such internal echoes supplement the pattern rather than violate it. The first pair also depends on how the word ending in -gain is pronounced. Distinguish kinds of rhyme before explaining their effects.",
+            "title": "Internal echoes supplement the end-rhyme scheme",
+            "note": "The four six-line stanzas retain the ABBCDD end-rhyme pattern. In stanza two, a line-ending word echoes a word inside the next line; the final-stanza pair occurs within one line. These additional sound links can affect pace or tone without changing the end-rhyme scheme. The first pair also depends on the pronunciation of again.",
             "highlights": [
               {
-                "text": "It sticks to a relatively common ABBCDD rhyme scheme throughout, though some of the strongest rhymes appear outside of this: the ",
+                "text": "It uses an ABBCDD end-rhyme scheme throughout, with additional internal echoes such as ",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -904,7 +912,7 @@
                 ]
               },
               {
-                "text": " rhyme in verse 2 for example, or the ",
+                "text": " in verse 2 and ",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -919,7 +927,7 @@
                 ]
               },
               {
-                "text": " rhyme in the final verse.",
+                "text": " in the final verse.",
                 "role": "analysis",
                 "aos": [
                   "ao2",
@@ -930,17 +938,17 @@
           },
           {
             "id": "war-photographer-author-10-3",
-            "text": "In doing this, Duffy seems to be showing some kind of conflict within the order; as though she is establishing a rhyme scheme but deliberately breaking it, in order to show how fragile our order is.",
+            "text": "These echoes enrich the pattern rather than break it; the tension lies between the poem’s formal order and the unsettling memories it contains, suggesting that arranging suffering does not necessarily bring it under control.",
             "role": "analysis",
             "aos": [
               "ao2",
               "ao1"
             ],
-            "title": "Preserve the argument about order, revise its evidence",
-            "note": "The insight that formal order is under pressure remains worth pursuing, but the cited internal rhymes do not break the end-rhyme scheme. A stronger version could compare the controlled stanza pattern with sentences that cross its lines, the hands’ delayed trembling, or the conflict between the solemn image and its brief public reception. An interpretation becomes stronger when its technical evidence is corrected.",
+            "title": "Order can contain suffering without resolving it",
+            "note": "The paragraph connects a formal observation with the essay’s larger account of representation. A photograph or a poem can organise an experience without mastering its emotional effects. The photographer’s delayed trembling and the return of the remembered encounter support this reading. Formal control and inner disturbance can coexist.",
             "highlights": [
               {
-                "text": "In doing this, Duffy seems to be showing some kind of conflict within the order; as though she is establishing a rhyme scheme but deliberately breaking it, in order to show how fragile our order is.",
+                "text": "These echoes enrich the pattern rather than break it; the tension lies between the poem’s formal order and the unsettling memories it contains, suggesting that arranging suffering does not necessarily bring it under control.",
                 "role": "analysis",
                 "aos": [
                   "ao2",

@@ -1,0 +1,1103 @@
+{
+  "modelEssay": {
+    "author": "Agard",
+    "textNoun": "poem",
+    "essayLabel": "From the human-written essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-1-1",
+            "text": "In this poem, Agard – whose family were from Guyana in South America – explores the struggle for British people of Afro-Caribbean heritage to learn about their own history, given the fact that so much of the contemporary British education system focuses on a largely white curriculum.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Whose past is made available?",
+            "note": "The opening gives the essay a clear argument: a curriculum distributes recognition as well as information. Agard himself was born in Guyana, rather than merely having family from there. His experience of colonial education is relevant alongside the poem’s address to a British readership. The poem can challenge a selective inheritance without claiming that every school teaches an identical syllabus.",
+            "highlights": [
+              {
+                "text": "In this poem, Agard – ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "whose family were from Guyana in South America",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – explores the struggle for British people of Afro-Caribbean heritage to learn about their own history, given the fact that ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "so much of the contemporary British education system focuses on a largely white curriculum",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-1-2",
+            "text": "He recognises the imbalance of power and how hard it is for black figures to gain the recognition and remembrance that they deserve.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Recognition is a form of power",
+            "note": "This is more than a complaint about missing names. Being repeatedly offered some people as historical actors and others as absent can shape whose achievements a learner considers possible. The poem counters that distribution through the space, rhythm and imagery it gives the recovered figures. Carry this opening idea into the discussion of form.",
+            "highlights": [
+              {
+                "text": "He recognises the imbalance of power and how hard it is for black figures to gain the recognition and remembrance that they deserve.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-2-1",
+            "text": "The first thing any reader notices about this poem is that it’s written in a way that preserves and celebrates his Afro-Caribbean dialect.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The voice already performs the argument",
+            "note": "The poem demands recognition in the language of the person making the demand. Caribbean Creole carries its own grammatical and cultural resources; it is not Standard English unsuccessfully attempted. That matters because the reader encounters the speaker’s authority before the poem explicitly announces an independent search for identity.",
+            "highlights": [
+              {
+                "text": "The first thing any reader notices about this poem is that it’s written in a way that preserves and celebrates his Afro-Caribbean dialect.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-2-2",
+            "text": "“Dem tell me, wha’ dem wan to tell me” uses phonetical spelling to produce his accent, an act that could be seen to stand in defiance of some more traditional poetic values.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Accent, grammar and an exact quotation",
+            "note": "The essay captures the refrain’s challenge but compresses and alters its wording. Check AQA’s version before memorising it: the word is want, and the line beginning Wha does not contain the inserted apostrophe. The writing represents pronunciation and grammar, not pronunciation alone. The repeated telling also makes the speaker’s complaint audible as an imposed lesson.",
+            "highlights": [
+              {
+                "text": "“Dem tell me, wha’ dem wan to tell me”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " uses phonetical spelling to produce his accent, an act that could be seen to stand in defiance of some more traditional poetic values.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-2-3",
+            "text": "Poetry, however, has always challenged convention and Agard is doing no more than following in the footsteps of the greats when he does this.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A place within poetry as well as a challenge to it",
+            "note": "This is an engaging answer to the idea that literary authority belongs only to one approved voice. The word always makes a broad claim: poetic traditions can preserve conventions as well as challenge them. The strongest local evidence is that Agard makes his voice formally resourceful through changing line lengths, repetition and sound.",
+            "highlights": [
+              {
+                "text": "Poetry, however, has always challenged convention and Agard is doing no more than following in the footsteps of the greats when he does this.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-2-4",
+            "text": "Lewis Carrol’s The Jabberwocky springs to mind, and we mustn’t forget that many of the words Shakespeare is credited as having invented were actually simply working-class slang phrases that he was simply the first to record.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A literary parallel with a factual limit",
+            "note": "The author’s comparison usefully treats linguistic invention as part of literary tradition. Lewis Carroll’s name and the title Jabberwocky need that spelling. Shakespeare’s first recorded uses do not establish that many were simply working-class slang; some may have circulated orally, while other words were creatively formed. That unsupported generalisation should not become a fact students memorise.",
+            "highlights": [
+              {
+                "text": "Lewis Carrol’s The Jabberwocky",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " springs to mind, and we mustn’t forget that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "many of the words Shakespeare is credited as having invented were actually simply working-class slang phrases that he was simply the first to record",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Shakespeare Birthplace Trust: first recorded uses and invention",
+                "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/shakespeares-words/"
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-2-5",
+            "text": "Here, Agard is using his own spelling in order to maintain control and ownership over the poem – this is his story and he’ll tell it how he wants to.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Form becomes an act of ownership",
+            "note": "The emphatic final clause of this sentence catches the poem’s energy. The speaker does not wait for institutional permission before using his voice. Develop the link between that independence and the ending’s active self-definition: the poem itself can be one of the things he makes while recovering a past.",
+            "highlights": [
+              {
+                "text": "Here, Agard is using his own spelling in order to maintain control and ownership over the poem – this is his story and he’ll tell it how he wants to.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-3-1",
+            "text": "Those opening lines also clearly establish the main theme of the poem – that the poet has been disempowered by being forced to learn white British history instead of the history of his own identity.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An argument about access, rather than a simple choice of histories",
+            "note": "The opening establishes unequal control over what can be learnt. It need not mean that learning British history and recovering Black history are mutually exclusive. The poem asks why one has been made familiar while the other has been withheld, then changes that imbalance through its own selection.",
+            "highlights": [
+              {
+                "text": "Those opening lines also clearly establish the main theme of the poem – that the poet has been disempowered by being forced to learn white British history instead of the history of his own identity.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-3-2",
+            "text": "Though he doesn’t ever explicitly make it clear who “dem” are, it is clear to the reader that they represent the white establishment that controls education and culture in the UK.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An unnamed authority can extend beyond one teacher",
+            "note": "Reading the pronoun as educational and cultural authority is well supported by the catalogue of lessons. The pronoun does not identify every member of that authority as an individual, however. Its anonymity lets the complaint reach a system of selection rather than depend on proving the intention of one named teacher.",
+            "highlights": [
+              {
+                "text": "Though he doesn’t ever explicitly make it clear who ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“dem”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " are, it is clear to the reader that they represent ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the white establishment that controls education and culture in the UK",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-3-3",
+            "text": "He claims that they “Bandage up me eye with me own history” and “Blind me to me own identity.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Two linked metaphors turn teaching into obstruction",
+            "note": "The paired images make a supposedly informative process prevent sight. Repetition of the first-person possessive intensifies the deprivation: it concerns knowledge through which the speaker might recognise himself. The quotation follows AQA’s wording, although punctuation supplied by an essay should not be mistaken for punctuation printed in the poem.",
+            "highlights": [
+              {
+                "text": "He claims that they "
+              },
+              {
+                "text": "“Bandage up me eye with me own history”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "“Blind me to me own identity.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-3-4",
+            "text": "The image of the bandage is interesting as bandages are put over wounds and so here he is almost suggesting that they are doing what they’re doing to protect a wound – as though Agard’s own history is something that needs healing.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A persuasive reading which the next verb can test",
+            "note": "The essay finds a productive tension between care and damage. A bandage might imply that authority presents its restrictions as protective or beneficial, yet the next action exposes deprivation. The wound itself is the essay’s inference. Another reading is that a selective version of history becomes the very material used to obstruct historical understanding.",
+            "highlights": [
+              {
+                "text": "The image of the bandage is interesting as bandages are put over wounds and so here he is almost suggesting that they are doing what they’re doing to protect a wound – as though Agard’s own history is something that needs healing.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-3-5",
+            "text": "The result, however, is that it “blinds” him to his “identity” – it hides who he really is.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A conclusion made through the language of sight",
+            "note": "The explanation connects a bodily image with an inward consequence. The essay adapts the poem’s verb into blinds rather than quoting its exact form. Distinguish an adapted reference from a verbatim quotation. Identity is also more than something waiting intact to be uncovered: the final act of making suggests an active relationship with what is recovered.",
+            "highlights": [
+              {
+                "text": "The result, however, is that it ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“blinds”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " him to his ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“identity”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – it hides who he really is.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-4-1",
+            "text": "Throughout the poem Agard brings out the significant historical figures from Black history and contrasts them by mocking some of the white cultural history he had forced upon him.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Juxtaposition changes the value of familiar material",
+            "note": "The satire depends on putting nursery rhyme, folk legend and canonical history beside excluded achievements. These are not all the same kind of knowledge. Their familiarity makes the absence of revolutionary leadership or practical care striking; the poem asks how the curriculum has assigned attention and credibility.",
+            "highlights": [
+              {
+                "text": "Throughout the poem Agard brings out the significant historical figures from Black history and contrasts them by mocking some of the white cultural history he had forced upon him.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-4-2",
+            "text": "This emphasises the imbalance of power where white history is deemed more significant than Black history.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A point which needs the following examples",
+            "note": "This sentence states the paragraph’s claim clearly. The contrast becomes convincing when the essay explains how rhyme and juxtaposition make trivial or legendary material easy to remember while historically consequential Black figures have been left outside that memory. State the imbalance, then show the mechanism.",
+            "highlights": [
+              {
+                "text": "This emphasises the imbalance of power where white history is deemed more significant than Black history.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-4-3",
+            "text": "For example, he says, “dem tell me bout Dick Whittington and he cat, But Toussaint L’Ouverture, no dem never tell me bout dat”.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The turn interrupts a ready-made lesson",
+            "note": "The contrastive conjunction redirects the familiar rhyme towards a name the speaker has had to recover. That creates a change of attention rather than merely adding another item to a list. The essay combines several verse lines into one quotation; use slashes or an ellipsis where appropriate and check capitalisation when copying exact evidence.",
+            "highlights": [
+              {
+                "text": "For example, he says, "
+              },
+              {
+                "text": "“dem tell me bout Dick Whittington and he cat, But Toussaint L’Ouverture, no dem never tell me bout dat”.",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-4-4",
+            "text": "Agard tells the story of Toussaint L’Ouverture, the heroic slave who liberated Haiti during the revolution, and reminds – and shames – the reader by revealing that most of us would never have heard of this heroic, brave rebel who rose up against the French as early as the 1700s.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A revolutionary leader, with a chronology to keep clear",
+            "note": "Toussaint Louverture was formerly enslaved and became a major leader of the Haitian Revolution. He died in French captivity in 1803; Haiti declared independence in 1804. The essay’s compressed description should not imply that he personally lived to establish the independent republic. Its broader claim about omitted Black agency remains strong, while assumptions about what every reader knows will vary.",
+            "highlights": [
+              {
+                "text": "Agard tells the story of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Toussaint L’Ouverture, the heroic slave who liberated Haiti during the revolution",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", and reminds – and shames – the reader by revealing that most of us would never have heard of this heroic, brave rebel ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "who rose up against the French as early as the 1700s",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "French national overseas archives: Toussaint Louverture (1743–1803)",
+                "url": "https://archives-nationales-outre-mer.culture.gouv.fr/decouvrir-notre-offre-culturelle/toussaint-louverture-1743-1803"
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-4-5",
+            "text": "Agard reveals that slavery was not simply a case of Africans being victimised, as it is so often presented, but that they fought back and won significant victories throughout history.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Recovering agency without denying oppression",
+            "note": "This is an important development of the argument: the omitted histories contain action and resistance, not only suffering. That recovery need not minimise the violence of enslavement. The poem’s celebration changes who can be imagined as a maker of history and gives the speaker resources for his own act of self-definition.",
+            "highlights": [
+              {
+                "text": "Agard reveals that slavery was not simply a case of Africans being victimised, as it is so often presented, but that they fought back and won significant victories throughout history.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-5-1",
+            "text": "Toussaint is described as a “a slave, with vision,” who “lick back, Napoleon, battalion, and first Black Republic born.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Short lines make a historical portrait expand",
+            "note": "The narrow lines give individual words unusual prominence, while the sound linking the French leader and his military force can make imperial power audible before the resistance is celebrated. The essay supplies commas where AQA prints line breaks and adds an extra article before the first quotation. The verse compresses a revolutionary history; it is not a complete chronological account.",
+            "highlights": [
+              {
+                "text": "Toussaint is described as a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“a slave, with vision,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " who ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“lick back, Napoleon, battalion, and first Black Republic born.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-5-2",
+            "text": "Here, Agard gives him a “vision” – a dream – and reminds us that humans can overcome even slavery to become so much more than we were born with.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Vision answers an earlier loss of sight",
+            "note": "The essay’s dream reading gains force beside the earlier obstruction of the speaker’s eyes. A recovered historical figure can see possibilities that the imposed account prevents the learner from seeing. The metaphor therefore connects political leadership with the poem’s larger concern about knowledge, rather than simply supplying a positive adjective.",
+            "highlights": [
+              {
+                "text": "Here, Agard gives him a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“vision”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – a dream – and reminds us that humans can overcome even slavery to become so much more than we were born with.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-5-3",
+            "text": "This reminds everyone of the power that exists within us all, and, given his African roots, it would seem essential to remind some of the most disadvantaged people in society of the numerous ways that their ancestors managed to rise up and become more.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An inheritance becomes a resource for the present",
+            "note": "This develops the poem’s public significance beyond one biography. Ancestry need not make every Black reader’s experience identical, and the poem also challenges readers outside that heritage. Its contribution is to offer figures of achievement and resistance within a field of recognition from which they have been excluded.",
+            "highlights": [
+              {
+                "text": "This reminds everyone of the power that exists within us all, and, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "given his African roots",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", it would seem essential to remind some of the most disadvantaged people in society of the numerous ways that their ancestors managed to rise up and become more.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-6-1",
+            "text": "The writing is structured so that the stories of the figures are in their own section, almost as though each is given their own poem.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The page redistributes historical space",
+            "note": "The extended portraits of Toussaint, Nanny and Mary Seacole interrupt the recurring lessons. In AQA’s printing, italics distinguish those portraits as well as their shorter, irregular lines. Not every named figure receives a separate portrait. This visible and audible redistribution makes the poem perform the change in attention which the essay argues for.",
+            "highlights": [
+              {
+                "text": "The writing is structured so that the stories of the figures are in their own section, almost as though each is given their own poem.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-6-2",
+            "text": "Nanny de Maroon is brought to life with a series of elegant, fantastical, dreamlike images about her struggle and freedom.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Imaginative language gives resistance direction",
+            "note": "The movement from mountainous aspiration through fire and flowing water can make struggle feel visionary, energetic and capable of travelling towards freedom. Nanny was a historical Maroon leader, not merely a dream figure. The imagery lets a historical person exceed a bare textbook label without turning her achievements into fiction.",
+            "highlights": [
+              {
+                "text": "Nanny de Maroon is brought to life with a series of elegant, fantastical, dreamlike images about her struggle and freedom.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-6-3",
+            "text": "He contrasts our celebration of Nelson and Waterloo with our near ignorance of Shaka Zulu.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A rhyme can expose unequal familiarity",
+            "note": "The pairing places a familiar British military memory beside a Zulu leader. Nelson belongs particularly to Trafalgar, while Waterloo is another familiar victory; the poem does not say he fought there. The rhyme links different references while the negative turn asks what has been left outside a recognisable public story.",
+            "highlights": [
+              {
+                "text": "He contrasts our celebration of Nelson and Waterloo with our near ignorance of Shaka Zulu.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-6-4",
+            "text": "This raises one interesting theme in the background of the poem: the fact that Shaka fought against the British, as we were back then.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A factual correction: Shaka is not the 1879 commander",
+            "note": "Shaka died in 1828. The Anglo-Zulu War of 1879 was fought during Cetshwayo’s reign, so the essay conflates Shaka with a later confrontation. This is a historical correction rather than a difference of interpretation. The larger point about viewing history beyond a British victory narrative can still stand without attributing that war to him.",
+            "highlights": [
+              {
+                "text": "This raises one interesting theme in the background of the poem: ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the fact that Shaka fought against the British, as we were back then",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "South African History Online: Shaka",
+                "url": "https://sahistory.org.za/people/shaka-zulu"
+              },
+              {
+                "title": "National Army Museum: the Zulu War of 1879",
+                "url": "https://www.nam.ac.uk/explore/zulu-war"
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-6-5",
+            "text": "These days, however, Agard would remind us that our multi-cultural and mult-racial society must begin looking at the concept of history differently.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "The present reader is asked to rethink an inheritance",
+            "note": "The essay brings the historical catalogue into a contemporary discussion of belonging. That is a relevant contextual connection, but avoid making diversity sound like a recent event which first gave other histories value. The poem’s criticism is that significant lives were already there and were not given the attention they deserved.",
+            "highlights": [
+              {
+                "text": "These days, however, ",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "Agard would remind us that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "our multi-cultural and mult-racial society must begin looking at the concept of history differently.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-6-6",
+            "text": "Our globalised history isn’t white anymore, and it isn’t only British.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Recognition changes; the past was never exclusively white",
+            "note": "The force of this claim is a change in whose history gets recognised. The global past itself has always included many peoples and cultures. Read the sentence as the essay’s call to revise an inherited account, rather than as a literal claim that a previously all-white world has only recently become diverse.",
+            "highlights": [
+              {
+                "text": "Our globalised history isn’t white anymore, and it isn’t only British.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-6-7",
+            "text": "Our lives are intertwined with the world around us and an understanding of the past simply isn’t possible without an understanding of cultures and experiences beyond our sceptered isle.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A national account is also an account of relationships",
+            "note": "This is a thoughtful extension: empire, migration, trade and resistance make histories interdependent. The possessive national idiom at the end gives the essay a voice of its own. A student could connect this reflection with the unanswered question about Indigenous peoples, which challenges a discovery story by asking whose experience its language leaves out.",
+            "highlights": [
+              {
+                "text": "Our lives are intertwined with the world around us and ",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "an understanding of the past simply isn’t possible without an understanding of cultures and experiences beyond our sceptered isle",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-7-1",
+            "text": "The poem ends with strong words that show how Agard is rising against the unjust power of a white educational system, showing the reader that we can change society by standing up for ethnic identities.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The conclusion moves from complaint towards action",
+            "note": "This paragraph returns to the opening power imbalance but gives the speaker a changing role. He has spent much of the poem describing what others tell him; the ending gives him an activity of his own. That structural change supports the essay’s account of agency more precisely than strength of tone alone.",
+            "highlights": [
+              {
+                "text": "The poem ends with strong words that show how Agard is rising against the unjust power of a white educational system, showing the reader that we can change society by standing up for ethnic identities.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-7-2",
+            "text": "The final lines, “Dem tell me, Dem tell me wha dem want to tell me, But now I checking out me own history, I carving out me identity” show Agard encouraging other non-British people to stand up and learn their own history, to develop their own “identity.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Self-definition does not mean being non-British",
+            "note": "The ending’s contrastive turn and continuing verb forms make historical enquiry an ongoing action. The long quotation combines the final four lines, whose breaks and recurrence also deserve attention. The essay’s phrase non-British is too restrictive: a Black British reader can reclaim a neglected heritage without ceasing to be British, and the poem does not define its audience by one nationality.",
+            "highlights": [
+              {
+                "text": "The final lines, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“Dem tell me, Dem tell me wha dem want to tell me, But now I checking out me own history, I carving out me identity”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " show Agard encouraging ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "other non-British people",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to stand up and learn their own history, to develop their own ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“identity.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare identity and belonging in The Émigrée",
+                "url": "/poetry-anthology/the-emigree"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "checking-history-author-8-1",
+            "text": "The verb “carve” reminds us of the creation of art which is conscious and careful.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A verb of effort gives identity a made form",
+            "note": "The essay identifies a strong connection between creative work and self-definition. The poem uses carving rather than the isolated base form given here. Its material associations suggest effort, resistance and the making of a durable shape, so identity becomes something worked at rather than a label passively received.",
+            "highlights": [
+              {
+                "text": "The verb ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“carve”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " reminds us of the creation of art which is conscious and careful.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-8-2",
+            "text": "Through this he reminds us that we can all shape our identity and become who we want to be.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Agency has material as well as possibility",
+            "note": "The first-person activity supports the essay’s optimistic response. Complete freedom to become anything is a wider claim than the poem proves: inherited histories and present inequalities still shape the work. A more closely grounded version is that the speaker gains an active part in interpreting and forming his identity.",
+            "highlights": [
+              {
+                "text": "Through this he reminds us that we can all shape our identity and become who we want to be.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "checking-history-author-8-3",
+            "text": "In this way he takes the poem from only being about black history alone and into being about identity itself.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The particular history makes the wider claim possible",
+            "note": "This conclusion gives the essay an inclusive reach. Its wider relevance depends on the specificity of the exclusions it has examined, rather than leaving Black history behind as a narrow preliminary subject. The poem can speak about identity in general precisely through its particular recovery of neglected people, voices and achievements.",
+            "highlights": [
+              {
+                "text": "In this way he takes the poem from only being about black history alone and into being about identity itself.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about history develops",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases. Points direct the argument, evidence supplies quotations or precise references, analysis develops meanings and methods, and context connects those readings with relevant circumstances. One sentence can combine several roles.",
+            "The whole sentence opens its annotation. A yellow phrase shows evidence used by the essay; the note can still question its wording or interpretation. The author’s argument and original comparisons are preserved."
+          ]
+        },
+        "context": {
+          "title": "Context: colonial education and historical recognition",
+          "paragraphs": [
+            "Agard was born in Guyana and his writing challenges inherited accounts of language, culture and authority. Connect that context to the selection of names, the speaker’s voice and the final act of historical enquiry.",
+            "A historical claim can be checked separately from a poetic interpretation. The annotations distinguish factual issues, such as Shaka’s chronology, from competing readings of metaphor or tone."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 explores language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: voice, contrasting forms and a changed ending",
+          "paragraphs": [
+            "Explore how Creole voice, the recurring lesson and contrasting portraits enact the redistribution of attention. Explain how a sound or line break changes the reader’s encounter with a particular figure.",
+            "Track sight, light and making across the poem. Link a local image to the changing relation between what others tell the speaker and what he chooses to investigate."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: who has the authority to choose a past?",
+          "paragraphs": [
+            "Colonial education and the distribution of public recognition illuminate the poem’s choices. Context is useful when it explains why a contrast, voice or historical omission matters.",
+            "Distinguish the historical lives from their compressed poetic portraits. A good interpretation can be ambitious while remaining precise about a person’s achievements and chronology."
+          ]
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In Checking Out Me History, John Agard presents identity as something shaped by the histories a person is allowed to know, but also capable of being actively remade. The speaker challenges an education which makes some achievements familiar while withholding others. His answer takes place through the poem’s voice and organisation as well as its explicit statements: the excluded figures receive imaginative space, and the learner becomes someone who can choose what to investigate.",
+      "The refrain “Dem tell me” establishes an unequal relationship between a collective authority and an individual recipient. Its recurrence resembles a lesson imposed through repetition. Yet repeating the lesson within a complaint also gives the speaker control over its sound. Caribbean Creole makes that control audible from the beginning. The voice does not need to become the institution’s preferred voice before it can question the institution’s account of the world.",
+      "The early image of the bandage makes education’s claim to benefit the learner troubling. An object associated with care prevents sight, so supposed assistance becomes an obstruction. The repeated possessive connects that obstruction with a personal deprivation: the speaker is being separated from resources through which he might understand himself. History is therefore represented as a source of power over a living consciousness, rather than a neutral collection of facts about dead people.",
+      "The catalogues expose that power by setting familiar dates, legends and nursery material beside names which have been withheld. Their rhymes can make the authorised lessons sound readily repeatable, while the contrast asks why some far more consequential achievements are unfamiliar. The poem does not simply declare every British subject worthless. Florence Nightingale’s familiar place beside Mary Seacole’s absence makes unequal recognition visible within a shared field of wartime care.",
+      "The recovered portraits then change the encounter with history. In AQA’s printing, italics distinguish them, while shorter lines and altered rhythms give individual words space. Toussaint’s portrait concentrates vision, resistance and revolutionary change. It is a compressed celebration rather than an exhaustive biography. Its relation between seeing and political possibility also answers the opening deprivation of sight: historical recovery makes other futures imaginable.",
+      "Nanny’s portrait develops that imaginative resource through movement and energy. Mountain, fire and water give resistance a landscape and a direction. The historical figure becomes more than an item inserted into the earlier list; the poem changes how attention is given to her. Mary Seacole’s later portrait similarly makes care luminous through “a healing star”. The light does more than praise a good person: beside the opening blindness, it offers a different model of what knowledge can enable a learner to see.",
+      "The ending changes the relationship established by the refrain. After recalling the authority’s lessons again, the speaker turns towards his own enquiry. The continuing action makes this a practice rather than a completed recovery. The material force of “carving” then gives identity an actively made shape. Such work can involve effort and resistance; it is more demanding than receiving a label or exchanging one list of names for another.",
+      "Agard consequently joins historical justice to poetic creation. The speaker does not have to choose between possessing a particular heritage and addressing a wider audience. By showing how one selective account has limited recognition, he raises a broader question about who can define a person’s place in the world. The poem’s own voice, portraits and changing movement supply an answer in action: inherited authority can be questioned, and the past can become material with which to make a more fully understood self."
+    ]
+  }
+}

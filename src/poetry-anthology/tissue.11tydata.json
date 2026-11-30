@@ -1,0 +1,1240 @@
+{
+  "modelEssay": {
+    "author": "Dharker",
+    "textNoun": "poem",
+    "essayLabel": "From the human-written essay",
+    "markScheme": {
+      "title": "AQA’s annotated anthology poetry question",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "id": "tissue-author-1-1",
+            "text": "Essentially, Tissue is about the strength of weakness; it’s about how strong it is to be mortal and fragile and open to change.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A paradox worth following through the images",
+            "note": "This opening gives the essay a strong, arguable direction: something usually associated with weakness becomes a source of possibility. The later images need to show what kind of strength is meant. Paper can preserve a life, carry authority or admit light. Those functions overlap, but they do not make every form of fragility equally desirable.",
+            "highlights": [
+              {
+                "text": "Essentially, Tissue is about the strength of weakness; it’s about how strong it is to be mortal and fragile and open to change.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-2-1",
+            "text": "The first image claims that it’s the paper that “lets the light shine through” that could “alter things.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Light enters through a material condition",
+            "note": "The quotation connects a physical property with a possibility of change. The modal verb makes that possibility tentative rather than an accomplished fact. Notice that the paper becomes more open through age and use: the argument can grow from those material processes towards a larger reading about how people or institutions respond to experience.",
+            "highlights": [
+              {
+                "text": "The first image claims that it’s the paper that "
+              },
+              {
+                "text": "“lets the light shine through”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " that could "
+              },
+              {
+                "text": "“alter things.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-2-2",
+            "text": "Here, the light might represent goodness or health or possibly something divine, and she’s arguing that it is thin paper – not the concrete tower blocks, or heavy machinery, or anything produced by the 21st century desire for things that are stronger and more permanent; she argues that it is the thin things, fragile things, like paper, that really let the divine shine through.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A spiritual reading with room for other meanings",
+            "note": "The Qur’an and the recurring light make a spiritual interpretation well grounded. The essay’s movement towards the divine is therefore a substantial reading to develop, not something to dismiss because it exceeds a literal account of paper. The poem does not explicitly identify light with one fixed meaning, however. The machinery and tower blocks are the essay’s contextual extensions; the poem’s own later examples of monumental pride supply firmer support.",
+            "highlights": [
+              {
+                "text": "Here, the light might represent goodness or health or possibly something divine, and she’s arguing that it is thin paper – not the concrete tower blocks, or heavy machinery, or ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "anything produced by the 21st century desire for things that are stronger and more permanent",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "; she argues that it is the thin things, fragile things, like paper, that really let the divine shine through.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-3-1",
+            "text": "The rest of the poem uses a series of images to highlight the importance of something as simple and fragile as paper to preserve humanity.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An image sequence rather than a single equation",
+            "note": "The essay identifies a development across several kinds of paper. The important question is how their functions differ: family records preserve particular lives, maps organise space, and receipts register exchange. The later architect brings those materials together. Their common fragility lets the poem ask whether the authority they carry might be reconsidered.",
+            "highlights": [
+              {
+                "text": "The rest of the poem uses a series of images to highlight the importance of something as simple and fragile as paper to preserve humanity.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-4-1",
+            "text": "She talks about the books of the Koran, a religious book that was – like all religious books – originally used to record the names and dates of births and deaths.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Family writing in a sacred book",
+            "note": "The historical claim here needs correction. The Qur’an is Islam’s scripture; it did not originate as a register of births and deaths. The poem describes a hand adding family names and histories at the back of a copy. Nor can the claim be extended to all religious books. Distinguishing the sacred text from this private record strengthens the reading: ordinary, particular lives are kept close to a book carrying religious authority.",
+            "highlights": [
+              {
+                "text": "She talks about the books of the Koran, a religious book that was – like all religious books – originally used to record the names and dates of births and deaths.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "The Metropolitan Museum of Art: the Qur’an as scripture",
+                "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-4-2",
+            "text": "Here, the paper is worn thin with “attention” – an image she’ll return to later in the poem.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Care leaves a physical trace",
+            "note": "The abstract noun makes repeated handling and close regard visible through the condition of the page. Thinness need not mean neglect: the material changes because it has mattered to someone. This provides especially strong evidence for the essay’s central paradox, since apparent wear can bear witness to sustained care.",
+            "highlights": [
+              {
+                "text": "Here, the paper is worn thin with ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“attention”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – an image she’ll return to later in the poem.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-4-3",
+            "text": "The idea is that this fragile paper was capable of preserving the greatness of history – and remember that history too is transitory and forever changing.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Preservation without material invulnerability",
+            "note": "The page carries history while itself changing through use. That relationship supports a richer idea of preservation than an object remaining untouched forever. The details named in the poem are family relations, measurements and deaths; calling them greatness can recognise the value of ordinary lives, rather than require the names to belong to celebrated historical figures.",
+            "highlights": [
+              {
+                "text": "The idea is that this fragile paper was capable of preserving the greatness of history – and remember that history too is transitory and forever changing.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-4-4",
+            "text": "When I read this line, I often think about the names that were recorded, those who would have been great at the time, and how they had to fade and die in order for the new world to be born.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A personal response becomes an argument when tested",
+            "note": "The first-person reflection makes the essay’s engagement visible and opens a reading about generations succeeding one another. The poem records lives and deaths but does not say the named people were great, or that their deaths were necessary to create a better world. Keep those additional ideas as the essay’s reflection, then return to the intimate records and changing paper to test what they can sustain.",
+            "highlights": [
+              {
+                "text": "When I read this line, I often think about the names that were recorded, those who would have been great at the time, and how they had to fade and die in order for the new world to be born.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-5-1",
+            "text": "She then says that “If buildings were paper I might feel their drift.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A conditional experiment with solidity",
+            "note": "The imagined buildings are introduced conditionally. The quotation leaves out the comma after the first clause in AQA’s text, but preserves the crucial movement from a proposition to a possible perception. The poem is trying out an alternative material and the way it might be experienced, rather than giving a practical instruction to replace safe buildings with paper.",
+            "highlights": [
+              {
+                "text": "She then says that "
+              },
+              {
+                "text": "“If buildings were paper I might feel their drift.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-5-2",
+            "text": "There’s a nice play on words here, as she suggests that buildings made of paper would drift – they’d shift and be capable of change – but she’d also feel their “drift,” which is a kind of surfer term for understanding their meaning.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Movement and understanding in the same word",
+            "note": "The physical movement of a light building can coexist with the idiomatic idea of understanding its meaning. That double reading is productive because it connects the material experiment with a changed way of perceiving structures. The idiom is general colloquial English, rather than specifically a surfer term. Show how the surrounding language keeps both movement and understanding available.",
+            "highlights": [
+              {
+                "text": "There’s a nice play on words here, as she suggests that buildings made of paper would drift – they’d shift and be capable of change – but she’d also feel their ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“drift,”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which is a kind of surfer term for understanding their meaning.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-5-3",
+            "text": "She’s get their drift.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The essay voices the idiomatic possibility",
+            "note": "This brief sentence restates the proposed idiom; the source contains a small grammatical slip. It contributes an explanation rather than another quotation from the poem. To develop the reading further, ask what might become understandable when an apparently fixed structure can move or pass away.",
+            "highlights": [
+              {
+                "text": "She’s get their drift.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-5-4",
+            "text": "She’d know what they’re about.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Understanding is a possible consequence",
+            "note": "This continues the essay’s account of the idiom. The larger claim becomes stronger if it connects understanding with the poem’s conditional experiment: a different kind of structure might make the speaker newly sensitive to change, dependence or limits. It need not mean she has discovered one final explanation of buildings.",
+            "highlights": [
+              {
+                "text": "She’d know what they’re about.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-5-5",
+            "text": "If they were thinner, and more fragile – more human.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The material experiment returns to human scale",
+            "note": "The short fragment brings the imagined structure back to the opening argument about human vulnerability. The later move to the body gives this connection retrospective support. Qualify any assumption that a thinner material is literally more human; the relationship is an analogy which becomes more explicit near the end.",
+            "highlights": [
+              {
+                "text": "If they were thinner, and more fragile – more human.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-6-1",
+            "text": "Next come maps.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A change in example with political consequences",
+            "note": "This transition announces a new object. Its significance lies in what maps do as well as what they are made from: they represent terrain and give political or practical divisions a visible form. The following sentences must explain how the passage of sunlight changes our perception of that apparent authority.",
+            "highlights": [
+              {
+                "text": "Next come "
+              },
+              {
+                "text": "maps.",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-6-2",
+            "text": "She argues that thinner maps would allow the sun to shine through their borderlines.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Light passes across a represented boundary",
+            "note": "The poem says the sun shines through the map’s lines; it does not explicitly make this depend on a newly thinned map. The essay carries the earlier thinning image into this example. The association is reasonable if identified as a connection across the poem, rather than reported as a separate event which the verse states.",
+            "highlights": [
+              {
+                "text": "She argues that thinner maps would allow the sun to shine through their borderlines.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-6-3",
+            "text": "Here, she’s really suggesting that if we were thinner, more open to change, then perhaps we would no longer need wars.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "From a material image to an ethical possibility",
+            "note": "This is a large political interpretation, made more careful by the essay’s own tentative wording. The visible line cannot stop sunlight, so the map can invite doubt about boundaries treated as absolute. That does not demonstrate that accepting vulnerability would end every war. Explain the image’s challenge to rigid division while preserving the difference between an ethical possibility and a guaranteed outcome.",
+            "highlights": [
+              {
+                "text": "Here, she’s really suggesting that if we were thinner, more open to change, then perhaps we would no longer need wars.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-6-4",
+            "text": "We would no longer see borders if our understanding of them was less rigid.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Seeing through a border does not erase it",
+            "note": "The map permits a distinction between the represented boundary and the world it represents. Its line remains visible even when light crosses it. The essay can therefore argue for treating political divisions less absolutely without claiming the poem literally removes them or makes every border meaningless.",
+            "highlights": [
+              {
+                "text": "We would no longer see borders if our understanding of them was less rigid.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-6-5",
+            "text": "Again, she suggests that allowing for our fragility might make us more united and more powerful.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Different kinds of strength need distinguishing",
+            "note": "Unity and openness offer a persuasive alternative to the power of excluding or dominating others. The claim becomes more precise when it explains that altered relation, rather than treating more power as automatically desirable. The poem’s later criticism of monumental pride makes the kind of power at stake particularly important.",
+            "highlights": [
+              {
+                "text": "Again, she suggests that allowing for our fragility might make us more united and more powerful.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-6-6",
+            "text": "Again, light could be seen as representing an enlightenment that creates unity, or a force of the divine shining through.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The same light can sustain several related readings",
+            "note": "A spiritual illumination and a change in understanding can both emerge from the recurring image. The material fact of light crossing a line remains the anchor. Neither symbolic possibility needs to become a code applied identically to every appearance of light; the changing objects let its meanings develop.",
+            "highlights": [
+              {
+                "text": "Again, light could be seen as representing an enlightenment that creates unity, or a force of the divine shining through.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-7-1",
+            "text": "The sixth verse talks about capitalism.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An economic reading begins with a concrete exchange",
+            "note": "The receipts bring buying, selling and credit into the image sequence, so an economic interpretation has a clear textual basis. Capitalism names a larger system the essay chooses to examine; the stanza itself describes transactions without identifying a complete political programme or explicitly rejecting all exchange.",
+            "highlights": [
+              {
+                "text": "The sixth verse talks about ",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": "capitalism",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-7-2",
+            "text": "The “slips from grocery shops” reference the cash-money dealings we engage in day-to-day – the salaries we slave for.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Receipts record exchanges, not the whole economic argument",
+            "note": "The small records can make the power of numbers and money seem strikingly dependent on delicate material. The reference to salaries and slavery extends beyond what the stanza directly says. It can frame a critical reading of economic obligation, but should not be treated as an account of a job or wage described in the poem.",
+            "highlights": [
+              {
+                "text": "The ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“slips from grocery shops”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " reference the cash-money dealings we engage in day-to-day – the salaries we slave for.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-7-3",
+            "text": "She ridicules them and they seem insignificant: just “slips” from grocery shops (slips perhaps also suggesting mistakes.)",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A possible pun does not settle the tone",
+            "note": "The smallness of the receipts may diminish an authority which seems large in everyday life. The additional meaning of a slip as a mistake is possible wordplay, but the poem does not explicitly laugh at the documents. Look at the lightness and conditional movement of the whole stanza before deciding whether ridicule is its governing tone.",
+            "highlights": [
+              {
+                "text": "She ridicules them and they seem insignificant: just ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“slips”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " from grocery shops (slips perhaps also suggesting mistakes.)",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-7-4",
+            "text": "She argues that if we understand what is real, those things would fly our lives like paper kites – they’d cease to be important.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The kite image can suggest control as well as release",
+            "note": "The syntax gives the paper records a possible power to direct lives. A kite can rise and move freely while also depending on a tether and a guiding hand. The essay’s liberating reading is worth pursuing, but the image does not simply state that money ceases to matter. Its tension between lift and dependence can complicate the argument usefully.",
+            "highlights": [
+              {
+                "text": "She argues that if we understand what is real, those things would ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "fly our lives like paper kites",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – they’d cease to be important.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-8-1",
+            "text": "Towards the end, she returns to the building analogy and suggests that architects should use paper instead of brick so that “daylight” can “break through” – another reference to the divine or an enlightenment.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An imagined architect rather than a literal building rule",
+            "note": "The poem’s architect gathers the preceding materials into a speculative alternative. The light imagery supports the essay’s spiritual or intellectual reading, but the modal language keeps the proposal open. Interpret the change of building material as part of that imaginative experiment, rather than a practical demand to construct unsafe homes.",
+            "highlights": [
+              {
+                "text": "Towards the end, she returns to the building analogy and suggests that architects should use paper instead of brick so that ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“daylight”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " can ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“break through”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – another reference to the divine or an enlightenment.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-8-2",
+            "text": "Maybe, she suggests, if humanity didn’t try to build in a way that tried to live forever – in the way Ozymandias tried to do – maybe we could “trace a grand design” – the “grand design” which perhaps references the intelligent design of a creator.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Design can connect art, creation and a larger order",
+            "note": "The repeated language of making lets the essay ask a substantial metaphysical question about the relationship between human designs and a larger order. A creator is one possible interpretation in the religious and light imagery. The phrase need not invoke the specific modern doctrine called Intelligent Design. The Ozymandias connection is the essay’s comparison, not proof of a stated allusion in Dharker’s poem.",
+            "highlights": [
+              {
+                "text": "Maybe, she suggests, if humanity didn’t try to build in a way that tried to live forever – in the way Ozymandias tried to do – maybe we could ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“trace a grand design”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“grand design”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " which perhaps references ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "the intelligent design of a creator",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Compare Ozymandias",
+                "url": "/poetry-anthology/ozymandias"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-9-1",
+            "text": "Here, the enjambment between the verses focuses our attention on the idea of the “grand design” and the “living tissue” – the cellular structure of man – and takes her into a point where she compares the fragility of paper with the human form.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The syntax carries design into the body",
+            "note": "The enjambment between stanzas eight and nine brings the imagined design into contact with living material. The reader must cross the formal division to learn how the design is to be traced. This is more specific than saying that enjambment always means freedom: the particular delayed phrase changes the scale and substance of the building experiment.",
+            "highlights": [
+              {
+                "text": "Here, the enjambment between the verses focuses our attention on the idea of the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“grand design”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“living tissue”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – the cellular structure of man – and takes her into a point where she compares the fragility of paper with the human form.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-9-2",
+            "text": "We should “raise a structure never meant to last” – a human – made of “living tissue.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The title changes its material",
+            "note": "The movement from paper towards living tissue makes the title newly available as a reference to the body. The final line’s direct address will make that connection personal. The temporary structure can therefore become a human life, while still carrying the earlier histories, lines and exchanges which helped imagine it.",
+            "highlights": [
+              {
+                "text": "We should ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“raise a structure never meant to last”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – a human – made of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“living tissue.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-9-3",
+            "text": "This verse is where the real power of the poem comes out: the human form is not meant to last.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Mortality gives the essay’s argument its stakes",
+            "note": "This connects the temporary structure with the vulnerability of a human body. The interpretation is grounded in the declared limit on duration, rather than dependent on the architect being a literal divine creator. The sentence also shifts from noticing a device to explaining why the image matters to the essay as a whole.",
+            "highlights": [
+              {
+                "text": "This verse is where the real power of the poem comes out: the human form is not meant to last.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-9-4",
+            "text": "We are designed to die.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Design introduces a theological possibility",
+            "note": "A life which is not permanent can support an acceptance of mortality. Describing death as deliberately designed adds an account of intention which the poem does not explicitly confirm. That can belong to the essay’s spiritual interpretation, provided it remains a reading to argue for rather than a fact established by a metaphor.",
+            "highlights": [
+              {
+                "text": "We are designed to die.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-9-5",
+            "text": "We are designed to pass through time, and not outlast it.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A temporary life can still possess value",
+            "note": "The emphasis on living through time develops the essay’s challenge to permanence as the measure of worth. The poem’s records and acts of care make a life matter despite its limit. The strongest version of this claim can affirm that value without needing to prove that death serves one predetermined purpose.",
+            "highlights": [
+              {
+                "text": "We are designed to pass through time, and not outlast it.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-9-6",
+            "text": "By accepting this and allowing ourselves to be weak and fragile – thinned until we are “transparent with attention” – we will let some divine light shine through.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The return of attention connects the first pages and the body",
+            "note": "The repeated phrase carries the effect of handling a page towards a human analogy. It gives the spiritual reading a structural connection across the poem. The claim that divine illumination will follow acceptance is more definite than the verse’s speculative proposals. Keep its possibility and its emotional force while recognising that the poem does not announce a guaranteed spiritual reward.",
+            "highlights": [
+              {
+                "text": "By accepting this and allowing ourselves to be weak and fragile – thinned until we are ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“transparent with attention”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – we will let some divine light shine through.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-10-1",
+            "text": "This image is really at the tragic heart of the poem: fragility means death; it means we will fade away.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Tenderness can hold loss and value together",
+            "note": "The essay makes mortality emotionally central, rather than treating fragility as an abstract technical idea. A tragic reading is possible, but the poem’s care and possibility can also resist a wholly tragic conclusion. Ask how the ending holds the cost of a finite life together with the attention which makes that life matter.",
+            "highlights": [
+              {
+                "text": "This image is really at the tragic heart of the poem: fragility means death; it means we will fade away.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-10-2",
+            "text": "She wants us to embrace change and allow it.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ethical response inferred from the images",
+            "note": "The invitation to accept change is an interpretation of the image sequence, not a direct command issued in those words. It is supported by the imagined alternatives to monumental solidity. Distinguish openness to change from an obligation to welcome every loss or injury.",
+            "highlights": [
+              {
+                "text": "She wants us to embrace change and allow it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-10-3",
+            "text": "As a result, she is tender when she talks about it.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Tone needs the language of touch as evidence",
+            "note": "Tenderness is a useful claim because the poem returns to gentle handling near the end. The next quotation gives this judgement something specific to stand on. Explain how those tactile verbs change the emotional value of paper which might otherwise seem merely flimsy or disposable.",
+            "highlights": [
+              {
+                "text": "As a result, she is tender when she talks about it.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-10-4",
+            "text": "Paper – which here represents our skin – should be “smoothed and stroked.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Care is enacted through particular verbs",
+            "note": "The verbs describe attentive handling of paper and return in the movement towards skin. That repetition makes the body newly legible through a material already associated with names, use and care. The skin connection becomes explicit in the final line, so this is a reading supported by the poem’s overall sequence.",
+            "highlights": [
+              {
+                "text": "Paper – which here represents our skin – should be ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“smoothed and stroked.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-10-5",
+            "text": "It should be loved.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A short inference with a substantial basis",
+            "note": "This is the essay’s ethical conclusion from the tactile imagery. The poem does not state it as a universal rule, but the gentle verbs make the claim persuasive. Its force lies in giving a fragile life value without requiring it to become permanent or invulnerable first.",
+            "highlights": [
+              {
+                "text": "It should be loved.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-10-6",
+            "text": "It is “thinned to be transparent” – like an old person’s skin.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ageing body is an association to develop",
+            "note": "Thinning skin is a plausible connection with age and the poem’s opening reference to ageing paper. The verse does not identify one particular old person. Keep the analogy sensitive to the different processes: paper can wear through repeated handling, while a person’s vulnerability is not simply manufactured by being loved.",
+            "highlights": [
+              {
+                "text": "It is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“thinned to be transparent”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – like an old person’s skin.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-10-7",
+            "text": "Caring and being cared for makes us fragile, but it also makes us great.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Care recognises vulnerability as well as affecting material",
+            "note": "This gathers the essay’s tenderness into its main paradox. The handling of pages can contribute to their thinness, but caring for people does not necessarily make their bodies weaker. A more precise reading can say that care acknowledges vulnerability, gives it value, and leaves traces of relationship. Greatness here can mean the dignity of ordinary lives, rather than superiority or heroic achievement.",
+            "highlights": [
+              {
+                "text": "Caring and being cared for makes us fragile, but it also makes us great.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "id": "tissue-author-11-1",
+            "text": "Really, this poem is about the pointlessness of the dream of immortality.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A conclusion about permanence, with a useful limit",
+            "note": "The essay returns to the opening paradox through the desire to outlast change. That is a compelling synthesis of the temporary structure and the criticism of pride. The poem also values records and preservation, so it need not dismiss every wish to remember, continue or leave a legacy. It questions what kind of permanence people seek and at what cost.",
+            "highlights": [
+              {
+                "text": "Really, this poem is about the pointlessness of the dream of immortality.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tissue-author-11-2",
+            "text": "We should not try to live forever because it is the “paper that lets the light shine through… that could alter things.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A composite quotation returns to the opening",
+            "note": "The concluding quotation combines and adapts parts of the opening rather than reproducing one continuous phrase; the wording around the possibility of change is compressed. Its modal force matters to the conclusion. The strongest ending would hold together a finite life, a continuing capacity for care and the possibility of transformation, while keeping the essay’s spiritual interpretation open to argument.",
+            "highlights": [
+              {
+                "text": "We should not try to live forever because it is the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“paper that lets the light shine through… that could alter things.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How the argument about fragility and value develops",
+          "paragraphs": [
+            "Colours identify the roles of specific phrases. Points direct the argument, evidence supplies quotations or precise references, analysis explains meanings and methods, and context connects the reading with relevant beliefs or circumstances. A sentence can combine several roles.",
+            "The whole sentence opens its annotation. Yellow identifies how the essay uses a quotation or reference as evidence; the note can still question its accuracy or interpretation. The notes develop the essay’s spiritual and ethical readings while testing the steps which connect them to the poem."
+          ]
+        },
+        "context": {
+          "title": "A belief can be a context without becoming a settled meaning",
+          "paragraphs": [
+            "The Qur’an, the imagery of light and the language of design make religious perspectives relevant to a reading. A theological interpretation still needs to distinguish a possible connection from a claim explicitly made by the poem.",
+            "Political and economic contexts can illuminate maps, monuments and receipts. Use them to sharpen a reading of those objects rather than assume that a single abstract label explains the whole passage."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for anthology poetry",
+          "paragraphs": [
+            "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem; the exam response compares two.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: follow how the material changes its meaning",
+          "paragraphs": [
+            "Track how paper moves through family records, buildings, maps and receipts before the imagined design turns towards the body. Explain how a repeated image changes its function in a new setting.",
+            "Conditional language, enjambment across stanzas and the final one-line stanza help shape the speculative movement. Naming a method should lead to a specific explanation of its effect."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: faith, borders and the authority of records",
+          "paragraphs": [
+            "Religious writing, family history, political borders and economic records give paper different kinds of authority. Those contexts can help explain why the same fragile material matters in several ways.",
+            "The poem can sustain a spiritual reading without making its imagined architect a confirmed divine figure. Distinguish the contextual perspective you bring from what the verse establishes."
+          ]
+        }
+      }
+    }
+  },
+  "alternativeEssay": {
+    "title": "AI-written alternative essay",
+    "paragraphs": [
+      "In Tissue, Imtiaz Dharker questions the belief that value depends on permanence. Paper is easily damaged, yet it preserves names, organises space and records exchanges. The speaker follows those uses into an imagined alternative to monumental building, then turns the material towards the human body. The poem does not simply ask us to discard fragile things or to abandon making. It asks what a structure might become if it admitted change, light and the traces of other lives.",
+      "The opening makes transparency a possible source of transformation. The modal verb keeps the claim speculative, while the following account of ageing and handling gives it a material basis. A page can become thinner because it has been repeatedly attended to. Apparent weakness can therefore record a relationship rather than indicate worthlessness. Light may suggest understanding or spiritual illumination, especially beside the religious book, but its physical passage through paper remains the anchor for those larger meanings.",
+      "The family entries at the back of the Qur’an give this paradox an intimate scale. The poem describes particular lives through relations, measurements and deaths, setting private handwriting beside a sacred text. What matters is preserved in a material which use continues to alter. The return to gentle handling makes the record something cared for rather than an impersonal store of information. Preservation and change can occur together, unsettling the assumption that a valuable thing must remain untouched.",
+      "The imagined paper buildings extend the question towards structures which usually appear solid. Conditional language makes this an experiment in perception rather than a literal architectural instruction. Maps then give light a line to cross: political divisions and marks of terrain remain visible without becoming barriers to the sun. The image can challenge the authority of boundaries treated as absolute. It need not prove that every distinction is meaningless in order to suggest that a represented line has less final power than people sometimes give it.",
+      "The receipts introduce the possibility that delicate records can direct human lives. The image of “paper kites” can suggest lift and freedom, but a kite also depends on forces and attachments which guide it. That tension complicates a simple rejection of money as unimportant. The documents are physically light while their numbers carry real consequences. When the architect begins to gather the earlier materials into layers, the poem imagines reworking those relations rather than merely erasing the records of them.",
+      "The proposed design then permits daylight to pass through structures associated with pride. The scale expands from familiar papers towards the monumental, before the enjambment across stanzas carries design into “living tissue”. That change makes the title available as both a material of representation and a material of life. A spiritual reading can understand creation through this movement, while another can attend to an ethical contrast between a dominating monument and a vulnerable body. Neither requires the imagined structure to acquire value by lasting forever.",
+      "The final single-line stanza addresses the reader through “your skin”. After nine quatrains, the altered shape makes the body both a culmination and a disturbance of the pattern. Earlier records, borders and exchanges can now be reconsidered through the living people whom they describe or govern. The repeated language of gentle handling gives that recognition tenderness. Dharker makes a finite life worthy of attention without making it invulnerable. The poem’s continuing act of design becomes a way to imagine structures which recognise human limits, rather than seek authority by denying them."
+    ]
+  }
+}

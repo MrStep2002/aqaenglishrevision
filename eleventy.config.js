@@ -28,6 +28,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy(publicBankFiles({ registry: revisionTexts }));
   // The new pictures (web-sized copies, made from the originals kept outside this folder)
   eleventyConfig.addPassthroughCopy({ "src/assets/pictures": "assets/pictures" });
+  // Small responsive copies for the anthology cards; full illustrations stay separate.
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/cards");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/ozymandias-walter-hero-cascade.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/london-hero-v2.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/london-main-v2.jpg");
@@ -47,6 +49,12 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/remains-main.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/poppies-hero.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/poppies-main.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/war-photographer-hero.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/war-photographer-main.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/the-emigree-hero.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/the-emigree-main.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/checking-out-me-history-hero.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/checking-out-me-history-main.jpg");
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse.svg": "assets/images/site/mouse.svg" });
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse-white.svg": "assets/images/site/mouse-white.svg" });
   eleventyConfig.ignores.add("src/assets/**");
