@@ -55,6 +55,11 @@
       "src": "/poetry-anthology/images/cards/war-photographer-360.webp",
       "srcset": "/poetry-anthology/images/cards/war-photographer-360.webp 360w, /poetry-anthology/images/cards/war-photographer-720.webp 720w"
     },
+    "/poetry-anthology/tissue": {
+      "source": "tissue-main.jpg",
+      "src": "/poetry-anthology/images/cards/tissue-360.webp",
+      "srcset": "/poetry-anthology/images/cards/tissue-360.webp 360w, /poetry-anthology/images/cards/tissue-720.webp 720w"
+    },
     "/poetry-anthology/the-emigree": {
       "source": "the-emigree-main.jpg",
       "src": "/poetry-anthology/images/cards/the-emigree-360.webp",
