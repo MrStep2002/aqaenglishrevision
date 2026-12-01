@@ -229,6 +229,7 @@
       {%- endif %}
 {{ b.rest | safe }}
 {%- if poemReader %}{% include "poem-annotations.njk" %}{% endif %}
+{%- if layoutClass == "extract-reader" %}{% include "extract-annotations.njk" %}{% endif %}
     </main>
   </div>
 

@@ -6,6 +6,7 @@ const revisionTexts = require('./src/_data/revisionTexts.json');
 const { paragraphBankForText, publicBankFiles, clearTextBankCache } = require('./tools/load-text-banks');
 const { deferGameBanks } = require('./tools/defer-game-banks');
 const { poemAnnotations } = require('./tools/poem-annotations');
+const { extractAnnotations } = require('./tools/extract-annotations');
 const { checkPoetryEssay } = require('./tools/check-poetry-essays');
 
 module.exports = function (eleventyConfig) {
@@ -24,6 +25,7 @@ module.exports = function (eleventyConfig) {
   });
   eleventyConfig.addFilter('paragraphBank', paragraphBankForText);
   eleventyConfig.addFilter('poemAnnotations', poemAnnotations);
+  eleventyConfig.addFilter('extractAnnotations', extractAnnotations);
   // Images, styles and scripts are copied across untouched.
   // Only our own files are published. The old pictures in src/assets/images/ (other people's, from
   // the Google Sites version) are no longer used or published; only the mouse logo in images/site/ is.

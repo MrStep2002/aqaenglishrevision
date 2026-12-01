@@ -1,0 +1,22 @@
+{%- set readingNotes = b.rest | extractAnnotations %}
+{%- if readingNotes.length %}
+<section class="sec" aria-label="Extract quotation analysis">
+  <div class="wrap">
+    <details id="extract-analysis">
+      <summary>Read the recommended quotation analysis</summary>
+      <p>These are the same recommended quotations and notes used in the extract exercise, grouped by question.</p>
+      {%- for group in readingNotes %}
+      <h2>{{ group.label | escape }}: extract analysis</h2>
+      <p>{{ group.question | escape }}</p>
+      <dl>
+        {%- for quote in group.quotes %}
+        <dt><strong>{{ quote.text | escape }}</strong></dt>
+        <dd>{% for note in quote.notes %}<p>{{ note | escape }}</p>{% endfor %}</dd>
+        {%- endfor %}
+      </dl>
+      {%- endfor %}
+      <p><a href="/a-christmas-carol/characters">Read the character analysis</a> or <a href="/a-christmas-carol/key-quotes">revise more key quotations</a>.</p>
+    </details>
+  </div>
+</section>
+{%- endif %}
