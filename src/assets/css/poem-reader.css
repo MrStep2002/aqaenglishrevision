@@ -56,6 +56,37 @@
   }
 }
 
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./tissue-font/cormorant-garamond-latin-600-italic.woff2") format("woff2");
+}
+
+@media screen {
+  .tissue-hero-quote {
+    position: absolute;
+    z-index: 2;
+    inset-inline-start: clamp(32px, 4vw, 72px);
+    inset-block-end: clamp(26px, 3.5vw, 60px);
+    margin: 0;
+    color: #fff0d1;
+    font: italic 600 clamp(23px, 2.65vw, 42px)/1.12 "Cormorant Garamond", Newsreader, Georgia, serif;
+    text-shadow: 0 1px 3px #14252d, 0 0 14px rgb(16 28 33 / 80%);
+  }
+  .tissue-hero-quote span { margin-inline-start: .25em; }
+  .tissue-hero-quote span:last-child { margin-inline-start: .6em; }
+}
+
+@media screen and (max-width: 820px) {
+  .tissue-hero-quote {
+    inset-inline-start: clamp(12px, 3.5vw, 30px);
+    inset-block-end: clamp(9px, 2.8vw, 23px);
+    font-size: clamp(14px, 4.5vw, 32px);
+  }
+}
+
 @media screen and (max-width: 820px) {
   .plate.london-hero::before { aspect-ratio: 1.7; background-position: 70% center; }
 }
