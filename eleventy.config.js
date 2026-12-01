@@ -6,6 +6,7 @@ const revisionTexts = require('./src/_data/revisionTexts.json');
 const { paragraphBankForText, publicBankFiles, clearTextBankCache } = require('./tools/load-text-banks');
 const { deferGameBanks } = require('./tools/defer-game-banks');
 const { poemAnnotations } = require('./tools/poem-annotations');
+const { checkPoetryEssay } = require('./tools/check-poetry-essays');
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addWatchTarget('src/assets/data/');
@@ -17,6 +18,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addTransform('deferGameBanks', function (html) {
     return typeof this.outputPath === 'string' && this.outputPath.endsWith('.html')
       ? deferGameBanks(html, outputDirectory) : html;
+  });
+  eleventyConfig.addTransform('checkPoetryEssays', function (html) {
+    return checkPoetryEssay(html, this.inputPath);
   });
   eleventyConfig.addFilter('paragraphBank', paragraphBankForText);
   eleventyConfig.addFilter('poemAnnotations', poemAnnotations);
