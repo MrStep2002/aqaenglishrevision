@@ -60,9 +60,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap">
   {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
-  <link rel="stylesheet" href="/assets/css/site.css?v=5">
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
   <link rel="stylesheet" href="/assets/css/game-launcher.css?v=3">
-  {% if poemReader %}<link rel="stylesheet" href="/assets/css/poem-reader.css?v=25">{% endif %}
+  {% if poemReader %}<link rel="stylesheet" href="/assets/css/poem-reader.css?v=26">{% endif %}
   {% if q3GuidedReading %}<link rel="stylesheet" href="/assets/css/q3-reading.css">{% endif %}
   {% if q1Practice %}<link rel="stylesheet" href="/assets/css/q1-practice.css">{% endif %}
   {% if staffTool %}<link rel="stylesheet" href="/assets/css/staff-room.css">{% endif %}
@@ -228,6 +228,7 @@
       </aside>
       {%- endif %}
 {{ b.rest | safe }}
+{%- if poemReader %}{% include "poem-annotations.njk" %}{% endif %}
     </main>
   </div>
 

@@ -5,6 +5,7 @@
 const revisionTexts = require('./src/_data/revisionTexts.json');
 const { paragraphBankForText, publicBankFiles, clearTextBankCache } = require('./tools/load-text-banks');
 const { deferGameBanks } = require('./tools/defer-game-banks');
+const { poemAnnotations } = require('./tools/poem-annotations');
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addWatchTarget('src/assets/data/');
@@ -18,6 +19,7 @@ module.exports = function (eleventyConfig) {
       ? deferGameBanks(html, outputDirectory) : html;
   });
   eleventyConfig.addFilter('paragraphBank', paragraphBankForText);
+  eleventyConfig.addFilter('poemAnnotations', poemAnnotations);
   // Images, styles and scripts are copied across untouched.
   // Only our own files are published. The old pictures in src/assets/images/ (other people's, from
   // the Google Sites version) are no longer used or published; only the mouse logo in images/site/ is.
@@ -57,6 +59,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/checking-out-me-history-main.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/kamikaze-hero.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/kamikaze-main.jpg");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/tissue-hero.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/tissue-main.jpg");
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse.svg": "assets/images/site/mouse.svg" });
   eleventyConfig.addPassthroughCopy({ "src/assets/images/site/mouse-white.svg": "assets/images/site/mouse-white.svg" });

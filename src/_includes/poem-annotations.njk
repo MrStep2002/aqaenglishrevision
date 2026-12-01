@@ -1,0 +1,23 @@
+{%- set annotations = b.rest | poemAnnotations %}
+{%- if annotations.length %}
+<section class="sec" aria-label="All poem annotations">
+  <div class="wrap">
+    <details class="poem-essay-details poem-all-annotations" id="all-annotations">
+      <summary>Read all annotations</summary>
+      <h2>{{ title | escape }}: analysis notes</h2>
+      <p>These are the same notes and comparison links used in the interactive reader, collected here to read in order.</p>
+      <ol class="poem-annotation-list">
+        {%- for note in annotations %}
+        <li>
+          <h3><span class="poem-note-location">{{ note.location | escape }}</span>{{ note.phrase | escape }}</h3>
+          <div class="poem-annotation-copy">{{ note.analysis | safe }}</div>
+          {%- if note.comparisons %}
+          <div class="poem-annotation-comparisons"><strong>Compare with:</strong> {{ note.comparisons | safe }}</div>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ol>
+    </details>
+  </div>
+</section>
+{%- endif %}
