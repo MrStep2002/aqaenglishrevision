@@ -223,6 +223,101 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
 .content .sec-light h2 { border-top: 0; padding-top: 0; margin-top: .3em; }
 .content .lesson-section { display: flow-root; margin: 1.7em 0; }
 .content .lesson-section > h2 { margin-top: 0; }
+.unseen-practice .content { max-width: 66rem; }
+.unseen-practice .lesson-section > :is(p, .unseen-answer) { max-width: 42em; }
+.unseen-poem-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  align-items: start;
+  gap: 16px;
+}
+.unseen-walkthrough .unseen-poem-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+.content .unseen-poem-pair h3 { margin-top: 0; }
+.content .unseen-poem-pair .panel > :last-child { margin-bottom: 0; }
+.unseen-verse > span { display: block; padding-inline-start: 1em; text-indent: -1em; }
+.quote-pair-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5em 1em;
+  margin-bottom: 1em;
+}
+.quote-pair-toolbar button {
+  min-height: 44px;
+  padding: .45em .8em;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--card);
+  font-size: 1rem;
+  cursor: pointer;
+}
+.quote-pair-toolbar button:hover { border-color: var(--accent); }
+.quote-pair-toolbar button[aria-pressed="true"] { background: var(--world); border-color: var(--world); color: white; }
+.content .quote-pair-toolbar p { margin: 0; font-size: 1rem; color: var(--muted); }
+.quote-pair-phrase {
+  display: inline;
+  max-inline-size: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: var(--pair-bg);
+  box-shadow: inset 0 -2px var(--pair-edge);
+  color: #202123;
+  font: inherit;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  text-align: inherit;
+  text-indent: 0;
+  cursor: pointer;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.quote-pair-phrase:hover { outline: 2px solid var(--pair-edge); outline-offset: 1px; }
+.quote-pair-phrase[aria-describedby="pair-colour-and-sound"], #pair-colour-and-sound {
+  --pair-bg: #ffebbe;
+  --pair-edge: #8b692c;
+}
+.quote-pair-phrase[aria-describedby="pair-fragility"], #pair-fragility {
+  --pair-bg: #dceafd;
+  --pair-edge: #234f90;
+}
+.quote-pair-phrase[aria-describedby="pair-comfort"], #pair-comfort {
+  --pair-bg: #d4ede4;
+  --pair-edge: #3e7866;
+}
+.quote-pair-phrase[aria-describedby="pair-control"], #pair-control {
+  --pair-bg: #e9dff4;
+  --pair-edge: #80629a;
+}
+.quote-pair-note[role="tooltip"] {
+  position: fixed;
+  z-index: 40;
+  width: min(23rem, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: .65em .8em;
+  border: 1px solid var(--rule);
+  border-inline-start: 4px solid var(--pair-edge);
+  border-radius: 6px;
+  background: var(--card);
+  box-shadow: 0 5px 20px rgb(0 0 0 / 18%);
+  color: var(--ink);
+  font-size: max(1rem, .9em);
+  line-height: 1.45;
+}
+.content .quote-pair-note[role="tooltip"] p { margin: .3em 0 0; }
+.unseen-answer {
+  margin: 1em 0;
+  padding: .7em 1em;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--card);
+}
+.unseen-answer > summary { cursor: pointer; font-weight: 600; }
+.unseen-answer[open] > summary { margin-bottom: 1em; }
+.unseen-answer > :last-child { margin-bottom: 0; }
 /* Article illustrations sit beside the text, which continues beneath them. */
 .content .wrap:has(> .article-image) { display: flow-root; }
 .content .article-image { float: right; width: 48%; margin: 0 0 .8em 1em; }

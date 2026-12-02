@@ -2,38 +2,168 @@
 seoTitle: "Unseen Poetry | GCSE Unseen Poetry Practice"
 title: "Unseen Poetry"
 permalink: /unseen-poetry.html
-description: "Practise reading an unfamiliar poem, building an interpretation and comparing two poets’ choices."
+description: "Work through AQA GCSE Unseen Poetry step by step with Claude McKay’s The Tropics in New York and Amy Lowell’s The Taxi."
+marginNotes: true
+layoutClass: unseen-walkthrough
+templateEngineOverride: njk
 ---
 
 <section class="banner banner-contains-heading banner-mobile-heading">
-<div class="wrap">
-<h1 class="tc">Unseen Poetry</h1>
-</div>
+  <div class="wrap">
+    <h1 class="tc">Unseen Poetry</h1>
+  </div>
 </section>
-<section class="front-block">
-<div class="panel">
-<h2>Start with what you notice</h2>
-<p>Read the poem once to get your bearings. Who is speaking? What are they describing, and how do they seem to feel about it? Read it again and look for a word, image or change in tone that helped you decide.</p>
-</div>
+
+<section class="lesson-section" aria-labelledby="exam-walkthrough">
+  <h2 id="exam-walkthrough" tabindex="-1">Work through a poem pair</h2>
+  <aside class="note" aria-label="Suggested timings">
+    <strong>Timed practice</strong>
+    <p>Try 35 minutes for the first question and 10 minutes for the comparison. Include reading and planning in those times.</p>
+  </aside>
+  <p>In Paper 2, Section C, you answer a 24-mark question on one poem and an 8-mark question comparing it with a second. Start with Claude McKay’s <cite>The Tropics in New York</cite>, then compare it with Amy Lowell’s <cite>The Taxi</cite>. Try each step before opening the example.</p>
+  <p><a href="#practice">Go to more practice</a></p>
 </section>
-<section class="front-block">
-<h2>Analyse and compare</h2>
-<div class="front-split">
-<div class="main">
-<h3>One poem</h3>
-<p>Make a point about the poem, quote a short phrase and explain what its words suggest. Look for a shift between the start and the end, especially if it changes how you understand the speaker.</p>
-</div>
-<div class="side">
-<h3>Two poems</h3>
-<p>Choose something both poems explore. Compare how each poet presents it, using a detail from each poem to show how their choices differ or overlap.</p>
-</div>
-</div>
+
+<section class="lesson-section" aria-labelledby="one-poem">
+  <h2 id="one-poem" tabindex="-1">One poem (24 marks)</h2>
+  <h3 id="read-mckay" tabindex="-1">1. Read the question and the poem</h3>
+  <p><strong>In <cite>The Tropics in New York</cite>, how does McKay present the speaker’s feelings about home?</strong></p>
+  <aside class="note" aria-label="McKay’s vocabulary">
+    <strong>Words to know</strong>
+    <p><b>Alligator pears</b> are avocados. <b>Rills</b> are small streams. A <b>benediction</b> is a blessing.</p>
+  </aside>
+  {% set mckayPoem %}
+  <div class="panel">
+    <p><strong><cite>The Tropics in New York</cite></strong><br>Claude McKay</p>
+    <p class="unseen-verse">
+      <span>Bananas ripe and green and ginger-root,</span>
+      <span>Cocoa in pods and alligator pears,</span>
+      <span>And tangerines and mangoes and grape fruit,</span>
+      <span>Fit for the highest prize at parish fairs,</span>
+    </p>
+    <p class="unseen-verse">
+      <span>Set in the window, bringing memories</span>
+      <span>Of fruit trees laden by low-singing rills,</span>
+      <span>And dewy dawns and mystical blue skies</span>
+      <span>In benediction over nun-like hills.</span>
+    </p>
+    <p class="unseen-verse">
+      <span>Mine eyes grew dim and I could no more gaze,</span>
+      <span>A wave of longing through my body swept,</span>
+      <span>And, hungry for the old, familiar ways,</span>
+      <span>I turned aside and bowed my head and wept.</span>
+    </p>
+    <p class="sm"><a href="https://en.wikisource.org/wiki/Spring_in_New_Hampshire/The_Tropics_in_New_York"><cite>Spring in New Hampshire</cite> (1920 edition)</a></p>
+  </div>
+  {% endset %}
+  {{ mckayPoem | safe }}
+
+  <h3 id="start-with-what-you-notice" tabindex="-1">2. Work out what happens</h3>
+  <ol>
+    <li>Where is the fruit the speaker sees?</li>
+    <li>What does the fruit make the speaker remember?</li>
+    <li>What does the speaker do in the final line?</li>
+  </ol>
+  <details class="unseen-answer">
+    <summary>Check your reading of McKay</summary>
+    <ol>
+      <li>The fruit is in a window.</li>
+      <li>They remember fruit trees near small streams, as well as dawns, blue skies and hills.</li>
+      <li>They turn aside, bow their head and weep.</li>
+    </ol>
+  </details>
+
+  <h3 id="choose-evidence" tabindex="-1">3. Decide what the speaker feels</h3>
+  <aside class="note" aria-label="Structure">
+    <strong>Look for a shift</strong>
+    <p>Follow what the speaker notices, what they remember and what they do. That sequence can give you a point about structure.</p>
+  </aside>
+  <p>Why does the sight of fruit make the speaker cry? Pick one short phrase from the memory and one from the final stanza. Use them to write a sentence about how the speaker feels about home.</p>
+  <details class="unseen-answer">
+    <summary>See a plan for the 24-mark answer</summary>
+    <p>The speaker remembers home with affection, and the strength of the memory makes being away painful.</p>
+    <ul>
+      <li><strong>The display.</strong> The list of fruit draws attention to the variety of what the speaker sees.</li>
+      <li><strong>The memory.</strong> “Low-singing rills” gives the remembered landscape a gentle sound.</li>
+      <li><strong>The reaction.</strong> “Hungry” brings us back to the fruit and suggests how much the speaker wants their familiar life back.</li>
+    </ul>
+  </details>
+
+  <h3 id="write-one-poem" tabindex="-1">4. Write your 24-mark answer</h3>
+  <p>Open with a sentence that answers the question. In each paragraph, use a short quotation and explain how the words or their place in the poem develop your point about the speaker’s feelings.</p>
+  <details class="unseen-answer">
+    <summary>Read the 24-mark model answer</summary>
+    <p>McKay presents home as a place the speaker remembers with affection and longs to return to. The poem moves from the fruit the speaker sees in New York to a landscape they can now only see in memory.</p>
+    <p>The list of fruit, including “tangerines and mangoes”, makes the display feel abundant. McKay reveals the window in the second stanza. For a moment we can picture the fruit in the tropics, and when we learn where it is, we see how a small part of that world has appeared in New York. The sight leads into a memory of “low-singing rills”. Describing the streams as singing gives the remembered landscape a gentle sound and suggests how fondly the speaker thinks of it.</p>
+    <p>By the final stanza, remembering home has become painful. A “wave of longing” suggests the feeling sweeps through the speaker’s body all at once. McKay then describes the speaker as “hungry for the old, familiar ways”. “Hungry” picks up the fruit imagery from the opening and suggests that the speaker wants the life they associate with that food. In the final line the speaker turns aside and cries. The fruit that first drew their eyes to the window becomes too painful to look at.</p>
+    <p><strong>Why this works.</strong> The answer follows the poem through the display, the memory and the reaction. Each paragraph uses that movement to explain how the speaker feels about home.</p>
+  </details>
 </section>
-<section class="front-block">
-<h2>Practice</h2>
-<ul class="link-rows">
-<li><a href="/unseen-poetry/rorschach-test"><span><span class="lr-name">The inkblot exercise</span><span class="lr-line">Build an interpretation and point to the detail that supports it.</span></span></a></li>
-<li><a href="/unseen-poetry/time"><span><span class="lr-name">Time</span><span class="lr-line">Explore how poets write about time.</span></span></a></li>
-<li><a href="/unseen-poetry/seasons"><span><span class="lr-name">Seasons</span><span class="lr-line">Practise analysing and comparing poems about nature.</span></span></a></li>
-</ul>
+
+<section class="lesson-section" aria-labelledby="analyse-and-compare">
+  <h2 id="analyse-and-compare" tabindex="-1">Compare the poems (8 marks)</h2>
+  <h3 id="read-lowell" tabindex="-1">5. Read the comparison question and the second poem</h3>
+  <p><strong>In both poems, the speakers are away from someone or somewhere important to them. What are the similarities and/or differences between the methods the poets use to present the pain of separation?</strong></p>
+  <aside class="note" aria-label="Lowell’s vocabulary">
+    <strong>Words to know</strong>
+    <p>A <b>slackened</b> drum has a loose skin. To <b>wedge</b> things apart is to force something between them.</p>
+  </aside>
+  {% set lowellPoem %}
+  <div class="panel">
+    <p><strong><cite>The Taxi</cite></strong><br>Amy Lowell</p>
+    <p class="unseen-verse">
+      <span>When I go away from you</span>
+      <span>The world beats dead</span>
+      <span>Like a slackened drum.</span>
+      <span>I call out for you against the jutted stars</span>
+      <span>And shout into the ridges of the wind.</span>
+      <span>Streets coming fast,</span>
+      <span>One after the other,</span>
+      <span>Wedge you away from me,</span>
+      <span>And the lamps of the city prick my eyes</span>
+      <span>So that I can no longer see your face.</span>
+      <span>Why should I leave you,</span>
+      <span>To wound myself upon the sharp edges of the night?</span>
+    </p>
+    <p class="sm"><a href="https://en.wikisource.org/wiki/Sword_Blades_and_Poppy_Seed/The_Taxi"><cite>Sword Blades and Poppy Seed</cite> (1914 edition)</a></p>
+  </div>
+  {% endset %}
+  {{ lowellPoem | safe }}
+  <p>What stops the speaker from seeing the other person’s face? How does the speaker describe the night in the final line?</p>
+  <details class="unseen-answer">
+    <summary>Check your reading of Lowell</summary>
+    <p>The city lamps prick the speaker’s eyes. In the final line the night has “sharp edges” that can wound the speaker.</p>
+  </details>
+
+  <h3 id="pair-evidence" tabindex="-1">6. Pair your evidence</h3>
+  <p>Choose a point you can make about both poems. Try starting with what each speaker sees in the city. Find a short quotation from each poem and ask how that sight changes the way the speaker experiences separation.</p>
+  <details class="unseen-answer">
+    <summary>Read both poems together</summary>
+    <div class="unseen-poem-pair">
+      {{ mckayPoem | safe }}
+      {{ lowellPoem | safe }}
+    </div>
+  </details>
+
+  <h3 id="write-comparison" tabindex="-1">7. Write your 8-mark answer</h3>
+  <aside class="note" aria-label="Comparison focus">
+    <strong>Compare the methods</strong>
+    <p>Look at what the poets do with words, images or the order of ideas. Explain how those choices shape the feelings in each poem.</p>
+  </aside>
+  <p>Write both poems into each point. After comparing what the speakers see, try a second point about how each poet makes the pain feel physical. Check that you’ve explained the effect of the evidence from both poems.</p>
+  <details class="unseen-answer">
+    <summary>Read the 8-mark model answer</summary>
+    <p>Both poets use things the speakers see in the city to make separation felt. The fruit in McKay’s window is “bringing memories / Of fruit trees”, so the sight briefly brings home close. In Lowell’s poem, the passing streets “wedge you away from me”. The verb makes the city seem to force the two people apart. What the speakers see brings them closer to a place they miss in McKay’s poem and farther from a person they miss in Lowell’s.</p>
+    <p>Both poets make the pain physical. McKay’s “wave of longing” sweeps through the speaker’s body, and the poem ends with them crying. This shows how suddenly the feeling overwhelms them. Lowell’s metaphor of the “sharp edges of the night” makes leaving feel like an injury. The final question suggests the speaker is still wondering why they left when it hurts this much.</p>
+    <p><strong>Why this works.</strong> Each paragraph starts with something both poets do and explains how each poet creates their own effect.</p>
+  </details>
+</section>
+
+<section class="lesson-section" aria-labelledby="practice">
+  <h2 id="practice" tabindex="-1">More practice</h2>
+  <ul class="link-rows">
+    <li><a href="/unseen-poetry/seasons"><span><span class="lr-name">Tapestry and Rain</span><span class="lr-line">Practise the 24-mark and 8-mark questions with model answers.</span></span></a></li>
+    <li><a href="/unseen-poetry/rorschach-test"><span><span class="lr-name">The inkblot exercise</span><span class="lr-line">Build an interpretation and point to the detail that supports it.</span></span></a></li>
+    <li><a href="/unseen-poetry/time"><span><span class="lr-name">Time</span><span class="lr-line">Explore how poets write about time.</span></span></a></li>
+  </ul>
 </section>

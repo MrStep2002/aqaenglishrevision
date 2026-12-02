@@ -4,7 +4,7 @@
 {%- set sec = sections.list[slug] if slug else null %}
 {%- set world = sec.world if sec else "navy" %}
 {%- set isFront = sec and cur == "/" + slug %}
-{%- set hasMargin = not isFront and not essayLanding and not wideContent and cur != "/" and layoutClass != "games-page" %}
+{%- set hasMargin = (not isFront or marginNotes) and not essayLanding and not wideContent and cur != "/" and layoutClass != "games-page" %}
 {%- set navItem = nav | findUrl("/" + slug) if slug else null %}
 {%- set hasLessonSections = 'class="lesson-section"' in content %}
 {%- set showContents = (navItem and navItem.children) or hasLessonSections %}
@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap">
   {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
-  <link rel="stylesheet" href="/assets/css/site.css?v=11">
+  <link rel="stylesheet" href="/assets/css/site.css?v=12">
   <link rel="stylesheet" href="/assets/css/game-launcher.css?v=3">
   {% if poemReader %}<link rel="stylesheet" href="/assets/css/poem-reader.css?v=27">{% endif %}
   {% if q3GuidedReading %}<link rel="stylesheet" href="/assets/css/q3-reading.css">{% endif %}
@@ -187,7 +187,7 @@
       <p class="plate-eyebrow">{{ sec.eyebrow }}</p>
       {%- endif %}
       {{ b.inner | safe }}
-      {%- if hasMargin %}
+      {%- if hasMargin and not isFront %}
       <p class="plate-meta"><span>{{ rt.minutes }} min read</span><span>{{ rt.wordsText }} words</span></p>
       {%- endif %}
     </div>
