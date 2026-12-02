@@ -69,6 +69,11 @@
       "source": "checking-out-me-history-main.jpg",
       "src": "/poetry-anthology/images/cards/checking-out-me-history-360.webp",
       "srcset": "/poetry-anthology/images/cards/checking-out-me-history-360.webp 360w, /poetry-anthology/images/cards/checking-out-me-history-720.webp 720w"
+    },
+    "/poetry-anthology/kamikaze": {
+      "source": "kamikaze-main.jpg",
+      "src": "/poetry-anthology/images/cards/kamikaze-360.webp",
+      "srcset": "/poetry-anthology/images/cards/kamikaze-360.webp 360w, /poetry-anthology/images/cards/kamikaze-720.webp 720w"
     }
   }
 }
