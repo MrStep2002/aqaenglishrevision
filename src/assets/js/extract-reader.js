@@ -1,8 +1,10 @@
-(() => {
+(async () => {
   'use strict';
   const reader = document.querySelector('[data-extract-reader]');
   const source = document.getElementById('extract-reader-data');
   if (!reader || !source) return;
+  const { offsetsForRange, selectionOffsets, mergeHighlights, renderHighlights: renderTextHighlights } =
+    await import('./text-highlights.mjs');
   const data = JSON.parse(source.textContent);
   const quotes = new Map(data.quotes.map(quote => [quote.id, quote]));
   const passage = document.getElementById('xr-passage');
@@ -30,34 +32,18 @@
 
   // Character offsets keep students' highlights independent of the annotated
   // phrases. A selection can cross spans or paragraphs, or use other words.
-  function offsetsForRange(range) {
-    const before = document.createRange();
-    before.selectNodeContents(passage);
-    before.setEnd(range.startContainer, range.startOffset);
-    const start = before.toString().length;
-    return { start, end: start + range.toString().length };
-  }
   const quoteRanges = new Map(phrases.map(phrase => {
     const range = document.createRange();
     range.selectNodeContents(phrase);
-    return [phrase.dataset.quote, offsetsForRange(range)];
+    return [phrase.dataset.quote, offsetsForRange(passage, range)];
   }));
 
   function captureSelection() {
-    const selection = window.getSelection();
-    if (selection && selection.rangeCount && !selection.isCollapsed) {
-      const range = selection.getRangeAt(0);
-      if (passage.contains(range.startContainer) && passage.contains(range.endContainer)) {
-        const offsets = offsetsForRange(range);
-        const text = range.toString();
-        offsets.start += text.length - text.trimStart().length;
-        offsets.end -= text.length - text.trimEnd().length;
-        if (offsets.end > offsets.start) {
-          pendingHighlight = offsets;
-          highlight.disabled = false;
-          return;
-        }
-      }
+    const offsets = selectionOffsets(passage);
+    if (offsets) {
+      pendingHighlight = offsets;
+      highlight.disabled = false;
+      return;
     }
     // Clicking the button can collapse the browser selection before its click
     // handler runs. Retain the captured offsets while that button has focus.
@@ -67,46 +53,8 @@
     }
   }
 
-  function mergeHighlights(ranges) {
-    const merged = [];
-    for (const range of [...ranges].sort((a, b) => a.start - b.start)) {
-      const previous = merged[merged.length - 1];
-      if (previous && range.start <= previous.end) previous.end = Math.max(previous.end, range.end);
-      else merged.push({ ...range });
-    }
-    return merged;
-  }
-
   function renderHighlights() {
-    passage.querySelectorAll('.xr-student-highlight').forEach(mark => mark.replaceWith(...mark.childNodes));
-    passage.normalize();
-    const walker = document.createTreeWalker(passage, NodeFilter.SHOW_TEXT);
-    const nodes = [];
-    let node;
-    let offset = 0;
-    while ((node = walker.nextNode())) {
-      nodes.push({ node, start: offset, end: offset + node.length });
-      offset += node.length;
-    }
-    for (const item of nodes) {
-      const overlapping = practice().highlights.filter(range => range.start < item.end && range.end > item.start);
-      if (!overlapping.length) continue;
-      const fragment = document.createDocumentFragment();
-      const text = item.node.data;
-      let cursor = 0;
-      for (const range of overlapping) {
-        const start = Math.max(range.start, item.start) - item.start;
-        const end = Math.min(range.end, item.end) - item.start;
-        fragment.append(document.createTextNode(text.slice(cursor, start)));
-        const mark = document.createElement('mark');
-        mark.className = 'xr-student-highlight';
-        mark.textContent = text.slice(start, end);
-        fragment.append(mark);
-        cursor = end;
-      }
-      fragment.append(document.createTextNode(text.slice(cursor)));
-      item.node.replaceWith(fragment);
-    }
+    renderTextHighlights(passage, practice().highlights, 'xr-student-highlight');
   }
 
   function selectedPhrase() {

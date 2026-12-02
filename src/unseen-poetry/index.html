@@ -32,28 +32,33 @@ templateEngineOverride: njk
     <strong>Words to know</strong>
     <p><b>Alligator pears</b> are avocados. <b>Rills</b> are small streams. A <b>benediction</b> is a blessing.</p>
   </aside>
-  {% set mckayPoem %}
-  <div class="panel">
-    <p><strong><cite>The Tropics in New York</cite></strong><br>Claude McKay</p>
+  {% set mckayTitle %}<p><strong><cite>The Tropics in New York</cite></strong><br>Claude McKay</p>{% endset %}
+  {% set mckayText %}
     <p class="unseen-verse">
       <span>Bananas ripe and green and ginger-root,</span>
       <span>Cocoa in pods and alligator pears,</span>
-      <span>And tangerines and mangoes and grape fruit,</span>
+      <span>And <span data-model-quote="fruit">tangerines and mangoes</span> and grape fruit,</span>
       <span>Fit for the highest prize at parish fairs,</span>
     </p>
     <p class="unseen-verse">
       <span>Set in the window, bringing memories</span>
-      <span>Of fruit trees laden by low-singing rills,</span>
+      <span>Of fruit trees laden by <span data-model-quote="streams">low-singing rills</span>,</span>
       <span>And dewy dawns and mystical blue skies</span>
       <span>In benediction over nun-like hills.</span>
     </p>
     <p class="unseen-verse">
       <span>Mine eyes grew dim and I could no more gaze,</span>
-      <span>A wave of longing through my body swept,</span>
-      <span>And, hungry for the old, familiar ways,</span>
+      <span>A <span data-model-quote="longing">wave of longing</span> through my body swept,</span>
+      <span>And, <span data-model-quote="hunger">hungry for the old, familiar ways</span>,</span>
       <span>I turned aside and bowed my head and wept.</span>
     </p>
-    <p class="sm"><a href="https://en.wikisource.org/wiki/Spring_in_New_Hampshire/The_Tropics_in_New_York"><cite>Spring in New Hampshire</cite> (1920 edition)</a></p>
+  {% endset %}
+  {% set mckaySource %}<p class="sm"><a href="https://en.wikisource.org/wiki/Spring_in_New_Hampshire/The_Tropics_in_New_York"><cite>Spring in New Hampshire</cite> (1920 edition)</a></p>{% endset %}
+  {% set mckayPoem %}
+  <div class="panel">
+    {{ mckayTitle | safe }}
+    {{ mckayText | safe }}
+    {{ mckaySource | safe }}
   </div>
   {% endset %}
   {{ mckayPoem | safe }}
@@ -73,32 +78,66 @@ templateEngineOverride: njk
     </ol>
   </details>
 
-  <h3 id="choose-evidence" tabindex="-1">3. Decide what the speaker feels</h3>
+  <h3 id="choose-evidence" tabindex="-1">3. Think about the speaker’s feelings and choose evidence</h3>
   <aside class="note" aria-label="Structure">
     <strong>Look for a shift</strong>
     <p>Follow what the speaker notices, what they remember and what they do. That sequence can give you a point about structure.</p>
   </aside>
-  <p>Why does the sight of fruit make the speaker cry? Pick one short phrase from the memory and one from the final stanza. Use them to write a sentence about how the speaker feels about home.</p>
-  <details class="unseen-answer">
-    <summary>See a plan for the 24-mark answer</summary>
-    <p>The speaker remembers home with affection, and the strength of the memory makes being away painful.</p>
-    <ul>
-      <li><strong>The display.</strong> The list of fruit draws attention to the variety of what the speaker sees.</li>
-      <li><strong>The memory.</strong> “Low-singing rills” gives the remembered landscape a gentle sound.</li>
-      <li><strong>The reaction.</strong> “Hungry” brings us back to the fruit and suggests how much the speaker wants their familiar life back.</li>
-    </ul>
-  </details>
+  <p>Reread the poem and decide how the speaker feels about home. Select two or three short quotations to highlight them. Think about how the words or their place in the poem help you explain those feelings.</p>
+  <div class="panel poem-evidence" data-poem-evidence>
+    <div class="poem-evidence-header">
+      {{ mckayTitle | safe }}
+      <div class="poem-evidence-actions" hidden>
+        <button type="button" data-remove-highlight aria-label="Remove last highlight" aria-controls="mckay-evidence-text" disabled>Remove</button>
+        <button type="button" data-show-model aria-pressed="false" aria-controls="mckay-evidence-text mckay-evidence-note">Suggested</button>
+      </div>
+    </div>
+    <div class="poem-evidence-layout">
+      <div class="poem-evidence-text" id="mckay-evidence-text">
+        {{ mckayText | safe }}
+      </div>
+      <aside class="poem-evidence-note" id="mckay-evidence-note" aria-label="Model annotation" hidden>
+        <strong>What I’d write about</strong>
+        <div aria-live="polite">
+          <p data-evidence-quote></p>
+          <p data-evidence-explanation></p>
+        </div>
+      </aside>
+    </div>
+    {{ mckaySource | safe }}
+    <details class="unseen-answer" data-evidence-model>
+      <summary>Suggested</summary>
+      <ul>
+        <li data-quote-note="fruit"><strong>“tangerines and mangoes”</strong>
+          <p>The list makes the fruit seem abundant. When McKay reveals the window in the next stanza, we see how a small part of home has come into view in New York.</p>
+        </li>
+        <li data-quote-note="streams"><strong>“low-singing rills”</strong>
+          <p>“Low-singing” gives the streams a gentle sound. The speaker can remember how home sounds as well as how it looks, which suggests how fondly they think of it.</p>
+        </li>
+        <li data-quote-note="longing"><strong>“wave of longing”</strong>
+          <p>The metaphor makes the feeling seem to sweep over the speaker all at once. Homesickness has become strong enough to affect them physically.</p>
+        </li>
+        <li data-quote-note="hunger"><strong>“hungry for the old, familiar ways”</strong>
+          <p>“Hungry” picks up the fruit imagery from the beginning. It helps us see how much the speaker longs for the familiar life they associate with that food.</p>
+        </li>
+      </ul>
+    </details>
+  </div>
 
   <h3 id="write-one-poem" tabindex="-1">4. Write your 24-mark answer</h3>
   <p>Open with a sentence that answers the question. In each paragraph, use a short quotation and explain how the words or their place in the poem develop your point about the speaker’s feelings.</p>
   <details class="unseen-answer">
     <summary>Read the 24-mark model answer</summary>
-    <p>McKay presents home as a place the speaker remembers with affection and longs to return to. The poem moves from the fruit the speaker sees in New York to a landscape they can now only see in memory.</p>
-    <p>The list of fruit, including “tangerines and mangoes”, makes the display feel abundant. McKay reveals the window in the second stanza. For a moment we can picture the fruit in the tropics, and when we learn where it is, we see how a small part of that world has appeared in New York. The sight leads into a memory of “low-singing rills”. Describing the streams as singing gives the remembered landscape a gentle sound and suggests how fondly the speaker thinks of it.</p>
-    <p>By the final stanza, remembering home has become painful. A “wave of longing” suggests the feeling sweeps through the speaker’s body all at once. McKay then describes the speaker as “hungry for the old, familiar ways”. “Hungry” picks up the fruit imagery from the opening and suggests that the speaker wants the life they associate with that food. In the final line the speaker turns aside and cries. The fruit that first drew their eyes to the window becomes too painful to look at.</p>
-    <p><strong>Why this works.</strong> The answer follows the poem through the display, the memory and the reaction. Each paragraph uses that movement to explain how the speaker feels about home.</p>
+    <p>McKay presents home as a place the speaker remembers with affection and longs to return to. Seeing familiar fruit makes home feel close for a moment. The clearer the memory becomes, the more painful it is for the speaker to be away from it.</p>
+    <p>McKay opens with a list that includes “tangerines and mangoes”. Naming so many kinds of fruit makes the display seem abundant. The reference to “parish fairs” suggests that the fruit reminds the speaker of occasions when people would gather to admire what had been grown. Already, the speaker seems to associate the fruit with a way of life. McKay waits until the second stanza to reveal that it is “Set in the window”. By giving us the fruit first, he lets it fill our attention as it fills the speaker’s, so we can see how an everyday sight in New York can bring home to mind.</p>
+    <p>As the speaker remembers the landscape, McKay lets us hear it as well as see it. In “low-singing rills”, the word “singing” gives the streams a gentle voice. The sound makes the memory feel immediate, as though the speaker can still hear water running past the fruit trees. McKay also places the skies “in benediction” over the hills. A benediction is a blessing, so this word makes the place seem almost sacred in the speaker’s memory. The peace of the scene helps us understand why they remember it with such affection.</p>
+    <p>In the final stanza the focus shifts from the landscape to what happens in the speaker’s body. Their “eyes grew dim”, so the fruit that first caught their attention becomes hard to see. The metaphor “wave of longing” brings back the image of moving water. The streams in the remembered landscape sounded gentle, while the wave sweeps through the speaker and seems too powerful to control. That change makes the longing feel sudden and physical. We can see how a memory that was comforting a moment earlier can make the speaker feel the distance from home more sharply.</p>
+    <p>Finally, “hungry for the old, familiar ways” brings us back to the fruit in the opening. “Hungry” usually describes a need we feel in the body. Using it for a whole way of life suggests how much the speaker misses the ordinary things they associate with home. In the last line they “turned aside” and wept. This reverses the long look that began the poem. Seeing the fruit gave the speaker a moment of closeness to home, and turning away shows how painful it is when that closeness exists only in memory.</p>
+    <p><strong>Why this works.</strong> The answer uses all four suggested quotations to develop one idea about homesickness. It follows the water imagery from the gentle streams to the forceful wave, then connects “hungry” back to the opening list to explain why the ending matters.</p>
   </details>
 </section>
+
+<script type="module" src="/assets/js/poem-evidence.js?v=2"></script>
 
 <section class="lesson-section" aria-labelledby="analyse-and-compare">
   <h2 id="analyse-and-compare" tabindex="-1">Compare the poems (8 marks)</h2>

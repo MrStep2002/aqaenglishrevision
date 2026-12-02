@@ -244,7 +244,7 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
   gap: .5em 1em;
   margin-bottom: 1em;
 }
-.quote-pair-toolbar button {
+:is(.quote-pair-toolbar, .poem-evidence-actions) button {
   min-height: 44px;
   padding: .45em .8em;
   border: 1px solid var(--rule);
@@ -253,17 +253,17 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
   font-size: 1rem;
   cursor: pointer;
 }
-.quote-pair-toolbar button:hover { border-color: var(--accent); }
-.quote-pair-toolbar button[aria-pressed="true"] { background: var(--world); border-color: var(--world); color: white; }
+:is(.quote-pair-toolbar, .poem-evidence-actions) button:enabled:hover { border-color: var(--accent); }
+:is(.quote-pair-toolbar, .poem-evidence-actions) button[aria-pressed="true"] { background: var(--world); border-color: var(--world); color: white; }
 .content .quote-pair-toolbar p { margin: 0; font-size: 1rem; color: var(--muted); }
-.quote-pair-phrase {
+:is(.quote-pair-phrase, .poem-evidence-quote) {
   display: inline;
   max-inline-size: 100%;
   padding: 0;
   border: 0;
   border-radius: 2px;
-  background: var(--pair-bg);
-  box-shadow: inset 0 -2px var(--pair-edge);
+  background: var(--pair-bg, #dceafd);
+  box-shadow: inset 0 -2px var(--pair-edge, #234f90);
   color: #202123;
   font: inherit;
   letter-spacing: inherit;
@@ -274,7 +274,10 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.quote-pair-phrase:hover { outline: 2px solid var(--pair-edge); outline-offset: 1px; }
+:is(.quote-pair-phrase:hover, .poem-evidence-quote:hover, .poem-evidence-quote[aria-pressed="true"]) {
+  outline: 2px solid var(--pair-edge, #234f90);
+  outline-offset: 1px;
+}
 .quote-pair-phrase[aria-describedby="pair-colour-and-sound"], #pair-colour-and-sound {
   --pair-bg: #ffebbe;
   --pair-edge: #8b692c;
@@ -308,6 +311,39 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
   line-height: 1.45;
 }
 .content .quote-pair-note[role="tooltip"] p { margin: .3em 0 0; }
+.poem-evidence-header {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5em 1em;
+  margin-bottom: .75em;
+  background: var(--card);
+}
+.content .poem-evidence-header > p { margin: 0; }
+.poem-evidence-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5em; margin-inline-start: auto; }
+.poem-evidence-actions button:disabled { color: var(--muted); opacity: .65; cursor: default; }
+.poem-evidence-layout { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1rem; }
+.poem-evidence-text { flex: 1 1 21em; min-width: 0; }
+.poem-evidence-text ::selection { background: var(--mark); color: var(--mark-ink); }
+.poem-evidence-note {
+  flex: 1 1 11em;
+  min-width: 0;
+  padding: .7em .85em;
+  border: 1px solid var(--rule);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 6px;
+  background: var(--bg);
+  font-size: max(1rem, .9em);
+  line-height: 1.45;
+  scroll-margin-top: 6rem;
+}
+.content .poem-evidence-note p { margin: .45em 0 0; }
+.poem-evidence-note [data-evidence-quote] { font-weight: 600; color: var(--accent); }
+.poem-evidence mark { border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.content .poem-evidence > :last-child { margin-bottom: 0; }
 .unseen-answer {
   margin: 1em 0;
   padding: .7em 1em;
