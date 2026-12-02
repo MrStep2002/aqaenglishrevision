@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap">
   {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
-  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/site.css?v=11">
   <link rel="stylesheet" href="/assets/css/game-launcher.css?v=3">
   {% if poemReader %}<link rel="stylesheet" href="/assets/css/poem-reader.css?v=27">{% endif %}
   {% if q3GuidedReading %}<link rel="stylesheet" href="/assets/css/q3-reading.css">{% endif %}
@@ -166,11 +166,20 @@
     <div class="progress" aria-hidden="true"><span></span></div>
   </header>
 
-  {#- The title plate, in the text's colour. A page can give it a picture with --banner on its banner section. -#}
+  {#- A page's banner image overrides the section artwork. -#}
   {%- set rt = b.rest | readingTime %}
+  {%- set sectionBanner = sec.banner if sec else null %}
+  {%- if isFront and sec.frontBanner %}{% set sectionBanner = sec.frontBanner %}{% endif %}
   {%- set plateStyle = b.style %}
-  {%- if sec and sec.banner and not ("--banner" in b.style) %}{% set plateStyle = (b.style + ";" if b.style else "") + "--banner:url('" + sec.banner + "')" %}{% endif %}
-  <header class="plate{% if b.extra %} {{ b.extra }}{% endif %}{% if showContents %} has-contents{% endif %}{% if "--banner" in plateStyle %} has-banner{% endif %}"{% if plateStyle %} style="{{ plateStyle }}"{% endif %}>
+  {%- if sectionBanner and not ("--banner" in b.style) %}
+    {%- set plateStyle = (b.style + ";" if b.style else "") + "--banner:url('" + sectionBanner + "')" %}
+    {%- if isFront and sec.frontBannerPosition %}
+      {%- set plateStyle = plateStyle + ";--banner-position:" + sec.frontBannerPosition %}
+    {%- endif %}
+  {%- endif %}
+  {%- set hasBanner = "--banner" in plateStyle %}
+  {%- set panoramicBanner = hasBanner and (cur == '/' or (isFront and slug in sections.header)) %}
+  <header class="plate{% if b.extra %} {{ b.extra }}{% endif %}{% if showContents %} has-contents{% endif %}{% if hasBanner %} has-banner{% endif %}{% if panoramicBanner %} has-panoramic-banner{% endif %}"{% if plateStyle %} style="{{ plateStyle }}"{% endif %}>
     <div class="plate-inner">
       {%- if sec and not isFront %}
       <p class="plate-eyebrow"><a href="/{{ slug }}">{{ sec.label }}</a>{% if sec.eyebrow and sec.eyebrow != sec.label %}<span> · {{ sec.eyebrow }}</span>{% endif %}</p>

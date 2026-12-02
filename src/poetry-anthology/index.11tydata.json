@@ -1,9 +1,9 @@
 {
   "anthologyArtwork": {
     "/poetry-anthology/ozymandias": {
-      "source": "ozymandias-walter-main.jpg",
-      "src": "/poetry-anthology/images/cards/ozymandias-360.webp",
-      "srcset": "/poetry-anthology/images/cards/ozymandias-360.webp 360w, /poetry-anthology/images/cards/ozymandias-720.webp 720w"
+      "source": "cards/ozymandias-index-720.jpg",
+      "src": "/poetry-anthology/images/cards/ozymandias-index-360.jpg",
+      "srcset": "/poetry-anthology/images/cards/ozymandias-index-360.jpg 360w, /poetry-anthology/images/cards/ozymandias-index-720.jpg 720w"
     },
     "/poetry-anthology/london": {
       "source": "london-main-v2.jpg",

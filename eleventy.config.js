@@ -38,6 +38,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets/pictures": "assets/pictures" });
   // Small responsive copies for the anthology cards; full illustrations stay separate.
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/cards");
+  eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/ozymandias-walter-hero-clean.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/ozymandias-walter-hero-cascade.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/london-hero-v2.jpg");
   eleventyConfig.addPassthroughCopy("src/poetry-anthology/images/london-main-v2.jpg");

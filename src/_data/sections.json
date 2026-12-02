@@ -15,52 +15,61 @@
       "label": "A Christmas Carol",
       "eyebrow": "Paper 1 · Section B",
       "world": "fog",
-      "banner": "/assets/pictures/acc/ACC-31.jpg"
+      "banner": "/assets/pictures/acc/ACC-31.jpg",
+      "frontBanner": "/assets/pictures/acc/a-christmas-carol-title-hero.jpg"
     },
     "macbeth": {
       "label": "Macbeth",
       "eyebrow": "Paper 1 · Section A",
       "world": "blood",
-      "banner": "/assets/pictures/macbeth/MAC-33.jpg"
+      "banner": "/assets/pictures/macbeth/MAC-33.jpg",
+      "frontBanner": "/assets/pictures/macbeth/macbeth-title-hero.jpg"
     },
     "an-inspector-calls": {
       "label": "An Inspector Calls",
       "eyebrow": "Paper 2 · Section A",
       "world": "port",
-      "banner": "/assets/pictures/aic/AIC-23.jpg"
+      "banner": "/assets/pictures/aic/AIC-23.jpg",
+      "frontBanner": "/assets/pictures/aic/an-inspector-calls-title-hero.jpg"
     },
     "poetry-anthology": {
       "label": "Power and Conflict",
       "short": "Anthology",
       "eyebrow": "Paper 2 · Section B",
-      "world": "ink"
+      "world": "ink",
+      "frontBanner": "/assets/pictures/home/power-and-conflict-title-hero.jpg"
     },
     "unseen-poetry": {
       "label": "Unseen Poetry",
       "eyebrow": "Paper 2 · Section C",
-      "world": "ink"
+      "world": "ink",
+      "frontBanner": "/assets/pictures/home/unseen-poetry-title-hero.jpg"
     },
     "lang-paper-1": {
       "label": "Language Paper 1",
       "eyebrow": "Explorations in Creative Reading and Writing",
       "world": "moss",
-      "short": "Lang Paper 1"
+      "short": "Lang Paper 1",
+      "frontBanner": "/assets/pictures/home/lang-paper-1-title-hero.jpg"
     },
     "lang-paper-2": {
       "label": "Language Paper 2",
       "eyebrow": "Writers' Viewpoints and Perspectives",
       "world": "slate",
-      "short": "Lang Paper 2"
+      "short": "Lang Paper 2",
+      "frontBanner": "/assets/pictures/home/lang-paper-2-hero.jpg"
     },
     "how-to-revise": {
       "label": "How to Revise",
       "eyebrow": "Start here",
-      "world": "navy"
+      "world": "navy",
+      "frontBanner": "/assets/pictures/home/how-to-revise-title-hero.jpg"
     },
     "teachers-corner": {
       "label": "Staff Room",
       "eyebrow": "For teachers",
-      "world": "study"
+      "world": "study",
+      "frontBanner": "/assets/pictures/home/staff-room-title-hero.jpg"
     },
     "who-am-i": {
       "label": "Who am I?",

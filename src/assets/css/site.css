@@ -432,16 +432,43 @@ div.slot::after { content: none; }
 /* A section's title-plate picture stays faint behind the title. */
 .plate.has-banner::before { opacity: .42; background-position: center 40%; }
 
-/* The homepage uses the full panoramic illustration. */
-.is-home .plate { background: #22343f; }
-.is-home .plate.has-banner::before { opacity: 1; background-position: center; }
-.is-home .plate::after { background: linear-gradient(90deg, rgb(15 28 35 / 68%), transparent 48%); }
-.is-home .plate-inner { min-height: calc(100vw / 2.75); display: flex; flex-direction: column; justify-content: flex-end; }
+/* Panoramic banners on the main and section landing pages. */
+@media screen {
+  .plate.has-panoramic-banner::before { opacity: 1; background-position: var(--banner-position, center); }
+  .plate.has-panoramic-banner::after { background: linear-gradient(to top, rgb(10 14 18 / 90%), rgb(10 14 18 / 66%) 58%, transparent 88%); }
+  .plate.has-panoramic-banner .plate-inner { min-height: clamp(200px, 20vw, 300px); display: flex; flex-direction: column; justify-content: flex-end; }
+  .is-home .plate { background: #22343f; }
+  .is-home .plate.has-panoramic-banner::before { background-position: right center; }
+  .is-home .plate.has-panoramic-banner::after { background: linear-gradient(90deg, rgb(15 28 35 / 68%), transparent 48%); }
+
+  /* Keep the HTML heading accessible when the artwork supplies the visible heading. */
+  .plate.has-panoramic-banner.banner-contains-heading::before { display: block; position: static; aspect-ratio: 4 / 1; }
+  .plate.has-panoramic-banner.banner-contains-heading::after { content: none; }
+  .plate.has-panoramic-banner.banner-contains-heading .plate-inner {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
 @media screen and (max-width: 820px) {
-  .is-home .plate { display: flex; flex-direction: column; }
-  .is-home .plate-inner { min-height: 0; }
-  .is-home .plate.has-banner::before { position: static; order: 1; aspect-ratio: 11 / 4; }
-  .is-home .plate::after { content: none; }
+  .plate.has-panoramic-banner { display: flex; flex-direction: column; }
+  .plate.has-panoramic-banner .plate-inner { min-height: 0; }
+  .plate.has-panoramic-banner::before { position: static; order: 1; aspect-ratio: 4 / 1; }
+  .plate.has-panoramic-banner::after { content: none; }
+  .plate.has-panoramic-banner.banner-contains-heading .plate-inner:has(.front-facts),
+  .plate.has-panoramic-banner.banner-mobile-heading .plate-inner {
+    position: relative;
+    width: auto;
+    height: auto;
+    padding: 22px var(--gutter) 20px;
+    overflow: visible;
+    clip-path: none;
+  }
+  .plate.has-panoramic-banner.banner-contains-heading .front-facts { font-size: .875rem; }
 }
 .side-pic, .act-pic { display: block; width: 100%; height: auto; border-radius: 8px; background: var(--slot); }
 .act-pic { aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 4px; }
