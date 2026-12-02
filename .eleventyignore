@@ -8,6 +8,7 @@ src/an-inspector-calls/essays-copy.html
 src/teachers-corner/index-2.html
 
 # Numbered local copies use the same permalinks as the current pages.
+src/**/* [0-9]*.html
 src/lang-paper-1/q1-comprehension 2.html
 src/teachers-corner/index 2.html
 src/lang-paper-1/p1-short-story/for-sale-baby-shoes 2.html
