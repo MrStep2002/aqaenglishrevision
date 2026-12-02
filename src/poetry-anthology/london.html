@@ -169,7 +169,7 @@ permalink: /poetry-anthology/london.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Model essay</h2>
       <p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong> · AI annotations</p>
       <h3>How does Blake present the effects of power in <cite>London</cite>?</h3>
@@ -179,8 +179,7 @@ permalink: /poetry-anthology/london.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to read its annotation.</p>
@@ -202,7 +201,7 @@ permalink: /poetry-anthology/london.html
     </section>
     <p><a href="/poetry-anthology">← Back to the anthology</a></p>
     <script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script>
-    <script defer src="/assets/js/essay-reader-mockup.js?v=7"></script>
+    <script defer src="/assets/js/essay-reader-mockup.js?v=9"></script>
     <script type="module" src="/assets/js/poem-reader.js?v=4"></script>
   </div>
 </section>

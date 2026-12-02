@@ -68,7 +68,7 @@ permalink: /poetry-anthology/the-emigree.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Memory, sunlight and a place to belong</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Rumens explore memory and belonging in <cite>The Émigrée</cite>?</h3>
@@ -80,8 +80,7 @@ permalink: /poetry-anthology/the-emigree.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -111,4 +110,4 @@ permalink: /poetry-anthology/the-emigree.html
 <p><strong>War Photographer:</strong> memory crosses distance in both poems, but their relation to safety differs. Duffy contrasts the home workspace with the places photographed; Rumens’s speaker encounters hostility in her present city. Compare images which preserve an absent experience, then explain why the photographer offers his image to an audience while the émigrée’s remembered city becomes a companion and part of her identity.</p>
 <p><strong>An exam approach:</strong> choose according to the question. Identity and power suggest <cite>Checking Out Me History</cite>; light, borders or preservation can support <cite>Tissue</cite>; memory after conflict can lead to <cite>War Photographer</cite>. Develop two or three shared ideas, explaining a precise method in each poem before drawing out the difference. A prepared pairing should help you answer the question’s focus rather than replace it.</p></details>
 <details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the changing relationship between the speaker and her remembered city, from a held image to a companion she protects.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details>
-<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
+<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>

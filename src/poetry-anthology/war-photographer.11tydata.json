@@ -982,7 +982,7 @@
           "title": "Assessment objectives for anthology poetry",
           "paragraphs": [
             "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
-            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+            "The AO filters pick out phrases that contribute to each objective. A single line can support multiple AOs."
           ]
         },
         "ao2": {
@@ -995,8 +995,7 @@
         "ao3": {
           "title": "AO3: witness, publication and religious language",
           "paragraphs": [
-            "The print-photography setting makes an image pass through physical development and editorial selection before readers encounter it. Context can illuminate the distance between witnessing suffering and consuming a report.",
-            "Religious and literary contexts help examine how the dead are represented. Keep an interpretative comparison distinct from a factual claim about the poet’s intention."
+            "The print-photography setting makes an image pass through physical development and editorial selection before readers encounter it. Context can illuminate the distance between witnessing suffering and consuming a report."
           ]
         }
       }

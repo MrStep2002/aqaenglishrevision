@@ -3,9 +3,15 @@ const path = require('node:path');
 const { parseDocument, DomUtils } = require('htmlparser2');
 const nav = require('../src/_data/nav.json');
 const root = path.resolve(__dirname, '..');
-const poems = new Map(nav.find(item => item.url === '/poetry-anthology').children
-  .filter(item => item.poet)
-  .map(item => [path.resolve(root, `src${item.url}.html`), item.title]));
+const poetryItems = [];
+function collectPoetryEssays(items) {
+  for (const item of items) {
+    if (item.poet || item.annotatedEssay) poetryItems.push(item);
+    if (item.children) collectPoetryEssays(item.children);
+  }
+}
+collectPoetryEssays(nav.find(item => item.url === '/poetry-anthology').children);
+const poems = new Map(poetryItems.map(item => [path.resolve(root, `src${item.url}.html`), item.title]));
 const hasClass = (node, name) => (node.attribs?.class || '').split(/\s+/).includes(name);
 const text = node => DomUtils.textContent(node).replace(/\s+/g, ' ').trim();
 

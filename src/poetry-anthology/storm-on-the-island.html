@@ -61,7 +61,7 @@ permalink: /poetry-anthology/storm-on-the-island.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Preparedness, natural power and fear</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Heaney present the power of nature in <cite>Storm on the Island</cite>?</h3>
@@ -73,8 +73,7 @@ permalink: /poetry-anthology/storm-on-the-island.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -97,4 +96,4 @@ permalink: /poetry-anthology/storm-on-the-island.html
 <details class="poem-essay-details" id="recommended-comparisons"><summary>Recommended Comparisons</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written comparison notes</strong></p>
 <p><strong><a href="/poetry-anthology/exposure">Exposure</a></strong> offers a clear route through military language, collective voices and a dangerous environment. Compare what the speakers can do as well as how the weather is imagined. Preparedness and exposure are useful starting points, rather than sufficient conclusions.</p>
 <p><strong><a href="/poetry-anthology/the-prelude">Extract from The Prelude</a></strong> works well for confidence becoming uncertain within a familiar landscape. Compare the communal, conversational account with an adult’s memory of a childhood perception.</p></details>
-<details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the speaker’s reassurances and the imagined sources of company. Compare it with the author’s account of natural power and political possibility.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details><p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
+<details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the speaker’s reassurances and the imagined sources of company. Compare it with the author’s account of natural power and political possibility.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details><p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>

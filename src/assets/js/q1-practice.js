@@ -9,6 +9,18 @@ let questionIndex = 0;
 let score = 0;
 let marked = false;
 
+function shuffleRounds(previousRound) {
+  for (let index = rounds.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [rounds[index], rounds[other]] = [rounds[other], rounds[index]];
+  }
+  // Avoid repeating the last extract immediately when starting another cycle.
+  if (rounds.length > 1 && rounds[0] === previousRound) {
+    const other = 1 + Math.floor(Math.random() * (rounds.length - 1));
+    [rounds[0], rounds[other]] = [rounds[other], rounds[0]];
+  }
+}
+
 function showQuestion(moveFocus) {
   const round = rounds[roundIndex];
   const item = round.questions[questionIndex];
@@ -73,13 +85,19 @@ part('next').addEventListener('click', () => {
   if (++questionIndex === 4) {
     questionIndex = 0;
     score = 0;
-    roundIndex = (roundIndex + 1) % rounds.length;
+    const previousRound = rounds[roundIndex];
+    roundIndex++;
+    if (roundIndex === rounds.length) {
+      shuffleRounds(previousRound);
+      roundIndex = 0;
+    }
   }
   showQuestion(true);
 });
 
 function startLevel(level) {
   rounds = bank.filter(round => round.level === level);
+  shuffleRounds();
   roundIndex = 0;
   questionIndex = 0;
   score = 0;

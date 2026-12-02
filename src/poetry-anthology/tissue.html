@@ -82,7 +82,7 @@ permalink: /poetry-anthology/tissue.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Fragility, light and the human form</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Dharker explore the value of fragility in <cite>Tissue</cite>?</h3>
@@ -94,8 +94,7 @@ permalink: /poetry-anthology/tissue.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -123,4 +122,4 @@ permalink: /poetry-anthology/tissue.html
 <p><strong>The Émigree:</strong> the recurring light and the relation to borders offer a route through memory, identity and authority. Avoid reducing the contrast to clinging on versus letting go. Dharker’s family record preserves a past through attention, while Rumens’s remembered city can sustain an identity threatened by exclusion. Ask which kinds of solidity or attachment each poem questions, and which kinds it values.</p>
 <p><strong>An exam approach:</strong> choose <cite>Ozymandias</cite> for questions about power, pride, permanence or human limits. Use <cite>The Émigree</cite> when the focus makes light, borders, identity or memory especially relevant. Start with a shared claim, explain a precise method in each poem, and then develop the difference. A useful starting point is that both poems question the authority of a fixed image, while differing over what should be preserved and what might need to change.</p></details>
 <details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the changing functions of paper, the architect’s speculative design and the final movement towards the reader’s body.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details>
-<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
+<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>

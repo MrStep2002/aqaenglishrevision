@@ -1,0 +1,13 @@
+.comparison-essay .essay-plan-label { margin: 1.3rem 0 .45rem; font-size: .9em; font-style: italic; color: var(--muted); }
+.comparison-essay .comparison-feedback { margin-top: 2.6rem; }
+.comparison-essay .assessment-summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.2rem; margin: 1rem 0 1.4rem; border: 1px solid var(--rule); border-left: 3px solid var(--accent); background: var(--card); }
+.comparison-essay .assessment-summary > div { display: flex; flex-direction: column; gap: .3rem; }
+.comparison-essay .assessment-grade { font-family: var(--head); font-size: 1.3em; font-weight: var(--hw); }
+.comparison-essay .assessment-summary p { margin: 0; max-width: 15em; color: var(--ink2); }
+.comparison-essay .assessment-explanation { font-size: .92em; color: var(--muted); }
+.comparison-essay .comparison-feedback-list { padding-left: 1.2em; }
+.comparison-essay .comparison-feedback-list li { margin-bottom: .8em; }
+.comparison-essay .comparison-ao-feedback > div { display: grid; grid-template-columns: 3em minmax(0, 1fr); gap: 1rem; padding-block: .8rem; border-top: 1px solid var(--rule); }
+.comparison-essay .comparison-ao-feedback dt { color: var(--accent); font-weight: 600; }
+.comparison-essay .comparison-ao-feedback dd { margin: 0; }
+@media (max-width: 650px) { .comparison-essay .assessment-summary { display: block; }.comparison-essay .assessment-summary p { margin-top: .8rem; max-width: none; } }

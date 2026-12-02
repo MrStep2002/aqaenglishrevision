@@ -1423,7 +1423,7 @@
           "title": "Assessing a reading of the poem",
           "paragraphs": [
             "The anthology comparison carries 30 marks. AO1 rewards a supported response (12), AO2 analysis of the poets’ methods (12), and AO3 relationships between texts and contexts (6).",
-            "Colours mark the AOs of specific phrases. A single line can support multiple AOs. The margin note identifies the objectives involved and helps you judge the interpretation, evidence and contextual claims."
+            "The AO filters pick out phrases that contribute to each objective. A single line can support multiple AOs. The margin note identifies the objectives involved and helps you judge the interpretation, evidence and contextual claims."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -1433,7 +1433,7 @@
         "ao1": {
           "title": "AO1 · Develop and support an interpretation",
           "paragraphs": [
-            "The essay proposes that the boat represents civilisation. Follow how its argument uses the voyage to explore human confidence, dependence and fear.",
+            "Follow how the essay uses the voyage to explore human confidence, dependence and fear.",
             "Which claims would you keep, qualify or challenge? Support your own judgement with the poem’s words, including details a different reading might explain better."
           ],
           "source": {
@@ -1455,7 +1455,7 @@
         "ao3": {
           "title": "AO3 · Test the relationship with context",
           "paragraphs": [
-            "The essay places the voyage within an argument about humanity and nature. Its particular historical claims about scientists and the Enlightenment need support and qualification.",
+            "Check what evidence supports the essay’s particular claims about scientists of the Enlightenment.",
             "A later reader can also find meaning in the relationship between human craft and its environment. Consider the difference between explaining a contemporary response and establishing what Wordsworth intended."
           ],
           "source": {

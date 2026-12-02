@@ -70,7 +70,7 @@ permalink: /poetry-anthology/checking-out-me-history.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>History, voice and making an identity</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Agard explore history and identity in <cite>Checking Out Me History</cite>?</h3>
@@ -82,8 +82,7 @@ permalink: /poetry-anthology/checking-out-me-history.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -113,4 +112,4 @@ permalink: /poetry-anthology/checking-out-me-history.html
 <p><strong>The Charge of the Light Brigade:</strong> a distinctive option for public remembrance, honour or the power of a narrative. Calling Tennyson’s poem propaganda needs a demonstrated argument, not a label: it commemorates courage while acknowledging a command failure. Compare what each poet chooses to celebrate and how repetition addresses an audience. Agard does not specifically predict this anthology’s selection; that connection is the essay’s provocative application of his argument.</p>
 <p><strong>An exam approach:</strong> choose the pairing after reading the question’s focus. Build two or three shared ideas and make a precise comparison of methods within each. For identity, a paragraph might compare how each speaker answers an imposed account, then examine the different endings. For remembrance, compare who is given a voice and what the audience is asked to preserve. A contrast helps when it explains the question, rather than simply proving the poems differ.</p></details>
 <details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the change from receiving a selective lesson to investigating history and actively shaping identity.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details>
-<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
+<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>

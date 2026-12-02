@@ -16,12 +16,27 @@ test('all fifteen poems have an active data file with a complete annotated essay
     const file = new URL(`../src${poem.url}.11tydata.json`, import.meta.url);
     assert(existsSync(file), `${poem.title}: an unnumbered .11tydata.json file is required`);
     const essay = JSON.parse(readFileSync(file)).modelEssay;
+    const page = readFileSync(new URL(`../src${poem.url}.html`, import.meta.url), 'utf8');
+    assert.match(page, /data-combined-annotations/, poem.title);
+    assert.deepEqual([...page.matchAll(/data-view-choice="([^"]+)"/g)].map(match => match[1]), ['plain', 'structure'], poem.title);
     assert(essay?.paragraphs?.length > 0, `${poem.title}: essay missing`);
     for (const paragraph of essay.paragraphs) {
       assert(paragraph.segments.length > 0);
+      const noteIds = new Set();
+      const commentary = new Set();
       for (const segment of paragraph.segments) {
         assert(segment.text.trim().length > 0);
+        if (segment.noteFrom) {
+          assert(noteIds.has(segment.noteFrom), `${segment.id}: refer to an earlier note in the same paragraph`);
+          assert(!segment.note, `${segment.id}: a shared note should only have one copy of its commentary`);
+          continue;
+        }
+        assert(segment.title.trim().length > 0);
         assert(segment.note.trim().length > 0);
+        const key = JSON.stringify([segment.note, segment.sources ?? []]);
+        assert(!commentary.has(key), `${segment.id}: repeated commentary should use a shared note`);
+        commentary.add(key);
+        noteIds.add(segment.id);
       }
     }
   }

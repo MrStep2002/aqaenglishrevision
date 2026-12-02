@@ -1228,7 +1228,7 @@
         "evidence": {
           "title": "Evidence · Read what the quotation allows",
           "paragraphs": [
-            "Look closely at the words surrounding each quotation. “Ye Mighty” names an audience, and “them” reaches back to the passions the sculptor represented.",
+            "Look closely at the words surrounding each quotation. “Ye Mighty” tells you who the king is addressing.",
             "A passage’s Evidence label identifies its job in the essay. The note helps you test its accuracy and the interpretation built on it."
           ],
           "source": {
@@ -1264,7 +1264,7 @@
           "title": "Assessment objectives and an arguable reading",
           "paragraphs": [
             "The anthology comparison carries 30 marks. AO1 rewards a supported response (12), AO2 analysis of the poets’ methods (12), and AO3 relationships between texts and contexts (6).",
-            "AO colours apply to individual phrases within the clickable sentences. A single line can support multiple AOs. The margin note brings together the roles and objectives involved in the passage."
+            "The AO filters pick out individual phrases within each sentence. A single line can support multiple AOs. The margin note brings together the roles and objectives involved in the passage."
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -1274,8 +1274,7 @@
         "ao1": {
           "title": "AO1 · Sustain an interpretation and test it",
           "paragraphs": [
-            "The essay makes a case for time and nature as the powers that endure. Follow how it uses the monument and desert to support that case.",
-            "Which claims would you keep, qualify or revise? The survival of art offers a substantial complication to explore."
+            "Follow how the monument and desert support the essay’s argument about what endures. Which claim would you keep, qualify or revise in light of that evidence?"
           ],
           "source": {
             "title": "AQA’s annotated anthology poetry question",
@@ -1296,7 +1295,7 @@
         "ao3": {
           "title": "AO3 · Give a contextual reading a textual route",
           "paragraphs": [
-            "The essay considers the British Empire, the sonnet tradition and the religious resonance of the king’s title. Explain which words make those connections worthwhile.",
+            "The form offers a literary context. Which details make the sonnet tradition relevant to your reading?",
             "A contextual claim is open to scrutiny too. Ask how much it illuminates a reading and what evidence would be needed to make it more precise."
           ],
           "source": {

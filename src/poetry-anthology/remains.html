@@ -66,7 +66,7 @@ permalink: /poetry-anthology/remains.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Memory, guilt and a story that will not end</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Armitage present the effects of conflict in <cite>Remains</cite>?</h3>
@@ -78,8 +78,7 @@ permalink: /poetry-anthology/remains.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -110,4 +109,4 @@ permalink: /poetry-anthology/remains.html
 <p><strong>The Charge of the Light Brigade:</strong> public commemoration and private aftermath make a productive contrast. Tennyson also acknowledges a failure of command and the soldiers’ losses, so avoid treating the poem as an uncomplicated advertisement for war. Its final call for collective remembrance can be set against the personal burden at the end of <cite>Remains</cite>.</p>
 <p><strong>An exam approach:</strong> choose the route which answers the question set. Build a shared claim, examine a precise method in each poem, then explain the difference it reveals. For a question about lasting effects, compare how the endings keep the past active: public honour in Tennyson, intrusive memory in Armitage, or the troubling circulation of images in Duffy. A prepared pairing helps only when the argument stays responsive to the question.</p></details>
 <details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative focuses on the speaker’s failed attempts to close the story, the repeated uncertainty and the changing grammar of responsibility.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details>
-<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
+<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>

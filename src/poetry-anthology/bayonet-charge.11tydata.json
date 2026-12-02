@@ -877,6 +877,17 @@
             "Colours identify particular phrases rather than an entire paragraph’s supposed job. Points direct the argument, quotations and precise references provide evidence, analysis explains how a method makes meaning, and context connects the reading with relevant circumstances.",
             "Follow how the opening claim develops through the body, weapon, emotion, imagined mechanism and hare. A sentence can combine more than one role. Select it for a note explaining the reasoning and the limits of the interpretation."
           ]
+        },
+        "context": {
+          "title": "Using context in the argument",
+          "paragraphs": [
+            "Distinguish Hughes’s position as a poet imagining the charge from the soldier’s position inside it.",
+            "Context can be woven into analysis. The amount of purple on the page is not a word-count target."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
         }
       },
       "aos": {
@@ -884,8 +895,29 @@
           "title": "Assessment objectives for anthology poetry",
           "paragraphs": [
             "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 examines language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills with one poem.",
-            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+            "The AO filters pick out phrases that contribute to each objective. A single line can support multiple AOs."
           ]
+        },
+        "ao2": {
+          "title": "How Hughes shapes meaning (AO2)",
+          "paragraphs": [
+            "Hughes interrupts the charge with a question. Follow the change in pace as the soldier tries to understand what drives him, then consider what the return to movement leaves unanswered."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
+        },
+        "ao3": {
+          "title": "Connecting the poem with its context (AO3)",
+          "paragraphs": [
+            "How does the narrator describe the charge from outside while still giving us the soldier’s unanswered question?",
+            "A short contextual observation can also develop your analysis if it helps explain a particular word or phrase."
+          ],
+          "source": {
+            "title": "AQA’s annotated anthology poetry question",
+            "url": "https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF"
+          }
         }
       }
     },

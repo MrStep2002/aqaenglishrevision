@@ -1,0 +1,1104 @@
+{
+  "modelEssay": {
+    "author": "Blake and Shelley",
+    "textNoun": "poems",
+    "assessmentContext": "anthology-comparison",
+    "essayLabel": "From the human-written student response",
+    "markScheme": {
+      "title": "AQA: anthology comparison mark scheme (Section B)",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-87022-SMS.PDF#page=36"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-1-1",
+            "text": "In both of the poems Ozymandius and London both poems present power but in opposite ways.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An opposition gives the essay a starting direction",
+            "note": "The response immediately identifies a comparison about power. As the argument develops, test whether opposite is too absolute: both poems can expose the cruelty or limits of human authority even when they present different timescales. The poem’s title is Ozymandias; the original spelling is retained in this student response.",
+            "highlights": [
+              {
+                "text": "In both of the poems Ozymandius and London both poems present power but in opposite ways.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-1-2",
+            "text": "In Ozymandius they show that time/nature destroys everything while in London they show that the rich are controlling everything including the poor and even nature.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "An effective distinction between kinds of power",
+            "note": "The difference between eventual natural dominance and present human control is a useful governing idea. It will become more precise when the response explains how each poem makes that power visible or audible. In London, the attempt to regulate nature can itself appear troubling rather than a demonstration that human control is complete.",
+            "highlights": [
+              {
+                "text": "In Ozymandius they show that time/nature destroys everything while in London they show that the rich are controlling everything including the poor and even nature.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-1-3",
+            "text": "Ozymandius is a poem about a traveller telling the story of him finding an ancient statue of a once great ruthless leader called Ozymandius knows as “the king of kings” but the statue is broken and shattered now and also everything he built is destroyed as well by sand.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The damaged monument contradicts an exceptional title",
+            "note": "The boast and the broken body provide strong comparative evidence. The essay adds an article to the title; check the inscription’s exact wording and capitalisation when memorising it. The sand does not prove the mechanics of how every work was destroyed. The important textual contrast is between the claim of unrivalled rule and the absence of the works to which it points.",
+            "highlights": [
+              {
+                "text": "Ozymandius is a poem about a traveller telling the story of him finding an ancient statue of a once great ruthless leader called Ozymandius knows as ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“the king of kings”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " but the statue is broken and shattered now and also everything he built is destroyed as well by sand.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-1-4",
+            "text": "This shows us how Ozymandius presents power as the morale in Ozymandius is that time or nature will destroy everything no matter how great and powerful you may seem.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The argument is clear; the next step is development",
+            "note": "This establishes the intended account of nature and time as levelling forces. It substantially repeats the previous sentence, however. A useful revision would replace one statement of the moral with an explanation of how a particular image, voice or ending makes that conclusion available to the reader.",
+            "highlights": [
+              {
+                "text": "This shows us how Ozymandius presents power as the morale in Ozymandius is that time or nature will destroy everything no matter how great and powerful you may seem.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-2-1",
+            "text": "Meanwhile the other poem London is about a man wandering around the streets of London and talking about how the rich are bringing misery and pain to the poor and even nature.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The present city offers a useful contrast with the ruin",
+            "note": "The journey provides a way to compare a living system of suffering with the remains of a lost authority. Nature is relevant through the regulated river, but the poem’s immediate encounters also involve people, sounds and institutions. Naming one of those encounters would make this opening description more specific.",
+            "highlights": [
+              {
+                "text": "Meanwhile the other poem London is about a man wandering around the streets of London and talking about how the rich are bringing misery and pain to the poor and even nature.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-2-2",
+            "text": "This shows us how London presents power as they are showing how the rich are using their money to overpower, corrupt and infect London with pain and suffering just for the benefit to make more money.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Develop the institution behind the broad accusation",
+            "note": "The response sees an unequal distribution of power, but attributes every injury to a single intention to make money. Blake’s imagery also directs attention to monarchy, church and constraints experienced within the mind. Choose a particular relationship and show how its language makes an accusation, rather than treating corruption as a complete explanation.",
+            "highlights": [
+              {
+                "text": "This shows us how London presents power as they are showing how the rich are ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "using their money to overpower, corrupt and infect London with pain and suffering just for the benefit to make more money",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-2-3",
+            "text": "So all together Ozymandius shows us that we can’t defeat time or nature no matter how powerful we’re however in London it shows us that the rich are corrupting and controlling the poor and also nature.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A clear comparison can be stated more economically",
+            "note": "The response returns to the contrast between eventual defeat and present oppression. That is relevant, but it repeats much of the opening. Use the saved space to ask a further question: does Blake’s regulated river challenge the attempt to possess nature, and does Shelley preserve a human artwork even while showing the collapse of rule?",
+            "highlights": [
+              {
+                "text": "So all together Ozymandius shows us that we can’t defeat time or nature no matter how powerful we’re however in London it shows us that the rich are corrupting and controlling the poor and also nature.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-2-4",
+            "text": "As well both poems were written in the romantic era so both poets have lots of respects to nature.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A contextual connection needs a particular use",
+            "note": "The Romantic association can help explain concerns about nature, freedom or authority. It does not make both poems express identical attitudes to the natural world. Connect the literary context with the different work done by the river and desert rather than attaching the same contextual label to both.",
+            "highlights": [
+              {
+                "text": "As well both poems were written in the romantic era so both poets have lots of respects to nature.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-3-1",
+            "text": "In the poem Ozymandius, the writer Shelly uses many images to present power, for example, “a shattered visage lies”.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A short quotation gives the interpretation a material basis",
+            "note": "The broken face lets a reader encounter failed power through a damaged object. The subject of the image is a representation of the king, which matters: the sculpture’s expression can still communicate an attitude even when the monument no longer stands intact. Follow both the destruction and the survival within that detail.",
+            "highlights": [
+              {
+                "text": "In the poem Ozymandius, the writer Shelly uses many images to present power, for example, "
+              },
+              {
+                "text": "“a shattered visage lies”.",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-3-2",
+            "text": "Shelly uses the adjective “shattered” to emphasise just how powerful and ruthless time and nature is to anyone even to the “king of kings’” Ozymandius.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A powerful contrast which can sustain another meaning",
+            "note": "The broken face set beside the royal title undermines the king’s exceptionality. The response reads the damage as evidence of nature’s ruthlessness; that is plausible, although the poem does not identify one agent responsible for each fracture. The portrait’s surviving expression also gives the sculptor a power which can outlast the ruler’s empire.",
+            "highlights": [
+              {
+                "text": "Shelly uses the adjective ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“shattered”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to emphasise just how powerful and ruthless time and nature is to anyone even to the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“king of kings’”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " Ozymandius.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-4-1",
+            "text": "However in the poem London, the writer Blake uses images as well to present power, for example, “mark in every face”.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The observer actively reads the faces around him",
+            "note": "The quoted phrase belongs to the speaker’s act of marking what he sees. That allows a comparison between one damaged royal face and the repeated signs in living people’s faces. The connection is stronger when the response explains how observation itself turns visible details into an account of power.",
+            "highlights": [
+              {
+                "text": "However in the poem London, the writer Blake uses images as well to present power, for example, "
+              },
+              {
+                "text": "“mark in every face”.",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-4-2",
+            "text": "Blake uses the noun “mark” to show the damage and sorrow the rich have bought to these people and this helps show the power of the rich because of the effect they can have to people.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Mark is a verb in this particular quotation",
+            "note": "In this line, mark belongs to the observer’s action: he notices or registers something in each face. The following plural marks is a noun naming what he perceives. The response’s larger idea about damage is useful, but the grammatical distinction gives Blake’s speaker an active role in interpreting and exposing that damage.",
+            "highlights": [
+              {
+                "text": "Blake uses the noun ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“mark”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to show the damage and sorrow the rich have bought to these people and this helps show the power of the rich because of the effect they can have to people.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Read the wording and notes for London",
+                "url": "/poetry-anthology/london"
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-4-3",
+            "text": "Blake also uses a determiner “every” to help emphasise the power of the rich because its not just one person who’s affected its everyone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A small determiner widens the accusation",
+            "note": "The close attention to every is a strength. Its recurrence makes the suffering seem pervasive rather than exceptional. Compare that universality with the king’s insistence on his own unique superiority; the poem’s languages of all-encompassing power can then become an argument about who bears its effects.",
+            "highlights": [
+              {
+                "text": "Blake also uses a determiner ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“every”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to help emphasise the power of the rich because its not just one person who’s affected its everyone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-4-4",
+            "text": "Also it shows after being affected by time and nature Ozymandius is just the same as everyone else including the poor from London and this shows that everyone including the rich people in the poem London that they will be defeated by nature and then will be shown they’re the same as everyone.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A promising comparative inference about equality",
+            "note": "This is one of the response’s stronger attempts to make the poems illuminate each other. The king’s remains can challenge the exceptional status asserted by his title. Calling him the same as everyone is an extension of the image, however, and the poem does not directly show every social group meeting an identical fate. Develop the inference through the material and scale of the ruin.",
+            "highlights": [
+              {
+                "text": "Also it shows after being affected by time and nature Ozymandius is just the same as everyone else including the poor from London and this shows that everyone including the rich people in the poem London that they will be defeated by nature and then will be shown they’re the same as everyone.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-5-1",
+            "text": "The next thing the poets both use in both poems are different but similar language.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Give the comparison an idea before naming a category",
+            "note": "Different but similar language announces a topic without specifying what is worth comparing. The paragraph has a more useful idea available: how a narrated encounter gives access to a ruler’s legacy. Starting there would help the quotations develop an argument instead of appearing under a general language heading.",
+            "highlights": [
+              {
+                "text": "The next thing the poets both use in both poems are different but similar language.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-5-2",
+            "text": "For example in Ozymandius Shelly shows us that straight away a traveller is telling the narrator in the poem a story for example, “I met a traveller from an antique land who said”.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Reported speech places the ruler at several removes",
+            "note": "The response notices a significant narrative feature. Its quotation combines the opening with words from the next line; the original line break and punctuation help reveal the transfer to the traveller’s account. The poem then contains the inscription and the sculptor’s reading within that report, making the king’s authority dependent on other voices.",
+            "highlights": [
+              {
+                "text": "For example in Ozymandius Shelly shows us that straight away a traveller is telling the narrator in the poem a story for example, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I met a traveller from an antique land who said”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-5-3",
+            "text": "The fact the narrator is being told this story by a traveller shows that the story and the image of the broken ruins of Ozymandius and his work has stuck in this travellers head.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Remembering an image can be a form of survival",
+            "note": "The account has travelled beyond the ruin, which supports the essay’s interest in something remaining in another person’s mind. The poem does not tell us how long the traveller has carried it. Its more secure effect is to show that the king survives through an account which can interpret his boast critically.",
+            "highlights": [
+              {
+                "text": "The fact the narrator is being told this story by a traveller shows that the story and the image of the broken ruins of Ozymandius and his work has stuck in this travellers head.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-5-4",
+            "text": "Also the fact this is in the desert and the traveller must have searched wide and far for the ruins of Ozymandius emphasises the power of nature and time.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A purposeful search is an inference, not a narrated fact",
+            "note": "The desert supplies distance and scale, but the poem does not establish that the traveller searched for the ruin or found it difficult to locate. The response’s wider contrast between remote remains and nearby suffering can still work. Build it from the mediated account and the living walk rather than a journey whose details have been invented.",
+            "highlights": [
+              {
+                "text": "Also the fact this is in the desert and the traveller must have searched wide and far for the ruins of Ozymandius emphasises the power of nature and time.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Read the form, voices and wording of Ozymandias",
+                "url": "/poetry-anthology/ozymandias"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-6-1",
+            "text": "In the poem London though it’s established that this poem is in first person because the poem is opened with, “I”.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The pronoun establishes a chosen perspective",
+            "note": "The first-person observer gives the reader a route through the city. Identifying that perspective is useful when the response asks what the observer can hear, see and infer. It does not by itself prove that the speaker and Blake are the same person.",
+            "highlights": [
+              {
+                "text": "In the poem London though it’s established that this poem is in first person because the poem is opened with, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-6-2",
+            "text": "Also the verb, “wanders” what Blake uses shows us that it isn’t hard for the narrator to see the distraught and sadness of London as it is surrounding him wherever he goes.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A thoughtful link between movement and pervasive suffering",
+            "note": "The response connects wandering with the ease of encountering misery, which is more developed than simply calling the verb reflective. The poem uses wander, so the quotation here adapts its grammar. The repeated universal terms elsewhere in the poem would provide stronger support for the claim that suffering surrounds the walker.",
+            "highlights": [
+              {
+                "text": "Also the verb, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“wanders”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " what Blake uses shows us that it isn’t hard for the narrator to see the distraught and sadness of London as it is surrounding him wherever he goes.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-6-3",
+            "text": "Wherever in Ozymandius to see the power of time and nature he had to look hard and far what makes us think its underrated, however in London the narrator doesn’t have to look at all for this type of power from the rich as it is all around him what shows that both of these poems present power in different ways using language.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Preserve the insight while correcting its foundation",
+            "note": "The contrast between distance in Shelley and immediate urban encounters in Blake is productive. Its dependence on a difficult search remains unsupported. Reframe the comparison through how the accounts reach us: one passes through a traveller’s report of remains, while the other unfolds through a speaker’s repeated present-tense perceptions.",
+            "highlights": [
+              {
+                "text": "Wherever in Ozymandius to see the power of time and nature he had to look hard and far what makes us think its underrated, however in London the narrator doesn’t have to look at all for this type of power from the rich as it is all around him what shows that both of these poems present power in different ways using language.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-7-1",
+            "text": "Both of these poems are romantic poems.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "A shared context does not settle an interpretation",
+            "note": "The literary connection can link the poems, but its value depends on the choices it helps explain. A stronger paragraph would begin with the different relations between natural space and human authority, then use the Romantic context to deepen that relationship.",
+            "highlights": [
+              {
+                "text": "Both of these poems are romantic poems.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-7-2",
+            "text": "This is why nature is such a vocal point in each poem especially as both of these poets have such respect for nature.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Context should add to the close reading",
+            "note": "The response treats respect for nature as a sufficient explanation for both poems. It would be more precise to ask what is valued or criticised in each particular image. The natural world can be a source of freedom, a scale which reduces human ambition, or something people attempt to regulate.",
+            "highlights": [
+              {
+                "text": "This is why nature is such a vocal point in each poem especially as both of these poets have such respect for nature.",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-7-3",
+            "text": "For example in Ozymandius Shelly says, “the lone and level sands stretch far away’.",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The ending gives the ruined monument an immense setting",
+            "note": "The quotation reaches the final landscape but changes the original capitalisation and punctuation. The broad, continuing sands make a sharp contrast with the isolated remains. Read that change of scale beside the king’s command to inspect his works: the surrounding view supplies a devastating answer.",
+            "highlights": [
+              {
+                "text": "For example in Ozymandius Shelly says, "
+              },
+              {
+                "text": "“the lone and level sands stretch far away’.",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-7-4",
+            "text": "Shelly uses the adjectives “lone” and “level” to again show the power of nature.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The adjectives offer a useful point of close analysis",
+            "note": "Lone and level invite attention to isolation, extent and a flatness which contrasts with the earlier monument. Their alliteration can also extend the phrase’s measured movement. Relate these qualities to the empty setting and the failed boast, rather than assuming that each word merely repeats the general idea that nature is powerful.",
+            "highlights": [
+              {
+                "text": "Shelly uses the adjectives ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“lone”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“level”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to again show the power of nature.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-7-5",
+            "text": "The reason he uses the adjective “lone” is to show how empty and alone the desert is and Ozymandius what emphasises how powerful Time and nature is and this is how they present power once again.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A detail can refine the existing argument",
+            "note": "The connection between loneliness and the ruler’s reduced status is a reasonable development. The sentence repeats the essay’s general conclusion several times, however. A more concise explanation could show how the adjective makes a supposedly unrivalled ruler seem isolated from the very works and audience his boast requires.",
+            "highlights": [
+              {
+                "text": "The reason he uses the adjective ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“lone”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is to show how empty and alone the desert is and Ozymandius what emphasises how powerful Time and nature is and this is how they present power once again.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-7-6",
+            "text": "But also the adjective “level” makes you think that there might be more ruined and destroyed structures under the sand because the sand is all level, the reason the poet Shelly does this is because she is a romantic poet and wants to show how powerful nature can be.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A speculative reading needs its status made clear",
+            "note": "The idea of structures buried beneath the flat sand is an imaginative possibility, not something the adjective establishes as fact. It can suggest a past hidden from view when developed carefully. The author’s surname is Shelley and Percy Bysshe Shelley was male; those factual details should be distinguished from the interpretative question about what the landscape conceals.",
+            "highlights": [
+              {
+                "text": "But also the adjective ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“level”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " makes you think that there might be more ruined and destroyed structures under the sand because the sand is all level, the reason the poet Shelly does this is because ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "she is a romantic poet",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " and wants to show how powerful nature can be.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-8-1",
+            "text": "Also in London Blake shows his love for nature when he describes it being overpowered by humans when he says, “the chartered Thames”.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The legal adjective turns the river into a political image",
+            "note": "A charter concerns rights or privileges granted or recorded by authority. Applying that language to the Thames can expose an attempt to place even a natural force within human permissions and control. The response recognises the importance of this image. AQA prints charter’d; the spelling here is modernised.",
+            "highlights": [
+              {
+                "text": "Also in London Blake shows his love for nature when he describes it being overpowered by humans when he says, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“the chartered Thames”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Read the wording and notes for London",
+                "url": "/poetry-anthology/london"
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-8-2",
+            "text": "Blake uses the adjective, “chartered” to show that even nature what Blake admires so much (because he’s a romantic poet) is even being controlled and affected by the rich.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The contradiction is more specific than general wealth",
+            "note": "The key effect comes from putting the language of official rights beside something which exceeds an ordinary property boundary. The repeated adjective also joins streets and river within the same regulated view. A Romantic context can deepen that tension, but it should follow this explanation of the words rather than replace it.",
+            "highlights": [
+              {
+                "text": "Blake uses the adjective, ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“chartered”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " to show that even nature what Blake admires so much (",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "because he’s a romantic poet",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ") is even being controlled and affected by the rich.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-8-3",
+            "text": "This shows that in Ozymandius the writer Shelly presents power by using nature and saying that in the end time and nature will overcome everything while in London Blake presents power by saying how he feels and saying that the rich are controlling nature while in Ozymandius nobody can.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A sustained comparison which can admit a further tension",
+            "note": "The response clearly relates the river to Shelley’s desert. It can go further by asking whether Blake really grants the rich final control of nature, or exposes the arrogance of that claim. That question would complicate the opening opposition and bring both poems’ scepticism about human authority into view.",
+            "highlights": [
+              {
+                "text": "This shows that in Ozymandius the writer Shelly presents power by using nature and saying that in the end time and nature will overcome everything while in London Blake presents power by saying how he feels and saying that the rich are controlling nature while in Ozymandius nobody can.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": null,
+        "segments": [
+          {
+            "id": "london-ozy-b-9-1",
+            "text": "And last of all in Ozymandius Shelley uses a traditional sonnet but this is strange because sonnets are used in love poems while in this poem at the end nature and time destroys everything.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A love-sonnet association opens an interpretative question",
+            "note": "The response reasonably notices the sonnet’s association with love, but sonnets also address religion, politics and other subjects. The presence of destruction is not inherently a contradiction of the form. Ask what this particular fourteen-line poem values, preserves or subjects to irony.",
+            "highlights": [
+              {
+                "text": "And last of all in Ozymandius Shelley uses a traditional sonnet but this is strange because ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "sonnets are used in love poems",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": " while in this poem at the end nature and time destroys everything.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-9-2",
+            "text": "This shows why Shelly chose this structure as it emphasises the power of time and nature because they don’t care whatever it is they will destroy it and he uses the most untraditional structure for this poem to show that nature and time wont stop destroying everything slowly and carefully.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A conventional form can contain an unconventional argument",
+            "note": "The sonnet is an established form, so calling it the most untraditional is a technical error. The poem can still unsettle a ruler’s confidence through the relation between its pattern, broken body and final empty landscape. The useful distinction is between the tradition of a form and the particular argument made within it.",
+            "highlights": [
+              {
+                "text": "This shows why Shelly chose this structure as it emphasises the power of time and nature because they don’t care whatever it is they will destroy it and he uses the most untraditional structure for this poem to show that nature and time wont stop destroying everything slowly and carefully.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Read the form, voices and wording of Ozymandias",
+                "url": "/poetry-anthology/ozymandias"
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-9-3",
+            "text": "How ever in London Blake uses a simple ABAB rhyme scheme to represent his footsteps threw London what makes you fell like your going round with him seeing all this pain surrounding you what is very different to how Ozymandius is structured to present power as Shelly has gone for the most untraditional structure to show that nature will destroy anything no matter what.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Compare recurring patterns without making them identical",
+            "note": "The alternating rhyme and four quatrains can support a reading of regular movement or repeated encounters. Footsteps remain an association which should be demonstrated, rather than a fixed meaning of ABAB rhyme. The source document includes a teaching comment correcting the sonnet claim; that comment is preserved separately with the original feedback below.",
+            "highlights": [
+              {
+                "text": "How ever in London Blake uses a simple ABAB rhyme scheme to represent his footsteps threw London what makes you fell like your going round with him seeing all this pain surrounding you what is very different to how Ozymandius is structured to present power as Shelly has gone for the most untraditional structure to show that nature will destroy anything no matter what.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-b-9-4",
+            "text": "While in London Blake has structured it to make it feel like your in his shoes seeing this around you what is completely different to how Ozymandius presents power.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A conclusion can develop the argument rather than repeat it",
+            "note": "The essay keeps the question of power in view, which is a strength. Its final claim repeats the opposition rather than explaining what the comparison has now revealed. A stronger ending could bring together the present cost of authority in Blake and the limits of its intended legacy in Shelley, recognising that both poems also shape how a reader judges power.",
+            "highlights": [
+              {
+                "text": "While in London Blake has structured it to make it feel like your in his shoes seeing this around you what is completely different to how Ozymandius presents power.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How a comparative argument is built",
+          "paragraphs": [
+            "Colours identify the jobs of specific phrases: a claim, a quotation or precise reference, analysis of a choice, and relevant context. One sentence can combine several jobs.",
+            "Select the whole sentence to read its note. Yellow shows evidence used by the essay; the note may still question the quotation’s accuracy or the interpretation made from it. The comparison develops through relationships between the poems, rather than the number of linking words alone."
+          ]
+        },
+        "context": {
+          "title": "Context should help explain the comparison",
+          "paragraphs": [
+            "The Romantic connection is relevant to both poems, but it should develop a particular reading of authority, freedom or the natural world. London appeared in 1794 and Ozymandias in 1818.",
+            "Literary conventions can be questioned as well as used. Distinguish what a sonnet traditionally makes available from a rule about what every sonnet must mean."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for the anthology comparison",
+          "paragraphs": [
+            "The response is marked out of 30: AO1 carries 12 marks, AO2 carries 12 and AO3 carries 6. Comparison is developed through the supported argument and the treatment of methods and contexts.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: compare how the poets make power perceptible",
+          "paragraphs": [
+            "Explore the work done by faces, institutions, legal language, reported speech, rhyme and endings. Relate a method to the idea it helps the poem develop.",
+            "Check technical distinctions: mark is a verb in the observer’s action, and a noun in the following plural; a sonnet has fourteen lines; rhyme and metre describe different features."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: connect literary and political perspectives with the text",
+          "paragraphs": [
+            "A legal word applied to a river can illuminate authority over public space. A royal boast preserved within other people’s voices can expose limits to a ruler’s control over his legacy.",
+            "Avoid making all Romantic poets share one position or automatically identifying a speaker with the historical writer. Context should make a reading more precise."
+          ]
+        }
+      }
+    }
+  }
+}

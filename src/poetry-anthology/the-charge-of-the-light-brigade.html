@@ -122,7 +122,7 @@ permalink: /poetry-anthology/the-charge-of-the-light-brigade.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Heroism, obedience and propaganda</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Tennyson present the soldiers and their charge in <cite>The Charge of the Light Brigade</cite>?</h3>
@@ -134,8 +134,7 @@ permalink: /poetry-anthology/the-charge-of-the-light-brigade.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -159,4 +158,4 @@ permalink: /poetry-anthology/the-charge-of-the-light-brigade.html
 <p>Comparisons: This is the only “pro-war” poem in the collection so it will contrast with any of the other war poems.</p><p><strong><a href="/poetry-anthology/exposure">Exposure: Perfect fit</a></strong></p><p>Owen’s poem was, in many ways, written as a panacea (or a cure) for all the propaganda of Charge. The poems are almost complete opposites: one is active, the other passive; one is heroic, the other despairing; one promotes remembering the dead, the other reminds us – vividly – that these people died. However, both poems use personification to great effect, and both play with structure in a way that seems both predictable and wildly unusual – Owen with his strict rhyme scheme of almost inaudible rhymes, Tennyson with his childlike rhymes and almost random structure.</p>
 <p class="comment-provenance"><strong>AI commentary:</strong> The contrast with <cite>Exposure</cite> is workable, especially through movement, personification and refrains. Treat “pro-war” as a reading to test: honouring these men does not automatically endorse the order. Calling Owen’s poem a direct cure for Tennyson also needs evidence of that specific intention. Compare how the two poems make a public audience attend to soldiers’ experience, rather than assuming a fixed opposition before reading.</p></details>
 <details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the changing refrain and the distinction between soldiers’ courage and the judgement of their commanders. Compare it with the propaganda reading above. Where can the two arguments support or challenge each other?</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details>
-<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=4"></script></div></section>
+<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=4"></script></div></section>

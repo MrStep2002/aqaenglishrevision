@@ -380,7 +380,19 @@
       },
       {
         "title": "Essays",
-        "url": "/poetry-anthology/essays"
+        "url": "/poetry-anthology/essays",
+        "children": [
+          {
+            "title": "London and Ozymandias: response A",
+            "url": "/poetry-anthology/london-ozymandias-response-a",
+            "annotatedEssay": true
+          },
+          {
+            "title": "London and Ozymandias: response B",
+            "url": "/poetry-anthology/london-ozymandias-response-b",
+            "annotatedEssay": true
+          }
+        ]
       },
       {
         "title": "Key Quotes",

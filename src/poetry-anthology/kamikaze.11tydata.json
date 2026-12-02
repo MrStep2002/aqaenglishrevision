@@ -1302,7 +1302,7 @@
           "title": "Assessment objectives for anthology poetry",
           "paragraphs": [
             "The anthology comparison carries 30 marks: AO1 rewards a supported interpretation (12), AO2 explores language, form and structure (12), and AO3 connects poems with their contexts (6). This essay practises those skills through one poem; the exam response compares two.",
-            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+            "The AO filters pick out phrases that contribute to each objective. A single line can support multiple AOs."
           ]
         },
         "ao2": {
@@ -1316,7 +1316,7 @@
           "title": "AO3: honour, military power and social recognition",
           "paragraphs": [
             "Kamikaze attacks belong to the final phase of the Second World War. Connect that setting with the expectations of the mission, while preserving the poem’s status as an imagined family narrative.",
-            "Context can clarify the pressure to die and the consequences of returning. It should not flatten a culture into a single belief or turn the daughter’s reconstruction into documented testimony."
+            "Context can clarify the pressure to die and the consequences of returning."
           ]
         }
       }

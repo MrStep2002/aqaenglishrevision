@@ -9,6 +9,7 @@
   const segments = data.paragraphs.flatMap(p => p.segments);
   const hasPhraseHighlights = segments.some(segment => Array.isArray(segment.highlights));
   const segmentById = new Map(segments.map(s => [s.id, s]));
+  const essayNoteIds = segments.filter(segment => !segment.noteFrom).map(segment => segment.id);
   const extractIds = Object.keys(data.extractNotes);
   const roles = { point: 'Point', evidence: 'Evidence', analysis: 'Analysis', context: 'Context' };
   const aos = { ao1: 'AO1', ao2: 'AO2', ao3: 'AO3' };
@@ -103,6 +104,7 @@
   const noteNavigation = document.getElementById('note-navigation');
   const closeNote = document.getElementById('close-note');
   const essaySection = document.getElementById('model-essay');
+  const combinedAnnotations = essaySection.hasAttribute('data-combined-annotations');
   const legend = document.getElementById('colour-legend');
   let selected = null;
   let view = 'plain';
@@ -132,6 +134,29 @@
     closeNote.hidden = true;
     noteNavigation.hidden = true;
   }
+  function guideElements(guide, heading = 'h3') {
+    const elements = [element(heading, '', guide.title)];
+    for (const text of guide.paragraphs) elements.push(element('p', 'note-body', text));
+    if (guide.source) {
+      const link = element('a', 'guide-source-link', guide.source.title);
+      link.href = guide.source.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      elements.push(link);
+    }
+    return elements;
+  }
+  function assessmentNotes(keys) {
+    const section = element('section', 'ao-note');
+    section.append(element('h3', '', 'Assessment objectives'));
+    for (const key of keys) {
+      const details = element('details');
+      details.append(element('summary', '', `${aos[key]} · ${aoDescriptions[key]}`));
+      details.append(...guideElements(readingGuides.aos[key], 'h4'));
+      section.append(details);
+    }
+    return section;
+  }
   function showGuidance({ open = true, trigger = null } = {}) {
     if (trigger) guidanceOpener = trigger;
     // A selected passage keeps its own note until the reader closes it.
@@ -141,25 +166,26 @@
       resetAnnotationPanel();
       return;
     }
-    const guide = readingGuides[view][filter];
-    const fragments = [
-      element('p', 'note-source', view === 'structure' ? 'Writing guide · Structure' : 'Writing guide · Assessment objectives'),
-      element('h3', '', guide.title)
-    ];
+    const roleFilter = filter in roles;
+    const guideMode = combinedAnnotations && filter in aos ? 'aos' : view;
+    const guideLabel = combinedAnnotations && filter === 'all' ? 'Writing guide'
+      : guideMode === 'structure' ? 'Writing guide · Structure' : 'Writing guide · Assessment objectives';
+    const fragments = [element('p', 'note-source', guideLabel)];
     if (filter !== 'all') {
       const row = element('div', 'note-chips');
-      row.append(chip((view === 'structure' ? roles : aos)[filter], filter));
+      row.append(chip(roles[filter] || aos[filter], filter));
       fragments.push(row);
     }
-    guide.paragraphs.forEach(text => fragments.push(element('p', 'note-body', text)));
-    fragments.push(element('p', 'ao-note', 'Select a passage to replace this guide with a note about the writing itself.'));
-    if (guide.source) {
-      const reference = element('a', 'guide-source-link', guide.source.title);
-      reference.href = guide.source.url;
-      reference.target = '_blank';
-      reference.rel = 'noopener noreferrer';
-      fragments.push(reference);
+    fragments.push(...guideElements(readingGuides[guideMode][filter]));
+    if (combinedAnnotations && filter === 'all') {
+      const overview = element('section', 'ao-note');
+      overview.append(...guideElements(readingGuides.aos.all));
+      fragments.push(overview);
+    } else if (combinedAnnotations && roleFilter) {
+      const primaryAos = [...new Set(colourPassages.filter(part => part.dataset.role === filter).map(part => part.dataset.mainAo))];
+      fragments.push(assessmentNotes(primaryAos));
     }
+    fragments.push(element('p', 'ao-note', 'Select a passage to replace this guide with a note about the writing itself.'));
     noteContent.replaceChildren(...fragments);
     panel.dataset.noteKind = 'guidance';
     panel.classList.toggle('is-open', open);
@@ -176,14 +202,17 @@
     const item = kind === 'essay' ? segmentById.get(id) : data.extractNotes[id];
     const source = kind === 'essay' ? document.getElementById(id) : document.querySelector(`[data-extract-note="${id}"]`);
     if (!item || !source) return;
+    const noteId = item.noteFrom ?? id;
+    const commentary = item.noteFrom ? segmentById.get(noteId) : item;
     clearSelection();
     source.setAttribute('aria-pressed', 'true');
-    selected = { kind, id };
-    const title = element('h3', '', item.title);
+    selected = { kind, id, noteId };
+    const title = element('h3', '', item.title ?? commentary.title);
     const sourceLabel = element('p', 'note-source', kind === 'essay' ? (data.essayLabel || 'From the model essay') : 'From the extract');
     const quote = element('blockquote', 'note-quote', kind === 'essay' ? item.text : source.textContent);
-    const body = element('p', 'note-body', item.note);
+    const body = element('p', 'note-body', commentary.note);
     const fragments = [sourceLabel, title, quote];
+    let assessment;
     if (kind === 'essay') {
       const roleRow = element('div', 'note-chips');
       const highlightedParts = item.highlights?.filter(part => part.role);
@@ -194,21 +223,26 @@
         ? [...new Set(highlightedParts.flatMap(part => part.aos))]
         : item.aos;
       passageRoles.forEach(role => roleRow.append(chip(roles[role], role)));
-      const aoRow = element('div', 'note-chips');
-      passageAos.forEach(ao => {
-        const aoChip = chip(aos[ao], ao);
-        aoChip.title = aoDescriptions[ao];
-        aoRow.append(aoChip);
-      });
-      fragments.push(roleRow, aoRow, body);
-      if (highlightedParts) fragments.push(element('p', 'ao-note', 'The colours identify the roles and assessment objectives of particular words and phrases within this passage.'));
-      else if (item.aos.length > 1) fragments.push(element('p', 'ao-note', `Main emphasis: ${aos[item.aos[0]]}. This passage also contributes to ${item.aos.slice(1).map(a => aos[a]).join(' and ')}.`));
+      if (combinedAnnotations) {
+        fragments.push(roleRow, body);
+        assessment = assessmentNotes([...new Set([...passageAos, ...item.aos])]);
+      } else {
+        const aoRow = element('div', 'note-chips');
+        passageAos.forEach(ao => {
+          const aoChip = chip(aos[ao], ao);
+          aoChip.title = aoDescriptions[ao];
+          aoRow.append(aoChip);
+        });
+        fragments.push(roleRow, aoRow, body);
+        if (highlightedParts) fragments.push(element('p', 'ao-note', 'The colours identify the roles and assessment objectives of particular words and phrases within this passage.'));
+        else if (item.aos.length > 1) fragments.push(element('p', 'ao-note', `Main emphasis: ${aos[item.aos[0]]}. This passage also contributes to ${item.aos.slice(1).map(a => aos[a]).join(' and ')}.`));
+      }
     } else {
       fragments.push(body);
     }
-    if (Array.isArray(item.sources) && item.sources.length) {
+    if (Array.isArray(commentary.sources) && commentary.sources.length) {
       const references = element('div', 'note-sources');
-      item.sources.forEach(reference => {
+      commentary.sources.forEach(reference => {
         const link = element('a', 'note-source-link', reference.title);
         link.href = reference.url;
         link.target = '_blank';
@@ -217,6 +251,7 @@
       });
       fragments.push(references);
     }
+    if (assessment) fragments.push(assessment);
     noteContent.replaceChildren(...fragments);
     panel.dataset.noteKind = 'passage';
     panel.classList.add('is-open');
@@ -224,8 +259,8 @@
     panel.scrollTop = 0;
     closeNote.hidden = false;
     noteNavigation.hidden = false;
-    const orderedIds = kind === 'essay' ? segments.map(s => s.id) : extractIds;
-    const position = orderedIds.indexOf(id);
+    const orderedIds = kind === 'essay' ? essayNoteIds : extractIds;
+    const position = orderedIds.indexOf(noteId);
     document.getElementById('note-position').textContent = `${position + 1} of ${orderedIds.length}`;
     document.getElementById('previous-note').disabled = position === 0;
     document.getElementById('next-note').disabled = position === orderedIds.length - 1;
@@ -254,8 +289,8 @@
   });
   function stepNote(direction) {
     if (!selected) return;
-    const ids = selected.kind === 'essay' ? segments.map(s => s.id) : extractIds;
-    const next = ids.indexOf(selected.id) + direction;
+    const ids = selected.kind === 'essay' ? essayNoteIds : extractIds;
+    const next = ids.indexOf(selected.noteId) + direction;
     if (next >= 0 && next < ids.length) showNote(selected.kind, ids[next], { scroll: true });
   }
   document.getElementById('previous-note').addEventListener('click', () => stepNote(-1));
@@ -309,12 +344,16 @@
 
   function applyFilter() {
     colourPassages.forEach(button => {
-      const matches = filter === 'all' || (view === 'structure' ? button.dataset.role === filter : button.dataset.aos.split(' ').includes(filter));
+      const matches = filter === 'all' || (filter in roles ? button.dataset.role === filter : button.dataset.aos.split(' ').includes(filter));
       button.classList.toggle('category-excluded', !matches);
     });
     legend.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === filter)));
   }
   function setView(nextView, { trigger = null } = {}) {
+    if (combinedAnnotations) {
+      clearSelection();
+      selected = null;
+    }
     view = nextView;
     filter = 'all';
     essaySection.dataset.view = view;
@@ -323,7 +362,9 @@
     legend.hidden = view === 'plain';
     document.getElementById('view-explanation').textContent = hasPhraseHighlights ? {
       plain: 'Select a sentence to read its annotation.',
-      structure: 'Colours mark the roles of specific words and phrases. Select a sentence for its note.',
+      structure: combinedAnnotations
+        ? 'Colours show what each phrase does. Filter by role or assessment objective. Select a sentence for commentary and AO guidance.'
+        : 'Colours mark the roles of specific words and phrases. Select a sentence for its note.',
       aos: 'Colours mark the AOs of specific phrases. A single line can support multiple AOs.'
     }[view] : {
       plain: 'Select any sentence to read its annotation.',
@@ -331,14 +372,14 @@
       aos: 'Colour shows the main AO. A single line can support multiple AOs. Choose an AO for guidance, or a sentence for a closer look.'
     }[view];
     if (view !== 'plain') {
-      const categories = view === 'structure' ? roles : aos;
+      const categories = combinedAnnotations ? { ...roles, ...aos } : (view === 'structure' ? roles : aos);
       for (const [key, label] of [['all', 'All'], ...Object.entries(categories)]) {
         const button = element('button', 'legend-button');
         button.type = 'button';
         button.dataset.category = key;
         button.setAttribute('aria-controls', 'note-content');
         button.setAttribute('aria-pressed', String(key === 'all'));
-        if (key !== 'all') {
+        if (key !== 'all' && !(combinedAnnotations && key in aos)) {
           const swatch = element('span', 'legend-swatch');
           swatch.setAttribute('aria-hidden', 'true');
           swatch.style.setProperty('--swatch', `var(--${key}-bg)`);
@@ -346,7 +387,15 @@
           button.append(swatch);
         }
         button.append(document.createTextNode(label));
-        button.addEventListener('click', () => { filter = key; applyFilter(); showGuidance({ trigger: button }); });
+        button.addEventListener('click', () => {
+          if (combinedAnnotations) {
+            clearSelection();
+            selected = null;
+          }
+          filter = key;
+          applyFilter();
+          showGuidance({ trigger: button });
+        });
         legend.append(button);
       }
     }

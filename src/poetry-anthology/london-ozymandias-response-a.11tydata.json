@@ -1,0 +1,831 @@
+{
+  "modelEssay": {
+    "author": "Blake and Shelley",
+    "textNoun": "poems",
+    "assessmentContext": "anthology-comparison",
+    "essayLabel": "From the human-written teaching collection",
+    "markScheme": {
+      "title": "AQA: anthology comparison mark scheme (Section B)",
+      "url": "https://filestore.aqa.org.uk/resources/english/AQA-87022-SMS.PDF#page=36"
+    },
+    "extractNotes": {},
+    "paragraphs": [
+      {
+        "label": "Meaning",
+        "segments": [
+          {
+            "id": "london-ozy-a-1-1",
+            "text": "London argues that the rich in society are causing terrible suffering to the poor.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A clear claim which can become more precise",
+            "note": "The response begins with an argument about the effects of unequal power. The rich is a broad category: Blake also directs attention towards particular institutions, including church, monarchy and the regulation of urban life. Developing that distinction would give the comparison a more precise account of who exercises power and how it reaches ordinary people.",
+            "highlights": [
+              {
+                "text": "London argues that the rich in society are causing terrible suffering to the poor.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-1-2",
+            "text": "Ozymandias reminds us that even if the poor don’t rise up, eventually even the most terrifying and powerful amongst us will return to the dust.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A different timescale for political authority",
+            "note": "This gives the comparison a useful direction: present oppression is set beside the eventual collapse of a ruler’s claim. The poem does not explicitly promise that the poor will rise, so the response is extending its political implications. That extension is worth exploring alongside the survival of the sculptor’s portrait and the poem’s preservation of the king’s name.",
+            "highlights": [
+              {
+                "text": "Ozymandias reminds us that even if the poor don’t rise up, eventually even the most terrifying and powerful amongst us will return to the dust.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-1-3",
+            "text": "Both poems relate big ideas to buildings, and use images of decay to talk about oppression.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Buildings connect ideas with material forms",
+            "note": "This is an effective bridge between the poems. Distinguish what each material image does: Blake’s palace is an institution against which an accusation is imagined, while Shelley’s damaged monument exposes a failed claim to permanence. London does not simply describe a city of physically decaying buildings; its damage also enters bodies, relationships and public ideals.",
+            "highlights": [
+              {
+                "text": "Both poems relate big ideas to buildings, and use images of decay to talk about oppression.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-1-4",
+            "text": "Also, since both poems were from the Romantic movement of the 18th Century, both pay respects to the natural forces of time and personal freedom.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Relevant literary context, with a date to correct",
+            "note": "The Romantic connection can illuminate concerns about authority and freedom. London was published in 1794, while Ozymandias appeared in 1818, so both poems cannot be placed wholly within the eighteenth century. Romantic writing also contains a range of political and religious positions. Use the movement to sharpen a particular reading rather than to supply a belief all Romantic poets must share.",
+            "highlights": [
+              {
+                "text": "Also, since both poems were from the Romantic movement of the 18th Century, ",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "both pay respects to the natural forces of time and personal freedom",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Imagery",
+        "segments": [
+          {
+            "id": "london-ozy-a-2-1",
+            "text": "In London, Blake writes that the “hapless soldier’s blood” runs down “palace walls.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A sigh becomes an accusation against the palace",
+            "note": "The poem makes a soldier’s sigh run in blood down palace walls. That transformation can hold monarchy accountable for military suffering, rather than merely reporting visible blood on a building. The essay combines separate parts of the image. Restoring the sigh makes the analysis stronger because the accusation grows from someone whose voice is barely audible.",
+            "highlights": [
+              {
+                "text": "In London, Blake writes that the "
+              },
+              {
+                "text": "“hapless soldier’s blood”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " runs down "
+              },
+              {
+                "text": "“palace walls.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-2",
+            "text": "The adjective “hapless” shows how helpless and powerless the soldier is, while the fact that his blood is running down the palace walls places the blame for his death upon the powerful kings and queens who live there.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Misfortune is not quite the same as helplessness",
+            "note": "Hapless means unfortunate or unlucky. Its sound can contribute to an association with helplessness, but those definitions should be distinguished. The image’s connection with royal power is well supported; specify how the soldier’s imagined blood makes suffering reach the institution associated with his service instead of simply assuming all wealthy people occupy the palace.",
+            "highlights": [
+              {
+                "text": "The adjective ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“hapless”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " shows how helpless and powerless the soldier is, while the fact that his blood is running down the palace walls places the blame for his death upon the powerful kings and queens who live there.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-3",
+            "text": "Equally, in Ozymandias the statue looks down in “cold command.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The represented command survives a broken body",
+            "note": "The wording describes the ruler’s expression as it has been preserved by the sculptor. The statue is no longer upright and commanding a population: its face lies partly buried. That reversal can deepen the comparison. Blake’s speaker accuses a still-powerful institution, while Shelley lets a reader inspect the remains of an intimidating public image.",
+            "highlights": [
+              {
+                "text": "Equally, in Ozymandias the statue looks down in "
+              },
+              {
+                "text": "“cold command.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-4",
+            "text": "Here we see how ruthless the former leader is because the adjective “cold” suggests that he is emotionless or lacks care for the citizens who must respond to his commands.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An absence of warmth becomes a political judgement",
+            "note": "The adjective can suggest emotional distance, cruelty or an authority indifferent to suffering. The essay usefully connects that quality with rule over other people. Develop the sculptor’s role too: this is a portrait which communicates the ruler’s passions, not the ruler’s unmediated explanation of himself.",
+            "highlights": [
+              {
+                "text": "Here we see how ruthless the former leader is because the adjective ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“cold”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " suggests that he is emotionless or lacks care for the citizens who must respond to his commands.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-5",
+            "text": "Also, the phrase “cold command” is alliterative which makes the phrase sound harsh and driven and aggressive.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Explain what the repeated sound contributes",
+            "note": "The repeated initial consonant gives the paired words a firm, clipped attack, which can support the essay’s account of harsh command. Sound effects depend on their words and context; alliteration alone is not automatically aggressive. Link the sound with the refusal of warmth and the authority asserted by the command.",
+            "highlights": [
+              {
+                "text": "Also, the phrase ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“cold command”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " is alliterative which makes the phrase sound harsh and driven and aggressive.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-6",
+            "text": "And snappy (that was a pupil’s suggestion.)",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A classroom observation can become analytical language",
+            "note": "The aside preserves the collaborative classroom voice of the source; a pupil’s first name has been anonymised. Snappy is an immediate response to the clipped sound. To develop it, explain how the repeated consonant and compact phrase make the ruler’s manner feel abrupt, then connect that manner with the treatment of others.",
+            "highlights": [
+              {
+                "text": "And snappy (that was a pupil’s suggestion.)",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-7",
+            "text": "In this way both poems show how poor people live and die at the will of those more powerful than them.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "The comparison returns to its governing idea",
+            "note": "This sentence draws the local analysis back towards the power imbalance announced at the beginning. It is useful comparative organisation. Shelley’s poem does not directly describe particular poor subjects, however, so distinguish the represented ruler’s attitude towards his people from Blake’s close attention to people suffering in the city.",
+            "highlights": [
+              {
+                "text": "In this way both poems show how poor people live and die at the will of those more powerful than them.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-2-8",
+            "text": "However, in London Blake is encouraging the people to rise up while in Ozymandias Shelley is reminding us that even if they don’t rise up themselves, the powerful will fall one day.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A suggestive contrast which needs a textual route",
+            "note": "The response makes the difference between immediate protest and a longer historical perspective clear. London can encourage a reader to question authority, but an explicit demand for uprising is not spoken in the poem. A strong extension would explain how its accusatory images might provoke resistance, while considering whether Shelley’s irony is also a political intervention.",
+            "highlights": [
+              {
+                "text": "However, in London Blake is encouraging the people to rise up while in Ozymandias Shelley is reminding us that even if they don’t rise up themselves, the powerful will fall one day.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Language",
+        "segments": [
+          {
+            "id": "london-ozy-a-3-1",
+            "text": "Also, London is written by a narrator, the “I” in the opening line who we assume is the poet, William Blake.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A first-person speaker is not automatically the poet",
+            "note": "The pronoun establishes a speaking observer, but it does not prove a direct autobiographical identity with Blake. The poet creates the perspective through which we encounter the city. Keeping that distinction lets you analyse what this chosen observer notices, hears and marks rather than treating the poem as an unshaped record of Blake’s walk.",
+            "highlights": [
+              {
+                "text": "Also, London is written by a narrator, the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“I”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " in the opening line who we assume is the poet, William Blake.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-2",
+            "text": "Blake talks about how he “wanders.”",
+            "role": "evidence",
+            "aos": [
+              "ao1"
+            ],
+            "title": "Check the verb before building an interpretation",
+            "note": "The poem uses wander, not wanders. The grammatical adjustment in the essay does not prevent its reading of reflective movement, but students should distinguish an adapted reference from exact wording. The walk’s relation to the repeated universal language also matters: the speaker seems to encounter suffering repeatedly as he moves.",
+            "highlights": [
+              {
+                "text": "Blake talks about how he "
+              },
+              {
+                "text": "“wanders.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-3",
+            "text": "As a verb, this suggests the kind of thoughtful walking that encourages reflection and deep thought.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A possible association with thoughtful movement",
+            "note": "Reflective or unhurried movement is a reasonable association, especially within a poem organised through an observer’s journey. The verb can also suggest a lack of a fixed route. Ask how the encounters challenge or confirm the walker’s freedom: even a freely chosen walk takes place within a regulated and suffering city.",
+            "highlights": [
+              {
+                "text": "As a verb, this suggests the kind of thoughtful walking that encourages reflection and deep thought.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-4",
+            "text": "It is from these reflections that Blake’s realisations come.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Connect the insight with the observer’s active choices",
+            "note": "This keeps the response focused on a developing perception. For greater precision, follow the verbs of looking, marking and hearing. The speaker gives the impressions an accusatory shape; he does more than receive a conclusion which happens to appear during a walk.",
+            "highlights": [
+              {
+                "text": "It is from these reflections that Blake’s realisations come.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-5",
+            "text": "Ozymandias also has a narrator, in this case Shelley, but the poem itself is him relating a story he heard from a “traveller.”",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A layered story can weaken the ruler’s control",
+            "note": "The outer speaker meets a traveller, whose account contains the sculptor’s interpretation and the king’s own inscription. The outer speaker should not simply be identified as Shelley. That sequence matters to the question: the king’s voice reaches readers inside other people’s accounts, so he cannot finally control the meaning his boast acquires.",
+            "highlights": [
+              {
+                "text": "Ozymandias also has a narrator, in this case Shelley, but the poem itself is him relating a story he heard from a ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“traveller.”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-6",
+            "text": "As a comparable verb, travelling suggests moving with real intention, as though looking for something with a purpose.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Travelling need not establish a deliberate search",
+            "note": "Purposeful exploration is a possible association, and it gives the essay an interesting contrast with wandering. The poem does not tell us why the traveller made the journey or that he sought the statue. Keep the claim as an interpretative possibility, then show what the traveller’s reporting actually contributes to the king’s reputation.",
+            "highlights": [
+              {
+                "text": "As a comparable verb, "
+              },
+              {
+                "text": "travelling suggests moving with real intention, as though looking for something with a purpose.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-7",
+            "text": "In this case, as well, the traveller is almost taking us across time to talk about the effects of thousands of years of history.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Distance includes time as well as geography",
+            "note": "This develops the comparison beyond the identification of two journeys. The antique setting and surviving ruin make the traveller’s account a bridge to a lost political world. The reader can judge that world from what remains, while Blake’s walker hears suffering presented as occurring around him now.",
+            "highlights": [
+              {
+                "text": "In this case, as well, the traveller is almost taking us across time to talk about the effects of thousands of years of history.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-3-8",
+            "text": "Here, both poems use narrators to different effects, and both poems talk about new understandings that can come from the power of movement – traveling or wandering.",
+            "role": "point",
+            "aos": [
+              "ao1"
+            ],
+            "title": "A productive comparative idea to take further",
+            "note": "The response finds an organising link in movement and changing understanding. The strongest difference is not that one verb necessarily proves a purposeful search: it is that the speakers give access to a remembered ruin and a presently inhabited city. That distinction can support a more secure account of political distance and immediacy.",
+            "highlights": [
+              {
+                "text": "Here, both poems use narrators to different effects, and both poems talk about new understandings that can come from the power of movement – traveling or wandering.",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Effect on reader / intention of writer (CONTEXT)",
+        "segments": [
+          {
+            "id": "london-ozy-a-4-1",
+            "text": "Both poems were written by Romantic Poets, who explored ideas of nature and believed in the power of natural events like the passage of time, rather than political people or oppressive dictators.",
+            "role": "context",
+            "aos": [
+              "ao3",
+              "ao1"
+            ],
+            "title": "Context needs to explain a choice in the poem",
+            "note": "The political and literary connection is relevant, but the broad account makes Romanticism sound like one settled opposition between nature and all political power. Blake and Shelley have particular arguments and methods. Connect the context with a specific claim to ownership, an institutional image or an ironic boast, then ask how the poem unsettles it.",
+            "highlights": [
+              {
+                "text": "Both poems were written by Romantic Poets, who explored ideas of nature and believed in the power of natural events like the passage of time, ",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "rather than political people or oppressive dictators",
+                "role": "point",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-4-2",
+            "text": "In London, Blake argues that the streets are “chartered” – an adjective he repeats in the opening two lines – which is clearly a criticism of anyone who thinks they can own his world.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A legal word makes ordinary space political",
+            "note": "A charter grants or records rights and privileges. Applying that language to streets and then to the river can suggest a world mapped into permissions, ownership and regulation. The repetition is therefore central: even the natural river is described through human authority. AQA prints charter’d; the essay modernises the spelling. Do not reduce the image to a general complaint that rich people own everything.",
+            "highlights": [
+              {
+                "text": "In London, Blake argues that the streets are ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“chartered”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " – an adjective he repeats in the opening two lines – which is clearly a criticism of ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "anyone who thinks they can own his world",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Read the wording and notes for London",
+                "url": "/poetry-anthology/london"
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-4-3",
+            "text": "In Ozymandias, however, Shelley reminds us that despite everything the tyrant tried to do, in the end the “lone and level sands” would always win as all returns to dust.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "The final landscape gives scale to a failed claim",
+            "note": "The empty expanse can support the response’s argument about time and the limits of rule. The level, continuing landscape contrasts with the damaged human structure. Consider the irony of the reader still hearing the king’s words: his intended legacy fails, but a critical representation of him survives. Nature and cultural remembrance need not be exact opposites.",
+            "highlights": [
+              {
+                "text": "In Ozymandias, however, Shelley reminds us that despite everything the tyrant tried to do, in the end the ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "“lone and level sands”",
+                "role": "evidence",
+                "aos": [
+                  "ao1"
+                ]
+              },
+              {
+                "text": " would always win as all returns to dust.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Structure",
+        "segments": [
+          {
+            "id": "london-ozy-a-5-1",
+            "text": "Both poems follow strict forms, which is a reflection of the time in which they were written in, when poets were expected to write to specific conventions.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A literary convention is a choice, not a universal rule",
+            "note": "Both poems have recognisable forms, but poets were not simply required to follow one set of conventions. Shelley’s fourteen-line sonnet has an unusual rhyme arrangement, while Blake’s four quatrains repeat a regular alternation. A more useful comparison explains the particular pattern each poet chooses and what happens inside it.",
+            "highlights": [
+              {
+                "text": "Both poems follow strict forms, which is ",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              },
+              {
+                "text": "a reflection of the time in which they were written in, when poets were expected to write to specific conventions",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ".",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-5-2",
+            "text": "In London, Blake uses a strict ABAB rhyme scheme for each of his four verses, making the poem sound almost like a march or a call to arms.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "Regularity can suggest a march, a walk or recurrence",
+            "note": "The description of four quatrains with alternating rhymes is accurate. A marching or walking effect is possible, but rhyme and metre are different features. The recurrent shape can also reinforce repeated encounters with suffering. Show which pattern makes your proposed effect audible before turning that effect into a claim about a call to action.",
+            "highlights": [
+              {
+                "text": "In London, Blake uses a strict ABAB rhyme scheme for each of his four verses, making the poem sound almost like a march or a call to arms.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-5-3",
+            "text": "In Ozymandias, Shelley uses a traditional sonnet form – 16 lines, and a strict rhyme scheme.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "A factual correction: the sonnet has fourteen lines",
+            "note": "Ozymandias has fourteen lines, not sixteen. Its rhyme arrangement varies from the familiar Shakespearean and Petrarchan models, so strict needs explanation too. These are technical details rather than competing interpretations. The wider question about a traditional form containing the collapse of an apparently permanent authority remains worth developing.",
+            "highlights": [
+              {
+                "text": "In Ozymandias, Shelley uses a traditional sonnet form – 16 lines, and a strict rhyme scheme.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "title": "Read the form, voices and wording of Ozymandias",
+                "url": "/poetry-anthology/ozymandias"
+              }
+            ]
+          },
+          {
+            "id": "london-ozy-a-5-4",
+            "text": "Normally sonnets are love poems, which is interesting as Shelley’s poem really reflects his love for the time that does, eventually, kill us all.",
+            "role": "analysis",
+            "aos": [
+              "ao2",
+              "ao1"
+            ],
+            "title": "An ambitious interpretation of what the sonnet values",
+            "note": "The love-sonnet tradition gives the response a provocative route towards admiration for time. Sonnets also have political, religious and other subjects, so love is an association to explore rather than an obligation. Test the proposed admiration against the final scale, tone and ruined body, and consider whether the surviving art receives attention alongside the forces which destroy an empire.",
+            "highlights": [
+              {
+                "text": "Normally sonnets are love poems",
+                "role": "context",
+                "aos": [
+                  "ao3",
+                  "ao1"
+                ]
+              },
+              {
+                "text": ", which is interesting as Shelley’s poem really reflects his love for the time that does, eventually, kill us all.",
+                "role": "analysis",
+                "aos": [
+                  "ao2",
+                  "ao1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": {
+      "structure": {
+        "all": {
+          "title": "How a comparative argument is built",
+          "paragraphs": [
+            "Colours identify the jobs of specific phrases: a claim, a quotation or precise reference, analysis of a choice, and relevant context. One sentence can combine several jobs.",
+            "Select the whole sentence to read its note. Yellow shows evidence used by the essay; the note may still question the quotation’s accuracy or the interpretation made from it. The comparison develops through relationships between the poems, rather than the number of linking words alone."
+          ]
+        },
+        "context": {
+          "title": "Context should help explain the comparison",
+          "paragraphs": [
+            "The Romantic connection is relevant to both poems, but it should develop a particular reading of authority, freedom or the natural world. London appeared in 1794 and Ozymandias in 1818.",
+            "Literary conventions can be questioned as well as used. Distinguish what a sonnet traditionally makes available from a rule about what every sonnet must mean."
+          ]
+        }
+      },
+      "aos": {
+        "all": {
+          "title": "Assessment objectives for the anthology comparison",
+          "paragraphs": [
+            "The response is marked out of 30: AO1 carries 12 marks, AO2 carries 12 and AO3 carries 6. Comparison is developed through the supported argument and the treatment of methods and contexts.",
+            "Colours mark the AOs of specific phrases. A single line can support multiple AOs."
+          ]
+        },
+        "ao2": {
+          "title": "AO2: compare how the poets make power perceptible",
+          "paragraphs": [
+            "Explore the work done by faces, institutions, legal language, reported speech, rhyme and endings. Relate a method to the idea it helps the poem develop.",
+            "Check technical distinctions: mark is a verb in the observer’s action, and a noun in the following plural; a sonnet has fourteen lines; rhyme and metre describe different features."
+          ]
+        },
+        "ao3": {
+          "title": "AO3: connect literary and political perspectives with the text",
+          "paragraphs": [
+            "A legal word applied to a river can illuminate authority over public space. A royal boast preserved within other people’s voices can expose limits to a ruler’s control over his legacy.",
+            "Avoid making all Romantic poets share one position or automatically identifying a speaker with the historical writer. Context should make a reading more precise."
+          ]
+        }
+      }
+    }
+  }
+}

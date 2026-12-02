@@ -71,7 +71,7 @@ permalink: /poetry-anthology/war-photographer.html
         </nav>
       </aside>
     </div>
-    <section id="model-essay" data-embedded-essay data-view="plain">
+    <section id="model-essay" data-embedded-essay data-combined-annotations data-view="plain">
       <h2>Photography, suffering and witness</h2>
       <p class="essay-authorship" data-essay-origin="human"><strong>Human-written essay</strong> · AI annotations</p>
       <h3>How does Duffy explore the representation of suffering in <cite>War Photographer</cite>?</h3>
@@ -83,8 +83,7 @@ permalink: /poetry-anthology/war-photographer.html
           <div class="essay-toolbar" hidden>
             <div class="view-buttons" role="group" aria-label="Essay view">
               <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
+              <button type="button" data-view-choice="structure" aria-pressed="false">Show annotations</button>
             </div>
             <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
             <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
@@ -113,4 +112,4 @@ permalink: /poetry-anthology/war-photographer.html
 <p><strong>The Émigree:</strong> the light imagery can support a comparison of how images preserve or transform experience across distance. Keep the speakers’ different circumstances clear: Rumens’s speaker is displaced from her country, while Duffy’s figure moves between his home and places of work. The remembered city is also a source of belonging, so safety does not simply create emotional detachment in both poems.</p>
 <p><strong>An exam approach:</strong> choose according to the question’s focus. For lasting effects, compare how a memory becomes present again in <cite>Remains</cite>. For memory, distance or the power of an image, use <cite>The Émigree</cite>. Build a shared claim, analyse a precise method in each poem, then explain what their difference reveals. A useful starting sentence is: both poets make an absent experience present through an image, but the speakers differ in whether that image is sought, resisted or offered to someone else.</p></details>
 <details class="poem-essay-details poem-alternative-essay"><summary>{{ alternativeEssay.title | escape }}</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written essay</strong></p><p>This alternative follows the image from the photographer’s work to editorial selection and public reception, asking what each encounter does to its moral claim.</p>{% for paragraph in alternativeEssay.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}</details>
-<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
+<p><a href="/poetry-anthology">← Back to the anthology</a></p><script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=9"></script><script type="module" src="/assets/js/poem-reader.js?v=5"></script></div></section>
