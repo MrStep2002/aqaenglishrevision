@@ -134,7 +134,16 @@
           ul.appendChild(li);
           f.link = a; f.target = target;
         });
-        here.appendChild(ul);
+        if (currentPage) {
+          // Q4 lists its sections before the separate football analogy page.
+          if (currentPage.querySelector(':scope > a[href="/lang-paper-1/q4-personal-response"]')) {
+            currentPage.insertBefore(ul, currentPage.querySelector(':scope > ul'));
+          } else {
+            currentPage.appendChild(ul);
+          }
+        } else {
+          here.insertBefore(ul, here.querySelector(':scope > ul'));
+        }
 
         // highlight the section being read
         if ('IntersectionObserver' in window) {

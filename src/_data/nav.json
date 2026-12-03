@@ -409,8 +409,12 @@
         "url": "/unseen-poetry/seasons"
       },
       {
-        "title": "Time",
-        "url": "/unseen-poetry/time"
+        "title": "A Dalesman’s Litany and Innisfree",
+        "url": "/unseen-poetry/countryside"
+      },
+      {
+        "title": "We Wear the Mask and Solitude",
+        "url": "/unseen-poetry/showing-pain"
       },
       {
         "title": "Rorschach Test",
@@ -446,7 +450,13 @@
       },
       {
         "title": "Q4: Personal Response",
-        "url": "/lang-paper-1/q4-personal-response"
+        "url": "/lang-paper-1/q4-personal-response",
+        "children": [
+          {
+            "title": "AGUEROOOOOOOOOOO!",
+            "url": "/lang-paper-1/q4-personal-response/aguero"
+          }
+        ]
       },
       {
         "title": "P1 - Description",
@@ -483,7 +493,7 @@
         "url": "/lang-paper-1/p1-short-story",
         "children": [
           {
-            "title": "A Cold Kitchen",
+            "title": "Cold Kitchen, Hot War",
             "url": "/lang-paper-1/p1-short-story/a-cold-kitchen"
           },
           {

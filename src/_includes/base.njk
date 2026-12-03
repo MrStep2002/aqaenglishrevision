@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap">
   {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
-  <link rel="stylesheet" href="/assets/css/site.css?v=14">
+  <link rel="stylesheet" href="/assets/css/site.css?v=18">
   <link rel="stylesheet" href="/assets/css/game-launcher.css?v=3">
   {% if poemReader %}<link rel="stylesheet" href="/assets/css/poem-reader.css?v=27">{% endif %}
   {% if q3GuidedReading %}<link rel="stylesheet" href="/assets/css/q3-reading.css">{% endif %}
@@ -178,8 +178,9 @@
     {%- endif %}
   {%- endif %}
   {%- set hasBanner = "--banner" in plateStyle %}
-  {%- set panoramicBanner = hasBanner and (cur == '/' or (isFront and slug in sections.header)) %}
-  <header class="plate{% if b.extra %} {{ b.extra }}{% endif %}{% if showContents %} has-contents{% endif %}{% if hasBanner %} has-banner{% endif %}{% if panoramicBanner %} has-panoramic-banner{% endif %}"{% if plateStyle %} style="{{ plateStyle }}"{% endif %}>
+  {%- set homeBanner = cur == '/' or bannerStyle == 'home' %}
+  {%- set panoramicBanner = hasBanner and (homeBanner or (isFront and slug in sections.header)) %}
+  <header class="plate{% if b.extra %} {{ b.extra }}{% endif %}{% if showContents %} has-contents{% endif %}{% if hasBanner %} has-banner{% endif %}{% if panoramicBanner %} has-panoramic-banner{% endif %}{% if homeBanner %} banner-home{% endif %}"{% if plateStyle %} style="{{ plateStyle }}"{% endif %}>
     <div class="plate-inner">
       {%- if sec and not isFront %}
       <p class="plate-eyebrow"><a href="/{{ slug }}">{{ sec.label }}</a>{% if sec.eyebrow and sec.eyebrow != sec.label %}<span> · {{ sec.eyebrow }}</span>{% endif %}</p>
@@ -200,7 +201,7 @@
     <nav class="contents" aria-label="{{ navItem.title or 'On this page' }}">
       <button class="contents-toggle" type="button" aria-expanded="false">Contents</button>
       <div class="contents-body">
-        {% if navItem %}<p class="contents-title"><a href="{{ navItem.url }}">{{ sec.label if sec else navItem.title }}</a></p>{% endif %}
+        {% if navItem %}<p class="contents-title"><a href="{{ navItem.url }}"{% if cur == navItem.url %} aria-current="page"{% endif %}>{{ sec.label if sec else navItem.title }}</a></p>{% endif %}
         <p class="contents-progress" hidden></p>
         <ul>
           {%- for child in navItem.children %}
@@ -328,7 +329,7 @@
   {% endif %}
   {% if showGameAds %}<script type="module" src="/assets/js/game-ads.js?v=6"></script>{% endif %}
   <script src="/assets/js/game-launcher.js?v=8" defer></script>
-  <script src="/assets/js/site.js?v=2" defer></script>
+  <script src="/assets/js/site.js?v=3" defer></script>
   {% if showPicturePlanner %}<script src="/assets/js/picture-planner.js" defer></script>{% endif %}
 </body>
 </html>
