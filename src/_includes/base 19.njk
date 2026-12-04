@@ -1,0 +1,337 @@
+<!doctype html>
+{%- set cur = page.url | clean %}
+{%- set slug = cur.split("/")[1] if cur != "/" else "" %}
+{%- set sec = sections.list[slug] if slug else null %}
+{%- set world = sec.world if sec else "navy" %}
+{%- set isFront = sec and cur == "/" + slug %}
+{%- set hasMargin = (not isFront or marginNotes) and not essayLanding and not wideContent and cur != "/" and layoutClass != "games-page" %}
+{%- set navItem = nav | findUrl("/" + slug) if slug else null %}
+{%- set hasLessonSections = 'class="lesson-section"' in content %}
+{%- set showContents = (navItem and navItem.children) or hasLessonSections %}
+{%- set showPicturePlanner = cur == "/lang-paper-1/p1-description/6-pics-tips" %}
+{%- set enabled = revision.enabled if revision else {} %}
+{%- set showFogRun = enabled['fog-run'] and ('id="play-fog-run"' in content) %}
+{%- set showFredsOrDead = enabled['freds-or-dead'] and ('id="play-freds-or-dead"' in content) %}
+{%- set showQuoteBuilder = enabled['quote-builder'] and ('id="play-quote-builder"' in content) %}
+{%- set showParagraphGames = enabled['essay-jigsaw'] and (paragraphGames and (paragraphGames | length)) %}
+{%- set showPlotGame = enabled['plot-order'] and ('id="play-plot-order"' in content) %}
+{%- set showContextQuiz = enabled['context-quiz'] and ('id="play-context-quiz"' in content) %}
+{%- set showPlotQuiz = enabled['plot-quiz'] and ('id="play-plot-quiz"' in content) %}
+{%- set topic = cur.split("/")[2] %}
+{%- set isThemeQuiz = revision and topic in revision.themes %}
+{%- set showGameAds = 'data-game-slot=' in content %}
+{%- set showChainBreaker = enabled['marleys-chain-breaker'] and chainBreaker %}
+{%- set showChristmasDash = enabled['christmas-eve-dash'] and christmasDash %}
+{%- set showBrumleyEnquiry = enabled['brumley-enquiry'] and brumleyEnquiry %}
+{%- set showWordFormation = enabled["word-formation"] and (cur == revision.basePath + "/essays" or 'id="play-word-formation"' in content) %}
+{%- set showAnalysisGaps = enabled["analysis-gaps"] and (isThemeQuiz or cur == revision.basePath + "/essays") %}
+{%- set showWordInContext = enabled['word-in-context'] and ('id="play-word-in-context"' in content) %}
+{%- set showHangman = enabled['hangman'] and ('id="play-hangman"' in content) %}
+{%- set showCrossword = enabled['crossword'] and ('id="play-crossword"' in content) %}
+{%- set showWordsearch = enabled['wordsearch'] and ('id="play-wordsearch"' in content) %}
+{%- set showConnectingWall = enabled['connecting-wall'] and ('id="play-connecting-wall"' in content) %}
+{%- set showQuoteRecall = enabled['quote-recall'] and ('id="play-quote-recall"' in content) %}
+{%- set showThemeRevision = enabled['theme-revision'] and (isThemeQuiz and 'id="play-theme-revision"' in content) %}
+{%- set showQuoteGame = showQuoteRecall or showContextQuiz or showPlotQuiz %}
+{%- set earningsGame = earningsGame and enabled["earnings-game"] %}
+{%- set b = content | splitBanner %}
+<html lang="en-GB" data-world="{{ world }}"{% if revision %} data-revision-skin="{{ revision.skin }}" data-revision-config="{{ revision.client | dump | escape }}"{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if seoTitle %}{{ seoTitle | escape }}{% else %}{% if cur != "/" %}{{ title }} | {% endif %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ (description or site.description) | escape }}">
+  <link rel="icon" href="/assets/images/site/mouse.svg" type="image/svg+xml">
+  {#- Reading settings (font, size, spacing, page colour) are applied before the page draws, so it never flashes. -#}
+  <script>
+    (function () {
+      var s = {};
+      try { s = JSON.parse(localStorage.getItem("aqa:reading:v1") || "{}") || {}; } catch (e) {}
+      var r = document.documentElement;
+      if (s.font) r.setAttribute("data-font", s.font);
+      if (s.page) r.setAttribute("data-page", s.page);
+      if (s.spacing) r.setAttribute("data-spacing", s.spacing);
+      if (s.size) r.style.setProperty("--size", s.size + "px");
+      var extra = { clear: "Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800", lexend: "Lexend:wght@400;600" }[s.font];
+      if (extra) document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=' + extra + '&display=swap">');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap">
+  {% if 'carol-quote' in content %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap">{% endif %}
+  <link rel="stylesheet" href="/assets/css/site.css?v=18">
+  <link rel="stylesheet" href="/assets/css/game-launcher.css?v=3">
+  {% if poemReader %}<link rel="stylesheet" href="/assets/css/poem-reader.css?v=27">{% endif %}
+  {% if q3GuidedReading %}<link rel="stylesheet" href="/assets/css/q3-reading.css">{% endif %}
+  {% if q1Practice %}<link rel="stylesheet" href="/assets/css/q1-practice.css">{% endif %}
+  {% if staffTool %}<link rel="stylesheet" href="/assets/css/staff-room.css">{% endif %}
+  {% if staffBuilder %}<link rel="stylesheet" href="/assets/css/staff-squaring-up.css?v=3">{% endif %}
+  {% if staffBuilder in ["match-up", "wordsearch", "connecting-wall"] %}<link rel="stylesheet" href="/assets/css/staff-match-up.css">{% endif %}
+  {% if staffBuilder == "connecting-wall" %}<link rel="stylesheet" href="/assets/css/staff-connecting-wall.css">{% endif %}
+  {% if staffBuilder == "wordsearch" %}<link rel="stylesheet" href="/assets/css/staff-wordsearch.css">{% endif %}
+  {% if staffBuilder in ["dont-say-it", "hints"] %}<link rel="stylesheet" href="/assets/css/staff-dont-say-it.css">{% endif %}
+  {% if staffBuilder == "hints" %}<link rel="stylesheet" href="/assets/css/staff-hints.css">{% endif %}
+  {% if staffBuilder == "crossword" %}<link rel="stylesheet" href="/assets/css/staff-crossword.css">{% endif %}
+  {% if staffBuilder in ["homework", "vocabulary"] %}<link rel="stylesheet" href="/assets/css/staff-homework.css?v=3">{% endif %}
+  {% if staffBuilder == "vocabulary" %}<link rel="stylesheet" href="/assets/css/staff-vocabulary.css">{% endif %}
+  {% if showGameAds %}<link rel="stylesheet" href="/assets/css/game-ads.css?v=1">{% endif %}
+  {% if showQuoteGame or showThemeRevision or showQuoteBuilder or showPlotGame or showParagraphGames or showAnalysisGaps or showWordInContext or showHangman or showCrossword or showWordsearch or showConnectingWall or earningsGame %}<link rel="stylesheet" href="/assets/css/quote-game.css">{% endif %}
+  {% if showPicturePlanner %}<link rel="stylesheet" href="/assets/css/picture-planner.css">{% endif %}
+  {% if showFogRun %}<link rel="stylesheet" href="/assets/css/fog-run.css?v=8">{% endif %}
+  {% if showFredsOrDead %}<link rel="stylesheet" href="/assets/css/freds-or-dead.css?v=1">{% endif %}
+  {% if showQuoteBuilder %}<link rel="stylesheet" href="/assets/css/quote-builder.css?v=2">{% endif %}
+  {% if showPlotGame %}<link rel="stylesheet" href="/assets/css/plot-game.css?v=3">{% endif %}
+  {% if showParagraphGames %}<link rel="stylesheet" href="/assets/css/essay-jigsaw.css?v=9">{% endif %}
+  {% if showThemeRevision %}<link rel="stylesheet" href="/assets/css/theme-revision.css?v=6">{% endif %}
+  {% if showAnalysisGaps %}<link rel="stylesheet" href="/assets/css/analysis-gaps.css?v=6">{% endif %}
+  {% if showWordFormation %}<link rel="stylesheet" href="/assets/css/word-formation.css?v=2">{% endif %}
+  {% if showWordInContext %}<link rel="stylesheet" href="/assets/css/serve-your-sentence.css?v=2">{% endif %}
+  {% if showHangman %}<link rel="stylesheet" href="/assets/css/hangman.css?v=4">{% endif %}
+  {% if showCrossword %}<link rel="stylesheet" href="/assets/css/crossword.css?v=2">{% endif %}
+  {% if showWordsearch %}<link rel="stylesheet" href="/assets/css/wordsearch.css?v=3">{% endif %}
+  {% if showConnectingWall %}<link rel="stylesheet" href="/assets/css/connecting-wall.css">{% endif %}
+  {% if earningsGame %}<link rel="stylesheet" href="/assets/css/earnings-game.css?v=2">{% endif %}
+  {% if showHangman or showAnalysisGaps or showWordFormation or showWordInContext or showConnectingWall or showParagraphGames or showThemeRevision %}<link rel="stylesheet" href="/assets/css/ghost-levels.css?v=3">{% endif %}
+  {% if showChainBreaker %}<link rel="stylesheet" href="/assets/css/marleys-chain-breaker.css?v=3">{% endif %}
+  {% if showBrumleyEnquiry or showChristmasDash %}<link rel="stylesheet" href="/assets/css/brumley-enquiry.css?v=8">{% endif %}
+  <link rel="canonical" href="{{ site.url }}{{ cur }}">
+  {#- The local loader respects the visitor's choice and only counts on the live domain. -#}
+  <script src="/assets/js/analytics.js" data-goatcounter-code="{{ site.goatcounter | escape }}" data-site-url="{{ site.url | escape }}"{% if analytics === false or cur == "/404" %} data-analytics-disabled{% endif %} defer></script>
+</head>
+<body class="{% if cur == '/' %}is-home{% elif isFront or essayLanding or wideContent %}is-front{% else %}is-article{% endif %}{% if layoutClass %} {{ layoutClass }}{% endif %}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  {#- One slim bar: logo, main menu, reading settings. It stays at the top as you scroll. -#}
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="{{ site.title }}: home">
+        <img src="/assets/images/site/mouse.svg" alt="" width="36" height="30" class="brand-mouse">
+        <img src="/assets/images/site/mouse-white.svg" alt="" width="36" height="30" class="brand-mouse-dark">
+        <span>{{ site.title }}</span>
+      </a>
+      {#- The main menu, in the order set in src/_data/sections.json -#}
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          {%- for key in sections.header %}
+          {%- set s = sections.list[key] %}
+          <li data-world="{{ s.world }}"><a href="/{{ key }}"{% if slug == key %} aria-current="{{ 'page' if isFront else 'true' }}"{% endif %}>{{ s.short or s.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+      <button class="reading-toggle" type="button" aria-expanded="false" aria-controls="reading-settings">
+        <svg aria-hidden="true" width="20" height="15" viewBox="0 0 22 16"><path d="M1 15 L6 1 L11 15 M3 10 H9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15 L17.5 6 L21 15 M15.3 12 H19.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Reading settings</span>
+      </button>
+    </div>
+
+    {#- Reading settings: chosen by each reader, remembered in their own browser (src/assets/js/site.js) -#}
+    <section id="reading-settings" class="reading-panel" aria-label="Reading settings" hidden>
+      <div class="reading-inner">
+        <div class="rs-group rs-font">
+          <p class="rs-label">Font</p>
+          <div class="rs-options">
+            <button type="button" data-set="font" data-value="book" class="rs-font-book"><span class="rs-aa">Aa</span><span>Book</span></button>
+            <button type="button" data-set="font" data-value="clear" class="rs-font-clear"><span class="rs-aa">Aa</span><span>Clear</span></button>
+            <button type="button" data-set="font" data-value="lexend" class="rs-font-lexend"><span class="rs-aa">Aa</span><span>Lexend</span></button>
+          </div>
+        </div>
+        <div class="rs-group">
+          <p class="rs-label">Text size</p>
+          <div class="rs-options rs-size">
+            <button type="button" data-step="-1" aria-label="Smaller text">A−</button>
+            <span class="rs-size-value" aria-live="polite">18</span>
+            <button type="button" data-step="1" aria-label="Bigger text">A+</button>
+          </div>
+        </div>
+        <div class="rs-group">
+          <p class="rs-label">Spacing</p>
+          <div class="rs-options">
+            <button type="button" data-set="spacing" data-value="standard">Standard</button>
+            <button type="button" data-set="spacing" data-value="roomy" class="rs-roomy">Roomy</button>
+          </div>
+        </div>
+        <div class="rs-group rs-pages">
+          <p class="rs-label">Page colour</p>
+          <div class="rs-options">
+            {%- for p in [["paper","Paper"],["white","White"],["peach","Peach"],["yellow","Yellow"],["blue","Blue"],["dark","Dark"]] %}
+            <button type="button" data-set="page" data-value="{{ p[0] }}" class="rs-swatch rs-swatch-{{ p[0] }}" aria-label="{{ p[1] }}"><span class="rs-dot" aria-hidden="true">Aa</span><span class="rs-swatch-name">{{ p[1] }}</span></button>
+            {%- endfor %}
+          </div>
+        </div>
+        <div class="rs-group rs-reset">
+          <button type="button" data-reset>Reset</button>
+          <p class="rs-note">Remembered on this device, on every page.</p>
+        </div>
+      </div>
+    </section>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  {#- A page's banner image overrides the section artwork. -#}
+  {%- set rt = b.rest | readingTime %}
+  {%- set sectionBanner = sec.banner if sec else null %}
+  {%- if isFront and sec.frontBanner %}{% set sectionBanner = sec.frontBanner %}{% endif %}
+  {%- set plateStyle = b.style %}
+  {%- if sectionBanner and not ("--banner" in b.style) %}
+    {%- set plateStyle = (b.style + ";" if b.style else "") + "--banner:url('" + sectionBanner + "')" %}
+    {%- if isFront and sec.frontBannerPosition %}
+      {%- set plateStyle = plateStyle + ";--banner-position:" + sec.frontBannerPosition %}
+    {%- endif %}
+  {%- endif %}
+  {%- set hasBanner = "--banner" in plateStyle %}
+  {%- set homeBanner = cur == '/' or bannerStyle == 'home' %}
+  {%- set panoramicBanner = hasBanner and (homeBanner or (isFront and slug in sections.header)) %}
+  <header class="plate{% if b.extra %} {{ b.extra }}{% endif %}{% if showContents %} has-contents{% endif %}{% if hasBanner %} has-banner{% endif %}{% if panoramicBanner %} has-panoramic-banner{% endif %}{% if homeBanner %} banner-home{% endif %}"{% if plateStyle %} style="{{ plateStyle }}"{% endif %}>
+    <div class="plate-inner">
+      {%- if sec and not isFront %}
+      <p class="plate-eyebrow"><a href="/{{ slug }}">{{ sec.label }}</a>{% if sec.eyebrow and sec.eyebrow != sec.label %}<span> · {{ sec.eyebrow }}</span>{% endif %}</p>
+      {%- elif sec %}
+      <p class="plate-eyebrow">{{ sec.eyebrow }}</p>
+      {%- endif %}
+      {{ b.inner | safe }}
+      {%- if hasMargin and not isFront %}
+      <p class="plate-meta"><span>{{ rt.minutes }} min read</span><span>{{ rt.wordsText }} words</span></p>
+      {%- endif %}
+    </div>
+  </header>
+
+  <div class="page{% if showContents %} has-contents{% endif %}{% if hasMargin %} has-margin{% endif %}">
+    {%- if showContents %}
+    {#- Contents column: this text's pages, like the contents page of a book. The page you're on
+        opens out to show its own sections ("On this page"), added by src/assets/js/site.js. -#}
+    <nav class="contents" aria-label="{{ navItem.title or 'On this page' }}">
+      <button class="contents-toggle" type="button" aria-expanded="false">Contents</button>
+      <div class="contents-body">
+        {% if navItem %}<p class="contents-title"><a href="{{ navItem.url }}"{% if cur == navItem.url %} aria-current="page"{% endif %}>{{ sec.label if sec else navItem.title }}</a></p>{% endif %}
+        <p class="contents-progress" hidden></p>
+        <ul>
+          {%- for child in navItem.children %}
+          {%- set chere = cur == child.url %}
+          {%- set cinside = chere or cur.startsWith(child.url + "/") %}
+          <li class="{% if chere %}is-current{% endif %}{% if cinside and not chere %} is-inside{% endif %}">
+            <a href="{{ child.url }}"{% if chere %} aria-current="page"{% endif %}>{{ child.title }}</a>
+            {%- if child.children and cinside %}
+            <ul>
+              {%- for g in child.children %}
+              <li class="{% if cur == g.url %}is-current{% endif %}"><a href="{{ g.url }}"{% if cur == g.url %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+              {%- endfor %}
+            </ul>
+            {%- endif %}
+            {%- if cinside and not chere and not child.children %}
+            <ul><li class="is-current"><a href="{{ cur }}" aria-current="page">{{ title }}</a></li></ul>
+            {%- endif %}
+          </li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </nav>
+    {%- endif %}
+
+    <main id="main" class="{{ 'staff-builder' if staffBuilder else 'content' }}">
+      {%- if hasMargin %}
+      {#- The right-hand margin: this box sits at its top; notes, pictures and games for the page float beside their paragraphs. -#}
+      <aside class="page-info" aria-label="About this page">
+        <p class="pi-label">This page</p>
+        <div class="pi-reading">
+          <p class="pi-time">{{ rt.minutes }} min read</p>
+          <button type="button" class="mark-read" aria-pressed="false" hidden><span class="mr-box" aria-hidden="true"></span><span class="mr-text">Mark as read</span></button>
+        </div>
+      </aside>
+      {%- endif %}
+{{ b.rest | safe }}
+{%- if poemReader %}{% include "poem-annotations.njk" %}{% endif %}
+{%- if layoutClass == "extract-reader" %}{% include "extract-annotations.njk" %}{% endif %}
+    </main>
+  </div>
+
+  {#- The footer text lives in src/_data/site.json -#}
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="/assets/images/site/mouse.svg" alt="" width="36" height="30" class="brand-mouse">
+      <img src="/assets/images/site/mouse-white.svg" alt="" width="36" height="30" class="brand-mouse-dark">
+      <p>{{ site.footer | safe }} <a href="/privacy">Privacy and visitor statistics</a>.</p>
+      <p class="footer-copy">{{ site.copyright | safe }}</p>
+    </div>
+  </footer>
+
+  {% if showChainBreaker %}
+  {% include "marleys-chain-breaker.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/marleys-chain-breaker.js?v=3" data-game-type="module"></script>
+  {% endif %}
+  {% if showBrumleyEnquiry or showChristmasDash %}
+  {% include "brumley-enquiry.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/brumley-enquiry.js?v=11" data-game-type="module"></script>
+  {% endif %}
+  {% if showFogRun %}
+  {% include "fog-run.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/fog-run.js?v=8" data-game-type="module"></script>
+  {% endif %}
+  {% if showFredsOrDead %}
+  {% include "freds-or-dead.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/freds-or-dead.js?v=1" data-game-type="module"></script>
+  {% endif %}
+  {% if showQuoteBuilder %}
+  {% include "quote-builder.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/quote-builder.js"></script>
+  {% endif %}
+  {% if showThemeRevision %}
+  {% include "theme-revision.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/theme-revision.js?v=2" data-game-type="module"></script>
+  {% endif %}
+  {% if showQuoteGame %}
+  {% from "quote-game.njk" import quiz with context %}
+  {% if showQuoteRecall %}{{ quiz("quote-recall", "Quote Recall") }}{% endif %}
+  {% if showContextQuiz %}{{ quiz("context-quiz", "Context Quiz") }}{% endif %}
+  {% if showPlotQuiz %}{% include "plot-quiz.njk" %}{% endif %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/quote-game.js?v=6"></script>
+  {% endif %}
+  {% if showPlotGame %}
+  {% include "plot-game.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/plot-game.js?v=3"></script>
+  {% endif %}
+  {% if showParagraphGames %}
+  {% from "essay-jigsaw.njk" import paragraphGame with context %}
+  {% for game in paragraphGames %}
+  {{ paragraphGame(game, game.bank | paragraphBank(revision.text)) }}
+  {% endfor %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/essay-jigsaw.js?v=7"></script>
+  {% endif %}
+  {% if showAnalysisGaps %}
+  {% include "analysis-gaps.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/analysis-gaps.js?v=3"></script>
+  {% endif %}
+  {% if showWordFormation %}
+  {% include "word-formation.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/word-formation.js?v=3"></script>
+  {% endif %}
+  {% if showWordInContext %}
+  {% include "word-in-context.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/word-in-context.js?v=3"></script>
+  {% endif %}
+  {% if showHangman %}
+  {% include "hangman.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/hangman.js?v=5"></script>
+  {% endif %}
+  {% if showCrossword %}
+  {% include "crossword.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/crossword.js?v=2"></script>
+  {% endif %}
+  {% if showWordsearch %}
+  {% include "wordsearch.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/wordsearch.js?v=4" data-game-type="module"></script>
+  {% endif %}
+  {% if earningsGame %}
+  {% include "earnings-game.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/earnings-game.js"></script>
+  {% endif %}
+  {% if showConnectingWall %}
+  {% include "connecting-wall.njk" %}
+  <script type="application/x-revision-game" data-game-src="/assets/js/connecting-wall.js" data-game-type="module"></script>
+  {% endif %}
+  {% if showGameAds %}<script type="module" src="/assets/js/game-ads.js?v=6"></script>{% endif %}
+  <script src="/assets/js/game-launcher.js?v=8" defer></script>
+  <script src="/assets/js/site.js?v=3" defer></script>
+  {% if showPicturePlanner %}<script src="/assets/js/picture-planner.js" defer></script>{% endif %}
+</body>
+</html>

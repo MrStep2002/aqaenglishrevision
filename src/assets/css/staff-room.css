@@ -2,6 +2,17 @@
 .staff h2, .staff h3 { margin: 0 0 .45em; }
 .staff h2:not(:first-child) { margin-top: 1.3em; }
 .staff-cards, .staff-settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+/* Size the directory to the space beside the site's contents menu. */
+.staff-home { container: staff-home / inline-size; }
+.staff-home > section + section { margin-block-start: 2.5rem; }
+.staff-home .staff-cards { grid-template-columns: minmax(0, 1fr); }
+@container staff-home (min-width: 29rem) {
+  .staff-home .staff-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container staff-home (min-width: 44rem) {
+  .staff-home .staff-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.staff-home .staff-card img { height: auto; aspect-ratio: 16 / 9; }
 .staff-card { overflow: hidden; display: block; border: 1px solid var(--rule); border-radius: .45rem; background: var(--card); color: var(--ink); text-decoration: none; }
 .staff-card img { width: 100%; height: clamp(7rem, 14vw, 12rem); object-fit: cover; display: block; }
 .staff-card div { padding: 1.1rem; }

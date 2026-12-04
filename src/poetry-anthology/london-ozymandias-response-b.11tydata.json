@@ -9,6 +9,77 @@
       "url": "https://filestore.aqa.org.uk/resources/english/AQA-87022-SMS.PDF#page=36"
     },
     "extractNotes": {},
+    "readingFocus": "Follow the student from faces to voices to landscapes. Look for the sentence that links the two poems after the student has discussed evidence from each.",
+    "comparisons": [
+      {
+        "id": "faces",
+        "title": "Faces",
+        "target": "london-ozy-b-4-4",
+        "evidence": [
+          { "poem": "Ozymandias", "quote": "a shattered visage lies", "target": "london-ozy-b-3-1" },
+          { "poem": "London", "quote": "mark in every face", "target": "london-ozy-b-4-1" }
+        ],
+        "note": "The student connects a single ruler’s damaged image with the many faces Blake’s walker sees. The adjective ‘shattered’ helps show what time has done to the king’s image. The determiner ‘every’ makes suffering seem widespread in Blake’s city. Ask whose face carries the effect of power in each poem."
+      },
+      {
+        "id": "observers",
+        "title": "Who sees the damage",
+        "target": "london-ozy-b-6-3",
+        "evidence": [
+          { "poem": "Ozymandias", "quote": "I met a traveller", "target": "london-ozy-b-5-2" },
+          { "poem": "London", "quote": "I wander", "target": "london-ozy-b-6-2" }
+        ],
+        "note": "The student notices that Shelley lets us see the ruin through a traveller’s story, while Blake’s speaker reports directly on what is around him. This difference in how the poems tell their stories gives the comparison firmer support than the suggestion that the traveller had to look hard for the statue."
+      },
+      {
+        "id": "landscapes",
+        "title": "Desert and river",
+        "target": "london-ozy-b-8-3",
+        "evidence": [
+          { "poem": "Ozymandias", "quote": "lone and level sands", "target": "london-ozy-b-7-3" },
+          { "poem": "London", "quote": "charter’d Thames", "target": "london-ozy-b-8-1" }
+        ],
+        "note": "The student puts a landscape that has outlasted a ruler beside a river described in the language of regulation. That gives the argument a specific contrast about control over the natural world. The word ‘level’ describes the surface of the sand and leaves what might lie beneath it open."
+      }
+    ],
+    "questions": [
+      {
+        "id": "every-face",
+        "comparison": "faces",
+        "prompt": "Which detail helps the student contrast the king’s single face with suffering across Blake’s city?",
+        "options": [
+          "The fact that Blake’s speaker describes the marks in the same order as Shelley describes the statue.",
+          "The suggestion that Blake’s speaker is looking at two different faces when he uses the word ‘mark’.",
+          "The word ‘every’, which extends the walker’s observation to all the faces he encounters."
+        ],
+        "correct": 2,
+        "explanation": "The student picks out ‘every’ to explain the scale of suffering Blake’s walker sees. It gives a specific reason to pair this image with the damaged face of one ruler."
+      },
+      {
+        "id": "secure-observation",
+        "comparison": "observers",
+        "prompt": "Which contrast about the speakers is supported most directly by the quotations?",
+        "options": [
+          "The statue is reached through a traveller’s story. The walker in London recounts his own movement.",
+          "The traveller searches for the statue on purpose. The walker reaches the city by chance.",
+          "The traveller sees the ruined statue only once. The walker returns to the same street every day."
+        ],
+        "correct": 0,
+        "explanation": "‘I met a traveller’ sets up a story heard from somebody else. ‘I wander’ describes the speaker’s own movement. The quotations leave the purpose and frequency of each journey open."
+      },
+      {
+        "id": "how-the-images-connect",
+        "comparison": "landscapes",
+        "prompt": "Which claim brings the desert and river evidence together most precisely?",
+        "options": [
+          "Both landscapes serve as lasting records of the rulers who first tried to control them.",
+          "Shelley’s desert outlasts a ruler, while Blake presents a river as though it can be regulated.",
+          "Shelley locates the ruler’s power beneath the sand, while Blake locates it in the river’s movement."
+        ],
+        "correct": 1,
+        "explanation": "The empty sands show what survives the king’s works. The legal language applied to the Thames makes human control seem to reach into the natural world."
+      }
+    ],
     "paragraphs": [
       {
         "label": null,

@@ -1,21 +1,67 @@
 ---
 seoTitle: "Q1: Comprehension | AQA GCSE Language Paper 2"
-description: "Read guidance on the four-mark Language Paper 2 comprehension question, including checking the passage and selecting true or false statements."
+description: "Practise AQA GCSE English Language Paper 2 Question 1. Read a short extract, tick four true statements and check the evidence."
 title: "Q1: Comprehension"
 permalink: /lang-paper-2/q1-comprehension.html   # address: /lang-paper-2/q1-comprehension
+layoutClass: paper-two-practice
 # imported from Google Sites: "Q1 Comprehension.html"
 ---
 
 <section class="banner">
-<div class="wrap">
-<h1 class="tc"><span style="color:#ffffff">Q1: 4 marks</span></h1>
-<h1 class="tc"><span style="color:#ffffff">Comprehension</span></h1>
-</div>
+  <div class="wrap"><h1>Q1: Comprehension</h1></div>
 </section>
-<section class="sec">
-<div class="wrap">
-<p>This should be an easy 4 marks: read the extract; read the options; choose which FOUR are either TRUE or FALSE</p>
-<p>Below, you'll find some examples to practice on.</p>
-<p>IMPORTANT NOTE: Make sure you read the question here, as something silly like colouring the wrong coloured boxes would be gutting.</p>
-</div>
+
+<link rel="stylesheet" href="/assets/css/paper-two-practice.css">
+<link rel="stylesheet" href="/assets/css/paper-two-q1.css?v=3">
+
+<section id="paper-two-q1-game" class="p2-practice-game" aria-label="Question 1 practice" data-bank="/lang-paper-2/q1-extracts.json">
+  <header class="p2-practice-toolbar">
+    <p>The best way to practice reading is to... read. So scroll down and get reading!</p>
+    <label class="p2-q1-level" hidden data-level-control>
+      Difficulty
+      <select data-level>
+        <option value="lower">Lower</option>
+        <option value="medium" selected>Medium</option>
+        <option value="higher">Higher</option>
+      </select>
+    </label>
+  </header>
+  <noscript><p>Enable JavaScript to play the practice game.</p></noscript>
+  <p data-loading role="status" hidden></p>
+  <button class="p2-practice-action" type="button" data-retry hidden>Try again</button>
+
+  <div data-game hidden>
+    <div class="p2-practice-switch" role="group" aria-label="Show extract or statements">
+      <button type="button" data-view="source" aria-pressed="true" aria-controls="p2-q1-source">Source A</button>
+      <button type="button" data-view="choices" aria-pressed="false" aria-controls="p2-q1-choices">Statements</button>
+    </div>
+
+    <div class="p2-practice-desk" data-desk data-panel="source">
+      <article id="p2-q1-source" class="p2-practice-reading" aria-labelledby="p2-q1-title">
+        <p class="p2-practice-source-label" data-source-label></p>
+        <h2 id="p2-q1-title" tabindex="-1" data-title></h2>
+        <div class="p2-q1-evidence" data-evidence tabindex="-1" hidden>
+          <p class="p2-q1-evidence-ref" data-evidence-ref></p>
+          <p data-explanation></p>
+        </div>
+        <div class="p2-practice-passage" data-passage></div>
+      </article>
+
+      <aside id="p2-q1-choices" class="p2-practice-annotations" aria-label="Question 1 statements">
+        <form data-form>
+          <fieldset>
+            <legend data-instruction>Tick four statements that are true.</legend>
+            <p class="p2-practice-question-note" data-question-note></p>
+            <div class="p2-q1-choices" data-choices></div>
+          </fieldset>
+          <div class="p2-practice-controls">
+            <p class="p2-practice-status" data-status role="status">0 of 4 selected</p>
+            <button class="p2-practice-action" type="submit" data-check disabled>Check answers</button>
+            <button class="p2-practice-action" type="button" data-next hidden>Next extract</button>
+          </div>
+        </form>
+      </aside>
+    </div>
+  </div>
 </section>
+<script type="module" src="/assets/js/paper-two-q1.js?v=2"></script>

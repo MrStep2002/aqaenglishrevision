@@ -1,0 +1,13 @@
+---
+title: Gap Fill
+description: "Complete An Inspector Calls analysis paragraphs with a word bank, then reveal the missing words on the classroom board."
+permalink: /teachers-corner/gap-fill.html
+layout: base.njk
+wideContent: true
+staffBuilder: gap-fill
+---
+<section class="banner"><div class="wrap"><h1 id="title">Gap Fill</h1></div></section>
+<div id="view" data-starter="gap-fill"><p class="note">Loading Gap Fill…</p></div>
+<noscript>Enable JavaScript to play Gap Fill.</noscript>
+<script type="application/json" data-game-bank id="gap-fill-bank">{{ paragraphs | dump | safe }}</script>
+<script type="module" src="/assets/js/staff-starter.mjs"></script>

@@ -9,6 +9,77 @@
       "url": "https://filestore.aqa.org.uk/resources/english/AQA-87022-SMS.PDF#page=36"
     },
     "extractNotes": {},
+    "readingFocus": "Follow the contrast between power that still causes suffering and power seen after it has fallen. Notice how the writer tests that idea through objects, voices and places.",
+    "comparisons": [
+      {
+        "id": "palace-and-statue",
+        "title": "Palace and statue",
+        "target": "london-ozy-a-2-8",
+        "evidence": [
+          { "poem": "London", "quote": "palace walls", "target": "london-ozy-a-2-1" },
+          { "poem": "Ozymandias", "quote": "cold command", "target": "london-ozy-a-2-3" }
+        ],
+        "note": "The palace walls connect the soldier’s suffering to the monarchy. The carved expression gives the ruler’s cruelty a face. The writer pairs these images to contrast power still at work with what remains of it after a ruler falls. The suggestion that Blake calls for an uprising would need evidence beyond the palace image."
+      },
+      {
+        "id": "walking-and-travelling",
+        "title": "Walking and travelling",
+        "target": "london-ozy-a-3-8",
+        "evidence": [
+          { "poem": "London", "quote": "I wander", "target": "london-ozy-a-3-2" },
+          { "poem": "Ozymandias", "quote": "a traveller from an antique land", "target": "london-ozy-a-3-5" }
+        ],
+        "note": "The writer compares who sees the effects of power. Blake’s walker reports what he encounters directly. Shelley’s narrator passes on a traveller’s account of a ruin. That extra distance helps the essay discuss power as something seen after the event. The traveller’s purpose is left open in the poem."
+      },
+      {
+        "id": "river-and-desert",
+        "title": "River and desert",
+        "target": "london-ozy-a-4-3",
+        "evidence": [
+          { "poem": "London", "quote": "charter’d Thames", "target": "london-ozy-a-4-2" },
+          { "poem": "Ozymandias", "quote": "lone and level sands", "target": "london-ozy-a-4-3" }
+        ],
+        "note": "The comparison moves from people and monuments to landscape. A legal term makes even Blake’s river appear subject to human authority. Shelley’s empty desert puts the king’s surviving works into perspective. Together the two images let the writer ask how far authority reaches and how long it lasts."
+      }
+    ],
+    "questions": [
+      {
+        "id": "power-at-work",
+        "comparison": "palace-and-statue",
+        "prompt": "What does the writer use the palace and statue to contrast?",
+        "options": [
+          "A ruler who is remembered with respect and a ruler who is remembered for cruelty.",
+          "Present suffering caused by authority and the eventual fall of a powerful ruler.",
+          "Visible evidence of a fallen ruler and the continuing strength of that same ruler’s laws."
+        ],
+        "correct": 1,
+        "explanation": "The palace connects the soldier’s suffering with authority in Blake’s city. The statue leads into the essay’s point about what eventually happens to the powerful."
+      },
+      {
+        "id": "whose-account",
+        "comparison": "walking-and-travelling",
+        "prompt": "How do the two poems give the reader access to what an observer sees?",
+        "options": [
+          "Blake’s walker reports his own observations. Shelley’s narrator passes on the traveller’s account.",
+          "Both opening speakers report what they saw themselves and then quote someone they met.",
+          "Blake’s speaker reports what he has heard about the streets. Shelley’s narrator inspects the statue himself."
+        ],
+        "correct": 0,
+        "explanation": "Blake’s speaker walks through the city himself. Shelley puts the traveller’s description inside a second speaker’s account."
+      },
+      {
+        "id": "landscape-and-authority",
+        "comparison": "river-and-desert",
+        "prompt": "What new dimension does the river and desert comparison give the essay’s argument?",
+        "options": [
+          "It explains how travel through two landscapes changes both speakers’ attitudes to authority.",
+          "It compares how long two monuments can survive when the natural world surrounds them.",
+          "It compares how far human control reaches into a landscape and what can outlast it."
+        ],
+        "correct": 2,
+        "explanation": "Blake’s legal adjective extends the idea of control to the river. Shelley’s final landscape helps the writer show the limits of a ruler’s power over time."
+      }
+    ],
     "paragraphs": [
       {
         "label": "Meaning",

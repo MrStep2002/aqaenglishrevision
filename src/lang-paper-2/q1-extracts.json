@@ -1,0 +1,650 @@
+[
+  {
+    "id": "notes-010",
+    "title": "An Egg on the Ice",
+    "level": "lower",
+    "genre": "Wildlife article",
+    "paragraphs": [
+      [
+        "A mother emperor penguin lays one egg. She gives it to the",
+        "father and goes to sea to eat. The father puts the egg on top",
+        "of his feet. The skin on his belly covers it like a warm coat.",
+        "The egg never touches the ice while he holds it."
+      ],
+      [
+        "When the wind blows hard, the fathers stand very close together",
+        "to keep warm. The mother is away at sea for weeks. All that",
+        "time, the father stays with the egg and eats nothing."
+      ]
+    ],
+    "statements": [
+      {"text":"The mother goes to sea to feed after laying her egg.","correct":true,"evidence":[1,2],"explanation":"Once the father has the egg, the mother goes to sea to feed."},
+      {"text":"The mother emperor penguin lays two eggs.","correct":false,"evidence":[1,1],"explanation":"She lays one egg."},
+      {"text":"The father uses his own body to keep the egg warm.","correct":true,"evidence":[3,3],"explanation":"The skin on his belly covers the egg and keeps it warm."},
+      {"text":"The egg rests directly on the ice.","correct":false,"evidence":[4,4],"explanation":"The father holds the egg on top of his feet, away from the ice."},
+      {"text":"The fathers huddle together when it is windy.","correct":true,"evidence":[5,6],"explanation":"They stand close together in strong winds to keep warm."},
+      {"text":"The mother returns from the sea the next day.","correct":false,"evidence":[6,6],"explanation":"The mother is away for weeks."},
+      {"text":"The father stays with the egg while the mother is away.","correct":true,"evidence":[6,7],"explanation":"He remains with the egg for the whole time she is at sea."},
+      {"text":"The father feeds while he looks after the egg.","correct":false,"evidence":[6,7],"explanation":"The father eats nothing while the mother is away."}
+    ]
+  },
+  {
+    "id": "notes-015",
+    "title": "Two Beds on a Train",
+    "level": "lower",
+    "genre": "Travel account",
+    "paragraphs": [
+      [
+        "Lin and her dad get on the night train after dinner. Their",
+        "little room has two beds, one above the other. Dad climbs up to",
+        "the top bed. The bed below him is Lin’s for the night. Before",
+        "she gets in, she takes off her shoes and leaves them by the",
+        "door."
+      ],
+      [
+        "There is no space for her big bag on her bed. She puts it under",
+        "her bed for the night. In the morning, she opens her eyes.",
+        "Through the train window she can see the sea."
+      ]
+    ],
+    "statements": [
+      {"text":"Lin and her dad board the train after their evening meal.","correct":true,"evidence":[1,1],"explanation":"They get on the train after dinner."},
+      {"text":"The two beds are next to each other at the same height.","correct":false,"evidence":[2,2],"explanation":"One bed is above the other."},
+      {"text":"Lin’s dad climbs up to the higher bed.","correct":true,"evidence":[2,3],"explanation":"He climbs into the top bed."},
+      {"text":"Lin takes her shoes off after getting into bed.","correct":false,"evidence":[3,4],"explanation":"She takes her shoes off before she gets into bed."},
+      {"text":"Lin leaves her shoes near the door.","correct":true,"evidence":[4,5],"explanation":"The shoes are left by the door."},
+      {"text":"Lin has room for her big bag on her bed.","correct":false,"evidence":[6,6],"explanation":"There is no room for the bag on the bed, so it goes underneath."},
+      {"text":"Lin can see the sea from the train in the morning.","correct":true,"evidence":[8,8],"explanation":"She sees the sea through the window when she wakes up."},
+      {"text":"Their room is described as spacious.","correct":false,"evidence":[1,2],"explanation":"The writer describes the room as little."}
+    ]
+  },
+  {
+    "id": "notes-022",
+    "title": "A Sunny Spot in Rjukan",
+    "level": "lower",
+    "genre": "Geography article",
+    "paragraphs": [
+      [
+        "Rjukan is a town in Norway with mountains around it. In winter,",
+        "the sun shines on the mountains, but the town square is down in",
+        "the shade. How can people bring the light down to the square?"
+      ],
+      [
+        "They use three big mirrors high above the houses. The mirrors",
+        "catch sunlight on the mountain and send it down to just one",
+        "part of the square. As the sun moves across the sky, the",
+        "mirrors slowly turn. On a clear day, people can stand in the",
+        "sunny spot together."
+      ]
+    ],
+    "statements": [
+      {"text":"Rjukan is surrounded by mountains.","correct":true,"evidence":[1,1],"explanation":"The opening describes mountains around the town."},
+      {"text":"Without the mirrors, the square gets direct winter sun.","correct":false,"evidence":[2,3],"explanation":"In winter the mountains get sun and the square is in the shade."},
+      {"text":"The mirrors are above the level of the houses.","correct":true,"evidence":[4,4],"explanation":"They are positioned high above the houses."},
+      {"text":"There are two mirrors in use.","correct":false,"evidence":[4,4],"explanation":"There are three mirrors."},
+      {"text":"The reflected light reaches only part of the square.","correct":true,"evidence":[5,6],"explanation":"The mirrors light one part of the square."},
+      {"text":"The mirrors send sunlight up from the square.","correct":false,"evidence":[5,5],"explanation":"They send light down from the mountain."},
+      {"text":"The mirrors turn as the sun moves across the sky.","correct":true,"evidence":[6,7],"explanation":"Their angle changes as the sun moves."},
+      {"text":"Rjukan is a town in Sweden.","correct":false,"evidence":[1,1],"explanation":"The passage places Rjukan in Norway."}
+    ]
+  },
+  {
+    "id": "notes-029",
+    "title": "A Clock for the Dark",
+    "level": "lower",
+    "genre": "Historical account",
+    "paragraphs": [
+      [
+        "A sundial tells the time by the shadow the sun makes. What",
+        "could people use after sunset? A stone bowl from a temple at",
+        "Karnak in ancient Egypt offers one answer. To use this clock,",
+        "someone filled the bowl with water. A tiny hole near the bottom",
+        "let the water run out slowly."
+      ],
+      [
+        "There were twelve sets of marks inside the bowl, one for each",
+        "month. People divided every night into twelve hours, but summer",
+        "nights were shorter than winter nights. That is why the month",
+        "mattered. The reader chose the marks for that month and checked",
+        "how far the water had fallen. The new water level showed how",
+        "much of the night had passed."
+      ]
+    ],
+    "statements": [
+      {"text":"The bowl comes from a temple at Karnak.","correct":true,"evidence":[2,3],"explanation":"The bowl comes from the temple at Karnak in ancient Egypt."},
+      {"text":"A sundial works by watching water fall.","correct":false,"evidence":[1,1],"explanation":"A sundial uses a shadow. The bowl uses water."},
+      {"text":"Water leaves the bowl through a small hole.","correct":true,"evidence":[4,5],"explanation":"The hole near the bottom lets water drain slowly."},
+      {"text":"The hole is near the top of the bowl.","correct":false,"evidence":[4,4],"explanation":"The hole is near the bottom."},
+      {"text":"The bowl has a set of marks for each month.","correct":true,"evidence":[6,7],"explanation":"Each month has its own set of marks."},
+      {"text":"Summer nights last longer than winter nights.","correct":false,"evidence":[7,8],"explanation":"Summer nights are described as shorter."},
+      {"text":"The water level shows how much of the night has passed.","correct":true,"evidence":[10,11],"explanation":"The reader tells how far through the night it is by checking the level."},
+      {"text":"Winter nights were divided into more than twelve hours.","correct":false,"evidence":[7,7],"explanation":"Every night was divided into twelve hours, including in winter."}
+    ]
+  },
+  {
+    "id": "notes-030",
+    "title": "Six Places for Dots",
+    "level": "lower",
+    "genre": "Historical account",
+    "paragraphs": [
+      [
+        "When Louis Braille was a boy at a school for blind children in",
+        "Paris, he learnt about a way to read messages by touch. Each",
+        "group of dots had twelve possible places. The group was too",
+        "large to feel all at once. As a teenager, Louis worked on a",
+        "smaller group that would fit under one fingertip."
+      ],
+      [
+        "His new group had six places for dots, three down the left and",
+        "three down the right. A dot that stood up from the paper could",
+        "be felt with a finger. To make different letters, the writer",
+        "changed which places had raised dots. For example, the letter",
+        "‘a’ needed just one raised dot, at the top left."
+      ]
+    ],
+    "statements": [
+      {"text":"Louis learnt about reading by touch while at school.","correct":true,"evidence":[1,2],"explanation":"He learnt about the earlier way to read by touch while at school in Paris."},
+      {"text":"Louis’s school was in London.","correct":false,"evidence":[1,2],"explanation":"His school was in Paris."},
+      {"text":"The earlier group of dots was too large to feel at once.","correct":true,"evidence":[3,4],"explanation":"The earlier set of twelve possible positions was too big to feel all at once."},
+      {"text":"Louis’s new group had twelve possible dot positions.","correct":false,"evidence":[6,6],"explanation":"Twelve positions belonged to the earlier system. Louis used six."},
+      {"text":"Louis’s new design has three dot positions on each side.","correct":true,"evidence":[6,7],"explanation":"Three positions on the left and three on the right make six."},
+      {"text":"The letter ‘a’ uses a dot at the bottom right.","correct":false,"evidence":[9,10],"explanation":"The single dot for ‘a’ is at the top left."},
+      {"text":"Changing which dots are raised changes the letter.","correct":true,"evidence":[8,9],"explanation":"The pattern of raised dots identifies the letter."},
+      {"text":"As a teenager, Louis tried to make the dot group larger.","correct":false,"evidence":[4,5],"explanation":"Louis wanted a smaller group that would fit under one fingertip."}
+    ]
+  },
+  {
+    "id": "notes-032",
+    "title": "A Walk Beneath the Boats",
+    "level": "lower",
+    "genre": "Geography article",
+    "paragraphs": [
+      [
+        "At Hopewell Rocks in Canada, trees grow on the tops of tall",
+        "rocks beside the sea. Visit at low tide, when the sea has gone",
+        "out, and you can walk between the rocks. From down there, the",
+        "trees look a long way above your head."
+      ],
+      [
+        "About six hours later, at high tide, the same walk is under",
+        "water. Now people in small boats can paddle around the upper",
+        "parts of the rocks, much closer to the trees. The rocks are the",
+        "same height as before, and their tops are still in the open",
+        "air. It is the sea around them that has risen. A boat can pass",
+        "over the very spot where someone stood earlier that day."
+      ]
+    ],
+    "statements": [
+      {"text":"Trees grow on the tops of the tall rocks.","correct":true,"evidence":[1,2],"explanation":"The trees are on the tops of the rocks."},
+      {"text":"Hopewell Rocks is in Norway.","correct":false,"evidence":[1,1],"explanation":"The passage places Hopewell Rocks in Canada."},
+      {"text":"Visitors can walk between the rocks at low tide.","correct":true,"evidence":[2,3],"explanation":"When the sea goes out, there is room to walk between the rocks."},
+      {"text":"The walk is covered by high tide around two hours later.","correct":false,"evidence":[5,6],"explanation":"The passage says about six hours later."},
+      {"text":"People in small boats get closer to the trees at high tide.","correct":true,"evidence":[6,7],"explanation":"At high tide the boats can pass the upper parts of the rocks."},
+      {"text":"The tops of the rocks disappear underwater.","correct":false,"evidence":[8,9],"explanation":"The tops stay above the water."},
+      {"text":"A boat can pass over a spot where a person stood earlier.","correct":true,"evidence":[9,10],"explanation":"Rising water covers the ground where visitors could stand."},
+      {"text":"The rocks become shorter when the water rises.","correct":false,"evidence":[7,8],"explanation":"The sea rises around the rocks. Their height stays the same."}
+    ]
+  },
+  {
+    "id": "notes-001",
+    "title": "Mapping the Old Trees",
+    "level": "medium",
+    "genre": "Volunteer notice",
+    "paragraphs": [
+      [
+        "Our forest survey takes place on Saturday. Volunteers will",
+        "record the locations of old trees on sheets supplied at the",
+        "meeting point. Please read the route notes emailed to you",
+        "before you arrive. The notes explain which entrance to use and",
+        "where to meet."
+      ],
+      [
+        "The route includes uneven ground, so everyone must arrive",
+        "wearing strong shoes. There is also an online group where you",
+        "can introduce yourself to other volunteers beforehand. Joining",
+        "it is optional; all essential information will be sent by",
+        "email."
+      ],
+      [
+        "Please bring a filled water bottle, as drinking water is not",
+        "available along the route. After the survey, you will upload",
+        "your completed records from home. The organisers will combine",
+        "these records into a map, which volunteers can view online when",
+        "it is finished."
+      ]
+    ],
+    "statements": [
+      {"text":"The forest survey takes place on a Saturday.","correct":true,"evidence":[1,1],"explanation":"The organisers give Saturday as the day of the survey."},
+      {"text":"Volunteers must bring their own record sheets.","correct":false,"evidence":[2,3],"explanation":"The organisers supply the record sheets at the meeting point."},
+      {"text":"The emailed notes say which entrance to use.","correct":true,"evidence":[4,5],"explanation":"The route notes tell volunteers both where to enter and where to meet."},
+      {"text":"Volunteers have to introduce themselves in the online group.","correct":false,"evidence":[8,9],"explanation":"The online group is optional."},
+      {"text":"Strong shoes are required because the route is uneven.","correct":true,"evidence":[6,7],"explanation":"The notice links the footwear requirement to the uneven ground."},
+      {"text":"Drinking water will be available along the route.","correct":false,"evidence":[11,12],"explanation":"Volunteers are asked to bring a filled bottle."},
+      {"text":"Volunteers can view the finished map online.","correct":true,"evidence":[14,15],"explanation":"The organisers will combine the records into an online map."},
+      {"text":"Records have to be uploaded before the survey starts.","correct":false,"evidence":[12,13],"explanation":"The upload happens from home after the survey."}
+    ]
+  },
+  {
+    "id": "notes-002",
+    "title": "Looking After Drawings",
+    "level": "medium",
+    "genre": "Museum article",
+    "paragraphs": [
+      [
+        "Protecting a museum drawing involves more than repairing",
+        "visible damage. Light can harm both paper and the materials",
+        "used to make an image, even before a visitor notices a change.",
+        "Museums therefore keep sensitive drawings under low lighting",
+        "and limit the length of their exhibitions."
+      ],
+      [
+        "Other conservation work addresses different problems. A",
+        "conservator may remove harmful dirt from a drawing's surface or",
+        "repair a tear in the paper. Photographs and written records",
+        "document the object's condition before treatment. Such work is",
+        "valuable, but it does not replace controls on light exposure."
+      ],
+      [
+        "Between exhibitions, sensitive drawings return to storage away",
+        "from display lighting. This reduces further exposure rather",
+        "than reversing damage already caused. By rotating the works on",
+        "their walls, museums can offer visitors changing exhibitions",
+        "while giving individual drawings periods out of the light."
+      ]
+    ],
+    "statements": [
+      {"text":"Light can harm the image before visitors see a change.","correct":true,"evidence":[2,3],"explanation":"Damage can begin before any change is visible to visitors."},
+      {"text":"Museums display their most sensitive drawings in bright light.","correct":false,"evidence":[4,4],"explanation":"Sensitive drawings are displayed under low lighting."},
+      {"text":"Museums limit how long sensitive drawings stay on display.","correct":true,"evidence":[5,5],"explanation":"The museum limits display time as well as lighting."},
+      {"text":"Photographs are used to record a drawing only after treatment.","correct":false,"evidence":[8,9],"explanation":"The photographs and notes record the condition before treatment."},
+      {"text":"A conservator might remove dirt or mend a tear.","correct":true,"evidence":[6,8],"explanation":"Both tasks are given as examples of conservation work."},
+      {"text":"Repairing a tear removes the need to control light.","correct":false,"evidence":[9,10],"explanation":"Repairing paper and limiting its exposure to light are separate tasks."},
+      {"text":"Drawings can go into storage between exhibitions.","correct":true,"evidence":[11,12],"explanation":"Storage gives sensitive drawings time away from display lighting."},
+      {"text":"Storage reverses light damage that has already occurred.","correct":false,"evidence":[12,13],"explanation":"Storage reduces further light exposure. Damage already caused remains."}
+    ]
+  },
+  {
+    "id": "notes-003",
+    "title": "My First Kitchen Project",
+    "level": "medium",
+    "genre": "Personal account",
+    "paragraphs": [
+      [
+        "When I joined the community kitchen, I could follow a recipe",
+        "but had never cooked for a large group. During the project, I",
+        "learned to calculate how much food we needed from the number of",
+        "guests. The organiser then taught me to share jobs according to",
+        "each volunteer's experience, rather than giving everyone the",
+        "same task."
+      ],
+      [
+        "At first, I found it difficult to explain a recipe without",
+        "doing everything myself. By the final session, I could give",
+        "clear instructions to newer volunteers and let them complete",
+        "the work."
+      ],
+      [
+        "There were other benefits too. I met neighbours I had never",
+        "spoken to before. After our last event, we were allowed to take",
+        "home the food left over. Everyone who completed the project",
+        "also received a certificate, which I keep beside a photograph",
+        "of our kitchen team."
+      ]
+    ],
+    "statements": [
+      {"text":"The writer could follow a recipe before joining the project.","correct":true,"evidence":[1,2],"explanation":"The writer could already follow a recipe."},
+      {"text":"The writer had catered for large groups before the project.","correct":false,"evidence":[2,2],"explanation":"Cooking for a large group was new to the writer."},
+      {"text":"The number of guests helped the writer plan food quantities.","correct":true,"evidence":[2,4],"explanation":"The writer worked out quantities using the number of guests."},
+      {"text":"The organiser gave everyone the same task.","correct":false,"evidence":[4,6],"explanation":"Jobs were shared according to each volunteer’s experience."},
+      {"text":"By the last session, the writer could explain tasks clearly.","correct":true,"evidence":[8,9],"explanation":"By the final session, newer volunteers could follow the writer’s instructions."},
+      {"text":"The writer had spoken to all the neighbours they met before.","correct":false,"evidence":[11,12],"explanation":"The writer met neighbours they had never spoken to."},
+      {"text":"Participants could take leftover food after the last event.","correct":true,"evidence":[12,13],"explanation":"They were allowed to take the leftovers home."},
+      {"text":"Only the organisers received certificates after the project.","correct":false,"evidence":[13,14],"explanation":"The certificate went to everyone who completed the project."}
+    ]
+  },
+  {
+    "id": "notes-004",
+    "title": "Ideas on the Move",
+    "level": "medium",
+    "genre": "Science article",
+    "paragraphs": [
+      [
+        "In a 2014 study, researchers investigated whether walking",
+        "affected different kinds of thinking. Adults completed tasks",
+        "while sitting or walking. One involved suggesting unusual but",
+        "possible uses for everyday objects. Another required finding a",
+        "single word linking three other words."
+      ],
+      [
+        "Walking improved performance on the creative uses task, but did",
+        "not improve performance on the task with one correct answer.",
+        "Some participants also showed a creative benefit when they sat",
+        "down shortly after walking. The effect was therefore not",
+        "restricted to moments when their feet were moving."
+      ],
+      [
+        "Outdoor scenery was not essential: participants walking on an",
+        "indoor treadmill, facing a blank wall, also benefited",
+        "creatively. The research supports using a walk to help generate",
+        "ideas. It does not show that walking improves every kind of",
+        "thinking or every stage of a creative project."
+      ]
+    ],
+    "statements": [
+      {"text":"Adults did tasks in both sitting and walking conditions.","correct":true,"evidence":[2,3],"explanation":"The study compared tasks completed while sitting or walking."},
+      {"text":"Both tasks asked participants to find one exact answer.","correct":false,"evidence":[3,4],"explanation":"One task invited several creative uses for ordinary objects."},
+      {"text":"Walking helped the adults think of creative uses for objects.","correct":true,"evidence":[6,6],"explanation":"Performance improved on the task about unusual uses for ordinary objects."},
+      {"text":"Walking helped participants find the single linking word.","correct":false,"evidence":[6,7],"explanation":"There was no improvement on the linking-word task."},
+      {"text":"Some adults still benefited creatively after sitting down.","correct":true,"evidence":[8,9],"explanation":"In some cases the creative benefit continued after the walk."},
+      {"text":"The researchers found a change of scenery was essential.","correct":false,"evidence":[11,11],"explanation":"An indoor walk facing a blank wall also produced a creative benefit."},
+      {"text":"Some participants walked on a treadmill indoors.","correct":true,"evidence":[11,12],"explanation":"Part of the study used an indoor treadmill."},
+      {"text":"The study shows walking helps every stage of creative work.","correct":false,"evidence":[14,15],"explanation":"The study supports using walking to generate ideas."}
+    ]
+  },
+  {
+    "id": "notes-040",
+    "title": "Taking a Temple Apart",
+    "level": "medium",
+    "genre": "Historical account",
+    "paragraphs": [
+      [
+        "Look at a photograph of Abu Simbel in Egypt and the seated",
+        "figures outside the Great Temple seem to belong to the",
+        "mountain. In a sense, they do. Long ago, workers cut the",
+        "temples directly into solid rock. Yet the hillside in a",
+        "photograph taken today is a different one from the hillside in",
+        "an old photograph. In the 1960s, both temples moved."
+      ],
+      [
+        "A new dam was going to create a lake that would cover the old",
+        "site. A wall helped keep water away while people worked, but",
+        "the wall was only a temporary measure. The plan was to rebuild",
+        "the temples on higher ground, beyond the reach of the rising",
+        "lake."
+      ],
+      [
+        "Moving a building usually begins with finding a way to lift it.",
+        "At Abu Simbel, there was no separate building to lift. Workers",
+        "had to cut the original stone into more than a thousand large",
+        "blocks. Each block received a number so that the team could put",
+        "it back in the correct place."
+      ]
+    ],
+    "statements": [
+      {"text":"Workers originally cut the temples out of solid rock.","correct":true,"evidence":[3,4],"explanation":"The temples were carved straight into the rock."},
+      {"text":"The temples had already been moved by 1950.","correct":false,"evidence":[6,6],"explanation":"The move took place in the 1960s."},
+      {"text":"A new dam was going to flood the old site.","correct":true,"evidence":[7,8],"explanation":"The lake created by the dam would cover the site."},
+      {"text":"The wall was intended to protect the temples permanently.","correct":false,"evidence":[9,9],"explanation":"The wall kept the water away while the team worked."},
+      {"text":"The new site was planned above the rising lake.","correct":true,"evidence":[9,11],"explanation":"The plan placed the temples on higher ground."},
+      {"text":"The team could lift each temple as a separate building.","correct":false,"evidence":[13,13],"explanation":"Because the temples were carved into rock, the team had to cut them into blocks."},
+      {"text":"The team numbered pieces to put them back in place.","correct":true,"evidence":[15,16],"explanation":"Each number guided the team during reassembly."},
+      {"text":"The work involved cutting fewer than a thousand blocks.","correct":false,"evidence":[14,15],"explanation":"The team cut more than a thousand blocks."}
+    ]
+  },
+  {
+    "id": "notes-043",
+    "title": "Water from a Passing Cloud",
+    "level": "medium",
+    "genre": "Geography article",
+    "paragraphs": [
+      [
+        "A fishing village can have the sea on its doorstep and still",
+        "have very little fresh water. In Chungungo, on the coast of",
+        "Chile, water used to arrive by truck. Yet in the hills above",
+        "the village, fog often passed over a high ridge. Fog contains",
+        "tiny drops of water. In the early 1990s, a project began",
+        "sending some of that water down to the village."
+      ],
+      [
+        "Up on the ridge, workers stretched large nets between posts.",
+        "The nets stood across the path of the wind, so that the moving",
+        "fog had to pass through them. A net could collect water on a",
+        "day when no rain fell. As the fog passed through its small",
+        "holes, little drops of water stayed behind on the thin strips",
+        "of material."
+      ],
+      [
+        "One drop alone was too small to do much. Several drops joined",
+        "together, grew heavier and ran down to the bottom of the net.",
+        "There, a long narrow channel caught the water."
+      ]
+    ],
+    "statements": [
+      {"text":"Chungungo is a village on the Chilean coast.","correct":true,"evidence":[2,3],"explanation":"The writer places Chungungo on the coast of Chile."},
+      {"text":"Water used to reach the village by boat.","correct":false,"evidence":[3,3],"explanation":"It was delivered by truck."},
+      {"text":"The fog project started sending water down in the early 1990s.","correct":true,"evidence":[5,6],"explanation":"The passage dates the start of the project to the early 1990s."},
+      {"text":"Workers laid the nets flat on the ground.","correct":false,"evidence":[7,7],"explanation":"Workers put the nets up between posts."},
+      {"text":"The nets stood across the wind’s path.","correct":true,"evidence":[8,8],"explanation":"Their position forced the moving fog through the nets."},
+      {"text":"The nets could collect water only while rain was falling.","correct":false,"evidence":[9,10],"explanation":"The nets caught water from fog, even on a day with no rain."},
+      {"text":"A channel caught water at the bottom of the net.","correct":true,"evidence":[14,15],"explanation":"As water ran down to the bottom, a channel caught it."},
+      {"text":"The drops got lighter as they joined together.","correct":false,"evidence":[13,14],"explanation":"The combined drops were heavier and ran down the net."}
+    ]
+  },
+  {
+    "id": "notes-005",
+    "title": "A Place to Begin",
+    "level": "higher",
+    "genre": "Opinion article",
+    "paragraphs": [
+      [
+        "An arts centre that removes entrance fees may attract more",
+        "visitors without making it easier for beginners to take part.",
+        "Watching an exhibition and risking a first attempt at drawing",
+        "are different experiences. A programme can be publicly",
+        "available yet still assume that everyone arrives with",
+        "equipment, confidence and spare time."
+      ],
+      [
+        "I would therefore reserve one evening each week for beginners,",
+        "with materials provided and no requirement to display finished",
+        "work. Regular workshops could continue on other evenings. This",
+        "would extend the programme rather than replace it."
+      ],
+      [
+        "An annual exhibition would still be selected on artistic",
+        "quality. Places in the beginner sessions, however, would be",
+        "allocated by application order, not by portfolios."
+      ]
+    ],
+    "statements": [
+      {"text":"Free entry can attract more visitors without helping beginners take part.","correct":true,"evidence":[1,2],"explanation":"The writer separates visiting the centre from taking part in an activity."},
+      {"text":"The writer proposes a beginners’ session every evening.","correct":false,"evidence":[7,7],"explanation":"The proposal reserves one evening a week."},
+      {"text":"The proposed beginner sessions would supply materials.","correct":true,"evidence":[8,8],"explanation":"Beginners would be given the materials they need."},
+      {"text":"Beginners would be expected to display finished work.","correct":false,"evidence":[8,9],"explanation":"Displaying finished work would be optional."},
+      {"text":"Regular workshops could continue on other evenings.","correct":true,"evidence":[9,9],"explanation":"The writer wants to extend the programme and keep the existing workshops."},
+      {"text":"A portfolio would determine who gets into a beginner session.","correct":false,"evidence":[13,13],"explanation":"Available places would go in order of application."},
+      {"text":"The annual exhibition would still select work on artistic quality.","correct":true,"evidence":[11,12],"explanation":"The exhibition would still be chosen on the quality of the work."},
+      {"text":"The writer wants the new sessions to replace the regular programme.","correct":false,"evidence":[9,10],"explanation":"The proposal adds beginner sessions alongside existing workshops."}
+    ]
+  },
+  {
+    "id": "notes-014",
+    "title": "Ten Metres on Six Legs",
+    "level": "higher",
+    "genre": "Science article",
+    "paragraphs": [
+      [
+        "How do you tell where an ant expects its nest to be? Give it a",
+        "homeward track with no nest entrance and watch where it starts",
+        "doubling back. Researchers used this approach with desert ants",
+        "trained to collect food ten metres from home. The centre of",
+        "each ant’s search gave the team a measure of how far it",
+        "believed it had travelled."
+      ],
+      [
+        "On the first outward trip, all the ants walked on legs of their",
+        "usual length. At the feeder, the researchers fitted some with",
+        "tiny bristles that acted as stilts and shortened the legs of",
+        "others. On the return trip, the ants taking longer steps",
+        "centred their searches beyond the ten-metre mark. Those taking",
+        "shorter steps searched well short of it."
+      ],
+      [
+        "The timing of the change proved crucial. On later trips, the",
+        "same ants walked to the feeder and back on their altered legs.",
+        "Their searches clustered close to the ten-metre mark, much like",
+        "those of ants whose legs had never been altered."
+      ]
+    ],
+    "statements": [
+      {"text":"The centre of a search helped estimate the ant’s sense of distance.","correct":true,"evidence":[4,6],"explanation":"The search position indicated where an ant thought home should be."},
+      {"text":"The homeward track had a real nest entrance.","correct":false,"evidence":[1,2],"explanation":"The track had no nest entrance. The researchers watched where the ants doubled back."},
+      {"text":"The ants were trained to find food ten metres from home.","correct":true,"evidence":[3,4],"explanation":"Ten metres was the distance the ants were trained to travel to the food."},
+      {"text":"The researchers altered the ants’ legs before their first outward trip.","correct":false,"evidence":[7,8],"explanation":"The first outward trip was completed with the ants’ usual legs. The changes were made at the feeder."},
+      {"text":"The longer-stepping ants overshot on their first return.","correct":true,"evidence":[10,11],"explanation":"The ants with longer strides began looking beyond the expected distance."},
+      {"text":"The shorter-stepping ants also searched beyond ten metres.","correct":false,"evidence":[11,12],"explanation":"The ants with shortened legs searched before the ten-metre mark."},
+      {"text":"On later trips the altered ants searched close to ten metres.","correct":true,"evidence":[15,15],"explanation":"After completing both legs with altered strides, the ants searched at about the usual distance."},
+      {"text":"On later trips only the return leg used the altered strides.","correct":false,"evidence":[13,14],"explanation":"The ants used their altered legs in both directions on later trips."}
+    ]
+  },
+  {
+    "id": "notes-047",
+    "title": "The Voice in the Recording",
+    "level": "higher",
+    "genre": "Account of a school broadcast",
+    "paragraphs": [
+      [
+        "For a school radio project, Jonah and his friend Farah",
+        "interviewed residents about the old market. Farah asked the",
+        "questions; Jonah edited the recording. The final programme",
+        "sounded smooth, but Farah barely spoke to him after it was",
+        "played. He assumed she was annoyed because he had shortened the",
+        "interview with her grandfather. When he listened to the",
+        "unedited files again, he realised that the more serious problem",
+        "was elsewhere. He had kept Farah's questions but cut the moment",
+        "when she explained why the market mattered to her family.",
+        "Listeners had heard her voice without hearing her point of",
+        "view."
+      ],
+      [
+        "Jonah's first impulse was to justify the cut by saying that the",
+        "programme had a strict time limit. He stopped himself and asked",
+        "Farah to listen with him to both versions. She pointed to a",
+        "second omission: he had introduced the programme as though the",
+        "interview plan were entirely his."
+      ]
+    ],
+    "statements": [
+      {"text":"Farah asked the questions and Jonah edited the recording.","correct":true,"evidence":[2,3],"explanation":"The two students had different roles in making the programme."},
+      {"text":"Jonah spotted the main problem as soon as the programme played.","correct":false,"evidence":[6,8],"explanation":"Jonah realised what he had cut when he listened again to the unedited recording."},
+      {"text":"Jonah first thought the cut to her grandfather’s interview was the problem.","correct":true,"evidence":[5,6],"explanation":"Jonah initially blamed that edit for her reaction."},
+      {"text":"The final programme removed all of Farah’s questions.","correct":false,"evidence":[8,8],"explanation":"The questions stayed in the programme."},
+      {"text":"Jonah cut Farah’s explanation of the market’s family significance.","correct":true,"evidence":[8,9],"explanation":"Listeners heard Farah asking questions, but the edit removed her own explanation."},
+      {"text":"Jonah began by defending his decision using the time limit.","correct":false,"evidence":[12,13],"explanation":"He considered using the time limit as a defence and stopped himself."},
+      {"text":"Farah said the introduction made the plan sound like Jonah’s work alone.","correct":true,"evidence":[15,16],"explanation":"Farah noticed that the introduction made the planning sound like Jonah’s work alone."},
+      {"text":"Jonah asked Farah to listen only to the edited programme.","correct":false,"evidence":[13,14],"explanation":"Jonah invited Farah to listen to both versions with him."}
+    ]
+  },
+  {
+    "id": "notes-049",
+    "title": "A Watch for the Open Sea",
+    "level": "higher",
+    "genre": "Historical account",
+    "paragraphs": [
+      [
+        "For centuries, sailors could work out how far north or south",
+        "they were with considerably more confidence than how far east",
+        "or west. Longitude required a reference point: if a navigator",
+        "knew the time at a fixed place and compared it with local time",
+        "at sea, the difference would reveal a ship's east–west",
+        "position. Keeping that reference time on a moving, damp vessel",
+        "was the difficult part. In 1714, the British Parliament offered",
+        "a substantial reward for a workable way to find longitude at",
+        "sea."
+      ],
+      [
+        "John Harrison, a carpenter who had taught himself clockmaking,",
+        "first produced sizeable marine clocks. His fourth design,",
+        "completed in 1759, was strikingly different. H4 resembled an",
+        "unusually large watch rather than a pendulum clock, and its",
+        "design emerged partly from a smaller watch made to Harrison's",
+        "specifications."
+      ]
+    ],
+    "statements": [
+      {"text":"Sailors could judge north–south position more confidently.","correct":true,"evidence":[1,3],"explanation":"North–south position was easier to judge than east–west position."},
+      {"text":"Finding longitude required only the local time on the ship.","correct":false,"evidence":[4,5],"explanation":"The navigator needed a fixed reference time to compare with the local time."},
+      {"text":"Parliament offered a reward for a way to find longitude at sea.","correct":true,"evidence":[7,9],"explanation":"A reward was offered for a usable method."},
+      {"text":"Harrison’s earliest marine designs were small watches.","correct":false,"evidence":[10,11],"explanation":"Harrison’s first marine clocks were sizeable."},
+      {"text":"Harrison’s fourth design was finished in 1759.","correct":true,"evidence":[11,12],"explanation":"The fourth design was completed in 1759."},
+      {"text":"H4 looked like a pendulum clock.","correct":false,"evidence":[12,13],"explanation":"H4 looked like a large watch."},
+      {"text":"Harrison had taught himself to make clocks.","correct":true,"evidence":[10,10],"explanation":"Harrison learnt the skill himself before making marine clocks."},
+      {"text":"Keeping accurate reference time on a moving ship was easy.","correct":false,"evidence":[6,7],"explanation":"The conditions at sea made it difficult to keep the reference time."}
+    ]
+  },
+  {
+    "id": "notes-050",
+    "title": "Reading the Stone",
+    "level": "higher",
+    "genre": "Historical article",
+    "paragraphs": [
+      [
+        "When soldiers found the Rosetta Stone in Egypt in 1799, its",
+        "importance lay in a fairly ordinary administrative fact: the",
+        "same decree appeared in three scripts. One was ancient Greek,",
+        "which scholars could read; the others were Egyptian hieroglyphs",
+        "and demotic, a more cursive Egyptian script. The stone did not",
+        "contain a tidy alphabet with one symbol conveniently labelled",
+        "by another. Much of it was damaged, and the relationship",
+        "between the scripts demanded careful comparison. Copies and",
+        "impressions were therefore distributed to scholars in Europe,",
+        "allowing work to proceed beyond the place where the object was",
+        "kept."
+      ],
+      [
+        "Thomas Young began by dividing the Greek text into sections and",
+        "looking for corresponding groups in the unfamiliar writing. He",
+        "compared recurring words with recurring signs, treating",
+        "repetition as a clue rather than guessing from the pictures",
+        "alone."
+      ]
+    ],
+    "statements": [
+      {"text":"The Rosetta Stone carried the same decree in three scripts.","correct":true,"evidence":[2,3],"explanation":"The inscription gave scholars three versions of one decree."},
+      {"text":"The three scripts included Coptic in place of demotic.","correct":false,"evidence":[4,5],"explanation":"The scripts were ancient Greek, Egyptian hieroglyphs and demotic."},
+      {"text":"Scholars could already read the ancient Greek version.","correct":true,"evidence":[3,4],"explanation":"The Greek was readable to scholars and gave them a point of comparison."},
+      {"text":"The Stone supplied a simple labelled alphabet.","correct":false,"evidence":[5,7],"explanation":"The signs were not accompanied by an alphabet key."},
+      {"text":"Copies let scholars work away from the original object.","correct":true,"evidence":[8,11],"explanation":"Copies and impressions made it possible to work elsewhere."},
+      {"text":"Young treated the pictures alone as enough to decode the text.","correct":false,"evidence":[14,16],"explanation":"Young compared repetitions across the scripts."},
+      {"text":"Young broke the Greek text into sections for comparison.","correct":true,"evidence":[12,13],"explanation":"Young used sections of the Greek to look for matching groups."},
+      {"text":"Scholars were able to work with an undamaged inscription.","correct":false,"evidence":[7,7],"explanation":"Much of the inscription was damaged."}
+    ]
+  },
+  {
+    "id": "notes-054",
+    "title": "A Forest of Stone",
+    "level": "higher",
+    "genre": "Geography article",
+    "paragraphs": [
+      [
+        "On the western side of Madagascar, the landscape of Tsingy de",
+        "Bemaraha is sometimes described as a forest made of stone. The",
+        "comparison is useful from a distance: innumerable grey",
+        "pinnacles rise above patches of green. Up close, however, the",
+        "surface is far from an orderly stand of columns. Sharp",
+        "limestone ridges are separated by deep cuts and narrow",
+        "passages, and the Manambolo River runs through a striking",
+        "gorge. A visitor looking for a broad, uninterrupted plateau",
+        "would be surprised by how thoroughly the rock has been divided."
+      ],
+      [
+        "The stone has a longer history than the plants around it.",
+        "Limestone formed from an ancient seabed became a raised",
+        "plateau, and water gradually wore away softer parts and",
+        "sharpened the remaining rock. The dramatic shapes were formed",
+        "through erosion of limestone, rather than from cooling streams",
+        "of volcanic lava."
+      ]
+    ],
+    "statements": [
+      {"text":"The landscape is in western Madagascar.","correct":true,"evidence":[1,1],"explanation":"The passage locates the landscape on the western side of the island."},
+      {"text":"The pinnacles themselves are described as green.","correct":false,"evidence":[3,4],"explanation":"The pinnacles are grey and rise above green patches."},
+      {"text":"The ridges have deep cuts and narrow routes between them.","correct":true,"evidence":[5,7],"explanation":"The surface is divided by cuts and narrow passages."},
+      {"text":"The surface forms a wide plateau without breaks.","correct":false,"evidence":[8,9],"explanation":"The rock is cut and divided, quite unlike an uninterrupted plateau."},
+      {"text":"The Manambolo River passes through a gorge.","correct":true,"evidence":[7,8],"explanation":"The writer identifies a gorge on the river’s route."},
+      {"text":"The plants were there before the stone was formed.","correct":false,"evidence":[10,10],"explanation":"The stone predates the plants described."},
+      {"text":"The limestone came from material on an ancient seabed.","correct":true,"evidence":[11,11],"explanation":"The passage traces the limestone to an ancient seabed."},
+      {"text":"The pinnacles formed as streams of lava cooled.","correct":false,"evidence":[13,15],"explanation":"The rock shapes formed through erosion of limestone."}
+    ]
+  }
+]

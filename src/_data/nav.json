@@ -12,6 +12,14 @@
         "url": "/teachers-corner/squaring-up"
       },
       {
+        "title": "Don’t Say It!",
+        "url": "/teachers-corner/dont-say-it"
+      },
+      {
+        "title": "Hints",
+        "url": "/teachers-corner/hints"
+      },
+      {
         "title": "Team Crossword",
         "url": "/teachers-corner/crossword"
       },
@@ -20,12 +28,20 @@
         "url": "/teachers-corner/match-up"
       },
       {
+        "title": "Gap Fill",
+        "url": "/teachers-corner/gap-fill"
+      },
+      {
         "title": "Wordsearch",
         "url": "/teachers-corner/wordsearch"
       },
       {
         "title": "Connecting Wall",
         "url": "/teachers-corner/connecting-wall"
+      },
+      {
+        "title": "Build the Board",
+        "url": "/teachers-corner/build-the-board"
       },
       {
         "title": "Homework builder",

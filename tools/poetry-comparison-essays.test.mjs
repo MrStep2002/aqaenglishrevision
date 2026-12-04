@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { checkPoetryEssay } from './check-poetry-essays.js';
 const source = name => readFileSync(new URL('../'+name, import.meta.url), 'utf8');
 const data = key => JSON.parse(source(`src/poetry-anthology/london-ozymandias-response-${key}.11tydata.json`)).modelEssay;
+const layout = source('src/_includes/comparison-essay.njk');
 const cases=[['a',5,27,6,20],['b',9,34,7,21]];
 for(const [key,paragraphs,sentences,grade,mark] of cases){
  test(`response ${key.toUpperCase()} has complete phrase annotations and a distinct assessment`,()=>{
@@ -20,9 +21,32 @@ for(const [key,paragraphs,sentences,grade,mark] of cases){
   }
   const html=source(`src/poetry-anthology/london-ozymandias-response-${key}.html`);
   assert.match(html,new RegExp(`Indicative grade ${grade}`));assert.match(html,new RegExp(`${mark}/30`));
-  assert.match(html,/AI assessment/);assert.match(html,/data-essay-origin="human"/);assert.match(html,/data-embedded-essay/);
+  assert.match(html,/AI assessment/);
+  assert.match(html,/^layout: comparison-essay\.njk$/m);
+  assert.match(layout,/data-essay-origin="human"/);
   assert.match(html,new RegExp(`london-ozymandias-response-${key==='a'?'b':'a'}`));
   assert.match(html,/no separate SPaG mark/);
+ });
+
+ test(`response ${key.toUpperCase()} connects both poems, the essay passage and its reading questions`,()=>{
+  const model = data(key);
+  const segmentIds = new Set(model.paragraphs.flatMap(paragraph => paragraph.segments.map(segment => segment.id)));
+  const comparedPassages = new Set();
+  const comparisonIds = new Set();
+  for (const comparison of model.comparisons) {
+   assert(!comparisonIds.has(comparison.id), comparison.id);
+   comparisonIds.add(comparison.id);
+   assert.deepEqual(comparison.evidence.map(item => item.poem).sort(), ['London', 'Ozymandias']);
+   for (const id of new Set([comparison.target, ...comparison.evidence.map(item => item.target)])) {
+    assert(segmentIds.has(id), id);
+    assert(!comparedPassages.has(id), id);
+    comparedPassages.add(id);
+   }
+  }
+  assert.deepEqual(new Set(model.questions.map(question => question.comparison)), comparisonIds);
+  for (const question of model.questions) assert(question.options[question.correct] && question.explanation);
+  assert.match(layout, /data-view-choice="plain" aria-pressed="true"/);
+  assert.match(layout, /data-view-choice="comparison" aria-pressed="false"/);
  });
 }
 test('the mismatched quotation marks in response B do not swallow or lose its evidence',()=>{

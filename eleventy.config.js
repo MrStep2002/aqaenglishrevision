@@ -33,6 +33,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.setServerPassthroughCopyBehavior("passthrough");
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
+  eleventyConfig.addPassthroughCopy("src/lang-paper-2/q1-extracts.json");
+  eleventyConfig.addPassthroughCopy("src/lang-paper-2/q3-extracts.json");
   eleventyConfig.addPassthroughCopy(publicBankFiles({ registry: revisionTexts }));
   // The new pictures (web-sized copies, made from the originals kept outside this folder)
   eleventyConfig.addPassthroughCopy({ "src/assets/pictures": "assets/pictures" });

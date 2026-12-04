@@ -10,6 +10,15 @@
   const hasPhraseHighlights = segments.some(segment => Array.isArray(segment.highlights));
   const segmentById = new Map(segments.map(s => [s.id, s]));
   const essayNoteIds = segments.filter(segment => !segment.noteFrom).map(segment => segment.id);
+  const comparisons = data.comparisons || [];
+  const comparisonById = new Map(comparisons.map(comparison => [comparison.id, comparison]));
+  const comparisonIds = [...comparisonById.keys()];
+  const comparisonBySegment = new Map();
+  for (const comparison of comparisons) {
+    for (const id of [comparison.target, ...comparison.evidence.map(item => item.target)]) {
+      comparisonBySegment.set(id, comparison);
+    }
+  }
   const extractIds = Object.keys(data.extractNotes);
   const roles = { point: 'Point', evidence: 'Evidence', analysis: 'Analysis', context: 'Context' };
   const aos = { ao1: 'AO1', ao2: 'AO2', ao3: 'AO3' };
@@ -106,6 +115,7 @@
   const essaySection = document.getElementById('model-essay');
   const combinedAnnotations = essaySection.hasAttribute('data-combined-annotations');
   const legend = document.getElementById('colour-legend');
+  const comparisonSteps = document.getElementById('comparison-steps');
   let selected = null;
   let view = 'plain';
   let filter = 'all';
@@ -124,7 +134,8 @@
     return node;
   }
   function clearSelection() {
-    document.querySelectorAll('.essay-chunk[aria-pressed=true], .extract-phrase[aria-pressed=true]').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    document.querySelectorAll('.essay-chunk[aria-pressed=true], .extract-phrase[aria-pressed=true], #comparison-steps [aria-pressed=true]').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    essaySection.querySelectorAll('.is-comparison-linked').forEach(passage => passage.classList.remove('is-comparison-linked'));
   }
   function resetAnnotationPanel() {
     noteContent.innerHTML = placeholder;
@@ -164,6 +175,11 @@
     if (selected) return;
     if (view === 'plain') {
       resetAnnotationPanel();
+      return;
+    }
+    if (view === 'comparison') {
+      resetAnnotationPanel();
+      noteContent.replaceChildren(element('p', 'note-placeholder', 'Choose a comparison to see the two pieces of evidence and how the writer connects them.'));
       return;
     }
     const roleFilter = filter in roles;
@@ -252,23 +268,67 @@
       fragments.push(references);
     }
     if (assessment) fragments.push(assessment);
+    const orderedIds = kind === 'essay' ? essayNoteIds : extractIds;
+    openAnnotation('passage', fragments, orderedIds, noteId);
+    if (scroll || matchMedia('(max-width: 760px)').matches) {
+      if (kind === 'extract') document.querySelector('.extract-details').open = true;
+      scrollToPassage(source);
+    }
+    if (focus) source.focus({ preventScroll: true });
+  }
+  function openAnnotation(kind, fragments, orderedIds, noteId) {
     noteContent.replaceChildren(...fragments);
-    panel.dataset.noteKind = 'passage';
+    panel.dataset.noteKind = kind;
     panel.classList.add('is-open');
     document.body.classList.add('has-note');
     panel.scrollTop = 0;
     closeNote.hidden = false;
     noteNavigation.hidden = false;
-    const orderedIds = kind === 'essay' ? essayNoteIds : extractIds;
     const position = orderedIds.indexOf(noteId);
     document.getElementById('note-position').textContent = `${position + 1} of ${orderedIds.length}`;
     document.getElementById('previous-note').disabled = position === 0;
     document.getElementById('next-note').disabled = position === orderedIds.length - 1;
-    const narrowScreen = matchMedia('(max-width: 760px)').matches;
-    if (scroll || narrowScreen) {
-      if (kind === 'extract') document.querySelector('.extract-details').open = true;
-      source.scrollIntoView({ block: narrowScreen ? 'start' : 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  }
+  function scrollToPassage(passage) {
+    passage.scrollIntoView({
+      block: matchMedia('(max-width: 760px)').matches ? 'start' : 'center',
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+  }
+  function showComparison(comparison, { source, scroll = false, focus = false } = {}) {
+    const connection = document.getElementById(comparison.target);
+    source = source || connection;
+    clearSelection();
+    source.setAttribute('aria-pressed', 'true');
+    selected = { kind: 'comparison', id: source.id, noteId: comparison.id };
+    connection.classList.add('is-comparison-linked');
+    comparisonSteps.querySelector(`[data-show-comparison="${comparison.id}"]`).setAttribute('aria-pressed', 'true');
+
+    const evidence = element('div', 'comparison-evidence');
+    for (const item of comparison.evidence) {
+      const passage = document.getElementById(item.target);
+      passage.classList.add('is-comparison-linked');
+      const card = element('button', 'comparison-evidence-card');
+      card.type = 'button';
+      card.setAttribute('aria-label', `${item.poem}, “${item.quote}”. Find in the essay.`);
+      card.append(element('cite', '', item.poem), element('span', '', `“${item.quote}”`));
+      card.addEventListener('click', () => {
+        document.getElementById(selected.id).setAttribute('aria-pressed', 'false');
+        selected.id = passage.id;
+        passage.setAttribute('aria-pressed', 'true');
+        scrollToPassage(passage);
+        passage.focus({ preventScroll: true });
+      });
+      evidence.append(card);
     }
+    openAnnotation('comparison', [
+      element('h3', 'comparison-note-title', comparison.title),
+      evidence,
+      element('p', 'note-body', comparison.note),
+      element('p', 'comparison-connection-label', 'The connection in the essay'),
+      element('blockquote', 'note-quote', segmentById.get(comparison.target).text)
+    ], comparisonIds, comparison.id);
+    if (scroll || matchMedia('(max-width: 760px)').matches) scrollToPassage(source);
     if (focus) source.focus({ preventScroll: true });
   }
   function closeAnnotation({ restoreFocus = false } = {}) {
@@ -278,7 +338,7 @@
     if (last && view !== 'plain') showGuidance({ open: !matchMedia('(max-width: 760px)').matches });
     else resetAnnotationPanel();
     if (restoreFocus && last) {
-      const target = last.kind === 'essay' ? document.getElementById(last.id) : document.querySelector(`[data-extract-note="${last.id}"]`);
+      const target = last.kind === 'extract' ? document.querySelector(`[data-extract-note="${last.id}"]`) : document.getElementById(last.id);
       target?.focus({ preventScroll: true });
     }
     if (restoreFocus && !last && guidanceOpener?.isConnected) guidanceOpener.focus({ preventScroll: true });
@@ -289,6 +349,11 @@
   });
   function stepNote(direction) {
     if (!selected) return;
+    if (selected.kind === 'comparison') {
+      const comparison = comparisonById.get(comparisonIds[comparisonIds.indexOf(selected.noteId) + direction]);
+      if (comparison) showComparison(comparison, { scroll: true });
+      return;
+    }
     const ids = selected.kind === 'essay' ? essayNoteIds : extractIds;
     const next = ids.indexOf(selected.noteId) + direction;
     if (next >= 0 && next < ids.length) showNote(selected.kind, ids[next], { scroll: true });
@@ -324,7 +389,12 @@
       button.replaceChildren(content);
       button.classList.add('has-highlights');
     }
-    button.addEventListener('click', () => showNote('essay', s.id));
+    const comparison = comparisonBySegment.get(s.id);
+    if (comparison) button.dataset.comparisonPassage = '';
+    button.addEventListener('click', () => {
+      if (view === 'comparison' && comparison) showComparison(comparison, { source: button });
+      else showNote('essay', s.id);
+    });
   });
   const colourPassages = [...document.querySelectorAll('.essay-chunk:not(.has-highlights), .essay-highlight')];
   document.querySelectorAll('.essay-chunk, .extract-phrase').forEach(passage => {
@@ -350,7 +420,7 @@
     legend.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === filter)));
   }
   function setView(nextView, { trigger = null } = {}) {
-    if (combinedAnnotations) {
+    if (combinedAnnotations || view === 'comparison' || nextView === 'comparison') {
       clearSelection();
       selected = null;
     }
@@ -359,7 +429,14 @@
     essaySection.dataset.view = view;
     document.querySelectorAll('[data-view-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.viewChoice === view)));
     legend.replaceChildren();
-    legend.hidden = view === 'plain';
+    legend.hidden = view === 'plain' || view === 'comparison';
+    if (comparisonSteps) comparisonSteps.hidden = view !== 'comparison';
+    if (view === 'comparison') {
+      document.getElementById('view-explanation').textContent = 'Choose a comparison or a highlighted passage to see why the writer pairs the evidence.';
+      applyFilter();
+      showGuidance({ trigger });
+      return;
+    }
     document.getElementById('view-explanation').textContent = hasPhraseHighlights ? {
       plain: 'Select a sentence to read its annotation.',
       structure: combinedAnnotations
@@ -403,18 +480,25 @@
     showGuidance({ trigger });
   }
   document.querySelectorAll('[data-view-choice]').forEach(button => {
-    button.setAttribute('aria-controls', 'note-content');
+    button.setAttribute('aria-controls', button.dataset.viewChoice === 'comparison' ? 'comparison-steps note-content' : 'note-content');
     button.addEventListener('click', () => setView(button.dataset.viewChoice, { trigger: button }));
   });
+  document.querySelectorAll('[data-show-comparison]').forEach(button => {
+    button.addEventListener('click', () => {
+      if (view !== 'comparison') setView('comparison', { trigger: button });
+      showComparison(comparisonById.get(button.dataset.showComparison), { scroll: true, focus: true });
+    });
+  });
+
+  for (const passage of essaySection.querySelectorAll('.essay-chunk')) {
+    passage.setAttribute('role', 'button');
+    passage.tabIndex = 0;
+    passage.setAttribute('aria-controls', 'note-content');
+    passage.setAttribute('aria-pressed', 'false');
+  }
 
   // An essay inside a study page uses the host navigation and reading settings.
   if (essaySection.hasAttribute('data-embedded-essay')) {
-    for (const passage of essaySection.querySelectorAll('.essay-chunk')) {
-      passage.setAttribute('role', 'button');
-      passage.tabIndex = 0;
-      passage.setAttribute('aria-controls', 'note-content');
-      passage.setAttribute('aria-pressed', 'false');
-    }
     essaySection.querySelector('.essay-toolbar').hidden = false;
     panel.hidden = false;
     document.addEventListener('focusin', event => {

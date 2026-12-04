@@ -1,0 +1,206 @@
+/* Q3 uses the reading settings for the extract and the Staff Room card treatment for its clues. */
+@font-face {
+  font-family: "Q3 Atkinson";
+  src: local("Atkinson Hyperlegible"), url("./squaring-up-fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Q3 Atkinson";
+  src: local("Atkinson Hyperlegible Bold"), url("./squaring-up-fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --q3-ui: "Q3 Atkinson", Verdana, Arial, sans-serif;
+  --q3-clue-size: max(1rem, var(--size, 1.125rem));
+  --q3-clue-leading: 1.45;
+  --q3-edge: color-mix(in srgb, var(--ink) 32%, var(--card));
+}
+[data-font="lexend"] { --q3-ui: var(--body); }
+[data-spacing="roomy"] { --q3-clue-leading: var(--lh); }
+
+#paper-two-q3-game {
+  --q3-red: #f9dbdd;
+  --q3-green: #dcefe0;
+  --q3-blue: #dce9fb;
+  --q3-red-accent: #913b46;
+  --q3-green-accent: #296448;
+  --q3-blue-accent: #365c90;
+  --q3-badge-ink: white;
+}
+[data-page="dark"] #paper-two-q3-game {
+  --q3-red: #543139;
+  --q3-green: #264536;
+  --q3-blue: #2b405e;
+  --q3-red-accent: #f2a9af;
+  --q3-green-accent: #a0d8b1;
+  --q3-blue-accent: #aecdf8;
+  --q3-badge-ink: #17191f;
+}
+#paper-two-q3-game [data-clue="0"] { --q3-clue-bg: var(--q3-red); --q3-clue-accent: var(--q3-red-accent); }
+#paper-two-q3-game [data-clue="1"] { --q3-clue-bg: var(--q3-green); --q3-clue-accent: var(--q3-green-accent); }
+#paper-two-q3-game [data-clue="2"] { --q3-clue-bg: var(--q3-blue); --q3-clue-accent: var(--q3-blue-accent); }
+/* During review the badge and the evidence keep their clue colour. Only the card takes the result colour. */
+#paper-two-q3-game [data-result="correct"] { --q3-result-bg: color-mix(in srgb, var(--q3-green) 90%, var(--q3-green-accent)); }
+#paper-two-q3-game [data-result="incorrect"] { --q3-result-bg: color-mix(in srgb, var(--q3-red) 90%, var(--q3-red-accent)); }
+
+/* Let the annotations take a little more width on a laptop. The practice
+   layout still owns the grid and its switch between panes on phones. */
+@media (min-width: 900px) {
+  .page.has-margin:has(.p2-q3-clues) {
+    --margin-w: clamp(21rem, 28vw, 28rem);
+    --gap: clamp(1rem, 2vw, 2rem);
+  }
+}
+
+.content .p2-q3-passage {
+  max-inline-size: 62ch;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: max(1.1875rem, calc(var(--size, 1.125rem) * 1.2));
+  line-height: max(1.65, var(--lh, 1.65));
+  letter-spacing: var(--ls, normal);
+  word-spacing: var(--ws, normal);
+  text-align: start;
+}
+
+/* Plain inline targets keep the extract readable until a student points to or marks some evidence. */
+.p2-q3-phrase {
+  display: inline;
+  max-inline-size: 100%;
+  padding: .06em .1em;
+  margin: 0 -.1em;
+  border: 0;
+  border-radius: .22em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  white-space: normal;
+  vertical-align: baseline;
+  text-align: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .p2-q3-phrase[aria-disabled="false"][aria-pressed="false"]:hover {
+    background: color-mix(in srgb, var(--ink) 9%, var(--card));
+  }
+}
+.p2-q3-phrase[aria-pressed="true"] {
+  background: var(--q3-clue-bg);
+  color: var(--ink);
+}
+.p2-q3-phrase.is-current-match { text-decoration: underline; text-underline-offset: .15em; }
+.p2-q3-phrase[aria-disabled="true"] { cursor: default; }
+
+.content .p2-q3-heading {
+  margin: 0 0 .65rem;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font-family: var(--head);
+  font-weight: var(--hw, 700);
+  font-size: max(1.3rem, calc(var(--size, 1.125rem) * 1.22));
+  line-height: 1.2;
+}
+
+.p2-q3-clues { display: grid; gap: .5rem; }
+.p2-q3-clue {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: .62em;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .55em .7em;
+  border: 2px solid var(--q3-edge);
+  border-radius: .7rem;
+  background: var(--q3-result-bg, var(--q3-clue-bg));
+  color: var(--ink);
+  font: 400 var(--q3-clue-size) / var(--q3-clue-leading) var(--q3-ui);
+  letter-spacing: var(--ls, normal);
+  word-spacing: var(--ws, normal);
+  text-align: start;
+  overflow-wrap: break-word;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .p2-q3-clue:hover { border-color: var(--ink); }
+}
+.p2-q3-clue[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: inset .18rem 0 0 var(--ink);
+}
+.p2-q3-clue[data-result="incorrect"] { border-style: dashed; }
+.p2-q3-clue-number {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 1.65em;
+  min-block-size: 1.65em;
+  padding-inline: .18em;
+  border-radius: .34em;
+  background: var(--q3-clue-accent);
+  color: var(--q3-badge-ink);
+  font: 700 .9em/1 var(--q3-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.p2-q3-keyboard { display: none; }
+.content .p2-q3-passage:has(:focus-visible) + .p2-q3-keyboard {
+  display: block;
+  margin: .5rem 0 0;
+  color: var(--ink2);
+  font: 400 .95rem/1.4 var(--q3-ui);
+}
+/* The active clue is announced on desktop and also shown above the extract on phones. */
+@media (min-width: 900px) {
+  .p2-q3-active-clue {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@media (max-width: 899px) {
+  .p2-q3-active-clue {
+    display: block;
+    margin: 0 0 .8rem;
+    padding: .55em .78em;
+    border: 1px solid var(--q3-edge);
+    border-inline-start: .26rem solid var(--q3-clue-accent);
+    border-radius: .6rem;
+    background: var(--q3-result-bg, var(--q3-clue-bg));
+    color: var(--ink);
+    font: 400 var(--q3-clue-size) / var(--q3-clue-leading) var(--q3-ui);
+    letter-spacing: var(--ls, normal);
+    word-spacing: var(--ws, normal);
+  }
+  .content .p2-q3-active-clue > p { margin: 0; }
+  .content .p2-q3-active-clue > .p2-q3-clue-label {
+    margin-bottom: .2em;
+    color: var(--ink);
+    font: 700 max(.9375rem, .9em) / 1.3 var(--q3-ui);
+  }
+}
+
+.p2-q3-phrase:focus-visible,
+.p2-q3-clue:focus-visible {
+  outline: 3px solid var(--accent, var(--ink));
+  outline-offset: 3px;
+}
+@media (forced-colors: active) {
+  .p2-q3-clue[aria-pressed="true"] { border-color: Highlight; }
+  .p2-q3-phrase[aria-pressed="true"] { text-decoration: underline; }
+  .p2-q3-phrase.is-current-match { text-decoration-style: double; }
+}

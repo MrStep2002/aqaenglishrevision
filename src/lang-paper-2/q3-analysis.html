@@ -1,13 +1,56 @@
 ---
-seoTitle: "Q3: Analysis | AQA GCSE Language Paper 2"
-description: "The Language Paper 2 Q3 analysis resource is awaiting content. Use the Paper 2 section to browse the reading material currently available."
+seoTitle: "Q3: Language Analysis | AQA GCSE Language Paper 2"
+description: "Practise AQA GCSE English Language Paper 2 Question 3 by matching language analysis to words and phrases in short non-fiction extracts."
 title: "Q3: Analysis"
 permalink: /lang-paper-2/q3-analysis.html   # address: /lang-paper-2/q3-analysis
+layoutClass: paper-two-practice
 # imported from Google Sites: "Q3 Analysis.html"
 ---
 
 <section class="banner">
-<div class="wrap">
-<h1 class="tc">Q3: Analysis</h1>
-</div>
+  <div class="wrap"><h1>Q3: Language analysis</h1></div>
 </section>
+
+<link rel="stylesheet" href="/assets/css/paper-two-practice.css">
+<link rel="stylesheet" href="/assets/css/paper-two-q3.css?v=5">
+
+<section id="paper-two-q3-game" class="p2-practice-game" aria-label="Question 3 practice" data-bank="/lang-paper-2/q3-extracts.json?v=3">
+  <header class="p2-practice-toolbar">
+    <p data-play-help>Read each clue and tap the word or phrase it describes. Your choice takes the clue’s colour. Tap it again to clear it.</p>
+    <p data-review-help hidden>The highlights show the correct evidence. Green boxes show correct matches and red boxes show missed matches.</p>
+  </header>
+  <noscript><p>Enable JavaScript to play the practice game.</p></noscript>
+  <p data-loading role="status" hidden></p>
+  <button class="p2-practice-action" type="button" data-retry hidden>Try again</button>
+
+  <div data-game hidden>
+    <div class="p2-practice-switch" role="group" aria-label="Show extract or analysis">
+      <button type="button" data-view="source" aria-pressed="true" aria-controls="p2-q3-source">Source A</button>
+      <button type="button" data-view="choices" aria-pressed="false" aria-controls="p2-q3-analysis">Analysis</button>
+    </div>
+
+    <div class="p2-practice-desk" data-desk data-panel="source">
+      <article id="p2-q3-source" class="p2-practice-reading" aria-labelledby="p2-q3-title">
+        <p class="p2-practice-source-label" data-source-label></p>
+        <h2 id="p2-q3-title" tabindex="-1" data-title></h2>
+        <div class="p2-q3-active-clue" data-active-clue aria-live="polite" aria-atomic="true">
+          <p class="p2-q3-clue-label" data-clue-label></p>
+          <p data-active-analysis></p>
+        </div>
+        <p class="p2-practice-passage p2-q3-passage" data-passage role="group" aria-label="Words and phrases in the passage" aria-describedby="p2-q3-keys"></p>
+        <p class="p2-q3-keyboard" id="p2-q3-keys">Use the left and right arrow keys to move. Press Enter or Space to select.</p>
+      </article>
+
+      <aside id="p2-q3-analysis" class="p2-practice-annotations" aria-labelledby="p2-q3-analysis-heading">
+        <h2 class="p2-q3-heading" id="p2-q3-analysis-heading">Analysis</h2>
+        <div class="p2-q3-clues" role="group" aria-label="Analysis clues" data-clues></div>
+        <div class="p2-practice-controls">
+          <p class="p2-practice-status" data-status role="status">0 of 3 matched</p>
+          <button class="p2-practice-action" type="button" data-check disabled>Check matches</button>
+          <button class="p2-practice-action" type="button" data-next hidden>Next extract</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<script type="module" src="/assets/js/paper-two-q3.js?v=4"></script>

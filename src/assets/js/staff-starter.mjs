@@ -4,14 +4,16 @@ import { escape as esc, shuffle, remember, recall } from './staff-questions.mjs'
 const view = document.getElementById('view');
 const storageKey = view.dataset.starter || 'match-up';
 const isSearch = storageKey === 'wordsearch', isWall = storageKey === 'connecting-wall';
-const isMatch = storageKey === 'match-up';
+const isMatch = storageKey === 'match-up', isGap = storageKey === 'gap-fill';
+const mixed = storageKey === 'build-the-board' ? await import('./staff-build-the-board.mjs') : null;
+const gap = isGap ? await import('./staff-gap-fill.mjs') : null;
 const wall = isWall ? await import('./staff-connecting-wall.mjs') : null;
 const search = isSearch ? await import('./staff-wordsearch.mjs') : null;
-const gameName = {'wordsearch': 'Wordsearch', 'match-up': 'Match Up', 'connecting-wall': 'Connecting Wall'}[storageKey];
+const gameName = {'build-the-board': 'Build the Board', 'gap-fill': 'Gap Fill', 'wordsearch': 'Wordsearch', 'match-up': 'Match Up', 'connecting-wall': 'Connecting Wall'}[storageKey];
 const LEVELS = [[1, 'Foundation'], [2, 'Intermediate'], [3, 'Advanced']];
 const LEVEL_NAME = Object.fromEntries(LEVELS);
 const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
-const cfg = Object.assign({title: '', levels: [1, 2, 3], secs: 300, ...(isSearch ? {show: 'words'} : isMatch ? {words: 'random', pick: []} : {})}, recall(storageKey + '-settings'));
+const cfg = Object.assign({title: '', levels: [1, 2, 3], secs: 300, ...(mixed ? {items: [], choices: false, clue: true} : isGap ? {src: 'bank'} : isSearch ? {show: 'words'} : isMatch ? {words: 'random', pick: []} : {})}, recall(storageKey + '-settings'));
 const saveCfg = () => remember(storageKey + '-settings', cfg);
 let board = recall(storageKey + '-board'), bank, S;
 const save = () => remember(storageKey + '-board', board);
@@ -30,17 +32,20 @@ const TIMES = [[0, 'No timer'], [60, '1 minute'], [120, '2 minutes'], [180, '3 m
 
 function setup(){
   setTitle(gameName);
+  if (mixed) return mixed.setup({view, cfg, bank, LEVELS, TIMES, board, save: saveCfg, launch,
+    start(next) { board = next; save(); launch(); }
+  });
   const c = cfg;
   const opt = (v, label, cur) => '<option value="' + v + '"' + (String(v) === String(cur) ? ' selected' : '') + '>' + esc(label) + '</option>';
   const radio = (name, v, cur, html) => '<label class="choice"><input type="radio" name="' + name + '" value="' + v + '"' + (v === cur ? ' checked' : '') + '><span>' + html + '</span></label>';
-  const own = isWall ? '' : isSearch ? '<section class="card st-sec"><h2>The list beside the letters</h2>' +
+  const own = isGap ? gap.setupFields(c.src) : isWall ? '' : isSearch ? '<section class="card st-sec"><h2>The list beside the letters</h2>' +
       radio('o-show', 'words', c.show, '<b>The words</b><br><span class="note">Find the words shown beside the grid.</span>') +
       radio('o-show', 'meanings', c.show, '<b>Their meanings</b><br><span class="note">Work out each word from its definition, then find it.</span>') + '</section>'
     : '<section class="card st-sec"><h2>The words</h2>' +
       radio('o-words', 'random', c.words === 'pick' ? '' : 'random', '<b>Random words</b><br><span class="note">Six from the levels you choose.</span>') +
       radio('o-words', 'pick', c.words === 'pick' ? 'pick' : '', '<b>Words you choose</b> <span class="note" id="o-picked"></span><br><a href="#/words" id="o-choose">Choose the words</a>') + '</section>';
   view.innerHTML =
-    '<p class="note st-lead">' + (isWall ? 'Choose four tiles that belong together. Solve a group to see its connection, then tap its name for the explanation.' : isSearch ? 'Drag from the first letter to the last, or tap the two ends. The highest level you choose sets the grid size and directions.'
+    '<p class="note st-lead">' + (isGap ? 'Fill the numbered gaps from the word bank. Tap a gap to reveal it, or press A to reveal them all.' : isWall ? 'Choose four tiles that belong together. Solve a group to see its connection, then tap its name for the explanation.' : isSearch ? 'Drag from the first letter to the last, or tap the two ends. The highest level you choose sets the grid size and directions.'
       : 'Students write the pairs in their books. Click a word or meaning to reveal its match, or press A to show all pairs.') + '</p>' +
     '<div class="st-build"><div class="st-main">' +
       '<section class="card st-sec"><h2>An Inspector Calls</h2>' +
@@ -56,10 +61,15 @@ function setup(){
       '<p class="note" id="o-last"></p>' +
     '</div></aside></div>';
 
+  if (isGap) {
+    const source = $('#o-src');
+    if (source.value !== c.src) { c.src = source.value; saveCfg(); }
+    source.onchange = () => { c.src = source.value; saveCfg(); draw(); };
+  }
   function draw(){
     const picked = c.words === 'pick';
     if (isMatch) $('#o-picked').textContent = c.pick.length ? '(' + plural(c.pick.length, 'word') + ')' : '';
-    $('#o-have').textContent = isWall ? plural(choices(c.levels).length, 'group') + ' ready' : picked ? plural(c.pick.length, 'word') + ' chosen' : plural((isSearch ? search.pool(choices(c.levels), c) : choices(c.levels)).length, 'word') + ' ready';
+    $('#o-have').textContent = isGap ? (c.src === 'bank' ? plural(choices(c.levels).length, 'paragraph') + ' ready' : 'Your saved paragraph') : isWall ? plural(choices(c.levels).length, 'group') + ' ready' : picked ? plural(c.pick.length, 'word') + ' chosen' : plural((isSearch ? search.pool(choices(c.levels), c) : choices(c.levels)).length, 'word') + ' ready';
     $('#o-err').hidden = true;
   }
   $$('#o-levels input').forEach(i => i.onchange = () => {
@@ -74,7 +84,7 @@ function setup(){
     const round = deal(c);
     if (!round) {
       $('#o-err').hidden = false;
-      $('#o-err').textContent = isWall ? 'Choose a level with at least four compatible groups.' : isSearch ? 'Couldn’t make a grid with these settings. Choose at least one level and try again.' : 'Choose levels with at least six different words and meanings.';
+      $('#o-err').textContent = isGap ? 'Choose a level or a saved paragraph.' : isWall ? 'Choose a level with at least four compatible groups.' : isSearch ? 'Couldn’t make a grid with these settings. Choose at least one level and try again.' : 'Choose levels with at least six different words and meanings.';
       return;
     }
     board = {cfg: structuredClone(c), rounds: [round], pos: 0, shown: []};
@@ -153,6 +163,7 @@ function chooseWords(){
 }
 
 function deal(c, excluded = new Set()){
+  if (isGap) return gap.deal(choices(c.levels), c.src, excluded);
   if (isWall) return wall.deal(choices(c.levels), excluded);
   if (isSearch) return search.deal(choices(c.levels), c, excluded);
   const pairs = [];
@@ -257,13 +268,13 @@ function drawPanel(){
   const round = board.rounds[board.pos], p = S.board.firstElementChild;
   p.classList.toggle('shown', (isWall ? round.solved : board.shown).length === roundWords(round).length);
   p.innerHTML = '<div class="st-ph"><span class="st-k">' +
-    (isWall ? 'Find four groups of four. Select four tiles to check a connection.' : isSearch ? search.instruction(round) : 'Match each word to its meaning. Write <b>1 C</b>, <b>2 A</b>…') + '</span>' +
-    (board.cfg.words === 'pick' ? '' : '<span class="st-nav"><button type="button" data-nav="-1" aria-label="Previous set"' +
-      (board.pos ? '' : ' disabled') + '>‹</button><button type="button" data-nav="1" aria-label="' + (isWall ? 'New wall' : 'Different words') + '">›</button></span>') +
-    '</div><div class="st-body"><div class="st-in">' + (isWall ? S.wall.html(round) : isSearch ? search.html(round, board.shown) : matchHTML(round, board.shown)) + '</div></div>';
+    (isGap ? (round.extra ? 'Fill the gaps from the word bank. Some words are spare.' : 'Fill the gaps. Use each word in the bank once.') : isWall ? 'Find four groups of four. Select four tiles to check a connection.' : isSearch ? search.instruction(round) : 'Match each word to its meaning. Write <b>1 C</b>, <b>2 A</b>…') + '</span>' +
+    (board.cfg.words === 'pick' || (isGap && round.own) ? '' : '<span class="st-nav"><button type="button" data-nav="-1" aria-label="Previous set"' +
+      (board.pos ? '' : ' disabled') + '>‹</button><button type="button" data-nav="1" aria-label="' + (isGap ? 'Next paragraph' : isWall ? 'New wall' : 'Different words') + '">›</button></span>') +
+    '</div><div class="st-body"><div class="st-in">' + (isGap ? gap.html(round, board.shown) : isWall ? S.wall.html(round) : isSearch ? search.html(round, board.shown) : matchHTML(round, board.shown)) + '</div></div>';
   fitPanel(p);
 }
-const roundWords = round => isWall ? round.groups : isSearch ? round.words : round.pairs;
+const roundWords = round => isGap ? round.gaps : isWall ? round.groups : isSearch ? round.words : round.pairs;
 function reveal(n){
   if (isWall) { if (n == null) S.wall.toggleAll(); return; }
   const count = roundWords(board.rounds[board.pos]).length;
@@ -276,7 +287,7 @@ function navigate(step){
   const to = board.pos + step;
   if (to < 0) return;
   if (to === board.rounds.length) {
-    const keys = r => roundWords(r).map(p => isWall ? p.id : p.w);
+    const keys = r => isGap ? [r.id] : roundWords(r).map(p => isWall ? p.id : p.w);
     const next = deal(board.cfg, new Set(board.rounds.flatMap(keys))) || deal(board.cfg, new Set(keys(board.rounds[board.pos])));
     if (!next) return;
     board.rounds.push(next);
@@ -291,6 +302,8 @@ function onKey(e){
   if (e.key === ' ' && e.target.closest('button')) return;
   if (e.key === ' ') clockToggle();
   else if (e.key === '+' || e.key === '=') clockMore();
+  else if (mixed && S.multi.key(e.key)) { /* handled by the selected squares */ }
+  else if (mixed) return;
   else if (e.key.toLowerCase() === 'a') reveal();
   else if (!isWall && /^[1-9]$/.test(e.key)) reveal(+e.key - 1);
   else return;
@@ -312,7 +325,7 @@ function play(){
       '<div class="bg-tools">' +
         '<button class="bg-tool" type="button" data-t="full"></button>' +
         '<button class="bg-tool" type="button" data-t="exit" title="Back to ' + gameName + '. This board is saved.">Exit</button></div></div>' +
-    '<div class="st-board"><section class="st-panel full ' + (isWall ? 'k-wall' : isSearch ? 'k-wordsearch' : 'k-match') + '"></section></div>';
+    (mixed ? '<div class="st-board"></div>' : '<div class="st-board"><section class="st-panel full ' + (isGap ? 'k-gapfill' : isWall ? 'k-wall' : isSearch ? 'k-wordsearch' : 'k-match') + '"></section></div>');
   document.body.appendChild(el);
   S.board = el.querySelector('.st-board');
   if (isWall) {
@@ -320,7 +333,8 @@ function play(){
     S.resetSelection = S.wall.clear;
   }
   el.focus({preventScroll:true});
-  drawPanel();
+  if (mixed) S.multi = mixed.player(S.board, board, bank, save, fitPanel);
+  else drawPanel();
   el.querySelector('[data-t=full]').onclick = e => { e.currentTarget.blur(); const doc = document;
     if (doc.fullscreenElement) doc.exitFullscreen().catch(() => {}); else if (doc.documentElement.requestFullscreen) doc.documentElement.requestFullscreen().catch(() => {}); };
   el.querySelector('[data-t=exit]').onclick = () => { location.hash = '#/setup'; };
@@ -330,7 +344,7 @@ function play(){
     el.querySelector('.st-more').onclick = e => { e.currentTarget.blur(); clockMore(); }; }
 
   if (isSearch) S.resetSelection = search.bindGrid(S.board, () => board.rounds[board.pos], () => board.shown, reveal, chime);
-  S.board.onclick = e => {
+  if (!mixed) S.board.onclick = e => {
     const arrow = e.target.closest('[data-nav]'), pair = e.target.closest('[data-sub]');
     if (arrow) navigate(+arrow.dataset.nav);
     else if (isWall) S.wall.click(e.target);
@@ -357,6 +371,11 @@ function stop(){
 function route(){
   stop();
   if (location.hash === '#/play' && board) play();
+  else if (isGap && /^#\/paragraphs(?:\/|$)/.test(location.hash)) {
+    gap.editor({view, rows:bank, levels:LEVELS, setTitle, select(id){
+      cfg.src = id; saveCfg(); location.hash = '#/setup';
+    }})(location.hash);
+  }
   else if (isMatch && location.hash === '#/words') chooseWords();
   else setup();
 }
@@ -365,7 +384,7 @@ async function init(){
     const response = await fetch(document.querySelector('script[data-game-bank]').dataset.bankSrc);
     if (!response.ok) throw new Error();
     const rows = await response.json();
-    bank = isWall ? rows.map(r => ({...r, lv:r.level})) : rows.filter(r => isSearch || r.definition.length <= 140).map(r => ({id:r.word, w:r.word, def:r.definition, lv:r.level}));
+    bank = mixed || isGap ? rows : isWall ? rows.map(r => ({...r, lv:r.level})) : rows.filter(r => isSearch || r.definition.length <= 140).map(r => ({id:r.word, w:r.word, def:r.definition, lv:r.level}));
   } catch {
     view.innerHTML = '<p role="alert">Couldn’t load the game material. <button class="btn small" type="button">Try again</button></p>';
     $('button').onclick = e => { e.currentTarget.disabled = true; init(); }; return;

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB" data-world="{{ sections.list['poetry-anthology'].world }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ description | escape }}">
+  <link rel="canonical" href="https://www.aqaenglishrevision.com{{ page.url | clean }}">
+  <title>{{ seoTitle | escape }}</title>
+  <link rel="icon" href="/assets/images/site/mouse.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css?v=18">
+  <link rel="stylesheet" href="/assets/css/essay-reader-mockup.css?v=5">
+  <link rel="stylesheet" href="/assets/css/poetry-comparison-essay.css?v=2">
+  <script src="/assets/js/essay-reader-mockup.js?v=10" defer></script>
+</head>
+<body id="top" class="comparison-essay">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/assets/images/site/mouse.svg" alt="" width="36" height="30"><span>AQA English Revision</span></a>
+      <div class="reader-header-actions">
+        <a class="reader-return" href="/poetry-anthology/essays">Back to poetry essays</a>
+        <button class="reading-toggle js-only" type="button" aria-expanded="false" aria-controls="reading-settings"><span aria-hidden="true">Aa</span> Reading settings</button>
+      </div>
+    </div>
+    <section id="reading-settings" class="reading-panel" aria-label="Reading settings" hidden>
+      <div class="reading-inner">
+        <div class="rs-group">
+          <p class="rs-label">Font</p>
+          <div class="rs-options"><button type="button" data-setting="font" data-value="book" aria-pressed="true">Book</button><button type="button" data-setting="font" data-value="clear" aria-pressed="false">Clear</button></div>
+        </div>
+        <div class="rs-group">
+          <p class="rs-label">Text size</p>
+          <div class="rs-options"><button type="button" data-size="-1" aria-label="Smaller text">A−</button><span id="size-value" aria-live="polite">19</span><button type="button" data-size="1" aria-label="Larger text">A+</button></div>
+        </div>
+        <div class="rs-group">
+          <p class="rs-label">Spacing</p>
+          <div class="rs-options"><button type="button" data-setting="spacing" data-value="standard" aria-pressed="true">Standard</button><button type="button" data-setting="spacing" data-value="roomy" aria-pressed="false">Roomy</button></div>
+        </div>
+        <button class="text-button" type="button" id="reset-reading">Reset settings</button>
+      </div>
+    </section>
+  </header>
+
+  <header class="plate">
+    <div class="plate-inner">
+      <p class="plate-eyebrow"><a href="/poetry-anthology">Power and Conflict</a> · <a href="/poetry-anthology/essays">Essays</a></p>
+      <h1>{{ title | escape }}</h1>
+      <p class="hero-description">{{ essaySummary | escape }}</p>
+      <p class="plate-meta"><span>Human-written essay · {{ essayWordCount }} words</span><span>AI assessment · Indicative grade {{ essayGrade }} · {{ essayMark }}/30</span></p>
+    </div>
+  </header>
+
+  <div class="reader-layout">
+    <nav class="reader-contents" aria-label="On this page">
+      <p class="section-label">On this page</p>
+      <a href="#the-question" aria-current="location">The question</a>
+      <a href="#model-essay">The essay</a>
+      <a href="#reading-questions">Reading questions</a>
+      <a href="#feedback-and-grade">Feedback and grade</a>
+      <div class="reading-focus">
+        <p class="section-label">As you read</p>
+        <p>{{ modelEssay.readingFocus | escape }}</p>
+      </div>
+    </nav>
+
+    <main id="main" class="reader-main">
+      <section id="the-question" class="reader-section question-section">
+        <p class="section-label">Practice question · Anthology comparison</p>
+        <h2>{{ essayQuestion | escape }}</h2>
+        <p>Read the two responses to this question and see which details each writer chooses to compare. <a href="{{ otherResponse.url | escape }}">Read {{ otherResponse.label | escape }}</a>.</p>
+        <p class="comparison-poem-links">
+          {% for poem in comparisonPoems %}<a href="{{ poem.url | escape }}">{{ poem.title | escape }} guide</a>{% if not loop.last %} · {% endif %}{% endfor %}
+        </p>
+        <div class="question-links">
+          <a class="small-button primary" href="#model-essay">Read the essay</a>
+          <a class="small-button" href="#feedback-and-grade">Read the feedback</a>
+        </div>
+      </section>
+
+      <section id="model-essay" class="reader-section essay-section" data-view="plain">
+        <div class="section-heading"><h2>The essay</h2><span class="word-count">{{ essayWordCount }} words</span></div>
+        <p class="essay-authorship" data-essay-origin="human"><strong>{{ essayCredit | escape }}</strong> · AI annotations</p>
+        <div class="essay-toolbar js-only" aria-label="Essay views">
+          <div class="view-buttons" role="group" aria-label="Choose an essay view">
+            <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
+            <button type="button" data-view-choice="comparison" aria-pressed="false">Follow the comparison</button>
+            <button type="button" data-view-choice="structure" aria-pressed="false">Structure</button>
+            <button type="button" data-view-choice="aos" aria-pressed="false">Assessment objectives</button>
+          </div>
+          <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
+          <p id="view-explanation" class="view-explanation">Select a sentence to read its annotation.</p>
+          <div id="comparison-steps" class="comparison-steps" role="group" aria-label="Comparisons in this essay" hidden>
+            {% for comparison in modelEssay.comparisons %}
+            <button type="button" data-show-comparison="{{ comparison.id | escape }}" aria-pressed="false" aria-controls="note-content">{{ comparison.title | escape }}</button>
+            {% endfor %}
+          </div>
+        </div>
+        <article id="essay-text" class="essay-text" aria-label="Human-written comparison essay">
+          {% for paragraph in modelEssay.paragraphs %}
+          {% if paragraph.label %}<p class="essay-plan-label">{{ paragraph.label | escape }}</p>{% endif %}
+          <p class="essay-paragraph">{% for s in paragraph.segments %}<span class="essay-chunk" id="{{ s.id }}" data-segment="{{ s.id }}" data-role="{{ s.role }}" data-aos="{{ s.aos | join(' ') }}" data-main-ao="{{ s.aos[0] }}">{{ s.text | escape }}</span>{% if not loop.last %} {% endif %}{% endfor %}</p>
+          {% endfor %}
+        </article>
+      </section>
+
+      <section id="reading-questions" class="reader-section">
+        <h2>Reading questions</h2>
+        <p class="section-intro">Look back at the essay to see how the writer chose and connected the evidence.</p>
+        <div class="question-progress js-only">
+          <span id="question-progress" aria-live="polite">0 of {{ modelEssay.questions | length }} questions explored</span>
+          <button id="reset-questions" class="text-button" type="button">Reset questions</button>
+        </div>
+        <noscript><p>Enable JavaScript to check your answers.</p></noscript>
+        {% for question in modelEssay.questions %}
+        <form class="reading-question" data-question="{{ question.id | escape }}">
+          <fieldset>
+            <legend>{{ question.prompt | escape }}</legend>
+            <div class="answer-options">
+              {% for option in question.options %}
+              <label class="answer-option"><input type="radio" name="{{ question.id | escape }}" value="{{ loop.index0 }}"><span>{{ option | escape }}</span></label>
+              {% endfor %}
+            </div>
+          </fieldset>
+          <div class="question-actions">
+            <button class="small-button primary" type="submit" disabled>Check answer</button>
+            <button class="text-button js-only" type="button" data-show-comparison="{{ question.comparison | escape }}">Find it in the essay</button>
+          </div>
+          <p class="question-feedback" aria-live="polite" hidden></p>
+        </form>
+        {% endfor %}
+      </section>
+
+      {{ content | safe }}
+      <p class="comparison-next"><a href="{{ otherResponse.url | escape }}">Read {{ otherResponse.label | escape }} to the same question</a> · <a href="/poetry-anthology/essays">Back to poetry essays</a></p>
+    </main>
+
+    <aside id="annotation-panel" class="note-rail js-only" aria-labelledby="notes-title">
+      <div class="note-panel-heading"><p class="section-label">AI annotations</p><button type="button" id="close-note" class="close-note" aria-label="Close annotation" hidden>×</button></div>
+      <h2 id="notes-title">Annotations</h2>
+      <div id="note-content" aria-live="polite" aria-atomic="true">
+        <div class="note-placeholder"><p>Select a sentence for its note, or choose <strong>Follow the comparison</strong> to see how the writer links the poems.</p></div>
+      </div>
+      <div id="note-navigation" class="note-navigation" hidden>
+        <button type="button" id="previous-note">Previous</button>
+        <span id="note-position"></span>
+        <button type="button" id="next-note">Next</button>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="mock-footer">
+    <img src="/assets/images/site/mouse.svg" width="32" height="28" alt="">
+    <p>AQA English Revision <span>· Power and Conflict essays</span></p>
+    <a href="#top">Back to top</a>
+  </footer>
+  <script type="application/json" id="reader-data">{{ modelEssay | dump | replace("<", "\\u003c") | safe }}</script>
+</body>
+</html>

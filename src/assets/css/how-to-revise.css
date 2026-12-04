@@ -1,0 +1,103 @@
+.how-to-revise .content {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.revise-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .4rem;
+  max-width: 24rem;
+  margin-bottom: 1.5rem;
+  padding: .35rem;
+  border: 1px solid var(--rule);
+  border-radius: .65rem;
+  background: var(--slot);
+}
+
+.revise-tabs button {
+  min-height: 46px;
+  padding: .45rem .35rem;
+  border: 1px solid transparent;
+  border-radius: .4rem;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.revise-tabs button[aria-selected="false"]:hover {
+  border-color: var(--rule);
+  background: var(--card);
+}
+
+.revise-tabs button[aria-selected="true"] {
+  background: var(--world);
+  color: white;
+}
+
+[data-page="dark"] .revise-tabs button[aria-selected="true"] {
+  background: var(--glow);
+  color: var(--deep);
+}
+
+.revise-tabs button:focus-visible,
+.revise-subject:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.revise-subject:not([hidden]) + .revise-subject:not([hidden]) {
+  margin-top: 2em;
+}
+
+.content .revise-subject > h2 {
+  margin: 0 0 .5em;
+  padding: 0;
+  border: 0;
+}
+
+.revise-papers {
+  padding: .85em 1em;
+  border: 1px solid var(--rule);
+  border-radius: .5rem;
+  background: var(--card);
+}
+
+.revise-papers > div + div {
+  margin-top: .7em;
+  padding-top: .7em;
+  border-top: 1px solid var(--rule);
+}
+
+.content .revise-papers h3 {
+  margin: 0 0 .2em;
+  font-size: 1.05em;
+}
+
+.content .revise-papers p {
+  margin: 0;
+}
+
+.revise-subject > section {
+  margin: 1.4em 0;
+}
+
+.content .revise-subject > section h3 {
+  margin-top: 0;
+}
+
+.content .revise-exam-links {
+  margin: 1.5em 0;
+  padding-top: .85em;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .9em;
+}
+
+.content .revise-reading h2 {
+  margin: 0 0 .4em;
+  font-size: 1.15em;
+}

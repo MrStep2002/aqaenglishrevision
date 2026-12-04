@@ -2,52 +2,25 @@
 title: "London and Ozymandias: response A"
 seoTitle: "London and Ozymandias Comparison Essay A | AQA GCSE Literature"
 description: "Read a human-written power comparison with sentence annotations, phrase-level colours, feedback and an indicative grade 6."
-poemReader: true
-comparisonEssay: true
-templateEngineOverride: njk
-layoutClass: comparison-essay
+layout: comparison-essay.njk
 permalink: /poetry-anthology/london-ozymandias-response-a.html
+essayQuestion: "Compare how poets present power in Ozymandias and London."
+essaySummary: "From the palace to the ruined statue, this writer compares power at work with power remembered after it has fallen."
+essayWordCount: 583
+essayGrade: 6
+essayMark: 20
+essayCredit: "Human-written teaching-collection essay"
+otherResponse:
+  url: /poetry-anthology/london-ozymandias-response-b
+  label: response B
+comparisonPoems:
+  - title: Ozymandias
+    url: /poetry-anthology/ozymandias
+  - title: London
+    url: /poetry-anthology/london
 ---
-<section class="banner"><div class="wrap"><h1>London and Ozymandias: response A</h1><ul class="front-facts" aria-label="At a glance"><li>Human-written essay</li><li>583 words</li><li>AI review · Indicative grade 6</li></ul></div></section>
-<link rel="stylesheet" href="/assets/css/poetry-comparison-essay.css?v=1">
-<section class="sec"><div class="wrap">
-<h2 id="the-question">The question</h2>
-<h3>Compare how poets present power in <cite>Ozymandias</cite> and <cite>London</cite>.</h3>
-<p>This practice wording expresses the comparison explored in the source response. Read the argument first, then use the colour views and notes to examine how it is built. The notes can develop an idea, offer an alternative or clarify a factual detail.</p>
-<p><a href="#model-essay">Read the essay</a> · <a href="#feedback-and-grade">Read the feedback and grade</a> · <a href="/poetry-anthology/london-ozymandias-response-b">Compare response B</a></p>
-<p class="comparison-poem-links"><a href="/poetry-anthology/ozymandias">Ozymandias: poem and guide</a> · <a href="/poetry-anthology/london">London: poem and guide</a></p>
-<section id="model-essay" data-embedded-essay data-view="plain">
-<h2>The essay</h2>
-<p class="essay-authorship" data-essay-origin="human"><strong>Human-written teaching-collection essay</strong> · AI annotations</p>
-<p>The response’s interpretations are preserved. Select a whole sentence for its annotation; the colours apply to specific phrases within it. You can question the essay and the notes using evidence from either poem.</p>
-      <div class="poem-study">
-        <div>
-          <div class="essay-toolbar" hidden>
-            <div class="view-buttons" role="group" aria-label="Essay view">
-              <button type="button" data-view-choice="plain" aria-pressed="true">Plain text</button>
-              <button type="button" data-view-choice="structure" aria-pressed="false">Show structure</button>
-              <button type="button" data-view-choice="aos" aria-pressed="false">Show AOs</button>
-            </div>
-            <div id="colour-legend" class="colour-legend" role="group" aria-label="Highlight a category" hidden></div>
-            <p id="view-explanation" class="view-explanation">Select a sentence to explore or question its interpretation.</p>
-          </div>
-          <article class="essay-text" aria-label="Human-written comparison essay">
-            {% for paragraph in modelEssay.paragraphs %}
-            {% if paragraph.label %}<p class="essay-plan-label">{{ paragraph.label | escape }}</p>{% endif %}
-            <p class="essay-paragraph">{% for s in paragraph.segments %}<span class="essay-chunk" id="{{ s.id }}" data-segment="{{ s.id }}" data-role="{{ s.role }}" data-aos="{{ s.aos | join(' ') }}" data-main-ao="{{ s.aos[0] }}">{{ s.text | escape }}</span>{% if not loop.last %} {% endif %}{% endfor %}</p>
-            {% endfor %}
-          </article>
-        </div>
-        <aside id="annotation-panel" class="poem-panel" aria-label="Essay annotation" hidden>
-          <header><span>AI annotations</span><button type="button" id="close-note" data-close aria-label="Close essay annotation" hidden>×</button></header>
-          <div id="note-content" aria-live="polite" aria-atomic="true"><p>Choose a passage to explore its reading of the poem. You can question these notes too. Look for wording that supports or challenges the claim.</p></div>
-          <nav id="note-navigation" aria-label="Essay annotation navigation" hidden>
-            <button type="button" id="previous-note">Previous</button><span id="note-position"></span><button type="button" id="next-note">Next</button>
-          </nav>
-        </aside>
-      </div>
-    </section>
-<section class="comparison-feedback" id="feedback-and-grade" aria-labelledby="feedback-title">
+
+<section class="reader-section comparison-feedback" id="feedback-and-grade" aria-labelledby="feedback-title">
 <h2 id="feedback-title">Feedback and indicative grade</h2>
 <p class="essay-authorship" data-essay-origin="ai"><strong>AI assessment</strong></p>
 <div class="assessment-summary"><div><strong class="assessment-grade">Indicative grade 6</strong><span>20/30 · AQA response Level 4</span></div><p>Clear understanding</p></div>
@@ -63,8 +36,7 @@ permalink: /poetry-anthology/london-ozymandias-response-a.html
 <div><dt>AO2</dt><dd>There is clear explanation of several methods. Technical errors and some rapid claims about sound and form limit the precision and depth of that analysis.</dd></div>
 <div><dt>AO3</dt><dd>Romanticism, authority and freedom are relevant, but the response sometimes generalises about a whole movement. More specific links between context and the image would strengthen the argument.</dd></div>
 </dl><p><strong>One useful next step:</strong> Revise the paragraph about form. Correct the line count, then compare how a recognisable pattern contains or exposes failed control in each poem. Develop the proposed love of time through the final image rather than treating every sonnet as a compulsory love poem.</p>
-<details class="poem-essay-details"><summary>See an example of that next step</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written revision example</strong></p><p>Both poems use recognisable forms while making authority troubling. London’s four quatrains and alternating rhymes give the repeated encounters with suffering a recurrent shape. The walker moves, but the pattern of what he meets seems difficult to escape. Shelley’s fourteen-line sonnet also contains a carefully made pattern, yet its closing landscape reduces the king’s claim to permanence. The comparison can therefore ask how each poet uses a shaped account to expose the limits or costs of someone else’s imposed order.</p><p>Use this as one possible development of the idea, then test it against the poems. It is separate from the original essay above.</p></details>
+<details class="source-details"><summary>See an example of that next step</summary><p class="essay-authorship" data-essay-origin="ai"><strong>AI-written revision example</strong></p><p>Both poems use recognisable forms while making authority troubling. London’s four quatrains and alternating rhymes give the repeated encounters with suffering a recurrent shape. The walker moves, but the pattern of what he meets seems difficult to escape. Shelley’s fourteen-line sonnet also contains a carefully made pattern, yet its closing landscape reduces the king’s claim to permanence. The comparison can therefore ask how each poet uses a shaped account to expose the limits or costs of someone else’s imposed order.</p><p>Use this as one possible development of the idea, then test it against the poems. It is separate from the original essay above.</p></details>
 <p><a href="https://filestore.aqa.org.uk/resources/english/AQA-87022-SMS.PDF#page=36">AQA’s anthology comparison mark scheme</a> · <a href="https://filestore.aqa.org.uk/resources/english/AQA-8702-EX-COMMENTARY.PDF">AQA’s explanation of the assessment objectives</a></p>
-</section><details class="poem-essay-details" id="source-notes"><summary>About this source</summary><p>From <cite>Power in London and Ozymandias</cite> in the original teaching collection. The planning labels are presented as paragraph headings, and a pupil’s first name in a classroom aside has been anonymised. The essay’s claims and wording are otherwise retained; technical corrections appear in the AI notes. No earlier grade was attached to this source.</p></details><p><a href="/poetry-anthology/london-ozymandias-response-b">Read response B to the same pairing</a> · <a href="/poetry-anthology/essays">Back to poetry essays</a></p>
-<script type="application/json" id="reader-data">{{ modelEssay | dump | safe }}</script><script defer src="/assets/js/essay-reader-mockup.js?v=7"></script>
-</div></section>
+</section>
+<details class="source-details" id="source-notes"><summary>About this source</summary><p>From <cite>Power in London and Ozymandias</cite> in the original teaching collection. The planning labels are presented as paragraph headings, and a pupil’s first name in a classroom aside has been anonymised. The essay’s claims and wording are otherwise retained; technical corrections appear in the AI notes. No earlier grade was attached to this source.</p></details>

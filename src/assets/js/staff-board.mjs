@@ -1,12 +1,14 @@
-// Squaring Up and Team Crossword, ported from Academic English's teacher/board.js.
+// Squaring Up, Team Crossword and Don’t Say It!, ported from Academic English's teacher/board.js.
 // The board maker, saved boards, projector, question cards, effects and shortcuts use the original game.
 import { loadBank, deal, recall } from './staff-questions.mjs';
 
 import { XW } from './staff-puzzles.mjs';
 
 const crosswordBank = document.getElementById('team-crossword-bank');
-const boardName = crosswordBank ? 'Team Crossword' : 'Squaring Up';
-const storage = crosswordBank ? 'aqa:crossword' : 'aqa:squares';
+const hintsBank = document.getElementById('hints-bank');
+const timedWordBank = hintsBank || document.getElementById('dont-say-it-bank');
+const boardName = hintsBank ? 'Hints' : timedWordBank ? 'Don’t Say It!' : crosswordBank ? 'Team Crossword' : 'Squaring Up';
+const storage = hintsBank ? 'aqa:hints' : timedWordBank ? 'aqa:dont-say-it' : crosswordBank ? 'aqa:crossword' : 'aqa:squares';
 const TEXT = 'an-inspector-calls';
 const topicName = () => 'An Inspector Calls';
 const BANKS = [
@@ -72,9 +74,10 @@ function funNames(n){ const out = []; for (let i = 0; i < n; i++) out.push(funNa
 
 let pendingBank;
 async function dataFor() {
-  if (crosswordBank) {
-    pendingBank ??= fetch(crosswordBank.dataset.bankSrc).then(r => {
-      if (!r.ok) throw new Error('The crossword clues could not be loaded.');
+  const embedded = timedWordBank || crosswordBank;
+  if (embedded) {
+    pendingBank ??= fetch(embedded.dataset.bankSrc).then(r => {
+      if (!r.ok) throw new Error('The ' + boardName + ' bank could not be loaded.');
       return r.json();
     }).catch(error => { pendingBank = null; throw error; });
     return pendingBank;
@@ -121,6 +124,7 @@ function countFor(cfg, data, bank, level){
 
 // ---------- a new game from a board ----------
 function newGame(set, data){
+  if (timedWordBank) return newTabooGame(set, data);
   if (crosswordBank) return newXwGame(set, data);
   const cfg = JSON.parse(JSON.stringify(set));
   const n = Math.max(4, Math.min(40, +cfg.squares || 20));
@@ -181,7 +185,7 @@ function route() {
   return edit ? form(edit[1]) : list();
 }
 function list(){
-  setTitle(crosswordBank ? 'Saved crosswords' : 'Saved board games');
+  setTitle(timedWordBank ? 'Saved ' + boardName + ' games' : crosswordBank ? 'Saved crosswords' : 'Saved board games');
   const all = sets();
   view.innerHTML =
     '<p style="margin:0 0 14px"><a class="backlink" href="/teachers-corner">← Staff Room</a></p>' +
@@ -190,10 +194,10 @@ function list(){
     (all.length ? '<div class="bg-list">' + all.map(s => { const g = gameOf(s.id), left = g ? remaining(g) : 0;
       return '<div class="card bg-item" data-id="' + esc(s.id) + '">' +
         '<span class="bg-kind">' + boardName + '</span><h3>' + esc(s.title || 'Board game') + '</h3>' +
-        (g ? '<span class="bg-going">Game in progress: ' + left + ' of ' + (crosswordBank ? g.lay.words.length + ' words' : g.tiles.length + ' squares') + ' left</span>' : '') +
+        (g && timedWordBank ? '<span class="bg-going">' + (g.stage === 'over' ? 'Final scores' : 'Round ' + (g.round + 1) + ' of ' + g.times.length) + '</span>' : g ? '<span class="bg-going">Game in progress: ' + left + ' of ' + (crosswordBank ? g.lay.words.length + ' words' : g.tiles.length + ' squares') + ' left</span>' : '') +
         '<p class="note">' + esc(s.topics.map(topicName).join(', ') || 'No topics') + '</p>' +
         '<p class="note">' + (s.banks ? esc(s.banks.map(bankName).join(', ')) + ' · ' : '') + esc(levelsText(s.levels)) + '</p>' +
-            '<p class="note">' + (crosswordBank ? 'Up to ' + s.n + ' words' : s.squares + ' squares') + ' · ' + (s.teams || []).length + ' teams · ' + (s.secs ? s.secs + ' seconds' : 'no timer') + '</p>' +
+            '<p class="note">' + (timedWordBank ? s.times.filter(Boolean).join(' / ') + ' seconds per turn' : crosswordBank ? 'Up to ' + s.n + ' words' : s.squares + ' squares') + ' · ' + (s.teams || []).length + ' teams' + (timedWordBank ? '' : ' · ' + (s.secs ? s.secs + ' seconds' : 'no timer')) + '</p>' +
         '<div class="row">' + (g ? '<a class="btn" href="#/board/play/' + esc(s.id) + '">Carry on</a><button class="btn alt" type="button" data-act="fresh">New game</button>'
           : '<a class="btn" href="#/board/play/' + esc(s.id) + '">Play</a>') +
         '<a class="btn small alt" href="#/board/' + esc(s.id) + '">Change</a>' +
@@ -215,7 +219,7 @@ function list(){
   });
 }
 function form(id){
-  if (crosswordBank) return xwForm(id);
+  if (crosswordBank || timedWordBank) return wordBoardForm(id);
   const old = id ? setOf(id) : null;
   if (id && !old) { location.hash = '#/board'; return; }
   const cfg = Object.assign(JSON.parse(JSON.stringify(DEFAULTS)), old ? JSON.parse(JSON.stringify(old)) : {});
@@ -379,7 +383,7 @@ function mount(game, data){
   document.documentElement.classList.add('bg-on');
   document.title = game.title + ' · ' + boardName;
   const el = P.el = document.createElement('div');
-  el.className = 'bg-play';
+  el.className = timedWordBank ? 'bg-play tb-board' : 'bg-play';
   el.innerHTML =
     '<div class="bg-top"><h1 class="bg-title">' + esc(game.title) + '</h1><div class="bg-tools">' +
       '<button class="bg-tool" type="button" data-t="sound"></button>' +
@@ -389,7 +393,7 @@ function mount(game, data){
     '<div class="bg-scores" role="group" aria-label="Scores. Click a team to change its score."></div>' +
     '<p class="bg-prompt" aria-live="polite"></p>' +
     '<div class="bg-stage"><div class="bg-grid"></div></div>' +
-    (crosswordBank ? '<p class="bg-keys">Click a clue or a square, or type a clue\'s number and then <kbd>A</kbd> (across) or <kbd>D</kbd> (down). Type into the highlighted squares. <kbd>Enter</kbd> checks your answer. <kbd>Esc</kbd> returns to the clues.</p>' :
+    (hintsBank ? '<p class="bg-keys"><kbd>Space</kbd> start or pause · <kbd>Y</kbd> correct · <kbd>N</kbd> next clue · <kbd>A</kbd> show word · <kbd>W</kbd> wheel · On the wheel, press <kbd>Space</kbd> to spin and <kbd>Y</kbd> or <kbd>N</kbd> to mark.</p>' : timedWordBank ? '<p class="bg-keys"><kbd>Space</kbd> start, pause or next team · <kbd>G</kbd> got it · <kbd>S</kbd> skip · <kbd>X</kbd> said a red word · <kbd>H</kbd> hint</p>' : crosswordBank ? '<p class="bg-keys">Click a clue or a square, or type a clue\'s number and then <kbd>A</kbd> (across) or <kbd>D</kbd> (down). Type into the highlighted squares. <kbd>Enter</kbd> checks your answer. <kbd>Esc</kbd> returns to the clues.</p>' :
     '<p class="bg-keys">Click a square, or type its number. In a question: <kbd>Space</kbd> pause the timer · <kbd>A</kbd>–<kbd>D</kbd> the team\'s answer · <kbd>S</kbd> show the answer · <kbd>Y</kbd> right · <kbd>N</kbd> wrong · <kbd>Esc</kbd> close</p>');
   el.tabIndex = -1;
   el.setAttribute('role', 'main');
@@ -400,12 +404,19 @@ function mount(game, data){
   el.querySelector('[data-t=full]').onclick = () => { const d = document;
     if (d.fullscreenElement) d.exitFullscreen().catch(() => {}); else if (d.documentElement.requestFullscreen) d.documentElement.requestFullscreen().catch(() => {}); };
 
-  el.querySelector('[data-t=end]').onclick = () => { if (!P.card && !P.endEl) endScreen(); };
+  el.querySelector('[data-t=end]').onclick = () => { if (hintsBank) hFlashEnd();
+    if (timedWordBank) tPause(true);
+    if ((!P.card || timedWordBank) && !P.endEl) endScreen(); };
   el.querySelector('[data-t=exit]').onclick = () => { if (P.busy) return; location.hash = '#/board'; };
-  P.onResize = () => { sizeUp(); if (crosswordBank) return xwLayout(); layoutGrid(); if (P.card) fitCard(); };
+  P.onResize = () => { sizeUp(); if (timedWordBank) return fitWord(); if (crosswordBank) return xwLayout(); layoutGrid(); if (P.card) fitCard(); };
   P.onKey = onKey; P.onFs = () => tools();
   addEventListener('resize', P.onResize); addEventListener('keydown', P.onKey, true); document.addEventListener('fullscreenchange', P.onFs);
   tools(); sizeUp(); drawScores();
+  if (timedWordBank) {
+    P.paused = game.stage === 'play';
+    if (game.stage === 'over') { tPrompt(); endScreen(); } else drawTaboo();
+    return;
+  }
   if (crosswordBank) { xwDraw(); if (game.open) xwFocus(); if (!xwLeft(game)) allDone(); return; }
   drawGrid(); drawPrompt();
   if (!P.data) dataFor().then(d => { if (P && P.game === game) P.data = d; }).catch(() => {});   // for New question
@@ -433,6 +444,7 @@ function drawScores(bump){
     f.className = 'bg-float'; f.textContent = (bump[i] > 0 ? '+' : '') + bump[i]; chip.appendChild(f); setTimeout(() => f.remove(), 1500); });
 }
 function drawPrompt(){
+  if (timedWordBank) return tPrompt();
   if (crosswordBank) return xwPrompt();
   const g = P.game, t = g.teams[g.turn];
   P.prompt.innerHTML = g.tiles.some(tile => !tile.done) ? '<b style="color:' + t.c + '">' + esc(t.name) + '</b>, choose a square' : 'Every square is open!';
@@ -824,7 +836,7 @@ function scorePop(i, chip){
     '<div class="sc-row"><button type="button" class="step" data-d="-5">−5</button><button type="button" class="step" data-d="-1">−1</button>' +
     '<input type="number" inputmode="numeric" aria-label="Score" value="' + t.s + '">' +
     '<button type="button" class="step" data-d="1">+1</button><button type="button" class="step" data-d="5">+5</button></div>' +
-    '<div class="row">' + (g.turn === i ? '' : '<button type="button" class="bg-btn" data-turn>Make it their turn</button>') + '<button type="button" class="bg-btn solid" data-done>Done</button></div>';
+    '<div class="row">' + (timedWordBank || g.turn === i ? '' : '<button type="button" class="bg-btn" data-turn>Make it their turn</button>') + '<button type="button" class="bg-btn solid" data-done>Done</button></div>';
   document.body.appendChild(pop);
   const r = chip.getBoundingClientRect();
   pop.style.top = Math.min(innerHeight - pop.offsetHeight - 10, r.bottom + 10) + 'px';
@@ -844,9 +856,9 @@ function scorePop(i, chip){
 }
 
 // ---------- final scores ----------
-const remaining = g => crosswordBank ? (g.lay ? xwLeft(g) : 0) : g.tiles.filter(t => !t.done).length;
+const remaining = g => timedWordBank ? (g.stage === 'over' ? 0 : g.words) : crosswordBank ? (g.lay ? xwLeft(g) : 0) : g.tiles.filter(t => !t.done).length;
 function endScreen(){
-  if (!P || P.card || P.endEl) return;
+  if (!P || (P.card && !timedWordBank) || P.endEl) return;
   closePop();
   const g = P.game, ranked = g.teams.map((t, i) => Object.assign({i}, t)).sort((a, b) => b.s - a.s);
   const top = ranked[0].s, winners = ranked.filter(t => t.s === top);
@@ -858,16 +870,17 @@ function endScreen(){
   end.className = 'bg-end';
   end.innerHTML = '<div class="bg-confetti" aria-hidden="true"></div>' +
     '<h2>' + (winners.length === g.teams.length ? 'It\'s a draw!' : winners.length > 1 ? 'A tie for first place!' : esc(winners[0].name) + ' win!') + '</h2>' +
-    '<p class="sub">' + (left ? left + (crosswordBank ? ' word' : ' square') + (left === 1 ? '' : 's') + ' left' : 'Final scores') + '</p>' +
+    '<p class="sub">' + (timedWordBank && left ? 'Game ended early' : left ? left + (crosswordBank ? ' word' : ' square') + (left === 1 ? '' : 's') + ' left' : 'Final scores') + '</p>' +
     '<div class="bg-rank"><ol>' + rows + '</ol></div>' +
-    '<div class="acts"><button type="button" class="bg-btn" data-e="back">Back to the board</button>' +
-      '<button type="button" class="bg-btn" data-e="again">Play again (new ' + (crosswordBank ? 'crossword' : 'questions') + ')</button><button type="button" class="bg-btn solid" data-e="done">Finish</button></div>';
+    '<div class="acts">' + (timedWordBank && !left ? '' : '<button type="button" class="bg-btn" data-e="back">Back to the board</button>') +
+      '<button type="button" class="bg-btn" data-e="again">Play again (new ' + (timedWordBank ? 'words' : crosswordBank ? 'crossword' : 'questions') + ')</button><button type="button" class="bg-btn solid" data-e="done">Finish</button></div>';
   P.stage.appendChild(end); P.endEl = end;
   if (!reduced()) { const box = end.querySelector('.bg-confetti'), cols = winners.map(w => w.c).concat(['#ffe14d', '#ffffff']);
     for (let k = 0; k < 90; k++) { const c = document.createElement('i'); c.style.left = Math.random() * 100 + '%'; c.style.background = pick(cols);
       c.style.animationDuration = (2.4 + Math.random() * 2.6) + 's'; c.style.animationDelay = (Math.random() * 1.2) + 's'; c.style.transform = 'rotate(' + Math.random() * 360 + 'deg)'; box.appendChild(c); } }
   sfx('win');
-  end.querySelector('[data-e=back]').onclick = () => { end.remove(); P.endEl = null; };
+  const back = end.querySelector('[data-e=back]');
+  if (back) back.onclick = () => { end.remove(); P.endEl = null; if (timedWordBank) drawTaboo(); };
   end.querySelector('[data-e=again]').onclick = () => {
     const set = setOf(g.set); if (!set) return;
     end.querySelector('.acts').innerHTML = '<p class="sub">Getting new questions…</p>';
@@ -886,8 +899,12 @@ function onKey(e){
   if (e.target && (e.target.matches('input:not([type=checkbox]), textarea, select') || e.target.isContentEditable)) { if (e.key === 'Escape') closePop(); return; }
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const k = e.key, card = P.card;
-  if (P.endEl) { if (k === 'Escape') { P.endEl.remove(); P.endEl = null; e.preventDefault(); } return; }
+  if (P.endEl) { if (k === 'Escape' && (!timedWordBank || P.game.stage !== 'over')) { P.endEl.remove(); P.endEl = null; e.preventDefault(); } return; }
   if (document.querySelector('.bg-pop')) { if (k === 'Escape') { closePop(); e.preventDefault(); } return; }
+  if (timedWordBank) {
+    if (e.repeat || (e.target.closest('button') && (k === 'Enter' || k === ' '))) return;
+    return hintsBank ? hKey(e) : tKey(e);
+  }
   if (crosswordBank) return xwKey(e);
   if (card && P.open) {
     const isQ = !card.classList.contains('surprise');
@@ -973,26 +990,26 @@ function newXwGame(set, data){
       words: lay.words.map(x => ({L: x.L, d: x.d, num: x.num, cells: x.cells, w: x.w, def: x.def, en: x.en, lv: x.lv}))} : null,
     rev: [], done: {}, open: null};
 }
-function xwForm(id){
+function wordBoardForm(id){
   const old = id ? setOf(id) : null;
   if (id && !old) { location.hash = '#/board'; return; }
-  const cfg = Object.assign(JSON.parse(JSON.stringify(X_DEFAULTS)), old ? JSON.parse(JSON.stringify(old)) : {});
+  const cfg = Object.assign(JSON.parse(JSON.stringify(hintsBank ? H_DEFAULTS : timedWordBank ? T_DEFAULTS : X_DEFAULTS)), old ? JSON.parse(JSON.stringify(old)) : {});
   if (!cfg.teams || cfg.teams.length < 2) cfg.teams = funNames(4);
-  setTitle(old ? 'Change: Crossword' : 'New Crossword game');
+  setTitle(timedWordBank ? boardName : old ? 'Change: Crossword' : 'New Crossword game');
   let data = null;
   const opt = (v, label, cur) => '<option value="' + v + '"' + (String(v) === String(cur) ? ' selected' : '') + '>' + label + '</option>';
   const sel = (sid, label, list, cur) => '<div class="field"><label for="' + sid + '">' + label + '</label><select id="' + sid + '">' + list.map(x => opt(x[0], x[1], cur)).join('') + '</select></div>';
   view.innerHTML =
     '<p style="margin:0 0 14px"><a class="backlink" href="#/board">← Saved board games</a></p>' +
     '<form class="card bg-form" id="bf" novalidate>' +
-    '<div class="field"><label for="b-title">Name</label><input type="text" id="b-title" maxlength="80" placeholder="e.g. Inspector revision crossword" value="' + esc(cfg.title) + '"></div>' +
+    '<div class="field"><label for="b-title">Name</label><input type="text" id="b-title" maxlength="80" placeholder="' + (timedWordBank ? 'e.g. Inspector vocabulary' : 'e.g. Inspector revision crossword') + '" value="' + esc(cfg.title) + '"></div>' +
     '<fieldset><legend>Text</legend><div class="bg-chips"><label class="bg-chip"><input type="checkbox" disabled checked><span>An Inspector Calls</span></label></div></fieldset>' +
     '<fieldset><legend>Levels</legend><div class="bg-chips" id="b-levels"></div></fieldset>' +
     '<p class="bg-total" id="b-total" aria-live="polite">Counting the words…</p>' +
-    '<hr><fieldset><legend>The crossword</legend><div class="bg-settings">' +
+    (hintsBank ? hintTurnFields(cfg, sel) : timedWordBank ? tabooRoundFields(cfg, sel) : '<hr><fieldset><legend>The crossword</legend><div class="bg-settings">' +
       sel('b-n', 'Words in the crossword', [[8, '8'], [10, '10'], [12, '12'], [15, '15']], cfg.n) +
       sel('b-secs', 'Time to answer', [[0, 'No timer'], [20, '20 seconds'], [30, '30 seconds'], [45, '45 seconds'], [60, '1 minute']], cfg.secs) +
-    '</div><p class="note">Type a word and check it to score one point for each square your team solves. Letters supplied by a hint or a solved crossing are already filled in. You can edit a guess or choose another team to answer.</p></fieldset>' +
+    '</div><p class="note">Type a word and check it to score one point for each square your team solves. Letters supplied by a hint or a solved crossing are already filled in. You can edit a guess or choose another team to answer.</p></fieldset>') +
     '<hr><fieldset><legend>Teams</legend>' +
       '<div class="row"><label class="lab" for="b-nteams">How many</label><select id="b-nteams">' + [2, 3, 4, 5, 6, 7, 8].map(n => opt(n, n, cfg.teams.length)).join('') + '</select>' +
       '<button class="btn small alt" type="button" id="b-renames">New names for every team</button></div>' +
@@ -1004,10 +1021,18 @@ function xwForm(id){
   const read = () => {
     cfg.title = $('#b-title').value.trim();
     if ($$('#b-levels input').length) cfg.levels = $$('#b-levels input:checked').map(i => +i.value);
-    cfg.n = +$('#b-n').value || 12; cfg.secs = +$('#b-secs').value || 0;
+    if (hintsBank) {
+      cfg.times = Array(+$('#b-rounds').value).fill(+$('#b-turn').value);
+    } else if (timedWordBank) {
+      cfg.times = ['#b-t1', '#b-t2', '#b-t3'].map(q => +$(q).value);
+      cfg.replay = $('#b-replay').checked;
+      cfg.said = $('#b-said').value;
+    } else {
+      cfg.n = +$('#b-n').value || 12; cfg.secs = +$('#b-secs').value || 0;
+    }
     cfg.teams = $$('#b-teams input').map((i, k) => i.value.trim() || 'Team ' + (k + 1));
   };
-  const count = levels => xwPool(data, levels, cfg.n).length;
+  const count = levels => timedWordBank ? data.filter(card => levels.includes(card.lv)).length : xwPool(data, levels, cfg.n).length;
   const drawCounts = () => {
     $('#b-levels').innerHTML = LEVELS.map(([n, name]) => { const c = data ? count([n]) : null;
       return '<label class="bg-chip"><input type="checkbox" value="' + n + '"' + (cfg.levels.includes(n) ? ' checked' : '') + '><span>' + name + (c == null ? '' : ' <small>' + c + '</small>') + '</span></label>'; }).join('');
@@ -1016,6 +1041,10 @@ function xwForm(id){
     if (!data) { el.textContent = 'Counting the words…'; return; }
     if (!cfg.levels.length) { el.textContent = 'Choose at least one level.'; el.classList.add('bad'); return; }
     const n = count(cfg.levels);
+    if (timedWordBank) {
+      el.textContent = n + ' words ready. Each team plays once per round.';
+      return;
+    }
     if (n < 6) { el.textContent = (n ? 'Only ' + n + ' word' + (n === 1 ? '' : 's') : 'No words') + ' can go in a crossword at these levels' +
       '. Choose another level or board size.'; el.classList.add('bad'); return; }
     el.textContent = n + ' words can go in. Each crossword has up to ' + cfg.n + ' of them, chosen at random, so Play again makes a new one.';
@@ -1031,7 +1060,7 @@ function xwForm(id){
     $$('#b-teams .bg-dice').forEach(b => b.onclick = () => { const i = +b.dataset.i; cfg.teams[i] = funName(cfg.teams.filter((_, k) => k !== i)); drawTeams(); });
   };
 
-  ['#b-n', '#b-secs'].forEach(q => { $(q).onchange = () => { read(); drawCounts(); }; });
+  (hintsBank ? ['#b-rounds', '#b-turn'] : timedWordBank ? ['#b-t1', '#b-t2', '#b-t3', '#b-replay'] : ['#b-n', '#b-secs']).forEach(q => { $(q).onchange = () => { read(); drawCounts(); }; });
   $('#b-nteams').onchange = () => { cfg.teams = $$('#b-teams input').map(i => i.value); drawTeams(); read(); drawCounts(); };
   $('#b-renames').onclick = () => { cfg.teams = funNames(cfg.teams.length); drawTeams(); };
   const nameField = $('#b-title');
@@ -1046,9 +1075,10 @@ function xwForm(id){
     err.hidden = true;
     if (!data) return say('Still counting the words. Try again in a moment.');
     if (!cfg.levels.length) return say('Choose at least one level.');
-    if (count(cfg.levels) < 6) return say('Not enough words for a crossword: choose more levels.');
-    const s = Object.assign({}, cfg, {game: 'xw', id: old ? old.id : uid(), created: old ? old.created : Date.now(),
-      title: cfg.title || cfg.topics.map(topicName).join(' + ') + ' crossword'});
+    if (timedWordBank && !count(cfg.levels)) return say('Choose a level with playable words.');
+    if (!timedWordBank && count(cfg.levels) < 6) return say('Not enough words for a crossword: choose more levels.');
+    const s = Object.assign({}, cfg, {game: hintsBank ? 'hints' : timedWordBank ? 'taboo' : 'xw', id: old ? old.id : uid(), created: old ? old.created : Date.now(),
+      title: cfg.title || (timedWordBank ? boardName : cfg.topics.map(topicName).join(' + ') + ' crossword')});
     saveSet(s);
     const g = gameOf(s.id);
     if (g && go === 'play' && !confirm('This game is in progress. Start a new game with the new settings? (Cancel keeps the game in progress.)')) { launch(s.id); return; }
@@ -1306,6 +1336,420 @@ function xwKey(e){
     const i = g.lay.words.findIndex(x => x.num === n && x.d === lk); if (i >= 0) xwOpen(i); }
 }
 
-if (!crosswordBank) importPreviewBoard();
+
+// Don’t Say It! — the timed team game from AEA’s teacher/board.js.
+const T_DEFAULTS = {game: 'taboo', title: '', topics: [TEXT], levels: [1, 2, 3],
+  times: [60, 30, 15], replay: true, said: 'skip', teams: null};
+const H_DEFAULTS = {game: 'hints', title: '', topics: [TEXT], levels: [1, 2, 3],
+  times: [60, 60, 60], teams: null};
+function hintTurnFields(cfg, sel){
+  const lengths = [30, 45, 60, 90, 120].map(n => [n, n + ' seconds']);
+  const rounds = [1, 2, 3, 4, 5].map(n => [n, String(n)]);
+  return '<hr><fieldset><legend>Turns</legend><div class="bg-settings">' +
+    sel('b-turn', 'Each turn lasts', lengths, cfg.times[0]) +
+    sel('b-rounds', 'Turns for each team', rounds, cfg.times.length) +
+    '</div><p class="note">Guess on the first clue for 4 points, then 3, 2 or 1. After the last clue, spin the wheel to give another team a guess for 1 point. The clock stops for the wheel.</p></fieldset>';
+}
+function tabooRoundFields(cfg, sel){
+  return '<hr><fieldset><legend>Rounds</legend><div class="bg-settings">' +
+      sel('b-t1', 'Round 1 turn length', [[30, '30 seconds'], [45, '45 seconds'], [60, '1 minute'], [90, '90 seconds'], [120, '2 minutes']], cfg.times[0] || 60) +
+      sel('b-t2', 'Round 2', [[0, 'No round 2'], [15, '15 seconds'], [20, '20 seconds'], [30, '30 seconds'], [45, '45 seconds'], [60, '1 minute']], cfg.times[1] || 0) +
+      sel('b-t3', 'Round 3', [[0, 'No round 3'], [10, '10 seconds'], [15, '15 seconds'], [20, '20 seconds'], [30, '30 seconds']], cfg.times[2] || 0) +
+      sel('b-said', 'Saying a red word', [['skip', 'Next word, no point lost'], ['lose', 'Lose a point']], cfg.said) +
+    '</div>' +
+    '<label class="choice"><input type="checkbox" id="b-replay"' + (cfg.replay !== false ? ' checked' : '') + '><span><b>Replay the same words next round</b><br>' +
+      '<span class="note">Reuse words from the first round to practise recall. Untick for fresh words.</span></span></label></fieldset>';
+}
+function newTabooGame(set, cards){
+  const all = cards.filter(card => set.levels.includes(card.lv));
+  return {kind: set.game, set: set.id, title: set.title, cfg: set,
+    times: set.times.filter(Boolean), teams: set.teams.map((name, i) => ({name, c: COLOURS[i], s: 0})),
+    turn: 0, round: 0, step: 0, fresh: shuffle(all), deck: [], pool: [], stage: 'ready',
+    cur: null, log: [], left: 0, words: all.length};
+}
+function tPrompt(){
+  const g = P.game, t = g.teams[g.turn];
+  P.prompt.innerHTML = g.stage === 'over' ? 'Final scores' : 'Round ' + (g.round + 1) + ' of ' + g.times.length + ' · ' + g.times[g.round] + ' seconds a turn · ' +
+    '<b style="color:' + t.c + '">' + esc(t.name) + '</b>' + (g.stage === 'play' ? ' are playing' : g.stage === 'summary' ? '' : ' are next');
+}
+function drawTaboo(){
+  const g = P.game;
+  if (g.stage === 'over') return;
+  g.turn = (g.round + g.step) % g.teams.length;
+  if (g.stage !== 'play') { clearInterval(P.tick); P.tick = null; }
+  tPrompt(); drawScores();
+  const card = document.createElement('div');
+  card.className = 'bg-card tb'; card.tabIndex = -1; card.setAttribute('role', 'region'); card.setAttribute('aria-label', boardName);
+  if (g.stage === 'ready') tReady(card); else if (g.stage === 'play') (hintsBank ? hPlay : tPlay)(card);
+  else (hintsBank ? hSummary : tSummary)(card);
+  P.stage.innerHTML = ''; P.stage.appendChild(card); P.card = card;
+  if (g.stage === 'play') { fitWord(); if (!P.tick && !P.paused) tRun(); }
+  card.focus({preventScroll: true});
+}
+function tReady(card){
+  const g = P.game, t = g.teams[g.turn], first = g.step === 0;
+  card.innerHTML = '<div class="tb-ready">' +
+    '<p class="tb-round">' + (first ? 'Round ' + (g.round + 1) + ' of ' + g.times.length : 'Next team') + ' · ' + g.times[g.round] + ' seconds</p>' +
+    (first && g.round > 0 && !hintsBank ? '<p class="tb-note">' + (g.cfg.replay !== false ? 'The words from round 1 are back. Who remembers them?' : 'New words this round.') + '</p>' : '') +
+    '<p class="tb-team" style="--tc:' + t.c + '">' + esc(t.name) + '</p>' +
+    '<p class="tb-how">' + (hintsBank ? 'Guess the word from its clues. Talk it over and give one answer. Each extra clue costs one possible point.' : 'One player guesses, with their back to the board. The rest of the team describe the word without saying it or any of the red words.') + '</p>' +
+    '<button type="button" class="bg-btn solid tb-go" data-go>Start <kbd>Space</kbd></button></div>';
+  card.querySelector('[data-go]').onclick = () => tStart();
+}
+function tStart(){
+  const g = P.game; if (g.stage !== 'ready') return;
+  g.stage = 'play'; g.left = g.times[g.round]; g.log = []; P.paused = false;
+  tNext(); sfx('open'); save(); drawTaboo();
+}
+// The next word: this round's replayed words first, then words not sent yet; when everything has been sent, round again
+function tNext(){
+  const g = P.game;
+  let q = null, src = 'deck';
+  if (g.deck.length) q = g.deck.pop();
+  else if (g.fresh.length) { q = g.fresh.pop(); src = 'fresh'; if (!g.pool.some(x => x.k === q.k)) g.pool.push(q); }
+  else if (g.pool.length) { g.deck = shuffle(g.pool.filter(x => !g.cur || x.k !== g.cur.q.k)); q = g.deck.pop() || g.pool[0]; }
+  g.cur = q ? {q, src, hints: hintsBank ? 1 : 0} : null;
+}
+function tPlay(card){
+  const g = P.game, c = g.cur, total = g.times[g.round], got = g.log.filter(x => x.r === 'got').length;
+  if (!c) { card.innerHTML = '<div class="tb-ready"><p class="tb-how">There are no more words.</p></div>'; return; }
+  const q = c.q;
+  card.innerHTML =
+    '<div class="tb-time' + (P.paused ? ' paused' : '') + (g.left <= 5 ? ' low' : '') + '"><div class="tb-bar"><i style="width:' + (100 * g.left / total) + '%"></i></div>' +
+      '<span class="tb-secs">' + g.left + '</span><button type="button" class="bg-btn small" data-a="pause">' + (P.paused ? 'Carry on' : 'Pause') + '</button></div>' +
+    '<div class="tb-main"><div class="tb-wordbox"><p class="tb-label">Describe</p><p class="tb-word">' + esc(q.w) + '</p>' +
+      '<p class="tb-meta">' + esc([topicName(), q.lv != null ? LEVEL_NAME[q.lv] : ''].filter(Boolean).join(' · ')) + '</p>' +
+      '<ol class="tb-hints">' + q.hints.slice(0, c.hints).map(h => '<li>' + esc(h) + '</li>').join('') + '</ol></div>' +
+      '<div class="tb-ban"><p class="tb-ban-h">Don\'t say</p><ul>' + q.taboo.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></div>' +
+    '<div class="tb-acts"><span class="tb-count">✓ ' + got + ' this turn</span>' +
+      (q.hints.length ? '<button type="button" class="bg-btn" data-a="hint"' + (c.hints >= q.hints.length ? ' disabled' : '') + '>Hint ' + Math.min(c.hints + 1, q.hints.length) + ' of ' + q.hints.length + ' <kbd>H</kbd></button>' : '') +
+      '<button type="button" class="bg-btn" data-a="skip">Skip <kbd>S</kbd></button>' +
+      '<button type="button" class="bg-btn wrong" data-a="said">✗ Said it! <kbd>X</kbd></button>' +
+      '<button type="button" class="bg-btn right tb-got" data-a="got">✓ Got it! <kbd>G</kbd></button></div>';
+  card.querySelector('[data-a=pause]').onclick = () => tPause();
+  card.querySelector('[data-a=skip]').onclick = () => tResult('skip');
+  card.querySelector('[data-a=said]').onclick = () => tResult('said');
+  card.querySelector('[data-a=got]').onclick = () => tResult('got');
+  const h = card.querySelector('[data-a=hint]'); if (h) h.onclick = () => tHint();
+}
+// The word fills its half of the board
+function fitWord(){
+  if (hintsBank) return fitHints();
+  const card = P && P.card, w = card && card.querySelector('.tb-word'), box = card && card.querySelector('.tb-wordbox');
+  if (!w || !box) return;
+  const len = w.textContent.length, u = P.u;
+  let s = (len < 9 ? 150 : len < 15 ? 120 : 92) * u; const min = 28 * u;
+  w.style.fontSize = s + 'px';
+  const over = () => [...box.children].reduce((a, e) => a + e.offsetHeight, 0) + 40 * u > box.clientHeight || w.scrollWidth > w.clientWidth + 1;
+  for (let k = 0; k < 40 && s > min && over(); k++) { s = Math.max(min, s * .92); w.style.fontSize = s + 'px'; }
+}
+function tRun(){
+  clearInterval(P.tick);
+  P.tick = setInterval(() => {
+    const g = P && P.game; if (!g || g.stage !== 'play' || P.paused || P.endEl || P.flash || g.cur?.wheel) return;
+    g.left--;
+    const tb = P.card && P.card.querySelector('.tb-time');
+    if (tb) { tb.querySelector('.tb-secs').textContent = Math.max(0, g.left); tb.querySelector('.tb-bar i').style.width = Math.max(0, 100 * g.left / g.times[g.round]) + '%'; tb.classList.toggle('low', g.left <= 5); }
+    if (g.left > 0 && g.left <= 5) sfx('tick');
+    if (g.left % 5 === 0) saveGame(g);
+    if (g.left <= 0) tTimeUp();
+  }, 1000);
+}
+function tPause(force){
+  const g = P && P.game; if (!g || g.stage !== 'play') return;
+  P.paused = force === true ? true : !P.paused;
+  const tb = P.card && P.card.querySelector('.tb-time');
+  if (tb) { tb.classList.toggle('paused', P.paused); tb.querySelector('[data-a=pause]').textContent = P.paused ? 'Carry on' : 'Pause'; }
+  if (!P.paused && !P.tick) tRun();
+}
+function tHint(){
+  const g = P.game, c = g.cur; if (g.stage !== 'play' || !c || c.hints >= c.q.hints.length) return;
+  c.hints++; save(); drawTaboo();
+}
+// Got it! (+1), Skip (0) or Said it! (a red word: 0, or −1 if the board says so), then the next word
+function tResult(r){
+  const g = P.game; if (g.stage !== 'play' || !g.cur || P.busy || P.paused) return;
+  const team = g.teams[g.turn];
+  let d = r === 'got' ? 1 : r === 'said' && g.cfg.said === 'lose' ? -Math.min(1, Math.max(0, team.s)) : 0;
+  team.s += d;
+  g.log.push({k: g.cur.q.k, w: g.cur.q.w, r, d});
+  sfx(r === 'got' ? 'right' : r === 'said' ? 'wrong' : 'open');
+  tNext(); save(); drawTaboo();
+  if (d) drawScores({[g.turn]: d});
+  if (r === 'got') { const box = P.card.querySelector('.tb-wordbox'); if (box) box.classList.add('ok'); }
+}
+// Time's up: the word on the board goes back for later, and the turn's words are listed (the teacher can change any of them)
+function tTimeUp(){
+  const g = P.game;
+  clearInterval(P.tick); P.tick = null; sfx('up');
+  if (g.cur) { if (g.cur.src === 'deck') g.deck.unshift(g.cur.q); else g.fresh.unshift(g.cur.q); }
+  g.cur = null; g.stage = 'summary'; save(); drawTaboo();
+}
+function tSummary(card){
+  const g = P.game, t = g.teams[g.turn], got = g.log.filter(x => x.r === 'got').length;
+  const last = g.step === g.teams.length - 1, lastRound = g.round === g.times.length - 1;
+  const mark = {got: '✓', skip: '–', said: '✗'};
+  card.innerHTML = '<div class="tb-ready">' +
+    '<p class="tb-round">Time\'s up!</p><p class="tb-team" style="--tc:' + t.c + '">' + esc(t.name) + ': ' + got + '</p>' +
+    (g.log.length ? '<div class="tb-list">' + g.log.map((x, i) => '<button type="button" class="tb-w ' + x.r + '" data-i="' + i + '" title="Click to change">' + mark[x.r] + ' ' + esc(x.w) + '</button>').join('') + '</div>' +
+      '<p class="note">Got one just as time ran out? Click a word to change it.</p>' : '<p class="tb-how">No words this turn.</p>') +
+    '<button type="button" class="bg-btn solid tb-go" data-go>' + (last ? (lastRound ? 'Final scores' : 'Start round ' + (g.round + 2)) : 'Next team') + ' <kbd>Space</kbd></button></div>';
+  card.querySelectorAll('.tb-w').forEach(b => b.onclick = () => {
+    const x = g.log[+b.dataset.i], team = g.teams[g.turn];
+    const r = x.r === 'got' ? 'skip' : 'got';
+    const before = team.s;
+    let score = before - g.log.reduce((sum, entry) => sum + entry.d, 0);
+    x.r = r;
+    for (const entry of g.log) {
+      entry.d = entry.r === 'got' ? 1 : entry.r === 'said' && g.cfg.said === 'lose' && score > 0 ? -1 : 0;
+      score += entry.d;
+    }
+    team.s = score; const change = score - before;
+    save(); drawTaboo(); if (change) drawScores({[g.turn]: change});
+  });
+  card.querySelector('[data-go]').onclick = () => tAdvance();
+}
+function tAdvance(){
+  const g = P.game; if (g.stage !== 'summary') return;
+  g.step++;
+  if (g.step >= g.teams.length) {
+    g.step = 0; g.round++;
+    if (g.round >= g.times.length) { g.stage = 'over'; g.round = g.times.length - 1; save(); tPrompt(); return endScreen(); }
+    g.deck = g.cfg.replay !== false ? shuffle(g.pool.slice()) : [];   // Replay Same Words in Next Round
+  }
+  g.stage = 'ready'; save(); drawTaboo();
+}
+function tKey(e){
+  const g = P.game, k = e.key, lk = k.toLowerCase();
+  if (k === ' ' || (k === 'Enter' && g.stage !== 'play')) {
+    e.preventDefault();
+    if (g.stage === 'ready') tStart(); else if (g.stage === 'summary') tAdvance(); else if (g.stage === 'play' && k === ' ') tPause();
+    return;
+  }
+  if (g.stage !== 'play') return;
+  if (lk === 'g' || lk === 'y' || k === 'Enter') { e.preventDefault(); tResult('got'); }
+  else if (lk === 's') { e.preventDefault(); tResult('skip'); }
+  else if (lk === 'x' || lk === 'n') { e.preventDefault(); tResult('said'); }
+  else if (lk === 'h') { e.preventDefault(); tHint(); }
+}
+
+
+const hPts = n => Math.max(1, 5 - n);   // points for a word guessed on hint n
+const hCands = W => P.game.teams.map((t, i) => i).filter(i => i !== P.game.turn && !W.out.includes(i));
+const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
+// The word as blanks, hangman style: hint 1 shows only the blanks, each later hint fills in one more letter
+const isLetter = ch => /[a-z\u00c0-\u024f]/i.test(ch);
+function hOrder(w){   // the order letters appear: the first letter of each word, then the others, in an order fixed for the word
+  const ch = [...w], firsts = [], rest = [];
+  let h = 7, start = true;
+  ch.forEach((x, i) => { h = (Math.imul(h, 31) + x.charCodeAt(0)) >>> 0;
+    if (isLetter(x)) { (start ? firsts : rest).push(i); start = false; } else start = x === ' ' || x === '-'; });
+  for (let i = rest.length - 1; i > 0; i--) { h = (Math.imul(h, 1103515245) + 12345) >>> 0; const j = h % (i + 1); [rest[i], rest[j]] = [rest[j], rest[i]]; }
+  return firsts.concat(rest);
+}
+function hBlanks(w, k, fresh){
+  const ch = [...w], letters = ch.filter(isLetter).length, n = Math.max(0, Math.min(k, letters - 2));
+  const order = hOrder(w), show = new Set(order.slice(0, n)), newest = fresh && n > 0 ? order[n - 1] : -1;
+  const groups = [''];
+  ch.forEach((x, i) => {
+    if (x === ' ') { groups.push(''); return; }
+    groups[groups.length - 1] += !isLetter(x) ? '<span class="hn-p">' + esc(x) + '</span>'
+      : '<span class="hn-l' + (show.has(i) ? ' on' + (i === newest ? ' new' : '') : '') + '">' + (show.has(i) ? esc(x) : '') + '</span>';
+  });
+  return '<p class="hn-word" aria-label="' + plural(letters, 'letter') + (n ? ', ' + n + ' shown' : '') + '">' +
+    groups.filter(Boolean).map(g => '<span class="hn-g">' + g + '</span>').join('') + '</p>';
+}
+function hPlay(card){
+  const g = P.game, c = g.cur, total = g.times[g.round];
+  if (!c) { card.innerHTML = '<div class="tb-ready"><p class="tb-how">There are no more words.</p></div>'; return; }
+  const q = c.q, n = q.hints.length, W = c.wheel, pts = hPts(c.hints), more = c.hints < n;
+  const mine = g.log.filter(x => x.r === 'got'), turnPts = mine.reduce((a, x) => a + x.d, 0);
+  card.innerHTML =
+    '<div class="tb-time' + (P.paused || W ? ' paused' : '') + (g.left <= 5 ? ' low' : '') + '"><div class="tb-bar"><i style="width:' + (100 * g.left / total) + '%"></i></div>' +
+      '<span class="tb-secs">' + g.left + '</span>' + (W ? '<span class="hn-stopped">Clock stopped</span>' : '') +
+      '<button type="button" class="bg-btn small" data-a="pause"' + (W ? ' hidden' : '') + '>' + (P.paused ? 'Carry on' : 'Pause') + '</button></div>' +
+    '<div class="hn-main' + (W ? ' wheel' : '') + '"><div class="hn-hints">' +
+      '<div class="hn-top"><p class="hn-label">' + (W ? 'Over to the class · <b>1 point</b>' : 'What\'s the word? · Hint ' + c.hints + ' of ' + n + ' · <b>' + plural(pts, 'point') + '</b>') + '</p>' +
+        hBlanks(q.w, c.hints - 1, !W) + '</div>' +
+      '<ol class="hn-list">' + q.hints.map((h, i) => i < c.hints
+        ? '<li class="hn-h' + (i === c.hints - 1 && !W ? ' new' : '') + '"><span class="hn-pts">' + hPts(i + 1) + '</span><span class="hn-t">' + esc(h) + '</span></li>'
+        : '<li class="hn-h wait"><span class="hn-pts">' + hPts(i + 1) + '</span><span class="hn-t">Hint ' + (i + 1) + '</span></li>').join('') + '</ol>' +
+      '<p class="tb-meta">' + esc([topicName(), q.lv != null ? LEVEL_NAME[q.lv] : ''].filter(Boolean).join(' · ')) + '</p></div>' +
+      (W ? hWheelPanel(W) : '') + '</div>' +
+    '<div class="tb-acts"><span class="tb-count">✓ ' + plural(mine.length, 'word') + ' · ' + plural(turnPts, 'point') + ' this turn</span>' +
+      (W ? hWheelActs(W)
+        : (more ? '<button type="button" class="bg-btn wrong" data-a="hint">✗ Next hint: ' + plural(hPts(c.hints + 1), 'point') + ' <kbd>N</kbd></button>'
+          : '<button type="button" class="bg-btn" data-a="show">Show the word <kbd>A</kbd></button>' +
+            '<button type="button" class="bg-btn hn-throw" data-a="wheel">🎡 Throw it out to the class <kbd>W</kbd></button>') +
+          '<button type="button" class="bg-btn right tb-got" data-a="got">✓ Got it! +' + pts + ' <kbd>Y</kbd></button>') + '</div>';
+  const on = (a, fn) => { const b = card.querySelector('[data-a=' + a + ']'); if (b) b.onclick = fn; };
+  on('pause', () => tPause()); on('hint', hHint); on('show', hShow); on('wheel', hWheel); on('got', hGot);
+  on('spin', hSpin); on('back', hWheelBack); on('yes', () => hWheelResult(true)); on('no', () => hWheelResult(false));
+}
+// The hints fill their side of the board; the wheel is as big as its side allows
+function fitHints(){
+  const card = P && P.card, box = card && card.querySelector('.hn-hints'), list = card && card.querySelector('.hn-list');
+  if (!box || !list) return;
+  const u = P.u, wp = card.querySelector('.hn-wheel'), wb = card.querySelector('.hn-wheelbox');
+  if (wp && wb) { const rest = [...wp.children].filter(x => x !== wb).reduce((a, x) => a + x.offsetHeight, 0) + 30 * u;
+    const sz = Math.max(60, Math.min(wp.clientWidth - 10 * u, wp.clientHeight - rest)); wb.style.width = wb.style.height = sz + 'px'; }
+  // the blanks stay on the points line if they can (smaller for a long phrase), so the hints keep their room
+  const wd = card.querySelector('.hn-word'), lb = card.querySelector('.hn-label');
+  if (wd && lb) { let wf = 38 * u; wd.style.fontSize = wf + 'px';
+    for (let k = 0; k < 20 && wf > 24 * u && wd.offsetTop >= lb.offsetTop + lb.offsetHeight; k++) { wf *= .93; wd.style.fontSize = wf + 'px'; } }
+  let f = (wp ? 34 : 44) * u; const min = 14 * u, gap = parseFloat(getComputedStyle(box).rowGap) || 0;
+  const over = () => [...box.children].reduce((a, x) => a + x.offsetHeight, 0) + gap * (box.children.length - 1) > box.clientHeight;
+  list.style.setProperty('--hf', f + 'px');
+  for (let k = 0; k < 40 && f > min && over(); k++) { f = Math.max(min, f * .92); list.style.setProperty('--hf', f + 'px'); }
+}
+function hHint(){
+  const g = P.game, c = g.cur; if (g.stage !== 'play' || !c || c.wheel || P.flash || c.hints >= c.q.hints.length) return;
+  c.hints++; sfx('open'); save(); drawTaboo();
+}
+function hGot(){
+  const g = P.game, c = g.cur; if (g.stage !== 'play' || !c || c.wheel || P.flash) return;
+  const d = hPts(c.hints), team = g.teams[g.turn];
+  team.s += d; g.log.push({k: c.q.k, w: c.q.w, r: 'got', d, h: c.hints});
+  sfx('right'); tNext(); save(); drawScores({[g.turn]: d});
+  hFlash(c.q.w, '+' + d + ' · ' + team.name, team.c);
+}
+// Nobody got it: the teacher shows the word, and the team carries on with the next one
+function hShow(){
+  const g = P.game, c = g.cur; if (g.stage !== 'play' || !c || c.wheel || P.flash || c.hints < c.q.hints.length) return;
+  hNobody();
+}
+function hNobody(){
+  const g = P.game, c = g.cur;
+  g.log.push({k: c.q.k, w: c.q.w, r: 'miss', d: 0}); sfx('wrong'); tNext(); save();
+  hFlash(c.q.w, 'Nobody got it', null);
+}
+// The word fills the board for a moment (a click or Space moves on sooner), then the next word's first hint
+function hFlash(w, line, colour){
+  const card = P.card; if (!card) return drawTaboo();
+  const el = document.createElement('div');
+  el.className = 'hn-flash' + (colour ? '' : ' none'); if (colour) el.style.setProperty('--tc', colour);
+  el.innerHTML = '<p class="hn-flash-w">' + esc(w) + '</p><p class="hn-flash-l">' + esc(line) + '</p>';
+  card.appendChild(el);
+  const we = el.firstChild; let f = (w.length < 9 ? 150 : w.length < 15 ? 118 : 92) * P.u;
+  we.style.fontSize = f + 'px';
+  for (let k = 0; k < 30 && f > 30 * P.u && (we.scrollWidth > we.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1); k++) { f *= .9; we.style.fontSize = f + 'px'; }
+  const fl = P.flash = {done: () => { if (!P || P.flash !== fl) return; clearTimeout(fl.t); P.flash = null; drawTaboo(); }};
+  fl.t = setTimeout(fl.done, 1900);
+  el.onclick = fl.done;
+}
+function hFlashEnd(){ if (P && P.flash) P.flash.done(); }
+
+// ---------- the wheel: "The remaining team names appear in the wheel which spins and selects a team" ----------
+function hWheel(){
+  const g = P.game, c = g.cur; if (g.stage !== 'play' || !c || c.wheel || P.flash || c.hints < c.q.hints.length) return;
+  c.wheel = {out: [], pick: null, rot: 0}; sfx('surprise'); save(); drawTaboo();
+}
+function hWheelBack(){ const c = P.game.cur; if (!c || !c.wheel || P.spinning) return; c.wheel = null; save(); drawTaboo(); }
+function wheelSvg(cands){
+  const g = P.game, n = cands.length, s = 360 / Math.max(1, n), R = 96;
+  const pt = (a, r) => { const t = (a - 90) * Math.PI / 180; return (Math.cos(t) * r).toFixed(2) + ' ' + (Math.sin(t) * r).toFixed(2); };
+  let out = '<svg viewBox="-100 -100 200 200" aria-hidden="true"><circle r="99" class="rim"/>';
+  if (!n) return out + '<circle r="' + R + '" class="empty"/></svg>';
+  cands.forEach((ti, i) => {
+    const t = g.teams[ti], a0 = i * s, mid = a0 + s / 2, flip = mid > 180;
+    // the name in two lines (Zooming / Puffins), as big as its slice allows
+    const nm = t.name.length > 28 ? t.name.slice(0, 27) + '…' : t.name;
+    let lines = [nm];
+    nm.split('').forEach((ch, k) => { if (ch === ' ' && Math.max(k, nm.length - k - 1) < Math.max(...lines.map(x => x.length))) lines = [nm.slice(0, k), nm.slice(k + 1)]; });
+    const long = Math.max(5, ...lines.map(x => x.length));
+    let fs = Math.min(n === 1 ? 22 : 17, 118 / long);
+    if (n > 1) for (let k = 0; k < 30 && fs > 6; k++) { const inner = 58 - long * .62 * fs / 2; if (lines.length * 1.2 * fs <= inner * s * Math.PI / 180) break; fs *= .93; }
+    const txt = at => '<text ' + at + ' text-anchor="middle" dominant-baseline="central" font-size="' + fs.toFixed(1) + '">' +
+      lines.map((x, k) => '<tspan x="0" dy="' + (k ? 1.16 : -(lines.length - 1) * .58) + 'em">' + esc(x) + '</tspan>').join('') + '</text>';
+    if (n === 1) { out += '<circle r="' + R + '" fill="' + t.c + '"/>' + txt('transform="translate(0 -52)"'); return; }
+    out += '<path d="M0 0L' + pt(a0, R) + 'A' + R + ' ' + R + ' 0 ' + (s > 180 ? 1 : 0) + ' 1 ' + pt(a0 + s, R) + 'Z" fill="' + t.c + '"/>' +
+      txt('transform="rotate(' + (flip ? mid + 90 : mid - 90).toFixed(2) + ') translate(' + (flip ? -58 : 58) + ' 0)"');
+  });
+  return out + '<circle r="13" class="hub"/></svg>';
+}
+function hWheelPanel(W){
+  const g = P.game, cands = hCands(W), t = W.pick != null && !P.spinning ? g.teams[W.pick] : null;
+  return '<div class="hn-wheel"><div class="hn-wheelbox"><div class="hn-spin" style="transform:rotate(' + W.rot + 'deg)">' + wheelSvg(cands) + '</div>' +
+      '<svg class="hn-pointer" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 5h30L20 33z"/></svg></div>' +
+    '<p class="hn-pick"' + (t ? ' style="--tc:' + t.c + '"' : '') + ' aria-live="polite">' + (t ? esc(t.name) + '!' : P.spinning ? 'Spinning…' : 'Who will it be?') + '</p>' +
+    (W.out.length ? '<p class="hn-out">Tried: ' + esc(W.out.map(i => g.teams[i].name).join(', ')) + '</p>' : '') + '</div>';
+}
+function hWheelActs(W){
+  if (W.pick != null && !P.spinning) return '<button type="button" class="bg-btn wrong" data-a="no">✗ Wrong <kbd>N</kbd></button>' +
+    '<button type="button" class="bg-btn right tb-got" data-a="yes">✓ Right +1 <kbd>Y</kbd></button>';
+  return '<button type="button" class="bg-btn" data-a="back"' + (P.spinning ? ' disabled' : '') + '>Back <kbd>Esc</kbd></button>' +
+    '<button type="button" class="bg-btn solid tb-got" data-a="spin"' + (P.spinning ? ' disabled' : '') + '>🎡 Spin <kbd>Space</kbd></button>';
+}
+function hSpin(){
+  const g = P.game, c = g.cur, W = c && c.wheel; if (!W || P.spinning || W.pick != null || P.endEl || P.flash) return;
+  const cands = hCands(W); if (!cands.length) return hNobody();
+  const n = cands.length, s = 360 / n, i = Math.floor(Math.random() * n), a = (i + .15 + Math.random() * .7) * s;   // where on the wheel the pointer stops
+  const from = W.rot, to = from - (from % 360) + 360 * (reduced() ? 1 : 5) + ((360 - a) % 360), ms = reduced() ? 500 : 4200;
+  W.pick = cands[i]; W.rot = to; P.spinning = true; save();   // the pick is saved straight away: a reload shows it
+  const card = P.card, spin = card.querySelector('.hn-spin');
+  card.querySelectorAll('[data-a=spin],[data-a=back]').forEach(b => { b.disabled = true; });
+  const pk = card.querySelector('.hn-pick'); if (pk) pk.textContent = 'Spinning…';
+  spin.getBoundingClientRect();
+  spin.style.transition = 'transform ' + ms + 'ms cubic-bezier(.12,.7,.12,1)'; spin.style.transform = 'rotate(' + to + 'deg)';
+  let last = null;   // a tick each time a name passes the pointer
+  const tick = setInterval(() => {
+    if (!P || !P.spinning) return clearInterval(tick);
+    const m = /matrix\(([^,]+),\s*([^,]+)/.exec(getComputedStyle(spin).transform); if (!m) return;
+    const r = (Math.atan2(+m[2], +m[1]) * 180 / Math.PI + 360) % 360, k = Math.floor(((360 - r) % 360) / s);
+    if (last !== null && k !== last) sfx('tick'); last = k;
+  }, 40);
+  setTimeout(() => {
+    clearInterval(tick);
+    if (!P || P.game !== g) return;
+    P.spinning = false;
+    if (g.cur !== c) return;
+    sfx('surprise'); if (!P.endEl) drawTaboo();
+  }, ms + 150);
+}
+function hWheelResult(right){
+  const g = P.game, c = g.cur, W = c && c.wheel; if (!W || W.pick == null || P.spinning || P.flash) return;
+  const ti = W.pick, team = g.teams[ti];
+  if (right) {
+    team.s += 1; g.log.push({k: c.q.k, w: c.q.w, r: 'stole', by: ti, d: 1});
+    sfx('right'); tNext(); save(); drawScores({[ti]: 1});
+    return hFlash(c.q.w, '+1 · ' + team.name, team.c);
+  }
+  W.out.push(ti); W.pick = null;
+  if (!hCands(W).length) return hNobody();
+  sfx('wrong'); save(); drawTaboo();
+  setTimeout(() => { if (P && P.game === g && g.cur === c && c.wheel === W && W.pick == null) hSpin(); }, 900);   // "If they can't get it the wheel spins again"
+}
+function hSummary(card){
+  const g = P.game, t = g.teams[g.turn], pts = g.log.filter(x => x.r === 'got').reduce((a, x) => a + x.d, 0);
+  const last = g.step === g.teams.length - 1, lastRound = g.round === g.times.length - 1;
+  card.innerHTML = '<div class="tb-ready">' +
+    '<p class="tb-round">Time\'s up!</p><p class="tb-team" style="--tc:' + t.c + '">' + esc(t.name) + ': ' + plural(pts, 'point') + '</p>' +
+    (g.log.length ? '<div class="tb-list">' + g.log.map(x => '<span class="tb-w hn-w ' + x.r + '">' +
+        (x.r === 'got' ? '✓ ' + esc(x.w) + ' <b>+' + x.d + '</b>' : x.r === 'stole' ? '🎡 ' + esc(x.w) + ': ' + esc((g.teams[x.by] || {}).name || '') + ' <b>+1</b>' : '– ' + esc(x.w)) +
+        '</span>').join('') + '</div><p class="note">To change a score, click the team at the top.</p>' : '<p class="tb-how">No words this turn.</p>') +
+    '<button type="button" class="bg-btn solid tb-go" data-go>' + (last ? (lastRound ? 'Final scores' : 'Start round ' + (g.round + 2)) : 'Next team') + ' <kbd>Space</kbd></button></div>';
+  card.querySelector('[data-go]').onclick = () => tAdvance();
+}
+function hKey(e){
+  const g = P.game, k = e.key, lk = k.toLowerCase();
+  if (P.flash) { if (k === ' ' || k === 'Enter' || k === 'Escape') { e.preventDefault(); P.flash.done(); } return; }
+  if (g.stage !== 'play') return tKey(e);
+  const W = g.cur && g.cur.wheel;
+  if (W) {
+    if (k === ' ' || k === 'Enter') { e.preventDefault(); hSpin(); }
+    else if (lk === 'y' || lk === 'g') { e.preventDefault(); hWheelResult(true); }
+    else if (lk === 'n' || lk === 'x') { e.preventDefault(); hWheelResult(false); }
+    else if (k === 'Escape') { e.preventDefault(); hWheelBack(); }
+    return;
+  }
+  if (k === ' ') { e.preventDefault(); tPause(); }
+  else if (lk === 'y' || lk === 'g' || k === 'Enter') { e.preventDefault(); hGot(); }
+  else if (lk === 'n' || lk === 'h' || lk === 'x') { e.preventDefault(); hHint(); }
+  else if (lk === 'w') { e.preventDefault(); hWheel(); }
+  else if (lk === 'a') { e.preventDefault(); hShow(); }
+}
+
+
+if (!crosswordBank && !timedWordBank) importPreviewBoard();
 addEventListener('hashchange', () => { if (location.hash !== '#main' || P) route(); });
 route();

@@ -7,7 +7,7 @@
 {%- set hasMargin = (not isFront or marginNotes) and not essayLanding and not wideContent and cur != "/" and layoutClass != "games-page" %}
 {%- set navItem = nav | findUrl("/" + slug) if slug else null %}
 {%- set hasLessonSections = 'class="lesson-section"' in content %}
-{%- set showContents = (navItem and navItem.children) or hasLessonSections %}
+{%- set showContents = not hideContents and ((navItem and navItem.children) or hasLessonSections) %}
 {%- set showPicturePlanner = cur == "/lang-paper-1/p1-description/6-pics-tips" %}
 {%- set enabled = revision.enabled if revision else {} %}
 {%- set showFogRun = enabled['fog-run'] and ('id="play-fog-run"' in content) %}
@@ -67,9 +67,13 @@
   {% if q1Practice %}<link rel="stylesheet" href="/assets/css/q1-practice.css">{% endif %}
   {% if staffTool %}<link rel="stylesheet" href="/assets/css/staff-room.css">{% endif %}
   {% if staffBuilder %}<link rel="stylesheet" href="/assets/css/staff-squaring-up.css?v=3">{% endif %}
-  {% if staffBuilder in ["match-up", "wordsearch", "connecting-wall"] %}<link rel="stylesheet" href="/assets/css/staff-match-up.css">{% endif %}
+  {% if staffBuilder in ["match-up", "wordsearch", "connecting-wall", "gap-fill", "build-the-board"] %}<link rel="stylesheet" href="/assets/css/staff-match-up.css">{% endif %}
   {% if staffBuilder == "connecting-wall" %}<link rel="stylesheet" href="/assets/css/staff-connecting-wall.css">{% endif %}
+  {% if staffBuilder == "build-the-board" %}<link rel="stylesheet" href="/assets/css/staff-build-the-board.css">{% endif %}
+  {% if staffBuilder == "gap-fill" %}<link rel="stylesheet" href="/assets/css/staff-gap-fill.css">{% endif %}
   {% if staffBuilder == "wordsearch" %}<link rel="stylesheet" href="/assets/css/staff-wordsearch.css">{% endif %}
+  {% if staffBuilder in ["dont-say-it", "hints"] %}<link rel="stylesheet" href="/assets/css/staff-dont-say-it.css">{% endif %}
+  {% if staffBuilder == "hints" %}<link rel="stylesheet" href="/assets/css/staff-hints.css">{% endif %}
   {% if staffBuilder == "crossword" %}<link rel="stylesheet" href="/assets/css/staff-crossword.css">{% endif %}
   {% if staffBuilder in ["homework", "vocabulary"] %}<link rel="stylesheet" href="/assets/css/staff-homework.css?v=3">{% endif %}
   {% if staffBuilder == "vocabulary" %}<link rel="stylesheet" href="/assets/css/staff-vocabulary.css">{% endif %}

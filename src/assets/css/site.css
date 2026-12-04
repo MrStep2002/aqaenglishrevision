@@ -316,7 +316,7 @@ mark, .mark { background: var(--mark); color: var(--mark-ink); }
 }
 
 .unseen-practice .content { max-width: 66rem; }
-.unseen-practice .lesson-section > :is(p, .unseen-answer) { max-width: 42em; }
+.unseen-practice .lesson-section > :is(p, .unseen-answer, .embed) { max-width: 42em; }
 .unseen-poem-pair {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
